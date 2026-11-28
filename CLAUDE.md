@@ -90,6 +90,8 @@ abroad and in the territories. Section HOUSING HELP in index.html. NOT built (sa
 app analytics. Since 0.33.0 (card "Home button", 2026-11-28) the first screen has the same link as a fourth
 button under "This base" for a U.S. My base; My base is stored without its state, so the state is read from the
 bases index (no button until the index has loaded).
+Since 0.33.6 (card "Partner pack", 2026-11-28) the PCS checklist shows the same link, 90 days to 1 day before the
+move, for a U.S. "Moving to" base; it replaced the old "Talk to a vetted realtor" box, which emailed our inbox.
 
 **Names and small rules from auditor round 3 (Chris's cards 2026-11-24; app 0.27.0):**
 - One name per thing, the website's (`NAMES` in index.html): "MilSpo Minute", "Find a base" (the list of bases

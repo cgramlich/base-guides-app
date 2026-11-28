@@ -405,9 +405,6 @@
     .btn-gold:disabled{opacity:0.5;}
     .btn-plain{display:inline-block; background:transparent; border:1px solid var(--n-ink); color:var(--n-ink); font-weight:500; padding:11px 18px; margin-top:10px;}
     .btn-danger{display:inline-block; background:transparent; border:1px solid var(--n-danger); color:var(--n-danger); font-weight:500; padding:11px 18px; margin-top:10px;}
-    .bridge{border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); padding:16px 0; margin-bottom:14px;}
-    .bridge-h{font-family:var(--serif); font-size:22px; margin-bottom:7px;}
-    .bridge p{font-family:'Crimson Pro',Georgia,serif; color:var(--n-dim); font-size:15.5px; margin:0; line-height:1.55;}
     .wx{display:flex; align-items:center; gap:9px; margin:12px 0 2px;}
     .wx-temp{font-family:var(--serif); font-size:22px; color:var(--text);}
     .wx-cond{font-size:13.5px; color:var(--n-dim);}
@@ -798,8 +795,8 @@
     // Brand artwork behind named files so a rebrand is a drop-in swap (see CLAUDE.md
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
-    const CONTACT_EMAIL = "support@milspoliving.com"; // realtor-intro inbox (Porkbun forwarding)
-    const APP_VERSION = "0.33.5";
+    const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
+    const APP_VERSION = "0.33.6";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -4073,13 +4070,13 @@
           {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your move date to put a date on each step.</div> : (
             <div>
               <div className="muted small" style={{ margin: "4px 2px 12px" }}>{moveCountdownText(move)}</div>
-              {/* From the day before the move at the latest: on move day "about 0 days out" is not a time to start this. */}
-              {baseObj && until != null && until >= 1 && until <= 90 ? (
-                <div className="bridge">
-                  <div className="bridge-h">Talk to a vetted realtor at {baseObj.name}</div>
-                  <p>You're about {until === 1 ? "1 day" : until + " days"} out - a good time to connect with a {baseObj.name}-area realtor who knows the neighborhoods, schools, and the buy-vs-rent math. No pressure, no spam.</p>
-                  <a className="btn-gold" href={"mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Realtor intro for " + baseObj.name) + "&body=" + encodeURIComponent("I'm PCSing to " + baseObj.name + " around " + fmtDate(move) + " and would like an introduction to a vetted realtor.")}>Request an introduction</a>
-                </div>
+              {/* The housing help link (HOUSING HELP), in the window the checklist always offered help: 90 days
+                  before the move to the day before. RULE (Chris, decision card "Partner pack", 2026-11-28: "App
+                  realtor box"): the same link and words as a guide and Home, never an email of our own.
+                  ROAD NOT TAKEN: the old box ("Talk to a vetted realtor", "No pressure, no spam", a mailto to our
+                  inbox): it bypassed the website's request form and its What to expect. */}
+              {baseObj && housingHelpOffered(baseObj.state) && until != null && until >= 1 && until <= 90 ? (
+                <HousingHelpLink slug={baseObj.slug} baseName={baseObj.name} />
               ) : null}
               <div className="between" style={{ margin: "4px 2px 10px" }}>
                 <h3 style={{ fontSize: 16 }}>Your steps, by date</h3>
