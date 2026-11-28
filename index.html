@@ -799,7 +799,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // realtor-intro inbox (Porkbun forwarding)
-    const APP_VERSION = "0.33.4";
+    const APP_VERSION = "0.33.5";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3449,11 +3449,8 @@
           </section>
         );
       }
-      const daysLeft = daysUntil(step.move);
       const movingTo = plan.base ? (bases || []).find((b) => b.slug === plan.base) : null;
-      const countdown = daysLeft >= 0
-        ? (daysLeft === 1 ? "1 day" : daysLeft + " days") + " until your move (" + fmtDate(step.move) + ")"
-        : "Your move date was " + fmtDate(step.move);
+      const countdown = moveCountdownText(step.move);
       return (
         <section className="fs-section" data-first="move-set">
           <span className="w-label">{step.noStep ? "Your move" : "Next step"}</span>
@@ -3980,6 +3977,16 @@
     function fmtDate(d) { return d.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }); }
     function addDays(base, n) { const d = new Date(base); d.setDate(d.getDate() + n); return d; }
     function daysUntil(d) { return Math.ceil((d - new Date()) / 86400000); }
+    /* The one sentence that says how far away the move is, on Home and on the PCS checklist.
+       RULE (Chris, "what next" 2026-11-28, "App move-day fix"): on move day it says the move is today,
+       never "0 days until your move"; one day is "1 day", never "1 days".
+       WARNING: daysUntil rounds up, so it reads 0 all through move day and below 0 only from the next day. */
+    function moveCountdownText(move) {
+      const daysLeft = daysUntil(move);
+      if (daysLeft < 0) return "Your move date was " + fmtDate(move);
+      if (daysLeft === 0) return "Your move is today (" + fmtDate(move) + ")";
+      return (daysLeft === 1 ? "1 day" : daysLeft + " days") + " until your move (" + fmtDate(move) + ")";
+    }
     function icsPad(n) { return String(n).padStart(2, "0"); }
     function icsDate(d) { return d.getFullYear() + icsPad(d.getMonth() + 1) + icsPad(d.getDate()); }
     function buildICS(moveDate, baseName) {
@@ -4065,11 +4072,12 @@
           </div>
           {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your move date to put a date on each step.</div> : (
             <div>
-              <div className="muted small" style={{ margin: "4px 2px 12px" }}>{until >= 0 ? until + " days until your move (" + fmtDate(move) + ")" : "Move date was " + fmtDate(move)}</div>
-              {baseObj && until != null && until >= 0 && until <= 90 ? (
+              <div className="muted small" style={{ margin: "4px 2px 12px" }}>{moveCountdownText(move)}</div>
+              {/* From the day before the move at the latest: on move day "about 0 days out" is not a time to start this. */}
+              {baseObj && until != null && until >= 1 && until <= 90 ? (
                 <div className="bridge">
                   <div className="bridge-h">Talk to a vetted realtor at {baseObj.name}</div>
-                  <p>You're about {until} days out - a good time to connect with a {baseObj.name}-area realtor who knows the neighborhoods, schools, and the buy-vs-rent math. No pressure, no spam.</p>
+                  <p>You're about {until === 1 ? "1 day" : until + " days"} out - a good time to connect with a {baseObj.name}-area realtor who knows the neighborhoods, schools, and the buy-vs-rent math. No pressure, no spam.</p>
                   <a className="btn-gold" href={"mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Realtor intro for " + baseObj.name) + "&body=" + encodeURIComponent("I'm PCSing to " + baseObj.name + " around " + fmtDate(move) + " and would like an introduction to a vetted realtor.")}>Request an introduction</a>
                 </div>
               ) : null}
