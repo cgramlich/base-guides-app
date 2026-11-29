@@ -2301,8 +2301,8 @@
                 // (Turnstile docs, "Client-side errors", read 2026-11-29; seen with Cloudflare's
                 // always-block test key in the 0.34.0 check). Answering true marks it handled; the
                 // widget still shows its own message and tries again by itself. The log holds
-                // Cloudflare's error number only. The one place this widget differs from the
-                // website's (bot-check.tsx sets no error-callback).
+                // Cloudflare's error number only. The website's widget (bot-check.tsx) answers the
+                // same way.
                 "error-callback": (errorCode) => {
                   console.warn(BOT_LOG + " the check did not pass (Cloudflare error " + String(errorCode).replace(/[^0-9a-z]/gi, "") + ").");
                   return true;
