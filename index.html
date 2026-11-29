@@ -503,6 +503,17 @@
     .acct-code{letter-spacing:0.3em; font-size:24px; font-family:var(--serif); text-align:center;}
     .acct-msg{margin-top:10px; font-size:13.5px; color:var(--n-danger);}
     .acct-msg.ok{color:var(--n-ink);}
+    /* The sign-in screen's bot check (BOT CHECK): the widget's height is kept from the first paint,
+       so the button under it does not jump when Cloudflare draws it a moment after the first touch.
+       65px is the normal widget; a box under 300px wide (the page under 340px) gets the compact
+       widget, 140px tall (TURNSTILE_FLEXIBLE_MIN_WIDTH; change both together). The widget is
+       Cloudflare's frame: its box is well over 44px (TAP TARGETS) and the keyboard reaches it in order.
+       WARNING: line-height:0 is load-bearing. Cloudflare draws its frame as an inline element inside a
+       closed shadow root, which inherits this box's line height; with the page's own, a 6px gap under
+       the frame made the box 71px and the button jumped (found by the 0.34.0 check, 2026-11-29). */
+    .bot-check{margin:4px 0 2px;}
+    .bot-check-box{min-height:65px; line-height:0;}
+    @media (max-width:339px){ .bot-check-box{min-height:140px;} }
     .acct-h{font-family:var(--serif); font-size:22px; margin:22px 0 8px;}
     .acct-actions{display:flex; gap:12px 18px; flex-wrap:wrap; align-items:center; margin-top:8px;}
     .acct-list li{display:flex; align-items:center; justify-content:space-between; gap:10px;}
@@ -804,7 +815,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.33.10";
+    const APP_VERSION = "0.34.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -841,6 +852,21 @@
     const SUPABASE_URL = "https://jmnhviumgulbcdlzuawa.supabase.co";
     const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Ds2HorZMHqHMsI1CrGANhg_0sbTixvB";
     const ACCOUNTS_ON = !!SUPABASE_PUBLISHABLE_KEY;
+
+    // THE BOT CHECK on the sign-in screen: Cloudflare Turnstile, the website's own widget (Chris,
+    // 2026-11-29, decision card "Bot guards": "All three layers", and card "App": "Update the app
+    // first", so the app sends the check before Supabase starts asking for it). Section BOT CHECK.
+    // THE SWITCH: on when TURNSTILE_SITE_KEY is set, off when it is "". Off is app 0.33.10 exactly: no
+    // widget, nothing loaded from Cloudflare, no captcha token sent to Supabase.
+    // WHY a key may ship in the client: a Turnstile SITE key is public by design (Cloudflare puts it in
+    // every page that shows the widget), like SUPABASE_PUBLISHABLE_KEY. Its secret half is kept by
+    // Supabase (its captcha setting) and the website's server, never here.
+    // WARNING: it must be the WEBSITE's site key (its NEXT_PUBLIC_TURNSTILE_SITE_KEY), not a widget of
+    // the app's own. Supabase checks every sign-in of the project against ONE secret, so a token from
+    // any other widget is refused. That widget's hostname list must hold cgramlich.github.io, or the
+    // widget does not draw here and, once Supabase's switch is on, nobody can sign in in the app.
+    const TURNSTILE_SITE_KEY = "";
+    const BOT_CHECK_ON = !!TURNSTILE_SITE_KEY;
 
     function indexUrl() { return USING_API ? DATA_BASE : DATA_BASE + "/index.json"; }
     function baseUrl(slug) { return USING_API ? DATA_BASE + "/" + slug : DATA_BASE + "/" + slug + ".json"; }
@@ -2152,6 +2178,164 @@
       );
     }
 
+    /* ---------------- BOT CHECK (Cloudflare Turnstile on the sign-in screen) ----------------
+       THE DECISION (Chris, 2026-11-29): decision card "Bot guards": "All three layers", the Turnstile
+       check on every form that sends an email or signs in; card "App": "Update the app first". The
+       app signs in to the SAME Supabase project as milspoliving.com, and once Supabase's own captcha
+       switch is on, every code request and every password sign-in WITHOUT a good token is refused.
+       So the app sends the token before that switch is turned on. The website's code is the model
+       (its src/components/bot-check.tsx, src/lib/account.ts withCaptcha, src/lib/bot-guard-rules.ts).
+       RULES (the website's, the same in both places)
+       - Three requests carry the token: "Send me a code", "Send a new code" and the password's "Sign
+         in" (signInWithOtp and signInWithPassword, options.captchaToken; supabase-js sends it as
+         gotrue_meta_security.captcha_token). Checking the emailed code (verifyOtp) needs none.
+       - THE WIDGET STARTS ON THE READER'S FIRST TOUCH of the form (a field gets the focus, or a finger
+         lands in it), never with the screen. WHY: Cloudflare then sees only the readers who sign in,
+         and nobody who only opens the Account tab. ROAD NOT TAKEN: drawing it with the screen.
+         A form that opens with a field already focused (the code step) starts at once.
+       - Managed mode: whether the widget asks the reader anything is the widget's setting in
+         Cloudflare's dashboard, not the app's.
+       - A token is good for ONE check (Cloudflare), so a request that carried one asks the widget for
+         a fresh one (spent), and a second try after an error is not refused for a used token.
+       - Nothing is decided here: a request without a token (the widget had not finished) still goes,
+         and Supabase answers captcha_failed, read as one plain sentence (BOT_GUARD_TEXT.checkFailed).
+       - The widget's height is kept from the first paint (.bot-check-box), so the button under it does
+         not jump while the reader types.
+       WARNING (a store build, the Capacitor wrapper): the page's hostname there is not
+       cgramlich.github.io. Before Supabase's switch is on, the widget must be shown to draw and pass
+       inside the wrapper, with that hostname on the widget's list, or sign-in fails in the store app.
+       NOT HERE: the time trap and the trap field of the website's email forms. The app sends no email
+       form: its one post to the website, the newsletter box, is proven by the session instead
+       (SIGN-IN NEWSLETTER BOX). */
+    const BOT_LOG = "[BOT]";
+    // Cloudflare's script, explicit rendering (Turnstile docs, "Client-side rendering"; the website's
+    // TURNSTILE_SCRIPT_URL). Loaded from Cloudflare's own address: its docs say not to copy or proxy it.
+    // WARNING: a live service script, never cached (sw.js, "LIVE SERVICES"), never pinned like the CDN
+    // libraries: Cloudflare changes it under the same address.
+    const TURNSTILE_SCRIPT_URL = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    // The normal ("flexible") widget is at least 300px wide and 65px tall; a box narrower than that (a
+    // 320px phone) gets the compact one, 150 x 140, instead of a widget cut off at the screen's edge.
+    // The heights are kept in the style block (.bot-check-box); change both together.
+    const TURNSTILE_FLEXIBLE_MIN_WIDTH = 300;
+    // Supabase Auth's error code for a refused or missing captcha token (auth-js 2.119.2 error-codes).
+    const SUPABASE_CAPTCHA_FAILED = "captcha_failed";
+    // What a reader reads when the check stops a request. A COPY of the website's BOT_GUARD_TEXT
+    // (src/lib/bot-guard-rules.ts, 2026-11-29), so the two sign-in screens say the same thing; change
+    // both together. Only the two the app can show are copied.
+    const BOT_GUARD_TEXT = {
+      checkFailed: "The form was not sent. Wait until the check above the button is done, then send it again.",
+      checkDidNotLoad: "The check against spam did not load. Reload the page, then try again.",
+    };
+
+    /** The token for Supabase Auth's options, or nothing: with the switch off there is no widget and no token. */
+    function withCaptcha(captchaToken) {
+      return BOT_CHECK_ON && captchaToken ? { captchaToken } : {};
+    }
+
+    let turnstileLoading = null;
+    /** Loads Cloudflare's script once for the whole app; a failed load may be tried again by the next form. */
+    function loadTurnstile() {
+      if (window.turnstile) return Promise.resolve(window.turnstile);
+      if (!turnstileLoading) {
+        turnstileLoading = new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src = TURNSTILE_SCRIPT_URL;
+          script.async = true;
+          script.onload = () => (window.turnstile ? resolve(window.turnstile) : reject(new Error("no turnstile")));
+          script.onerror = () => { turnstileLoading = null; script.remove(); reject(new Error("script not loaded")); };
+          document.head.appendChild(script);
+        });
+      }
+      return turnstileLoading;
+    }
+
+    /** One per form: the token its widget holds now, and the way to ask it for a fresh one. */
+    function useBotCheck() {
+      const control = useRef(null);
+      if (control.current === null) {
+        const widget = { api: null, id: null };
+        control.current = {
+          widget,
+          /** The token now, or "" (switch off, the widget not drawn or not finished, or just spent). */
+          token() {
+            if (!widget.api || widget.id === null) return "";
+            try { return widget.api.getResponse(widget.id) || ""; } catch (e) { return ""; }
+          },
+          /** After a request that carried the token. */
+          spent() {
+            if (!widget.api || widget.id === null) return;
+            try { widget.api.reset(widget.id); } catch (e) { /* the widget went with its form */ }
+          },
+        };
+      }
+      return control.current;
+    }
+
+    /** The widget's box, drawn inside a form above its button. Nothing at all with the switch off. */
+    function BotCheck({ control }) {
+      const boxRef = useRef(null);
+      const [notLoaded, setNotLoaded] = useState(false);
+      useEffect(() => {
+        const box = boxRef.current;
+        const form = box ? box.closest("form") : null;
+        if (!BOT_CHECK_ON || !box || !form) return undefined;
+        const widget = control.widget;
+        let gone = false;
+        let started = false;
+        const start = () => {
+          if (started || gone) return;
+          started = true;
+          form.removeEventListener("focusin", start);
+          form.removeEventListener("pointerdown", start);
+          loadTurnstile()
+            .then((api) => {
+              if (gone) return;
+              widget.api = api;
+              widget.id = api.render(box, {
+                sitekey: TURNSTILE_SITE_KEY,
+                theme: document.documentElement.dataset.mode === "dark" ? "dark" : "light",
+                size: box.clientWidth >= TURNSTILE_FLEXIBLE_MIN_WIDTH ? "flexible" : "compact",
+                // A token left unused for 5 minutes expires; the widget then makes a new one by itself.
+                "refresh-expired": "auto",
+                // Without this, a failed check is thrown as an uncaught exception into the app
+                // (Turnstile docs, "Client-side errors", read 2026-11-29; seen with Cloudflare's
+                // always-block test key in the 0.34.0 check). Answering true marks it handled; the
+                // widget still shows its own message and tries again by itself. The log holds
+                // Cloudflare's error number only. The one place this widget differs from the
+                // website's (bot-check.tsx sets no error-callback).
+                "error-callback": (errorCode) => {
+                  console.warn(BOT_LOG + " the check did not pass (Cloudflare error " + String(errorCode).replace(/[^0-9a-z]/gi, "") + ").");
+                  return true;
+                },
+              }) || null;
+            })
+            .catch(() => {
+              if (gone) return;
+              console.warn(BOT_LOG + " the Turnstile script did not load.");
+              setNotLoaded(true);
+            });
+        };
+        form.addEventListener("focusin", start);
+        form.addEventListener("pointerdown", start);
+        if (form.contains(document.activeElement)) start();
+        return () => {
+          gone = true;
+          form.removeEventListener("focusin", start);
+          form.removeEventListener("pointerdown", start);
+          if (widget.api && widget.id !== null) { try { widget.api.remove(widget.id); } catch (e) { /* already gone */ } }
+          widget.api = null;
+          widget.id = null;
+        };
+      }, [control]);
+      if (!BOT_CHECK_ON) return null;
+      return (
+        <div className="bot-check" data-bot-check>
+          <div ref={boxRef} className="bot-check-box" />
+          {notLoaded ? <div className="acct-msg" role="alert">{BOT_GUARD_TEXT.checkDidNotLoad}</div> : null}
+        </div>
+      );
+    }
+
     // THE PASSWORD (optional; the rule and its history are in ACCOUNT, RULES, above). The contract
     // with the website (2026-11-27) and Chris's Supabase settings of the same day:
     //   - At least PASSWORD_MIN_CHARS characters, said beside every password box and enforced by the
@@ -2186,6 +2370,8 @@
       "current-needed": "Enter your current password too.",
       "current-wrong": "Your current password did not match. Try again, or sign in again with a code, then change it.",
       "too-many": "Too many tries. Wait a minute, then try again.",
+      // The password sign-in's token was refused (BOT CHECK).
+      "bot-check": BOT_GUARD_TEXT.checkFailed,
       "failed": "That did not work. Try again in a few minutes.",
     };
 
@@ -2247,6 +2433,8 @@
       // first app test, 2026-11-24, when the 2-an-hour test mailer was still on.
       "mailer-busy": "Our sign-in emails are paused for a short while. Please try again in an hour.",
       off: "Accounts are not available here yet.",
+      // The code request's token was refused (BOT CHECK).
+      "bot-check": BOT_GUARD_TEXT.checkFailed,
       failed: "The code did not go out. Try again in a few minutes.",
       "bad-code": "That code did not work. Check the digits or ask for a new code.",
       "check-failed": "Could not check the code. Try again.",
@@ -2395,10 +2583,11 @@
     /** The name as the database keeps it: trimmed, at most FIRST_NAME_MAX_CHARS, "" when blank. */
     function cleanFirstName(name) { return String(name || "").trim().slice(0, FIRST_NAME_MAX_CHARS); }
 
-    // Step 1: ask for the code. Answers "sent" | "bad-email" | "off" | "too-soon" | "mailer-busy" | "failed".
-    // A typed first name travels as user metadata so the database trigger can copy it into the
-    // profile when this code makes a new account; blank sends no metadata at all.
-    async function sendSignInCode(email, firstName) {
+    // Step 1: ask for the code. Answers "sent" | "bad-email" | "off" | "too-soon" | "mailer-busy" |
+    // "bot-check" | "failed". A typed first name travels as user metadata so the database trigger can
+    // copy it into the profile when this code makes a new account; blank sends no metadata at all.
+    // captchaToken: the token of the form's widget, or "" (BOT CHECK, withCaptcha).
+    async function sendSignInCode(email, firstName, captchaToken) {
       const address = email.trim();
       if (!isValidEmail(address)) return "bad-email";
       const supabase = supabaseClient();
@@ -2407,9 +2596,10 @@
       const options = name ? { shouldCreateUser: true, data: { first_name: name } } : { shouldCreateUser: true };
       // No emailRedirectTo: with none, Supabase's template still gets {{ .Token }} to print and the
       // link in it (if the template keeps one) is not what signs the reader in here.
-      const { error } = await supabase.auth.signInWithOtp({ email: address, options });
+      const { error } = await supabase.auth.signInWithOtp({ email: address, options: { ...options, ...withCaptcha(captchaToken) } });
       if (error) {
         console.warn(ACCOUNT_LOG + " code not sent for " + maskEmail(address) + ": " + (error.status || "") + " " + error.message);
+        if (error.code === SUPABASE_CAPTCHA_FAILED) return "bot-check";
         // Two different 429s: the per-address minute (too-soon) and the project's hourly email cap.
         if (error.status === 429) return error.code === "over_email_send_rate_limit" ? "mailer-busy" : "too-soon";
         return "failed";
@@ -2455,7 +2645,15 @@
          ok), never when the code is asked for: anyone can type another person's address.
        - EXACTLY ONCE, and an unticked box makes no call at all.
        - The box as it was ticked when the code was SENT is the one acted on (the code step does not
-         show the box). The address sent is the one the code was accepted for.
+         show the box). The address sent is the SESSION's, the one Supabase Auth just proved.
+       - THE SESSION IS THE PROOF (Chris, decision card "Bot guards", 2026-11-29; the website's
+         SIGNUP_SESSION_FIELD): the post carries the session's access token in the field
+         session_token. The website asks Supabase Auth whose session it is and refuses the box unless
+         it is the address being subscribed, so a script cannot add a stranger's address through this
+         box. Sent whether or not the app's TURNSTILE_SITE_KEY is set: the website enforces it from its
+         own switch (TURNSTILE_SECRET_KEY), which the app cannot see. The token goes to milspoliving.com
+         only, is never logged and never kept. WHY the session and not the widget: the website's
+         reasons, beside its sessionEmail (src/lib/bot-guards.ts).
        WHY the website's routes: the app has no server and must not hold the beehiiv key. The
        website lets this origin read its answers and post this one box (its APP_ORIGIN,
        src/lib/app-link.ts); it decides the region and asks beehiiv for the welcome email itself,
@@ -2472,6 +2670,9 @@
     // The website reads this field word for word (its SIGNUP_FROM.app) and takes from this origin
     // nothing else.
     const NEWSLETTER_FROM_APP = "app-sign-in";
+    // WARNING: the website reads this field name word for word (its SIGNUP_SESSION_FIELD). Without it,
+    // once the website's bot guards are enforced, the box is refused and the reader is not added.
+    const NEWSLETTER_SESSION_FIELD = "session_token";
 
     /** True only when the website says this reader's box may start ticked. Anything else: false. */
     async function newsletterBoxMayStartTicked() {
@@ -2484,11 +2685,21 @@
         return false;
       }
     }
-    /** The one call, after the code was accepted. Never throws; never tried again (a second try
-     *  after a lost answer could be a second sign-up). */
-    async function signUpAfterCodeAccepted(provenEmail) {
+    /** The one call, after the code was accepted: the address and the access token of the session the
+     *  code just opened. Never throws; never tried again (a second try after a lost answer could be a
+     *  second sign-up). */
+    async function signUpAfterCodeAccepted() {
+      const supabase = supabaseClient();
+      let session = null;
+      try { session = supabase ? (await supabase.auth.getSession()).data.session : null; } catch (e) { session = null; }
+      const provenEmail = session && session.user && typeof session.user.email === "string" ? session.user.email.trim() : "";
+      if (!provenEmail || !session.access_token) {
+        console.warn(NEWSLETTER_LOG + " sign-in box: no session to prove the address. Not sent.");
+        return;
+      }
       const body = new FormData();
-      body.set("email", provenEmail.trim());
+      body.set("email", provenEmail);
+      body.set(NEWSLETTER_SESSION_FIELD, session.access_token);
       body.set("from", NEWSLETTER_FROM_APP);
       body.set("newsletter", "yes");
       body.set("website", "");
@@ -2501,19 +2712,22 @@
     }
 
     // Sign in with the optional password. Answers "ok" | "wrong" | "too-short" | "too-many" | "off" |
-    // "failed"; the keys are PASSWORD_MESSAGE's. The session then arrives through onAuthStateChange
-    // and the app lands exactly where a code sign-in lands. RULE (the contract): "wrong" covers an
-    // unknown address, an account with no password and a wrong password alike, so the answer never
-    // says which part was wrong. The password is never logged.
-    async function signInWithPasswordFor(email, password) {
+    // "bot-check" | "failed"; the keys are PASSWORD_MESSAGE's. The session then arrives through
+    // onAuthStateChange and the app lands exactly where a code sign-in lands. RULE (the contract):
+    // "wrong" covers an unknown address, an account with no password and a wrong password alike, so
+    // the answer never says which part was wrong. The password is never logged.
+    // captchaToken: the token of the form's widget, or "" (BOT CHECK, withCaptcha).
+    async function signInWithPasswordFor(email, password, captchaToken) {
       const address = email.trim();
       if (!isValidEmail(address)) return "wrong";
       if (String(password).length < PASSWORD_MIN_CHARS) return "too-short";
       const supabase = supabaseClient();
       if (!supabase) return "off";
-      const { error } = await supabase.auth.signInWithPassword({ email: address, password: String(password) });
+      const { error } = await supabase.auth.signInWithPassword({ email: address, password: String(password), options: withCaptcha(captchaToken) });
       if (error) {
         console.warn(ACCOUNT_LOG + " password sign-in refused for " + maskEmail(address) + ": " + (error.status || "") + " " + (error.code || ""));
+        // Before the 4xx below: a refused token is not a wrong password, and must not read as one.
+        if (error.code === SUPABASE_CAPTCHA_FAILED) return "bot-check";
         if (error.status === 429) return "too-many";
         return error.status >= 400 && error.status < 500 ? "wrong" : "failed";
       }
@@ -4304,6 +4518,8 @@
     // The screen version travels on the element (data-screen-version), the record of what was shown.
     // "Use a password instead" swaps the email step for the password step (address and password);
     // the password is held only in this component's box and emptied after every try.
+    // Each of the three forms draws its own bot check above its button (BOT CHECK); only one form is
+    // on the screen at a time, and its widget goes with it.
     function SignInScreen() {
       const [firstName, setFirstNameTyped] = useState("");
       const [email, setEmail] = useState("");
@@ -4318,6 +4534,9 @@
       const newsletterTicked = boxChosen === null ? boxStartsTicked : boxChosen;
       const tickedAtSend = useRef(false);
       const signUpDone = useRef(false);
+      const emailStepCheck = useBotCheck();
+      const passwordStepCheck = useBotCheck();
+      const codeStepCheck = useBotCheck();
       useEffect(() => {
         let open = true;
         newsletterBoxMayStartTicked().then((may) => { if (open && may) setBoxStartsTicked(true); });
@@ -4327,7 +4546,9 @@
         e.preventDefault();
         if (busy) return;
         setBusy(true); setMessage("");
-        const result = await signInWithPasswordFor(email, password);
+        const captchaToken = passwordStepCheck.token();
+        const result = await signInWithPasswordFor(email, password, captchaToken);
+        if (captchaToken) passwordStepCheck.spent();
         setBusy(false);
         setPasswordTyped("");
         // On "ok" the auth listener moves the app to the account screen, as after a code.
@@ -4339,7 +4560,9 @@
         e.preventDefault();
         if (busy) return;
         setBusy(true); setMessage("");
-        const result = await sendSignInCode(email, firstName);
+        const captchaToken = emailStepCheck.token();
+        const result = await sendSignInCode(email, firstName, captchaToken);
+        if (captchaToken) emailStepCheck.spent();
         setBusy(false);
         // Noted, not acted on: the address is not proven yet (SIGN-IN NEWSLETTER BOX, PROOF FIRST).
         if (result === "sent") { tickedAtSend.current = newsletterTicked; setStep("code"); setCode(""); return; }
@@ -4354,7 +4577,7 @@
         // On "ok" the auth listener moves the app to the account screen. The newsletter call goes
         // out now, once, and only for a box that was ticked when the code was sent.
         if (result === "ok") {
-          if (tickedAtSend.current && !signUpDone.current) { signUpDone.current = true; void signUpAfterCodeAccepted(email); }
+          if (tickedAtSend.current && !signUpDone.current) { signUpDone.current = true; void signUpAfterCodeAccepted(); }
           return;
         }
         setMessage(SIGN_IN_MESSAGE[result] || SIGN_IN_MESSAGE["check-failed"]);
@@ -4362,7 +4585,9 @@
       const askAgain = async () => {
         if (busy) return;
         setBusy(true); setMessage("");
-        const result = await sendSignInCode(email, firstName);
+        const captchaToken = codeStepCheck.token();
+        const result = await sendSignInCode(email, firstName, captchaToken);
+        if (captchaToken) codeStepCheck.spent();
         setBusy(false);
         setMessage(result === "sent" ? "A new code is on its way." : (SIGN_IN_MESSAGE[result] || SIGN_IN_MESSAGE.failed));
       };
@@ -4388,6 +4613,7 @@
                 {SIGN_IN_TEXT.newsletterLine} <a href={NEWSLETTER_ISSUES_URL} target="_blank" rel="noopener noreferrer">{SIGN_IN_TEXT.pastIssues}</a>.
               </p>
               <p className="acct-p small">{SIGN_IN_TEXT.noCallsNoTexts}</p>
+              <BotCheck control={emailStepCheck} />
               <button className="btn-gold" type="submit" disabled={busy}>{busy ? "Sending..." : SIGN_IN_TEXT.button}</button>
               <div className="acct-actions">
                 <button type="button" className="btn-quiet" data-use-password onClick={() => switchTo("password")} disabled={busy}>{SIGN_IN_TEXT.usePassword}</button>
@@ -4403,6 +4629,7 @@
               <input id="acct-email-pw" className="fld" type="email" inputMode="email" autoComplete="email" autoCapitalize="none" spellCheck={false}
                 value={email} onChange={(e) => setEmail(e.target.value)} required style={{ marginBottom: 12 }} />
               <PasswordField id="acct-password" label={SIGN_IN_TEXT.passwordLabel} autoComplete="current-password" value={password} onChange={setPasswordTyped} />
+              <BotCheck control={passwordStepCheck} />
               <button className="btn-gold" type="submit" disabled={busy || password.length < PASSWORD_MIN_CHARS || !email.trim()}>{busy ? "Checking..." : SIGN_IN_TEXT.passwordButton}</button>
               <p className="acct-p small" style={{ marginTop: 12 }}>{SIGN_IN_TEXT.forgot}</p>
               <div className="acct-actions">
@@ -4419,6 +4646,8 @@
               <label className="fld-l" htmlFor="acct-code">{SIGN_IN_TEXT.codeLabel}</label>
               <input id="acct-code" className="fld acct-code" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]*" maxLength={CODE_MAX_DIGITS}
                 value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))} autoFocus />
+              {/* For "Send a new code" only: checking the code itself needs no token. */}
+              <BotCheck control={codeStepCheck} />
               <button className="btn-gold" type="submit" disabled={busy || code.length < CODE_MIN_DIGITS || code.length > CODE_MAX_DIGITS}>{busy ? "Checking..." : SIGN_IN_TEXT.codeButton}</button>
               <div className="acct-actions">
                 <button type="button" className="btn-quiet" onClick={askAgain} disabled={busy}>Send a new code</button>

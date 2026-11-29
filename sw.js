@@ -8,10 +8,11 @@
      last-good cache (a base you've opened reads offline). Only GETs are cached.
    - immutable assets (cdnjs libs, Google Fonts, our images) -> cache-first.
    - OSM map tiles -> cache-first, size-capped (passive offline maps).
+   - live services (Cloudflare's bot check) -> never touched, never cached (LIVE SERVICES, below).
    - it deletes only caches Base Guides made (CACHE OWNERSHIP, below).
    VERSION is kept in lockstep with APP_VERSION in index.html.
 */
-const VERSION = "0.33.10";                     // keep in lockstep with APP_VERSION
+const VERSION = "0.34.0";                     // keep in lockstep with APP_VERSION
 const SHELL_CACHE = "bg-shell-" + VERSION;
 const ASSET_CACHE = "bg-assets-" + VERSION;
 const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so it
@@ -38,6 +39,20 @@ const RELEASE_CACHE_NAME = /^bg-(shell|assets)-\d+\.\d+\.\d+$/;
 function isBaseGuidesCache(name) {
   return name === DATA_CACHE || name === TILE_CACHE || RELEASE_CACHE_NAME.test(name);
 }
+
+/* ---------------- LIVE SERVICES ----------------
+   RULE (the bot check of the sign-in screen, Chris's decision card "Bot guards", 2026-11-29; BOT
+   CHECK in index.html): Cloudflare Turnstile's script comes from challenges.cloudflare.com and is
+   answered by the network, every time. This worker does not answer it, does not cache it, and it is
+   not in CRITICAL_ASSETS. (The challenge itself runs in Cloudflare's own frame, which this worker
+   never sees.)
+   WHY: api.js is a live service script, not a library: Cloudflare changes it under the same address.
+   Its docs (Turnstile, "Client-side rendering", read 2026-11-29): "Proxying or caching this file will
+   cause Turnstile to fail when future updates are released." A failed widget means, once Supabase asks
+   for the check, that nobody can sign in in the app.
+   WARNING: isImmutableAsset caches ALL of cdnjs.cloudflare.com. Never widen that to "cloudflare.com":
+   this host would be caught by it. The check below runs first so a later rule cannot catch it. */
+const LIVE_SERVICE_HOSTS = ["challenges.cloudflare.com"];
 
 const CRITICAL_ASSETS = [
   "https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js",
@@ -162,6 +177,9 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   let url;
   try { url = new URL(req.url); } catch (e) { return; }
+
+  // LIVE SERVICES (above): left to the network, before any rule that caches.
+  if (LIVE_SERVICE_HOSTS.indexOf(url.hostname) !== -1) return;
 
   // The app document is the folder the app is served from, or its index.html.
   // WARNING: that folder is "/base-guides-app/" on GitHub Pages, not "/". Through 0.27 this line
