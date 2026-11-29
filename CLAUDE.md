@@ -14,6 +14,21 @@ Chris's independent auditors file findings in `cgramlich/milspo-living-audit` (a
 
 > At session start, check open issues in cgramlich/milspo-living-audit relevant to this product. Follow the [developer handoff](https://github.com/cgramlich/milspo-living-audit/blob/main/CLAUDE.md). Acknowledge pickup on the issue, link implementation and actual deployment evidence, and leave closure to the independent auditors.
 
+Working agreement with the auditor (Chief, 2026-11-29: "using github repos to communicate audit findings,
+remediations and other changes and leaving major decisions and impasses to me"; posted on
+[audit issue #4](https://github.com/cgramlich/milspo-living-audit/issues/4#issuecomment-7264549831)):
+- Routine work stays in GitHub. A finding or a failed retest is an audit issue, signalled by a comment on
+  the inbox PR https://github.com/cgramlich/milspoliving/pull/248 or a line starting with `/dev-session` on
+  the issue. Acknowledge it on that issue, post the PR link and the deployment evidence there, then hand it
+  back for retest. Only the auditor closes.
+- A change that touches an open finding gets a note on that finding's issue.
+- Chief gets one decision card (options, a recommendation, the cost of waiting), and only for:
+  - a major decision: going live, new access, spending, privacy or public wording, deleting data, a change
+    to what families are told or what is collected, or a judgment the standing rules do not settle;
+  - an impasse: still disagreeing after one reply each, a retest failing twice on the same issue, or a
+    block only Chief can lift.
+- Record the card's outcome on the issue, so the trail stays in GitHub.
+
 ## Code readability (Chris's directive 2026-08-10) - part of "done"
 This code has to be readable by three people who were not in the room when it was
 written: a human AUDITOR reconstructing what the system does, a REGULATOR asking
