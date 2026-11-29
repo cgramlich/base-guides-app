@@ -815,7 +815,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.34.0";
+    const APP_VERSION = "0.34.1";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -2301,8 +2301,8 @@
                 // (Turnstile docs, "Client-side errors", read 2026-11-29; seen with Cloudflare's
                 // always-block test key in the 0.34.0 check). Answering true marks it handled; the
                 // widget still shows its own message and tries again by itself. The log holds
-                // Cloudflare's error number only. The one place this widget differs from the
-                // website's (bot-check.tsx sets no error-callback).
+                // Cloudflare's error number only. The website's widget (bot-check.tsx) answers the
+                // same way.
                 "error-callback": (errorCode) => {
                   console.warn(BOT_LOG + " the check did not pass (Cloudflare error " + String(errorCode).replace(/[^0-9a-z]/gi, "") + ").");
                   return true;
