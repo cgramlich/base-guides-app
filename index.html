@@ -240,7 +240,12 @@
       padding:14px 20px; margin:0 -20px;
     }
     .card .card{ margin:12px 0 0; padding:14px 0 0; border-bottom:0; border-top:1px solid var(--n-line); }
-    .card.tap{transition:opacity 0.08s ease; cursor:pointer;}
+    .card.tap{transition:opacity 0.08s ease; cursor:pointer; position:relative;}
+    /* CardOpenButton: the base's name as a button whose ::after covers the card, so the whole card is its
+       tap target (TAP TARGETS holds through the card, so the name itself keeps its line height). */
+    .card-open{background:none; border:0; padding:0; margin:0; color:inherit; font:inherit; text-align:left; cursor:pointer; min-height:0; min-width:0;}
+    .card-open::after{content:""; position:absolute; inset:0;}
+    .card-act{position:relative; z-index:1;}
     .card.tap:active{opacity:0.7;}
     .base-name{font-family:var(--serif); font-size:20px; line-height:1.15; letter-spacing:0;}
     .meta-line{font-size:13.5px; color:var(--n-dim); margin-top:3px;}
@@ -311,8 +316,11 @@
 
     /* ---- sections (accordions): serif names on hairline rows ---- */
     .acc{border-bottom:1px solid var(--n-line); margin:0;}
-    .acc-head{display:flex; align-items:center; gap:12px; padding:14px 0; cursor:pointer;}
-    .acc-head h3{font-size:20px; flex:1;}
+    .acc-h{font-size:20px;}
+    /* The part's button carries the heading's face (font: inherit) and a full-width row, as the old row did. */
+    .acc-head{display:flex; align-items:center; gap:12px; width:100%; padding:14px 0; cursor:pointer; background:none; border:0; color:inherit; font:inherit; text-align:left;}
+    .acc-title{flex:1;}
+    .acc-head:focus-visible, .card-open:focus-visible{outline:2px solid var(--n-ink); outline-offset:3px;}
     .acc-chev{color:var(--n-dim); display:inline-flex; align-items:center; transition:transform 0.18s ease;}
     .between{display:flex; align-items:center; justify-content:space-between; gap:10px;}
     .row{display:flex; align-items:center; gap:10px;}
@@ -796,7 +804,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.33.6";
+    const APP_VERSION = "0.33.7";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1719,15 +1727,28 @@
         </div>
       );
     }
+    /* A guide part that opens and closes.
+       RULE (independent design audit MSL-UX-001, cgramlich/milspo-living-audit#1, 2026-11-28; WCAG 2.2 SC 2.1.1
+       and 4.1.2): the part's name is a heading that holds a native button, so a keyboard reaches each part
+       once, in reading order, and Enter or Space opens it like a tap. The button says whether its part is
+       open (aria-expanded) and names the panel it controls; the panel is labelled by the button.
+       ROAD NOT TAKEN: a clickable div around the heading (what this was): no keyboard focus, no state.
+       WARNING: a closed part renders no body at all (not a hidden one), so closed content is out of the tab
+       order and nothing in it loads before a tap (a part's body can start paid lookups). aria-controls
+       therefore points at the panel only while it exists. */
     function Accordion({ s, open, onToggle, coords }) {
+      const buttonId = "sec-btn-" + s.id;
+      const panelId = "sec-panel-" + s.id;
       return (
         <div className={"acc" + (open ? " open" : "")} id={"sec-" + s.id}>
-          <div className="acc-head" onClick={onToggle}>
-            <span className="sec-ic"><Icon name={sectionIcon(s.id)} size={18} /></span>
-            <h3>{sectionName(s)}</h3>
-            <span className="acc-chev"><Icon name="chevron" size={18} /></span>
-          </div>
-          {open ? <div className="acc-body"><SectionBody s={s} coords={coords} /><SrcLine s={s} /></div> : null}
+          <h3 className="acc-h">
+            <button type="button" className="acc-head" id={buttonId} aria-expanded={open} aria-controls={open ? panelId : undefined} onClick={onToggle}>
+              <span className="sec-ic" aria-hidden="true"><Icon name={sectionIcon(s.id)} size={18} /></span>
+              <span className="acc-title">{sectionName(s)}</span>
+              <span className="acc-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
+            </button>
+          </h3>
+          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}><SectionBody s={s} coords={coords} /><SrcLine s={s} /></div> : null}
         </div>
       );
     }
@@ -3067,20 +3088,32 @@
       return <div className="meta-line parent-line">Part of {parent.name.replace(/\s*\(.*$/, "")}</div>;
     }
 
+    /* The way into a base from a card (the directory, Saved, the tabs' pick lists).
+       RULE (independent design audit MSL-UX-002, cgramlich/milspo-living-audit#2, 2026-11-28; WCAG 2.2 SC 2.1.1):
+       opening a base is a native button named by the base, so a keyboard can reach it and Enter opens the
+       guide; Save (and "This is my base") stay separate sibling buttons with their own names. No control
+       holds another. The button's ::after covers the whole card, so a tap anywhere on the card still
+       opens the base, as before; the sibling buttons sit above that area (.card-act).
+       ROAD NOT TAKEN: the card's own onClick on a div (what this was): a tap worked, a keyboard could not.
+       A base without a guide ("Coming soon") gets no button: there is nothing to open. */
+    function CardOpenButton({ b, onOpen }) {
+      return <button type="button" className="card-open" onClick={() => onOpen(b.slug)}>{b.name}</button>;
+    }
     // RULE (auditor round 2, item 3): the "Guide ready" label is gone. Every base in the index has a
     // guide, so the label told the reader nothing; only "Coming soon" (an entry not ready) is marked.
     function BaseCard({ b, onOpen, saved, onToggleSave, bases, onSetMyBase }) {
+      const isSaved = saved.includes(b.slug);
       return (
-        <div className={"card" + (b.ready ? " tap" : "")} onClick={() => b.ready && onOpen(b.slug)}>
+        <div className={"card" + (b.ready ? " tap" : "")}>
           {onSetMyBase && b.ready ? (
-            <button type="button" className="mybase-pick" onClick={(e) => { e.stopPropagation(); onSetMyBase({ slug: b.slug, name: b.name }); }}>
+            <button type="button" className="mybase-pick card-act" onClick={() => onSetMyBase({ slug: b.slug, name: b.name })}>
               <Icon name="home" size={14} />This is my base
             </button>
           ) : null}
           <div className="between">
             <div style={{ minWidth: 0 }}>
               <div className="base-name">
-                {b.name}
+                {b.ready ? <CardOpenButton b={b} onOpen={onOpen} /> : b.name}
                 {b.region === "OCONUS" ? <span className="pill oconus">OCONUS</span> : null}
                 {b.ready ? null : <span className="pill soon">Coming soon</span>}
               </div>
@@ -3088,8 +3121,8 @@
               <ParentLine b={b} bases={bases} />
             </div>
             <div className="card-actions">
-              <button className="iconbtn" style={saved.includes(b.slug) ? { color: "var(--accent)" } : null} onClick={(e) => { e.stopPropagation(); onToggleSave(b.slug); }} aria-label="Save">
-                <Icon name={saved.includes(b.slug) ? "bookmarkOn" : "bookmark"} size={18} />
+              <button type="button" className="iconbtn card-act" style={isSaved ? { color: "var(--accent)" } : null} onClick={() => onToggleSave(b.slug)} aria-label={"Save " + b.name} aria-pressed={isSaved}>
+                <Icon name={isSaved ? "bookmarkOn" : "bookmark"} size={18} />
               </button>
               {b.ready ? <span className="card-go"><Icon name="cardchev" size={20} /></span> : null}
             </div>
@@ -4138,15 +4171,15 @@
           <h2 className="screen-h">Saved</h2>
           <SavedWhereLine account={account} inAccount={inAccount} onOpenAccount={onOpenAccount} />
           {list.map((b) => (
-            <div key={b.slug} className={"card" + (b.ready ? " tap" : "")} onClick={() => b.ready && onOpen(b.slug)}>
+            <div key={b.slug} className={"card" + (b.ready ? " tap" : "")}>
               <div className="between">
                 <div style={{ minWidth: 0 }}>
-                  <div className="base-name">{b.name}{b.ready ? null : <span className="pill soon">Coming soon</span>}</div>
+                  <div className="base-name">{b.ready ? <CardOpenButton b={b} onOpen={onOpen} /> : b.name}{b.ready ? null : <span className="pill soon">Coming soon</span>}</div>
                   <div className="meta-line">{[b.branch, b.state].filter(Boolean).join("  -  ")}</div>
                   <ParentLine b={b} bases={bases} />
                 </div>
                 <div className="card-actions">
-                  <button className="iconbtn" style={{ color: "var(--accent)" }} onClick={(e) => { e.stopPropagation(); onToggleSave(b.slug); }} aria-label="Remove"><Icon name="bookmarkOn" size={18} /></button>
+                  <button type="button" className="iconbtn card-act" style={{ color: "var(--accent)" }} onClick={() => onToggleSave(b.slug)} aria-label={"Remove " + b.name + " from saved"}><Icon name="bookmarkOn" size={18} /></button>
                   {b.ready ? <span className="card-go"><Icon name="cardchev" size={20} /></span> : null}
                 </div>
               </div>
@@ -4566,10 +4599,10 @@
        the one-sentence stub. Both read as a broken app. */
     function BaseRow({ b, bases, onOpen }) {
       return (
-        <div className="card tap" onClick={() => onOpen(b.slug)}>
+        <div className="card tap">
           <div className="between">
             <div style={{ minWidth: 0 }}>
-              <div className="base-name">{b.name}</div>
+              <div className="base-name"><CardOpenButton b={b} onOpen={onOpen} /></div>
               <div className="meta-line">{[b.branch, b.state].filter(Boolean).join("  -  ")}</div>
               <ParentLine b={b} bases={bases} />
             </div>
