@@ -220,8 +220,10 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   Shown and changed on the account screen (Pay grade row) and the guide's housing allowance card:
   with a grade, "Your rate, E-5" with dependents and without, and "Change grade"; without one, the
   calculator as before and "Set your pay grade to see your rate". Only figures from the backend's
-  `/api/bah` table are shown; a grade the table lacks (O-8 to O-10, O-1E to O-3E) says so and links
-  the DoD calculator. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
+  `/api/bah` table are shown; a grade the table lacks (O-8 to O-10) says so and links the DoD calculator.
+  Since 0.33.8 (audit MSL-FACT-0006; backend 0.5.0, all 24 grades) the card asks for the rates in force on the
+  phone's day (`&date=`) and, for a rate that covers less than the year, shows "Rate from <start> to <end>" with
+  a link to the official notice (`BahPeriodLine`) instead of "CY<year>". ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
   never in the account".
 - Logs: `[ACCOUNT]`, `[SAVED]`, `[PAYGRADE]`, masked address, never a code, a password or a grade.
 - Store builds (Capacitor, appId `com.baseguides.app`, same pattern as
