@@ -108,6 +108,12 @@ move, for a U.S. "Moving to" base; it replaced the old "Talk to a vetted realtor
 - Saved shows "Compare bases on the website" once two saved bases have a guide (`CompareSavedLink`); the app
   still builds no Compare of its own.
 
+**Keyboard (independent design audit, cgramlich/milspo-living-audit #1 and #2; app 0.33.7):** a guide part's name is a
+heading holding a native button with `aria-expanded` (`Accordion`); a closed part renders no body. A base card opens through
+a native button named by the base (`CardOpenButton`), whose `::after` covers the card so a tap anywhere still opens it; Save
+and Remove are sibling buttons named with the base ("Save <base>", "Remove <base> from saved"). Never put an `onClick` on a
+card div again: a keyboard cannot reach it.
+
 **Lists and empty tabs (Chris, 2026-11-24):** every list of bases is ordered by tier then name
 (`guideTier`, a mirror of the website's `src/lib/guide-tiers.ts`; change both together). The Map
 and Guide tabs with no base open show the saved bases or the tier 1 bases (`PickABase`), never a
