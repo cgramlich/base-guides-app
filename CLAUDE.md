@@ -336,6 +336,10 @@ no `sections` list.
 - COPY BUTTONS (Chief, 2026-11-29: "why do you highlight but not give me a copy button. this needs to be
   in your rules"): anything Chief is meant to copy, type or paste elsewhere (a name, a value, a link, a
   command, a message) goes in its own fenced code block, which has a copy button. Never inline code or bold.
+- STEPS IN ASD-STE100 (Chief, 2026-11-29: "use asd-ste when appropriate"): write steps, setup
+  procedures, checklists and warnings for Chief in ASD-STE100 Simplified Technical English: one step
+  per line, each step starts with a verb, at most 20 words a sentence, the condition first ("If X,
+  do Y"), one meaning for each word. Summaries, reports and decision cards stay in plain English.
 - Environment: Windows 11. Keep console/log output ASCII-safe (no emoji).
 
 ## Verify before delivering
