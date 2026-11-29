@@ -332,6 +332,10 @@ no `sections` list.
   theorizing. Do not guess.
 - Direct, no hedging. Production-ready, not demos.
 - Commands handed to Chris: ONE per code block, never grouped, wait for output.
+- Address him as Chief (his words, 2026-11-29: "they call me chief").
+- COPY BUTTONS (Chief, 2026-11-29: "why do you highlight but not give me a copy button. this needs to be
+  in your rules"): anything Chief is meant to copy, type or paste elsewhere (a name, a value, a link, a
+  command, a message) goes in its own fenced code block, which has a copy button. Never inline code or bold.
 - Environment: Windows 11. Keep console/log output ASCII-safe (no emoji).
 
 ## Verify before delivering
