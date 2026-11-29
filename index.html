@@ -804,7 +804,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.33.7";
+    const APP_VERSION = "0.33.8";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1380,9 +1380,29 @@
     // grade kept, the card shows that grade's rate with dependents and without (the app does not know
     // which applies) and "Change grade"; with none, the calculator as before and "Set your pay grade
     // to see your rate". ACCURACY RULE: every figure shown is a row of the table the backend sent.
-    // A grade the table has no row for (the backend's table stops at O-7 and leaves out O-1E to O-3E)
-    // says so and points to the DoD calculator; the app never derives a rate from another grade's.
+    // A grade the table has no row for (the backend's table stops at O-7; since backend 0.5.0 it has all 24
+    // published grades, O-1E to O-3E included) says so and points to the DoD calculator; the app never
+    // derives a rate from another grade's.
+    // THE RATE IN FORCE (independent factual audit MSL-FACT-0006, cgramlich/milspo-living-audit#5; backend
+    // 0.5.0): DTMO can change an area's rates during the year (Abilene, TX270: a temporary increase from May 16
+    // to December 31, 2026). The backend answers the rates in force today; when they cover less than the whole
+    // year the card says from when to when with a link to the official notice, so nobody budgets on a
+    // temporary rate carrying on. "CY<year>" stays for a whole year.
+    // ROAD NOT TAKEN: sending the phone's own day (&date=). The service worker keeps the answer under its
+    // address for offline use, so a new address every day lost the saved rates offline from the next day
+    // (Vercel review bot, app PR 36, 2026-11-29). The server's day is UTC, so on the few hours around a change
+    // of period the card can show the neighbouring period; its dates line says which one it is.
     const BAH_FALLBACK_URL = "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/";
+    function BahPeriodLine({ table }) {
+      const start = table.effective_start, end = table.effective_end;
+      const wholeYear = !start || !end || (start.endsWith("-01-01") && end.endsWith("-12-31"));
+      if (wholeYear) return <>CY{table.year}</>;
+      const noticeUrl = ((table.sources || []).join(" ").match(/https?:\/\/\S+/) || [])[0];
+      const day = (iso) => fmtDate(new Date(iso + "T00:00:00"));
+      return (
+        <span data-bah-period>Rate from {day(start)} to {day(end)}{noticeUrl ? <>{" "}&middot; <a className="srclink" href={noticeUrl} target="_blank" rel="noopener noreferrer">Official notice</a></> : null}</span>
+      );
+    }
     function BAHCalc({ data }) {
       const [table, setTable] = useState(data.rates ? data : null);
       const [state, setState] = useState(data.rates ? "ok" : (data.mha ? "loading" : "err"));
@@ -1430,7 +1450,7 @@
             ) : (
               <div className="pending" data-bah-no-row>This table has no rate for {payGrade.grade}. <a className="srclink" href={calc} target="_blank" rel="noopener noreferrer">Check the official DoD calculator.</a></div>
             )}
-            <div className="muted tiny">Tax-free &middot; MHA {table.mha} &middot; CY{table.year}</div>
+            <div className="muted tiny">Tax-free &middot; MHA {table.mha} &middot; <BahPeriodLine table={table} /></div>
             {pickingGrade ? picker : <button type="button" className="btn-quiet" onClick={() => { setGradeNote(""); setPickingGrade(true); }}>{PAY_GRADE_TEXT.changeGrade}</button>}
             {noteLine}
             <div className="bah-help">"With dependents" is the rate for a service member with a spouse or family; "without" is the single rate. The amount is set by your pay grade and the base's ZIP code, not by how many dependents you have.</div>
@@ -1453,7 +1473,7 @@
             <span className="bah-amt">{r != null ? "$" + r.toLocaleString() : "-"}</span>
             <span className="bah-mo">/ month, tax-free</span>
           </div>
-          <div className="muted tiny">{grade}{deps ? ", with dependents" : ", without dependents"} &middot; MHA {table.mha} &middot; CY{table.year}</div>
+          <div className="muted tiny">{grade}{deps ? ", with dependents" : ", without dependents"} &middot; MHA {table.mha} &middot; <BahPeriodLine table={table} /></div>
           {pickingGrade ? picker : <button type="button" className="btn-quiet" onClick={() => { setGradeNote(""); setPickingGrade(true); }}>{PAY_GRADE_TEXT.setToSee}</button>}
           {noteLine}
           <div className="bah-help">"With dependents" is the rate for a service member with a spouse or family; "without" is the single rate. The amount is set by your pay grade and the base's ZIP code, not by how many dependents you have.</div>
