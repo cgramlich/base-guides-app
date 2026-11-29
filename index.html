@@ -1385,14 +1385,14 @@
     // derives a rate from another grade's.
     // THE RATE IN FORCE (independent factual audit MSL-FACT-0006, cgramlich/milspo-living-audit#5; backend
     // 0.5.0): DTMO can change an area's rates during the year (Abilene, TX270: a temporary increase from May 16
-    // to December 31, 2026). The app asks for the rates in force on the PHONE'S day (the server's default day
-    // is UTC) and, when they cover less than the whole year, says from when to when with a link to the
-    // official notice, so nobody budgets on a temporary rate carrying on. "CY<year>" stays for a whole year.
+    // to December 31, 2026). The backend answers the rates in force today; when they cover less than the whole
+    // year the card says from when to when with a link to the official notice, so nobody budgets on a
+    // temporary rate carrying on. "CY<year>" stays for a whole year.
+    // ROAD NOT TAKEN: sending the phone's own day (&date=). The service worker keeps the answer under its
+    // address for offline use, so a new address every day lost the saved rates offline from the next day
+    // (Vercel review bot, app PR 36, 2026-11-29). The server's day is UTC, so on the few hours around a change
+    // of period the card can show the neighbouring period; its dates line says which one it is.
     const BAH_FALLBACK_URL = "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/";
-    function localDayIso() {
-      const d = new Date();
-      return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-    }
     function BahPeriodLine({ table }) {
       const start = table.effective_start, end = table.effective_end;
       const wholeYear = !start || !end || (start.endsWith("-01-01") && end.endsWith("-12-31"));
@@ -1414,7 +1414,7 @@
       useEffect(() => {
         if (data.rates || !data.mha) return;
         let live = true; setState("loading");
-        fetchJSON(apiUrl("/api/bah?mha=" + encodeURIComponent(data.mha) + "&year=" + (data.year || 2026) + "&date=" + localDayIso()))
+        fetchJSON(apiUrl("/api/bah?mha=" + encodeURIComponent(data.mha) + "&year=" + (data.year || 2026)))
           .then((d) => { if (live) { setTable(d); setState("ok"); } })
           .catch(() => { if (live) setState("err"); });
         return () => { live = false; };
