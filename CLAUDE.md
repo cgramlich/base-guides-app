@@ -119,6 +119,13 @@ a native button named by the base (`CardOpenButton`), whose `::after` covers the
 and Remove are sibling buttons named with the base ("Save <base>", "Remove <base> from saved"). Never put an `onClick` on a
 card div again: a keyboard cannot reach it.
 
+**Ask field and cache ownership (independent audits #3 and #11; app 0.33.10):** the guide's question field is named by
+its visible title through a native `<label>` (id `ask-question-<slug>`, `AskBox`); the example stays the placeholder,
+never the name (WCAG 2.2 SC 2.5.3). `sw.js` deletes only Base Guides' own caches, on update and on the update banner's
+clear (`isBaseGuidesCache`: `bg-shell-<version>`, `bg-assets-<version>`, `bg-data-v1`, `bg-tiles-v1`, the only names
+any version has used): every app on cgramlich.github.io shares one CacheStorage. A new cache name goes into
+`isBaseGuidesCache` in the same release.
+
 **Lists and empty tabs (Chris, 2026-11-24):** every list of bases is ordered by tier then name
 (`guideTier`, a mirror of the website's `src/lib/guide-tiers.ts`; change both together). The Map
 and Guide tabs with no base open show the saved bases or the tier 1 bases (`PickABase`), never a
