@@ -9,6 +9,11 @@ write a DATED entry in the app's Log folder for EVERY work session:
 `C:\Users\cjgra\Dropbox\My AI\CG Apps\Base Guides\Base Guides Log\`.
 Rule: `CG Apps\Forever Apps\forever-apps-starter-spec.md` section 5.
 
+## Audit queue (at session start)
+Chris's independent auditors file findings in `cgramlich/milspo-living-audit` (audit issue #4, 2026-11-29):
+
+> At session start, check open issues in cgramlich/milspo-living-audit relevant to this product. Follow the [developer handoff](https://github.com/cgramlich/milspo-living-audit/blob/main/CLAUDE.md). Acknowledge pickup on the issue, link implementation and actual deployment evidence, and leave closure to the independent auditors.
+
 ## Code readability (Chris's directive 2026-08-10) - part of "done"
 This code has to be readable by three people who were not in the room when it was
 written: a human AUDITOR reconstructing what the system does, a REGULATOR asking
