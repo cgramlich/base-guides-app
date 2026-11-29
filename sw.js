@@ -8,9 +8,10 @@
      last-good cache (a base you've opened reads offline). Only GETs are cached.
    - immutable assets (cdnjs libs, Google Fonts, our images) -> cache-first.
    - OSM map tiles -> cache-first, size-capped (passive offline maps).
+   - it deletes only caches Base Guides made (CACHE OWNERSHIP, below).
    VERSION is kept in lockstep with APP_VERSION in index.html.
 */
-const VERSION = "0.33.9";                      // keep in lockstep with APP_VERSION
+const VERSION = "0.33.10";                     // keep in lockstep with APP_VERSION
 const SHELL_CACHE = "bg-shell-" + VERSION;
 const ASSET_CACHE = "bg-assets-" + VERSION;
 const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so it
@@ -18,6 +19,25 @@ const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so i
 const TILE_CACHE  = "bg-tiles-v1";
 const TILE_MAX    = 400;
 const SHELL_URL   = "index.html";
+
+/* ---------------- CACHE OWNERSHIP ----------------
+   RULE (independent technical audit MSL-TECH-0002, cgramlich/milspo-living-audit#11, 2026-11-28):
+   this worker deletes only caches Base Guides made, on update and on the manual clear alike.
+   WHY: CacheStorage belongs to the whole origin, not to this app. GitHub Pages serves every
+   cgramlich.github.io project from one origin, so a cache another app made there is visible here,
+   and it is that app's offline data.
+   ROAD NOT TAKEN: deleting every name except the current four (simpler; it wipes those caches).
+   Base Guides' names, read from all 63 versions of this file in git (0.1.0 of 2026-06-23 to
+   0.33.9): "bg-shell-<version>" and "bg-assets-<version>", one pair per release, and "bg-data-v1"
+   and "bg-tiles-v1", never renamed. No other name was ever used.
+   WARNING: a new cache name, a renamed DATA_CACHE or TILE_CACHE (keep the old name here too), or a
+   VERSION that is not plain MAJOR.MINOR.PATCH must be recognised by isBaseGuidesCache in the same
+   release, or that cache is never cleaned up on any phone. */
+const KEPT_ON_UPDATE = [SHELL_CACHE, ASSET_CACHE, DATA_CACHE, TILE_CACHE];
+const RELEASE_CACHE_NAME = /^bg-(shell|assets)-\d+\.\d+\.\d+$/;
+function isBaseGuidesCache(name) {
+  return name === DATA_CACHE || name === TILE_CACHE || RELEASE_CACHE_NAME.test(name);
+}
 
 const CRITICAL_ASSETS = [
   "https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js",
@@ -39,24 +59,25 @@ self.addEventListener("install", (event) => {
   })());
 });
 
+// On update, earlier releases' shell and asset caches go; the offline guides and map tiles stay.
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(
-      keys.filter((k) => k !== SHELL_CACHE && k !== ASSET_CACHE &&
-                         k !== DATA_CACHE && k !== TILE_CACHE)
-          .map((k) => caches.delete(k))
-    );
+    const outdated = keys.filter((k) => isBaseGuidesCache(k) && KEPT_ON_UPDATE.indexOf(k) === -1);
+    await Promise.all(outdated.map((k) => caches.delete(k)));
     await self.clients.claim();
   })());
 });
 
+// The manual clear, sent by the update banner's Refresh: every Base Guides cache goes.
+// WARNING: that includes DATA_CACHE, so after Refresh a guide reads offline again only once it has
+// been opened online. The update path above keeps it; this one does not.
 self.addEventListener("message", (event) => {
   const data = event.data;
   if (data === "clearCache" || (data && data.type === "clearCache")) {
     event.waitUntil((async () => {
       const keys = await caches.keys();
-      await Promise.all(keys.map((k) => caches.delete(k)));
+      await Promise.all(keys.filter(isBaseGuidesCache).map((k) => caches.delete(k)));
     })());
   }
 });

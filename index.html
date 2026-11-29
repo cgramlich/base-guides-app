@@ -294,7 +294,7 @@
 
     /* ---- ask box ---- */
     .ask{ padding:14px 0 12px; border-bottom:1px solid var(--n-line); }
-    .ask-title{ font-family:var(--serif); font-size:22px; line-height:1.15; margin-bottom:8px; }
+    .ask-title{ display:block; font-family:var(--serif); font-size:22px; line-height:1.15; margin-bottom:8px; }
     .ask-row{ display:flex; gap:12px; align-items:flex-end; }
     .ask-inputwrap{ position:relative; flex:1; min-width:0; display:flex; }
     .ask-row input{ flex:1; min-width:0; background:transparent; border:0; border-bottom:1px solid var(--n-faint); color:var(--text); padding:9px 44px 9px 0; }
@@ -804,7 +804,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.33.9";
+    const APP_VERSION = "0.33.10";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1925,12 +1925,19 @@
         setQ(""); setA(null); setNamed(null); setErr(false);
         if (inputRef.current) inputRef.current.focus();
       };
+      // RULE (independent design audit MSL-UX-003, cgramlich/milspo-living-audit#3, 2026-11-28; WCAG 2.2
+      // SC 2.5.3 Label in Name): the field's name is its visible title, joined by a native label, so a
+      // screen reader or voice control hears "Ask about this base", not the example, and a tap on the
+      // title puts the cursor in the field. The example stays the placeholder: a hint, never the name.
+      // ROAD NOT TAKEN: aria-label (a second copy of the title that can drift from it); a visible hint
+      // line joined by aria-describedby (it changes the screen's look and words, the design auditor's call).
+      const inputId = "ask-question-" + slug;
       return (
         <div className="ask">
-          <div className="ask-title">Ask about this base</div>
+          <label className="ask-title" htmlFor={inputId}>Ask about this base</label>
           <div className="ask-row">
             <div className="ask-inputwrap">
-              <input ref={inputRef} value={q} onChange={(e) => setQ(e.target.value)}
+              <input id={inputId} ref={inputRef} value={q} onChange={(e) => setQ(e.target.value)}
                 placeholder="e.g. Where should we live?"
                 onKeyDown={(e) => { if (e.key === "Enter") ask(); }} />
               {q ? <button className="ask-clear" onClick={clear} aria-label="Clear question" title="Clear">&times;</button> : null}
