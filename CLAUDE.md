@@ -199,6 +199,19 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   `https://cgramlich.github.io` for these two routes (its `APP_ORIGIN`), and only this box from it.
   WARNING: until that website change is live, the box stays unticked and a post fails (logged; the
   sign-in is never held up). The password form has no box.
+  Since 0.34.0 (Chris's card "Bot guards", 2026-11-29) the post sends the SESSION's address and its access
+  token in the field `session_token` (`NEWSLETTER_SESSION_FIELD`, the website's `SIGNUP_SESSION_FIELD`, word
+  for word), always: the website refuses the box without it once its `TURNSTILE_SECRET_KEY` is set.
+- THE BOT CHECK (Chris, 2026-11-29, decision cards "Bot guards": "All three layers" and "App": "Update the
+  app first"; section BOT CHECK in index.html): Cloudflare Turnstile above the button of the three sign-in
+  forms; its token goes with "Send me a code", "Send a new code" and the password's "Sign in"
+  (`options.captchaToken`, sent by supabase-js as `gotrue_meta_security.captcha_token`), never with the code
+  check. The switch is `TURNSTILE_SITE_KEY` in CONFIG: `""` = 0.33.10 exactly (no widget, nothing from
+  Cloudflare, no token). It must be the WEBSITE's public site key (Supabase holds one secret for both), and
+  that widget must list `cgramlich.github.io`. The widget starts on the first touch of a form, keeps 65px
+  (140px compact under 340px wide), and `captcha_failed` reads the website's sentence (`BOT_GUARD_TEXT`, a
+  copy of its `bot-guard-rules.ts`). ORDER: app with the key released and in readers' hands, THEN Supabase's
+  captcha switch; the other way round, nobody can sign in in the app. Details: `docs/app-accounts.md`.
 - THE HEADER RULE (Chris, 2026-11-24, after testing): the top bar must make the state obvious.
   Signed out: person icon + "Sign in". Signed in: person icon + "Hi <first name>", or "Hi there"
   when no name is stored. The address is never in the top bar (it is on the account screen).
@@ -259,6 +272,9 @@ nothing moves there. Same fix as MenuCaptain 1.596.3. Anything new pinned to the
 React, ReactDOM, Babel standalone and Leaflet from cdnjs; `@supabase/supabase-js` from
 jsdelivr at an exact version (the `<script>` tag in `<head>`). `sw.js` caches each as an
 immutable asset, so bump the version in BOTH the tag and `sw.js` `CRITICAL_ASSETS`.
+The one exception: Cloudflare Turnstile's `api.js` (BOT CHECK) is a live service, loaded by the script only
+when a sign-in form is touched, NEVER pinned and NEVER cached (`sw.js` LIVE SERVICES answers nothing from
+challenges.cloudflare.com; Cloudflare: "Proxying or caching this file will cause Turnstile to fail").
 
 ## PWA self-update mechanism (why version bumps matter)
 On load, the app refetches `index.html` with `cache:"no-store"`, regexes out

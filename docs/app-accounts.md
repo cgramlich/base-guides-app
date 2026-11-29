@@ -215,6 +215,60 @@ before with "Set your pay grade to see your rate". ACCURACY: every figure is a r
 `/api/bah` table; the backend's table stops at O-7 and leaves out O-1E to O-3E, so those grades read
 "This table has no rate for O-8. Check the official DoD calculator." and no figure is derived.
 
+## The bot check (Chris 2026-11-29, cards "Bot guards": "All three layers" and "App": "Update the app first")
+
+Built in 0.34.0, section `BOT CHECK` in `index.html`, from the website's branch `bot-guards`
+(`src/components/bot-check.tsx`, `src/lib/account.ts` `withCaptcha`, `src/lib/bot-guard-rules.ts`,
+`src/lib/sign-in-newsletter.ts`, `src/app/newsletter/signup/route.ts`; its PROJECT-MEMORY section 253).
+
+What it does, the same as the website's sign-in screen:
+
+- Cloudflare Turnstile above the button of each of the three sign-in forms (the code request, the code
+  step, the password form). It starts on the reader's first touch of the form, so a reader who only opens
+  the Account tab sends nothing to Cloudflare; the code step opens with its box focused, so its widget starts
+  at once. Its height is kept from the first paint (65px; 140px for the compact widget a screen under 340px
+  wide gets). Dark in the app's dark mode. Tab reaches it between the fields and the button.
+- Its token goes with "Send me a code", "Send a new code" and the password's "Sign in" as
+  `options.captchaToken` (supabase-js 2.119.2 sends `gotrue_meta_security.captcha_token`). Checking the
+  emailed code needs none. A token is used once; after a request that carried one the widget makes a new one.
+- Supabase's `captcha_failed` reads "The form was not sent. Wait until the check above the button is done,
+  then send it again." A script that cannot load reads "The check against spam did not load. Reload the page,
+  then try again." Both are the website's words (`BOT_GUARD_TEXT`).
+- The newsletter box of the sign-in screen sends the session's address and its access token in
+  `session_token`, whatever the switch below: the website checks that field from its own switch.
+- `sw.js` never answers or stores anything from `challenges.cloudflare.com` (LIVE SERVICES).
+
+The switch is `TURNSTILE_SITE_KEY` in CONFIG. Empty (as released in 0.34.0) = 0.33.10 exactly: no widget,
+no request to Cloudflare, the same Supabase request bodies (checked against 0.33.10, below).
+
+What has to happen, in this order (the lead and Chris; nothing here needs a secret):
+
+1. The website's Turnstile widget (Cloudflare dashboard, Managed mode) lists `cgramlich.github.io` among its
+   hostnames, beside milspoliving.com. The app must use THAT widget: Supabase checks every sign-in of the
+   project against one secret, so a token from a second widget is refused.
+2. Its public site key (the website's `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, visible in the live page) goes into
+   `TURNSTILE_SITE_KEY`, with an `APP_VERSION` bump, and the app is released.
+3. Give installed apps time to update: an open app keeps running the version it started with until it is
+   reopened. Until then a reader on 0.33.x sends no token and no `session_token`.
+4. The website's `TURNSTILE_SECRET_KEY` needs only 0.34.0 in readers' hands, with or without the key: it
+   makes the website refuse the app's newsletter box without `session_token`, which every 0.34.0 sends.
+5. Last, Supabase's own switch (Authentication, Bot and Abuse Protection, "Enable CAPTCHA protection",
+   Turnstile, with the widget's secret). From then on a code request or a password sign-in with no good
+   token is refused, in the app and on the website alike.
+
+WARNING (a store build): inside the Capacitor wrapper the page's hostname is not `cgramlich.github.io`.
+Before step 5 matters there, the widget must be seen to draw and pass inside the wrapper with that hostname
+on the widget's list, or sign-in fails in the store app.
+
+Privacy: the app has no privacy page of its own; the sign-in screen links the website's
+(`https://milspoliving.com/privacy`). The website's proposed item 31 (Cloudflare among its service
+providers, "a check against spam on our forms") would cover the app's sign-in screen too; no new privacy
+text is in the app.
+
+NOT in the app, on purpose: the website's time trap and trap field (the app sends no email form) and its
+"no links in a name" rule for the first name (not in this brief; the website refuses such a name on its own
+sign-in screen and drops it in `sendSignInLink`; the app still sends whatever was typed, cut to 40 characters).
+
 ## Delete my account (Apple rule 5.1.1(v); Chris 2026-11-23: 30 days, nothing sent while it waits)
 
 The website's delete slice, built in parallel, adds two database functions and one column; the
@@ -340,3 +394,33 @@ The repository has no unit test runner; none was added.
   newsletter=yes, website=` (empty); unticked by the reader, and Europe left unticked: no call.
 - Not tested here: the live website's answers to this origin (they need the website branch
   `newsletter-signin` live; its own checks run the routes with the app's origin), a real beehiiv call.
+
+## Tests run for 0.34.0 (2026-11-29, the bot check and the newsletter box's session token)
+
+- Babel standalone 7.23.6 transform of the app script: clean. `node --check sw.js`: clean.
+- Playwright (Chromium, 390 px and 320 px, the files served locally, service worker blocked except in E;
+  Supabase Auth and its tables, the website's `/consent-region` and `/newsletter/signup` and the backend's
+  `/api/bases` stood in for inside the browser: no request reached the real Supabase project, no email, no
+  sign-up), 70 of 70 passed, with Cloudflare's published TEST site keys (Turnstile docs, "Testing": the
+  always-pass and the always-block one) put into copies of the file outside the repository:
+  - A. `TURNSTILE_SITE_KEY` empty, against 0.33.10 (origin/main) in the same walk: the email, code and
+    password steps' markup identical; both code requests, the code check and the password sign-in send the
+    same bodies (`gotrue_meta_security: {}`); no request to Cloudflare; the newsletter post adds only
+    `session_token` (the session's access token).
+  - B. always-pass key: nothing from Cloudflare until a field is touched; then `api.js?render=explicit` once,
+    the widget (flexible, light; dark in dark mode; compact at 320 px), 65 px kept so the button does not
+    move, inside the screen, no sideways scroll; the token sent as `gotrue_meta_security.captcha_token` by
+    "Send me a code", "Send a new code" (twice: a fresh token after the first) and the password's "Sign in";
+    none on the code check; Supabase's `captcha_failed` read as the website's sentence on the code step and
+    on the password form (not as a wrong password); `session_token` on the newsletter post; no token, code
+    or access token in any log line.
+  - C. always-block key: no token, the request goes without one, Supabase's refusal said in the website's
+    sentence; Cloudflare's failure handled (logged as "[BOT] the check did not pass (Cloudflare error
+    600010).") instead of an uncaught exception.
+  - D. Cloudflare's script blocked: "The check against spam did not load. Reload the page, then try again."
+    and the code request still goes.
+  - E. service worker on: `api.js` came from the network (`fromServiceWorker` false) and no cache holds
+    anything from `challenges.cloudflare.com` after two loads (the CDN libraries are there).
+  - No page errors in any run. Tab order checked separately: the fields, the widget, then the button.
+- Not tested here: Cloudflare's real (non-test) widget and its hostname list, Supabase's real captcha switch,
+  the website's real `/newsletter/signup` with its bot guards on, a store build.
