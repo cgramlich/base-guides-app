@@ -222,8 +222,10 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   forms; its token goes with "Send me a code", "Send a new code" and the password's "Sign in"
   (`options.captchaToken`, sent by supabase-js as `gotrue_meta_security.captcha_token`), never with the code
   check. The switch is `TURNSTILE_SITE_KEY` in CONFIG: `""` = 0.33.10 exactly (no widget, nothing from
-  Cloudflare, no token). It must be the WEBSITE's public site key (Supabase holds one secret for both), and
-  that widget must list `cgramlich.github.io`. The widget starts on the first touch of a form, keeps 65px
+  Cloudflare, no token). ON since 0.34.2 (Chief's card "Next", 2026-11-30: "Finish sign-in spam check"),
+  with the website's public site key read off milspoliving.com. It must be the WEBSITE's public site key
+  (Supabase holds one secret for both), and that widget must list `cgramlich.github.io` (it does: the
+  widget drew on that origin in the 0.34.2 test, with no domain error). The widget starts on the first touch of a form, keeps 65px
   (140px compact under 340px wide), and `captcha_failed` reads the website's sentence (`BOT_GUARD_TEXT`, a
   copy of its `bot-guard-rules.ts`). ORDER: app with the key released and in readers' hands, THEN Supabase's
   captcha switch; the other way round, nobody can sign in in the app. Details: `docs/app-accounts.md`.
