@@ -123,7 +123,8 @@ move, for a U.S. "Moving to" base; it replaced the old "Talk to a vetted realtor
 - The HTML holds a launch mark inside `#root` (wordmark and Home hero) so the first paint is not blank while the
   script compiles. Its words are a COPY of `APP_NAME`, `BRAND`, `HOME_TAGLINE`, `ASSETS.logoMark`;
   `checkLaunchMark` logs `[LAUNCH] ... differ` when a rename changed one side only.
-- One search rule for Home and the PCS checklist's "Moving to" (`BASE SEARCH`, `PlanBaseField`).
+- One search rule for Home and the PCS checklist's "Moving to" (`BASE SEARCH`, `PlanBaseField`). Since 0.34.4 (audit #21) it
+  also matches former and short names (`BASE NAMES`, a copy of the website's `src/lib/base-aliases.ts`; change both together).
 - My base and Saved stay two things; each screen says so in one sentence (`MY_BASE_EXPLAINED`, `savedExplained`).
 - Saved shows "Compare bases on the website" once two saved bases have a guide (`CompareSavedLink`); the app
   still builds no Compare of its own.

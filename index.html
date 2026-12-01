@@ -815,7 +815,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.34.3";
+    const APP_VERSION = "0.34.4";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3455,9 +3455,71 @@
       return (a.name || "").localeCompare(b.name || "");
     }
 
+    /* ---------------- BASE NAMES: the other names a family may type for a base ----------------
+       WARNING: this MIRRORS the website's table in milspoliving src/lib/base-aliases.ts (both parts,
+       copied 2026-12-01, keyed by the same slugs, which are also the app's index slugs). The two must
+       change together. The full source notes, with the date each page was read, are in that file.
+       RULE (independent auditor round 2, Chris 2026-11-24): nine Army posts renamed in 2023 went back to
+       their earlier names in 2025 (U.S. Army, June 10, 2025, https://www.army.mil/article/286223, and
+       Secretary of Defense memoranda of February 10 and March 3, 2025). The guide carries today's name;
+       the 2023 name is a former name.
+       RULE (Chris, decision card "Base name", 2026-11-29: "New name, keep old"): Joint Base Charleston
+       was renamed Joint Base Lindsey Graham on August 10, 2026
+       (https://www.dvidshub.net/news/572000/joint-base-charleston-renamed-honor-lindsey-graham). The
+       guide shows the new name, keeps the slug joint-base-charleston, and the old name is a former name.
+       RULE (Chief, 2026-11-30, decision card "Item 4 scope"): a short name ("JBLM") is added only when an
+       official page for that base uses it; `source` says which page.
+       RULE (independent auditor, milspo-living-audit#21, 2026-12-01): the app finds a base by these names
+       as the website does. They are for MATCHING only: the official name stays the label, and the slug,
+       the route, a saved base and My base never change.
+       DISPLAY RULE (the website's base finder): a result may add a quiet "also known as" line with the
+       FORMER names; a short name is never shown anywhere.
+       WARNING: the app's index has guides for fort-a-p-hill and fort-pickett, but the website has no entry
+       for them (it has no installation page for either), so "Fort Walker" and "Fort Barfoot" find nothing
+       here until the website file adds them. Add them there first, then copy. */
+    const FORMER_NAMES_BY_SLUG = {
+      "fort-hood": [{ name: "Fort Cavazos", years: "2023 to 2025" }],
+      "fort-bragg": [{ name: "Fort Liberty", years: "2023 to 2025" }],
+      "fort-benning": [{ name: "Fort Moore", years: "2023 to 2025" }],
+      "fort-gordon": [{ name: "Fort Eisenhower", years: "2023 to 2025" }],
+      "fort-lee": [{ name: "Fort Gregg-Adams", years: "2023 to 2025" }],
+      "fort-polk": [{ name: "Fort Johnson", years: "2023 to 2025" }],
+      "fort-rucker": [{ name: "Fort Novosel", years: "2023 to 2025" }],
+      "joint-base-charleston": [{ name: "Joint Base Charleston", years: "2010 to 2026" }],
+    };
+    const MILITARY_INSTALLATIONS_PAGE = "https://installations.militaryonesource.mil/in-depth-overview";
+    const SHORT_NAMES_BY_SLUG = {
+      "joint-base-lewis-mcchord": [{ name: "JBLM", source: "https://home.army.mil/lewis-mcchord/ (the Army site of the joint base)" }],
+      "naval-base-san-diego": [
+        { name: "NBSD", source: MILITARY_INSTALLATIONS_PAGE + "/naval-base-san-diego (\"Naval Base San Diego (NBSD)\")" },
+        // Not a name: the street the main gate is on. Families say "32nd Street" for the base, so search
+        // takes it; no page shows it as a name.
+        { name: "32nd Street", source: MILITARY_INSTALLATIONS_PAGE + "/naval-base-san-diego (driving directions to the main gate)" },
+      ],
+      "naval-base-kitsap": [{ name: "NBK", source: MILITARY_INSTALLATIONS_PAGE + "/naval-base-kitsap (\"NBK Bremerton or Bangor\")" }],
+      "joint-base-pearl-harbor-hickam": [{ name: "JBPHH", source: MILITARY_INSTALLATIONS_PAGE + "/joint-base-pearl-harbor-hickam (the postal address: \"JBPHH, HI\")" }],
+      "joint-base-langley-eustis": [{ name: "JBLE", source: MILITARY_INSTALLATIONS_PAGE + "/joint-base-langley-eustis (the base's site: www.jble.af.mil)" }],
+      "joint-base-anacostia-bolling": [{ name: "JBAB", source: MILITARY_INSTALLATIONS_PAGE + "/joint-base-anacostia-bolling (the base's site: www.jbab.jb.mil)" }],
+      "joint-expeditionary-base-little-creek-fort-story": [
+        { name: "JEBLCFS", source: MILITARY_INSTALLATIONS_PAGE + "/joint-expeditionary-base-little-creek-fort-story (the base's site: cnic.navy.mil/jeblcfs)" },
+      ],
+      "fort-myer-joint-base-myer-henderson-hall": [{ name: "JBM-HH", source: "https://home.army.mil/jbmhh/ (the Army site of the joint base)" }],
+      "henderson-hall-joint-base-myer-henderson-hall": [{ name: "JBM-HH", source: "https://home.army.mil/jbmhh/ (the Army site of the joint base)" }],
+    };
+    /** The names BASE SEARCH matches besides the official one: the former names, then the short names. */
+    function otherSearchNames(slug) {
+      return (FORMER_NAMES_BY_SLUG[slug] || []).concat(SHORT_NAMES_BY_SLUG[slug] || []).map((other) => other.name.toLowerCase());
+    }
+    /** "also known as Joint Base Charleston" for a search result, or "" when the base has no former name. */
+    function alsoKnownAs(slug) {
+      const former = FORMER_NAMES_BY_SLUG[slug] || [];
+      return former.length ? "also known as " + former.map((f) => f.name).join(", ") : "";
+    }
+
     /* ---------------- BASE SEARCH: one rule for every box that finds a base by typing ----------------
-       Used by Home's search box and by "Moving to" on the PCS checklist (PlanBaseField), so the two
-       can never find different things for the same letters.
+       Used by Home's search box, "Moving to" on the PCS checklist (PlanBaseField), the account's My base
+       box and the Map and Guide tabs' picker, so no two can find different things for the same letters.
+       A base matches on its official name, its state, or one of its BASE NAMES, each name on its own.
        RULE (Chris, decision card 2026-11-24): a base is listed ONCE. A hub entry (index.json
        "hub": true, today Joint Base San Antonio) is the umbrella over posts that have their own
        guides ("parts"); the posts are what families look for, so the posts are always listed and
@@ -3473,7 +3535,8 @@
     function hubSearchName(b) { return (b.name || "").replace(/\s*\(.*$/, "").toLowerCase(); }
     function baseMatchesSearch(b, typed) {
       if (b.hub) return !!typed && (hubSearchName(b).indexOf(typed) !== -1 || typed === "jbsa" || typed.indexOf("jbsa ") === 0);
-      return !typed || baseSearchText(b).indexOf(typed) !== -1;
+      if (!typed) return true;
+      return baseSearchText(b).indexOf(typed) !== -1 || otherSearchNames(b.slug).some((other) => other.indexOf(typed) !== -1);
     }
 
     // ADD TO HOME SCREEN (auditor round 2, item 25; Chris 2026-11-24). RULE: one quiet line, only in a
@@ -4008,7 +4071,9 @@
                 <li key={b.slug}>
                   {b.ready ? (
                     <button type="button" className="fs-row" data-first="match" onClick={() => onPick({ slug: b.slug, name: b.name })}>
-                      <span><span className="fs-row-name">{b.name}</span><span className="fs-row-meta">{[b.branch, b.state].filter(Boolean).join(" · ")}</span></span>
+                      <span><span className="fs-row-name">{b.name}</span>
+                        {alsoKnownAs(b.slug) ? <span className="fs-row-meta" data-aka>{alsoKnownAs(b.slug)}</span> : null}
+                        <span className="fs-row-meta">{[b.branch, b.state].filter(Boolean).join(" · ")}</span></span>
                       <span className="fs-row-go"><Icon name="cardchev" size={20} /></span>
                     </button>
                   ) : (
@@ -4312,6 +4377,7 @@
                 <li key={b.slug}>
                   <button type="button" className="plan-base-match" onClick={() => pick(b)}>
                     <span className="t">{b.name}</span>
+                    {alsoKnownAs(b.slug) ? <span className="d" data-aka>{alsoKnownAs(b.slug)}</span> : null}
                     <span className="d">{[b.branch, b.state].filter(Boolean).join("  -  ")}</span>
                   </button>
                 </li>
@@ -4763,7 +4829,7 @@
       if (!myBase.inAccount) return <dd>Reading.</dd>;
       const ql = q.trim().toLowerCase();
       const matches = ql
-        ? (bases || []).filter((b) => b.ready && !b.hub && (b.name + " " + (b.state || "") + " " + stateTokens(b.state).map(stateFull).join(" ")).toLowerCase().indexOf(ql) !== -1).sort(byTierThenName).slice(0, 8)
+        ? (bases || []).filter((b) => b.ready && !b.hub && baseMatchesSearch(b, ql)).sort(byTierThenName).slice(0, 8)
         : [];
       if (!editing) {
         return (
@@ -4910,8 +4976,7 @@
         );
       }
       const ql = q.trim().toLowerCase();
-      const matchQ = (b) => !ql || (b.name + " " + (b.state || "") + " " + stateTokens(b.state).map(stateFull).join(" ")).toLowerCase().indexOf(ql) !== -1;
-      const rows = all.filter((b) => b.ready && !b.hub && (ql ? matchQ(b) : guideTier(b) === 1));
+      const rows = all.filter((b) => b.ready && !b.hub && (ql ? baseMatchesSearch(b, ql) : guideTier(b) === 1));
       const groups = {};
       rows.forEach((b) => { const k = b.state || "Other"; (groups[k] = groups[k] || []).push(b); });
       const keys = Object.keys(groups).sort((a, b) => stateLabel(a).localeCompare(stateLabel(b)));
