@@ -815,7 +815,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.34.4";
+    const APP_VERSION = "0.34.5";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1918,6 +1918,10 @@
     }
 
     // "Ask about this base" - grounded AI Q&A via the backend.
+    // The one sentence the Ask box shows when no answer comes back (public wording, Chief's card
+    // 2026-12-03 "Cap words"; reasons in the RULE beside its use in AskBox).
+    const ASK_NOT_AVAILABLE = "Answers are not available just now. Everything in this guide is still here.";
+
     function AskBox({ slug, sections, onOpenSection, focusOnOpen }) {
       const [q, setQ] = useState("");
       const [a, setA] = useState(null);
@@ -1971,7 +1975,12 @@
             <button onClick={ask} disabled={loading}>{loading ? "..." : "Ask"}</button>
           </div>
           {loading ? <div className="ask-ans faint ask-thinking"><span className="spin spin-sm" />Thinking&hellip;</div> : null}
-          {err ? <div className="ask-ans faint">Couldn't reach the assistant. Start the backend and try again.</div> : null}
+          {/* RULE (Chief, decision card 2026-12-03 "Cap words": "Approve these words"): one sentence for
+              every refusal, the monthly cap (backend 0.6.0 answers 503) and any other failure alike. It
+              says the guide is still there, because nothing on the screen depends on the answer.
+              Road not taken: a separate cap sentence. The app reads only the status, and 503 also means
+              "no key set", so it cannot tell the two apart and must not claim which one happened. */}
+          {err ? <div className="ask-ans faint">{ASK_NOT_AVAILABLE}</div> : null}
           {a ? <div className="ask-ans"><Markdown text={a} />
             {(() => { const chips = named ? namedChips(named, sections) : sourceChips(a, sections); return chips.length ? (
               <div className="ask-chips"><span className="lbl">From this guide:</span>
