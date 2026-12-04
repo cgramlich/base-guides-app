@@ -202,8 +202,9 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   A password is optional." (Chris's card "Sign-in line", 2026-11-27; was "No password: we email you a code.";
   `-a` was the same with a semicolon, never released); `-d` = `-c` with "then MilSpo Minute"
   (no "the"); `-c` = the website's `-b` plus the optional First name box), with "link" changed to "code".
-  Public text says only that MilSpo Living is "affiliated with MilHousing Network"
-  (`PUBLISHER_LINE`), nothing about ownership or company structure (Chris 2026-11-23).
+  The publisher line is the website's word for word: "MilSpo Living is published by MilSpo Life LLC."
+  (`PUBLISHER_LINE`; Chief's card "App line", 2026-12-04, audit #95). Nothing about ownership or
+  company structure (Chris 2026-11-23).
 - THE NEWSLETTER BOX (Chris, decision card "Sign-in", 2026-11-27: "Box, ticked outside Europe
   (Recommended)"; in chat the same day: our code sends a subscriber NOTHING but beehiiv's welcome email,
   the newsletter goes out twice a month from beehiiv, and the weekly "changes at your bases" email is
