@@ -6,9 +6,9 @@ website's finished accounts slice (website repo, branch `accounts-slice-1`:
 `src/lib/account.ts`, `account-settings.ts`, `saved-bases*.ts`, `docs/accounts-build.md`).
 The code is in `index.html`, sections `ACCOUNT`, `SAVED BASES` and `ACCOUNT SCREENS`.
 
-Wording rule for every public text (Chris, 2026-11-23; memory section 152): the app says only
-that MilSpo Living is "affiliated with MilHousing Network" (`PUBLISHER_LINE`), nothing about
-ownership or company structure.
+Wording rule for every public text: the publisher line is the website's word for word, "MilSpo
+Living is published by MilSpo Life LLC." (`PUBLISHER_LINE`; Chief's card "App line", 2026-12-04,
+audit #95). Nothing about ownership or company structure (Chris, 2026-11-23).
 
 ## What a reader gets
 
