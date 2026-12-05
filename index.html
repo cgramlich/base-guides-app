@@ -4373,25 +4373,61 @@
       return words ? <div className="localtime">{words} local time</div> : null;
     }
 
+    /* A guide that did not open.
+       RULE (audit #87, Chief's card "Next work", 2026-12-05): a guide that is not on the phone yet and
+       cannot be fetched says so in plain words (never the browser's "Failed to fetch"), offers Try
+       again for the SAME guide, and tries again by itself when the phone comes back online, so nobody
+       has to search for the base a second time. A guide opened before still opens without a
+       connection: the service worker answers it from its cache (sw.js, dataNetworkFirst), so it never
+       reaches this screen.
+       HOW the two cases are told apart: fetch rejects with a TypeError, in every browser, when no
+       answer came at all (no connection, or none in 5 seconds, and no saved copy). Any other failure
+       means the server answered with an error. */
+    const GUIDE_NOT_LOADED_TEXT = {
+      notSavedYet: "This guide is not saved on this phone yet. A guide needs a connection the first time it opens. After that it opens without one. It opens here when you are back online.",
+      serverError: "Could not load this guide. Try again in a few minutes.",
+      tryAgain: "Try again",
+    };
+    function GuideNotLoaded({ notSavedYet, onTryAgain }) {
+      return (
+        <div className="center">
+          <p role="alert" style={{ margin: 0, maxWidth: 420 }}>{notSavedYet ? GUIDE_NOT_LOADED_TEXT.notSavedYet : GUIDE_NOT_LOADED_TEXT.serverError}</p>
+          <button type="button" className="btn-quiet" style={{ marginTop: 12 }} onClick={onTryAgain}>{GUIDE_NOT_LOADED_TEXT.tryAgain}</button>
+        </div>
+      );
+    }
+
     function BaseDetail({ slug, onBack, backLabel, focusAsk, saved, onToggleSave, myBase, onSetMyBase }) {
       const [data, setData] = useState(null);
-      const [err, setErr] = useState(null);
+      const [loadFailure, setLoadFailure] = useState(null); // null, or { notSavedYet }
+      const [attempt, setAttempt] = useState(0);             // a new value fetches the same guide again
       const [openId, setOpenId] = useState(null);
       const [story, setStory] = useState(null);
       useEffect(() => {
         let live = true;
-        setData(null); setErr(null); setStory(null);
+        setData(null); setLoadFailure(null); setStory(null);
         fetchJSON(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
           .then((d) => { if (live) { setData(d); setOpenId(d.sections && d.sections[0] ? d.sections[0].id : null); } })
-          .catch((e) => { if (live) setErr(e.message); });
+          .catch((e) => {
+            if (!live) return;
+            console.warn("[GUIDE] not loaded:", slug, e && e.message);
+            setLoadFailure({ notSavedYet: e instanceof TypeError });
+          });
         // The story is a separate on-demand fetch. Most bases have none (404), and a failed story
         // fetch must never block the guide, so any error just means "no story section".
         const url = storyUrl(slug);
         if (url) fetchJSON(url).then((d) => { if (live) setStory(d); }).catch(() => {});
         return () => { live = false; };
-      }, [slug]);
+      }, [slug, attempt]);
+      const tryAgain = useCallback(() => setAttempt((n) => n + 1), []);
+      // Listens only while the failure shows, so a guide on screen is never fetched again behind the reader.
+      useEffect(() => {
+        if (!loadFailure) return undefined;
+        window.addEventListener("online", tryAgain);
+        return () => window.removeEventListener("online", tryAgain);
+      }, [loadFailure, tryAgain]);
 
-      if (err) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><div className="center">Could not load this guide.<br />{err}</div></div>;
+      if (loadFailure) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><GuideNotLoaded notSavedYet={loadFailure.notSavedYet} onTryAgain={tryAgain} /></div>;
       if (!data) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><div className="center"><div className="spin" /></div></div>;
       // Where "Get housing help near <base>" stands (HOUSING HELP): only on a guide in the 50 states or DC.
       const housingHelpAt = showsHousingHelp(data) ? (housingHelpAfterSectionId(data.sections || []) || HOUSING_HELP_AT_END) : null;

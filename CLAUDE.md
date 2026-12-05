@@ -95,6 +95,10 @@ The app ships with **NO base content**. Each base's guide is fetched **ON DEMAND
 ONE app holds ALL bases; never load all bases into memory. This is the deliberate
 fix for the Touch Stay crash (it loaded content client-side and choked) and the core
 justification for the Pro subscription (a living, cloud-served service).
+A guide that cannot be fetched and is not on the phone yet says so in plain words, offers Try again for
+the same guide and tries again by itself on the window's `online` event; a guide opened before opens
+offline from the service worker's cache (audit #87, Chief's card "Next work", 2026-12-05;
+`GuideNotLoaded` in index.html).
 
 **Website first (Chris, 2026-11-24):** a tool is built on milspoliving.com first and comes to the app
 only when a family needs it in their pocket (saved bases, checklist, offline guides, alerts). Rank,
