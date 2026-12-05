@@ -24,7 +24,9 @@ in plain English), the block `FIRST SCREEN LOOK` in the `<style>` block, `LIVE_D
 - three actions: Open the guide; Ask a question about this base (opens the guide with the Ask field
   ready, sends nothing); Places near the base (opens the Map tab on this base);
 - Saved bases as a short list (five at most, then a link to the Saved tab), with the Saved tab's
-  sentence and sign-in line under it;
+  sentence and sign-in line under it. It lists every saved base in the saved order, the same list as
+  the account screen; a saved base that is also My base is listed too, with "My base" on its line
+  (audit #98, Chief's card "Next work", 2026-12-05; before 0.35.0 it was left out);
 - "Browse all bases" and "Change my base".
 
 **Without one:** the coin, then one question, "Where are you headed?", with a search-as-you-type

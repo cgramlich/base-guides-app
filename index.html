@@ -4026,19 +4026,26 @@
       );
     }
 
-    // "Saved bases" under the first screen, as a short list. The reader's own base is left out:
-    // it is the screen. RULE kept from the Saved tab (SavedWhereLine; Chris, "After they try a
-    // tool"): the sign-in line is offered only under a list that has something in it.
+    // "Saved bases" under the first screen, as a short list. RULE kept from the Saved tab
+    // (SavedWhereLine; Chris, "After they try a tool"): the sign-in line is offered only under a list
+    // that has something in it.
+    /* RULE (audit #98, Chief's card "Next work", 2026-12-05): this list agrees with the account screen's
+       "Your saved bases": every saved base, in the saved order, and the one that is also My base is
+       listed too, marked "My base" on its line. My base and Saved stay two things (MY_BASE_EXPLAINED,
+       savedExplained): the mark only says that a saved base is also My base.
+       ROAD NOT TAKEN: leaving My base out because the screen above is about it (what this did to 0.34.6):
+       Home then showed one base fewer than the account screen, with nothing to say why. */
     const FIRST_SCREEN_SAVED_SHOWN = 5; // "a short list"; an account keeps at most MAX_SAVED_BASES, a phone's own list has no cap
     function SavedBasesShort({ bases, saved, myBaseSlug, account, inAccount, onOpen, onOpenSavedTab, onOpenAccount }) {
-      const others = (saved || []).filter((slug) => slug !== myBaseSlug);
-      if (!others.length) return null;
-      const rows = others.slice(0, FIRST_SCREEN_SAVED_SHOWN).map((slug) => {
+      const savedSlugs = saved || [];
+      if (!savedSlugs.length) return null;
+      const rows = savedSlugs.slice(0, FIRST_SCREEN_SAVED_SHOWN).map((slug) => {
         const listed = (bases || []).find((b) => b.slug === slug);
+        const myBaseMark = slug === myBaseSlug ? "My base" : "";
         // Before the base list has loaded the slug is all there is; it reads well enough for a moment.
         return listed
-          ? { slug, name: listed.name, meta: [listed.branch, listed.state].filter(Boolean).join(" · "), opens: !!listed.ready }
-          : { slug, name: slug.replace(/-/g, " "), meta: "", opens: true };
+          ? { slug, name: listed.name, meta: [listed.branch, listed.state, myBaseMark].filter(Boolean).join(" · "), opens: !!listed.ready }
+          : { slug, name: slug.replace(/-/g, " "), meta: myBaseMark, opens: true };
       });
       return (
         <section className="fs-section" data-first="saved">
@@ -4057,7 +4064,7 @@
               </li>
             ))}
           </ul>
-          {others.length > rows.length ? <button type="button" className="w-btn-quiet" onClick={onOpenSavedTab}>All {others.length} saved bases</button> : null}
+          {savedSlugs.length > rows.length ? <button type="button" className="w-btn-quiet" onClick={onOpenSavedTab}>All {savedSlugs.length} saved bases</button> : null}
           <p className="w-caption">{savedExplained(inAccount)}</p>
           <SavedWhereLine account={account} inAccount={inAccount} onOpenAccount={onOpenAccount} />
         </section>

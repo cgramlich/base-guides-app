@@ -133,6 +133,8 @@ move, for a U.S. "Moving to" base; it replaced the old "Talk to a vetted realtor
   card "Next work", 2026-12-05). Shown, never stored: `bg_pcs.base` stays empty until the reader picks a
   base, and a picked base is never replaced. Home's next step names the same base.
 - My base and Saved stay two things; each screen says so in one sentence (`MY_BASE_EXPLAINED`, `savedExplained`).
+  Home's saved list is the account screen's list: every saved base, the one that is also My base marked
+  "My base" (`SavedBasesShort`; audit #98, Chief's card "Next work", 2026-12-05).
 - Saved shows "Compare bases on the website" once two saved bases have a guide (`CompareSavedLink`); the app
   still builds no Compare of its own.
 
