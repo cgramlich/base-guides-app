@@ -334,6 +334,8 @@ drawn as a `story` section after the decision (`killer`) section. Its figures ar
 database; one that could not be filled reads "[figure missing]" and the section shows a notice.
 A section the website converted to advice (`"advice": true`, `"confirm_with"`, no `verified`) shows
 "Our advice. Confirm with <who>." in place of a date, never as checked (`SrcLine` in `index.html`).
+A section's source line lists its `source`, then its `more_sources` in the stored order, each address once
+(`sectionSources`; the same rule as the website's `src/lib/section-sources.ts`, audit #76, 2026-12-05).
 **Links in guide text** (audit #80, Chief's card "Next work", 2026-12-05; section LINKS IN GUIDE TEXT,
 `GuideText`): a display rule, the stored text is unchanged. "Label (https://...)" draws Label as the
 link and hides the address; a bare address is a link named by its host; http(s) only. A number becomes
