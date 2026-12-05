@@ -215,6 +215,34 @@ before with "Set your pay grade to see your rate". ACCURACY: every figure is a r
 `/api/bah` table; the backend's table stops at O-7 and leaves out O-1E to O-3E, so those grades read
 "This table has no rate for O-8. Check the official DoD calculator." and no figure is derived.
 
+## The report date (audit #94, Chief's card "Next work", 2026-12-05; app 0.36.0)
+
+The PCS checklist's date is the website's ONE report date (Chris, decision card "Report date",
+2026-11-27: "one date is the right answer, but it needs to be where they can edit it if something
+changes"). The auditor set a date in the app and the website's My move said "No report date yet";
+from 0.36.0 a signed-in reader's date is the account's, so both show the same one. WAITS for Chief's
+approval of the privacy wording: the PR stays a draft until that wording is live.
+
+| Piece | What it is |
+| --- | --- |
+| `public.profiles.report_date` (date, null, 2000-01-01 to 2100-12-31) | Read with the profile (`select('*')`); a row without the key means the column is not there yet. |
+| `supabase.rpc('set_report_date', { d })` | Sets the caller's own row, null clears, answers the stored date. The website's migration `profiles_report_date` (2026-11-27). |
+| What the date is | The day the reader reports at the new base: the checklist's Arrival day (offset 0). The other steps count from it, as before. |
+
+Two stores behind one facade (`useReportDate`, `setReportDate`): the device (`bg_pcs.moveDate`, the
+key the checklist always used, so a date typed before 0.36.0 is kept) while signed out, before the
+profile is read, or while the column or function is missing ("Not available yet. Your report date
+stays on this phone."); the account once the row is read. At sign-in the account's date wins, a date
+only the phone has is copied up once (`[ACCOUNT] report date copied up from this device: ok`), then the
+device copy is cleared (the website's rule; signing out leaves the phone with no date). `bg_pcs.base`
+("Moving to") and the ticks stay on the phone. The log never carries the date; a failed write is logged
+by its error code only, because a database message can quote the value.
+
+Where it shows: the PCS checklist (field "Report date"; signed in, a line under it says where the date
+is kept: "Kept in your account and shown on every device you sign in on." or the "Not available yet"
+sentence) and Home's next step. Only the field's label changed; "Set your move date", "Enter your move
+date to put a date on each step." and the other move date words are unchanged.
+
 ## The bot check (Chris 2026-11-29, cards "Bot guards": "All three layers" and "App": "Update the app first")
 
 Built in 0.34.0, section `BOT CHECK` in `index.html`, from the website's branch `bot-guards`
@@ -325,6 +353,11 @@ account: delete it in Supabase, Authentication, Users, before the store release.
    allowance card, sign in: the account screen's Pay grade row shows E-5 "Kept in your account";
    milspoliving.com shows the same grade on My move. Change it on the website; the app shows it after
    a relaunch. Before the migration: "Not available yet. Your pay grade stays on this phone."
+12. Report date (0.36.0, after the website's migration `profiles_report_date`): signed out, set a
+   report date on the PCS checklist, sign in: the line under the field reads "Kept in your account and
+   shown on every device you sign in on."; milspoliving.com shows the same date on My move. Change it
+   on the website; the app shows it after a relaunch. Sign out: the field is empty on this phone. Before
+   the migration: "Not available yet. Your report date stays on this phone."
 
 ## Tests run on this branch (2026-11-24)
 
@@ -424,3 +457,27 @@ The repository has no unit test runner; none was added.
   - No page errors in any run. Tab order checked separately: the fields, the widget, then the button.
 - Not tested here: Cloudflare's real (non-test) widget and its hostname list, Supabase's real captcha switch,
   the website's real `/newsletter/signup` with its bot guards on, a store build.
+
+## Tests run for 0.36.0 (2026-12-05, the report date, audit #94)
+
+- Babel standalone transform of the app script: clean. `node --check sw.js`: clean.
+- Playwright (Chromium, 390 px, the files served locally with a stand-in for the backend's guides; service
+  worker blocked; supabase-js replaced in the browser by a stand-in client, and every request to supabase.co
+  and milspoliving.com aborted: nothing reached the real Supabase project or the website), 48 of 48 passed:
+  - signed out: the label reads "Report date"; no "kept" line; a date is stored in `bg_pcs.moveDate` with
+    `bg_pcs.base` kept; the Arrival step falls on it; a date typed key by key ends stored; kept after a
+    reload; Home's next step counts to it; clearing it clears only the date;
+  - signed in, account empty and a date on the phone: one `set_report_date` call with that date, the phone's
+    copy cleared, "Kept in your account and shown on every device you sign in on."; changes and a clear go
+    through `set_report_date` (`d` = the day, then null) and nothing is written to the phone;
+  - signed in, the account holds a date and the phone another: no write, the account's date shows on the
+    checklist and Home, the phone's copy cleared; after "Sign out" the phone shows no date;
+  - function missing: "Not available yet. Your report date stays on this phone.", the date kept on the
+    phone, not sent again; column missing: the same sentence, nothing sent;
+  - a failed write: "That did not work. Try again in a few minutes." and the field goes back to the
+    account's date;
+  - no log line carries a date; no script errors.
+- The checks of 0.35.0 and 0.35.1 (links in guide text, the offline guide, "Moving to", Home's saved list, the
+  Compare link) run again on this build: all passed (25, 13 and the link rule over 17,882 guide strings).
+- Not tested here: the real Supabase project (the website's migration `profiles_report_date` and
+  `set_report_date`), the website's My move showing the app's date, a real phone.
