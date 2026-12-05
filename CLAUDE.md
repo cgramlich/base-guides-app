@@ -336,6 +336,10 @@ A section the website converted to advice (`"advice": true`, `"confirm_with"`, n
 "Our advice. Confirm with <who>." in place of a date, never as checked (`SrcLine` in `index.html`).
 A section's source line lists its `source`, then its `more_sources` in the stored order, each address once
 (`sectionSources`; the same rule as the website's `src/lib/section-sources.ts`, audit #76, 2026-12-05).
+**The EFMP line** (audit #105, Chief's card "EFMP line", 2026-12-05; section EFMP LINE, `EFMP_LINE`, app 0.37.0):
+every guide's Special Needs part (id `special_needs`) opens with "The Exceptional Family Member Program (EFMP)
+supports military families with special medical or educational needs." and its own source line (Military OneSource,
+EFMP MilLife Guide, checked 2026-12-05). The website shows the same sentence and source; change both together.
 **Links in guide text** (audit #80, Chief's card "Next work", 2026-12-05; section LINKS IN GUIDE TEXT,
 `GuideText`): a display rule, the stored text is unchanged. "Label (https://...)" draws Label as the
 link and hides the address; a bare address is a link named by its host; http(s) only. A number becomes

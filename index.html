@@ -385,6 +385,10 @@
     .story-sources a{color:var(--n-ink); word-break:break-word;}
     .srcline{margin-top:12px; padding-top:9px; border-top:1px solid var(--n-line); font-size:12.5px; color:var(--n-dim);}
     .srcline a{color:var(--n-ink);}
+    /* The EFMP sentence sits above the part's own facts, closed off by its own source line (EFMP LINE). */
+    .efmp-line{margin-bottom:14px;}
+    .efmp-line p{margin:0;}
+    .efmp-line .srcline{margin-top:8px;}
     .feedback{ margin:22px 0 4px; padding:14px 0; border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); text-align:center; }
     .feedback-q{ display:block; font-size:14px; color:var(--n-dim); margin-bottom:7px; }
     .feedback-link{ display:inline-flex; align-items:center; min-height:44px; color:var(--n-ink); font-weight:500; font-size:14.5px; }
@@ -819,7 +823,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.36.3";
+    const APP_VERSION = "0.37.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1950,6 +1954,31 @@
         </div>
       );
     }
+    /* EFMP LINE
+       RULE (Chief, decision card "EFMP line", 2026-12-05; audit cgramlich/milspo-living-audit#105): every guide's
+       Special Needs part (id "special_needs", facts or prose) opens with one sentence that says what EFMP is, with
+       its own source and date, so a family new to the program reads the name before the offices. The same sentence
+       and source as milspoliving.com (src/lib/efmp-line.ts in the website repo); change both together.
+       It lives in the code, not in each guide: the sentence is the same at every base, and one copy cannot drift.
+       ACCURACY: the source is the page that says it, read on the date shown; the line never takes the part's own
+       date, because the part's offices were checked on their own day. */
+    const EFMP_LINE = {
+      sectionId: "special_needs",
+      text: "The Exceptional Family Member Program (EFMP) supports military families with special medical or educational needs.",
+      source: { label: "Military OneSource, EFMP MilLife Guide", url: "https://www.militaryonesource.mil/resources/millife-guides/efmp-resources/" },
+      checked: "2026-12-05",
+    };
+    function EfmpLine() {
+      return (
+        <div className="efmp-line">
+          <p>{EFMP_LINE.text}</p>
+          <div className="srcline">
+            Source: <a href={EFMP_LINE.source.url} target="_blank" rel="noopener noreferrer">{EFMP_LINE.source.label}</a>
+            {" · "}<span>{"Checked " + EFMP_LINE.checked}</span>
+          </div>
+        </div>
+      );
+    }
     /* A guide part that opens and closes.
        RULE (independent design audit MSL-UX-001, cgramlich/milspo-living-audit#1, 2026-11-28; WCAG 2.2 SC 2.1.1
        and 4.1.2): the part's name is a heading that holds a native button, so a keyboard reaches each part
@@ -1971,7 +2000,7 @@
               <span className="acc-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
             </button>
           </h3>
-          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}><SectionBody s={s} coords={coords} /><SrcLine s={s} /></div> : null}
+          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} /><SrcLine s={s} /></div> : null}
         </div>
       );
     }
