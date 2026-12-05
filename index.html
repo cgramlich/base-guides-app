@@ -819,7 +819,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.36.2";
+    const APP_VERSION = "0.36.3";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1918,13 +1918,34 @@
       // (Chris, decision card 2026-11-23 "Use 'Checked' in the app").
       return s.verified ? "Checked " + s.verified : "";
     }
+    // RULE (audit issue 76, 2026-12-05; the same rule as milspoliving.com's src/lib/section-sources.ts):
+    // a section shows every source the guide database stores for it, its main "source" first, then its
+    // "more_sources" in the stored order, each address once. NAS Lemoore's First-Week Numbers found the
+    // gap: its five numbers come from five department listings, stored as more_sources, while only the
+    // general directory was shown. An entry without a label or a web address is left out.
+    // Road not taken: a source beside each line. Sources are stored per section, not per line.
+    function sectionSources(s) {
+      const sources = [];
+      for (const source of [s.source, ...(Array.isArray(s.more_sources) ? s.more_sources : [])]) {
+        if (!source || typeof source.label !== "string" || !source.label.trim() || !/^https?:\/\//i.test(source.url || "")) continue;
+        if (!sources.some((shown) => shown.url === source.url)) sources.push(source);
+      }
+      return sources;
+    }
     function SrcLine({ s }) {
       const checkLine = sectionCheckLine(s);
-      if (!s.source && !checkLine) return null;
+      const sources = sectionSources(s);
+      if (!sources.length && !checkLine) return null;
       return (
         <div className="srcline">
-          {s.source ? <a href={s.source.url} target="_blank" rel="noopener noreferrer">Source: {s.source.label}</a> : null}
-          {s.source && checkLine ? " · " : null}
+          {sources.length ? (sources.length === 1 ? "Source: " : "Sources: ") : null}
+          {sources.map((source, index) => (
+            <React.Fragment key={source.url}>
+              {index > 0 ? "; " : null}
+              <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
+            </React.Fragment>
+          ))}
+          {sources.length && checkLine ? " · " : null}
           {checkLine ? <span>{checkLine}</span> : null}
         </div>
       );
