@@ -2063,7 +2063,7 @@
     // quotes are matched open against close.
     function insideQuote(before) {
       const count = (pattern) => (before.match(pattern) || []).length;
-      return count(/"/g) % 2 === 1 || count(/“/g) > count(/”/g);
+      return count(/"/g) % 2 === 1 || count(/\u201c/g) > count(/\u201d/g);
     }
     function insideWebAddress(text, at) {
       const start = text.lastIndexOf(" ", at) + 1;
