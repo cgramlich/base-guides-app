@@ -324,10 +324,13 @@ A section the website converted to advice (`"advice": true`, `"confirm_with"`, n
 **Links in guide text** (audit #80, Chief's card "Next work", 2026-12-05; section LINKS IN GUIDE TEXT,
 `GuideText`): a display rule, the stored text is unchanged. "Label (https://...)" draws Label as the
 link and hides the address; a bare address is a link named by its host; http(s) only. A number becomes
-a `tel:` link only when the number to dial is certain: written with its country code after "+" or 011
-(the U.S. exit code), with no trunk 0 after the code except Italy, San Marino and the Vatican; or a
-3-3-4 number in a guide for a U.S. place (50 states, DC, territories), which dials +1. Never a DSN
-number, never a 3-3-4 number abroad, never a country code the text does not carry.
+a `tel:` link only when the number to dial is certain (the lead's rule 2026-12-05, the same on the website):
+written with its country code after "+" or after 011 (the North American exit code, which "+" stands for:
+"011-39-0434-30-6084" dials +390434306084), 8 to 15 digits, a country code not starting with 0, and no
+trunk 0 after the code except Italy (39), whose plan has no trunk prefix ("+49-0631-..." stays text); or a
+3-3-4 number in a guide for a U.S. place (50 states, DC, territories), which dials +1 and its ten digits
+(the number only; "ext." or "option" after it stays text). Never a DSN number, never a 3-3-4 number
+abroad, never a country code the text does not carry.
 
 ## The first screen (Home tab), from 0.28
 Chris's decision cards 2026-11-25: the job is "the website is where a family decides; the app is

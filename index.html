@@ -818,7 +818,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.35.0";
+    const APP_VERSION = "0.35.1";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1113,20 +1113,30 @@
          bracket stays and holds the site's host name as the link.
        - A bare address becomes a link named by its host ("31fss.com"), never the whole address.
        - Only http and https addresses become links.
-       - A telephone link is made only where the number to dial is certain:
-         * a number written with its country code after "+", or after 011 (the exit code dialled from
-           the U.S.): "011-39-0434-30-6084" dials +390434306084;
+       - A telephone link is made only where the number to dial is certain (the lead's rule, 2026-12-05;
+         the website draws the same links):
+         * a number written with its country code after "+", or after 011. 011 is the exit code of the
+           North American plan, and "+" stands for the exit code by definition, so "011-39-0434-30-6084"
+           dials +390434306084: every digit after the exit code is in the text, nothing is guessed.
+           Either way the country code does not start with 0, the number after the exit code has 8 to 15
+           digits (E.164), and the TRUNK 0 RULE below applies;
          * a U.S. number written 3-3-4 ("(210) 671-1234", "210-671-1234", "1-800-...") in a guide for a
-           U.S. place in the North American plan (the 50 states, DC, the territories): it dials +1.
+           U.S. place in the North American plan (the 50 states, DC, the territories): it dials +1 and
+           its ten digits. Only the number is the link; "ext. 2" or "option 3" after it stays text.
+       - THE TRUNK 0 RULE: a "+" or 011 number whose part after the country code starts with 0 stays
+         text, except Italy (39). Most countries drop that 0 (a trunk prefix) when called from abroad, so
+         the dialled form would be a guess. Italy's numbering plan has no trunk prefix: the 0 of an
+         Italian fixed line is part of the number and is dialled from abroad (+39 0434 ...). So
+         "+39-0444-..." and "011-39-0434-..." are links; "+49-0631-..." and "+82-0503-..." stay text.
        - Never a link: a number written after "DSN" (DSN dials nothing from a phone); a 3-3-4 number in
-         a guide abroad (there it is usually a DSN number written without the word); a number with a
-         trunk 0 after its country code ("+49 06565-..."), whose dialled form would be a guess (Italy,
-         San Marino and the Vatican are the exception: their numbers keep the 0 from abroad); a
-         "+011-..." or "+049-..." number, which no phone dials as written; a number with no country
-         code. No +39 (or any) country code is ever added to a number that does not carry one.
+         a guide abroad (there it is usually a DSN number written without the word); a "+011-..." or
+         "+049-..." number, which no phone dials as written; a number with no country code. No +39 (or
+         any) country code is ever added to a number that does not carry one.
        ROAD NOT TAKEN: rewriting the stored text into links (the shared database feeds the website, and
        the words must stay as checked); dropping a trunk 0 to "fix" a number (a guess about a number
-       nobody checked in that form); linking every run of digits that looks like a phone.
+       nobody checked in that form); linking every run of digits that looks like a phone; excepting the
+       other plans without a trunk prefix (San Marino, the Vatican) as well (the rule is the one the
+       website keeps, and no guide holds such a number).
        WARNING: no pattern here may use a lookbehind ("(?<"). A phone browser that cannot parse one
        fails on the whole script, not just here, so the character before a match is checked in code. */
     const WEB_ADDRESS = /https?:\/\/[^\s()<>"]+/g;
@@ -1151,7 +1161,7 @@
     // E.164 country codes are prefix free: 1 and 7 are one digit, these are two, the rest are three.
     const TWO_DIGIT_COUNTRY_CODES = new Set(["20", "27", "30", "31", "32", "33", "34", "36", "39", "40", "41", "43", "44", "45", "46", "47", "48", "49",
       "51", "52", "53", "54", "55", "56", "57", "58", "60", "61", "62", "63", "64", "65", "66", "81", "82", "84", "86", "90", "91", "92", "93", "94", "95", "98"]);
-    const KEEPS_ZERO_FROM_ABROAD = new Set(["39", "378", "379"]); // Italy, San Marino, Vatican City
+    const KEEPS_ZERO_FROM_ABROAD = new Set(["39"]); // Italy: no trunk prefix (THE TRUNK 0 RULE above)
     function countryCodeOf(digits) {
       if (digits[0] === "1" || digits[0] === "7") return digits.slice(0, 1);
       return TWO_DIGIT_COUNTRY_CODES.has(digits.slice(0, 2)) ? digits.slice(0, 2) : digits.slice(0, 3);
@@ -1180,9 +1190,10 @@
     function addPhonePieces(text, usNumbers, pieces) {
       const found = [];
       for (const m of text.matchAll(INTERNATIONAL_NUMBER)) {
-        if (/[\d+]$/.test(text.slice(0, m.index)) || /^\d/.test(text.slice(m.index + m[0].length))) continue;
+        const before = text.slice(0, m.index);
+        if (/[\d+]$/.test(before) || /^\d/.test(text.slice(m.index + m[0].length))) continue;
         // An uncertain one is still recorded, so the U.S. pass cannot link a piece of it.
-        found.push({ at: m.index, written: m[0], tel: internationalDial(m[0]) });
+        found.push({ at: m.index, written: m[0], tel: DSN_JUST_BEFORE.test(before) ? null : internationalDial(m[0]) });
       }
       if (usNumbers) for (const m of text.matchAll(US_NUMBER)) {
         const end = m.index + m[0].length;
