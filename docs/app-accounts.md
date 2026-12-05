@@ -240,8 +240,9 @@ by its error code only, because a database message can quote the value.
 
 Where it shows: the PCS checklist (field "Report date"; signed in, a line under it says where the date
 is kept: "Kept in your account and shown on every device you sign in on." or the "Not available yet"
-sentence) and Home's next step. Only the field's label changed; "Set your move date", "Enter your move
-date to put a date on each step." and the other move date words are unchanged.
+sentence) and Home's next step. In 0.36.0 only the field's label changed; since 0.36.1 every word the reader sees says "report date"
+(Chief's card "App words", 2026-12-05): "Set your report date", "Enter your report date to put a date on each step.",
+"Your report date, <date>, has passed.", "Set a new report date", "Your report date was <date>".
 
 ## The bot check (Chris 2026-11-29, cards "Bot guards": "All three layers" and "App": "Update the app first")
 

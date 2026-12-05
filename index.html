@@ -819,7 +819,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.36.0";
+    const APP_VERSION = "0.36.1";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -4050,7 +4050,11 @@
          (Arrival, First 30 days; offset >= 0). Steps meant for before the move are skipped, not offered.
        - Later than that: no step. Home says the date has passed and offers to set a new one
          (NextStepBlock, data-first="move-passed").
-       ROAD NOT TAKEN: clearing the date by itself. The reader may still want the checklist as it is. */
+       ROAD NOT TAKEN: clearing the date by itself. The reader may still want the checklist as it is.
+       NAME (Chief, decision card "App words", 2026-12-05: "Say report date everywhere"): every word the
+       reader sees calls this date the "report date", the website's one name for it (NAMES rule). The
+       card "Past date" lines keep their meaning with that word: "Your report date, <date>, has passed."
+       and "Set a new report date". "Confirm move dates" in the checklist stays: it means the movers' dates. */
     const MOVE_STEPS_GRACE_DAYS = 30;
     function nextPcsStep(moveDateText, tickedById) {
       if (!moveDateText) return null;
@@ -4085,7 +4089,7 @@
         return (
           <section className="fs-section" data-first="move-not-set">
             <span className="w-label">Your move</span>
-            <button type="button" className="w-btn-quiet" onClick={onOpenPlan}>Set your move date</button>
+            <button type="button" className="w-btn-quiet" onClick={onOpenPlan}>Set your report date</button>
             <p className="w-caption">It puts a date on each step of the {PCS_CHECKLIST}, and the next step shows here.</p>
           </section>
         );
@@ -4094,8 +4098,8 @@
         return (
           <section className="fs-section" data-first="move-passed">
             <span className="w-label">Your move</span>
-            <p className="w-caption">Your move date, {fmtDate(step.move)}, has passed.</p>
-            <button type="button" className="w-btn-quiet" onClick={onOpenPlan}>Set a new move date</button>
+            <p className="w-caption">Your report date, {fmtDate(step.move)}, has passed.</p>
+            <button type="button" className="w-btn-quiet" onClick={onOpenPlan}>Set a new report date</button>
             <p className="w-caption">A new date puts the steps of the {PCS_CHECKLIST} back on the calendar.</p>
           </section>
         );
@@ -4682,7 +4686,7 @@
        WARNING: daysUntil rounds up, so it reads 0 all through move day and below 0 only from the next day. */
     function moveCountdownText(move) {
       const daysLeft = daysUntil(move);
-      if (daysLeft < 0) return "Your move date was " + fmtDate(move);
+      if (daysLeft < 0) return "Your report date was " + fmtDate(move);
       if (daysLeft === 0) return "Your move is today (" + fmtDate(move) + ")";
       return (daysLeft === 1 ? "1 day" : daysLeft + " days") + " until your move (" + fmtDate(move) + ")";
     }
@@ -4811,7 +4815,7 @@
             <PlanBaseField bases={bases} slug={movingToSlug} fromMyBase={movingToIsMyBase} knownName={movingToIsMyBase ? myBase.name : null}
               onChange={saveBase} />
           </div>
-          {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your move date to put a date on each step.</div> : (
+          {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your report date to put a date on each step.</div> : (
             <div>
               <div className="muted small" style={{ margin: "4px 2px 12px" }}>{moveCountdownText(move)}</div>
               {/* The housing help link (HOUSING HELP), in the window the checklist always offered help: 90 days
