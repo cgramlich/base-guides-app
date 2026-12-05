@@ -20,7 +20,8 @@ in plain English), the block `FIRST SCREEN LOOK` in the `<style>` block, `LIVE_D
   the notices open on a tap);
 - "Drive time from where you are now": a button, never automatic;
 - the next step of the move: the first PCS checklist step not ticked, with its part and date, when
-  a move date is set on the Plan tab; else a plain "Set your move date" link to Plan;
+  a move date is set on the Plan tab (the field "Report date": the report date, in the account when
+  signed in, since 0.36.0); else a plain "Set your move date" link to Plan;
 - three actions: Open the guide; Ask a question about this base (opens the guide with the Ask field
   ready, sends nothing); Places near the base (opens the Map tab on this base);
 - Saved bases as a short list (five at most, then a link to the Saved tab), with the Saved tab's

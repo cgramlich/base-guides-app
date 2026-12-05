@@ -278,14 +278,26 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   `&date=`: it would break the offline copy) and, for a rate that covers less than the year, shows "Rate from <start> to <end>" with
   a link to the official notice (`BahPeriodLine`) instead of "CY<year>". ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
   never in the account".
-- Logs: `[ACCOUNT]`, `[SAVED]`, `[PAYGRADE]`, masked address, never a code, a password or a grade.
+- REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
+  the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move
+  and the PCS countdown on milspoliving.com show the date set in the app. It is the checklist's Arrival day
+  (offset 0); the other steps count from it, as before. In `profiles.report_date`, written only through
+  `rpc('set_report_date', { d })`; one facade (`useReportDate`, `setReportDate`) over the device value
+  (`bg_pcs.moveDate`, the old key, so a date typed before is kept) or the account's. At sign-in the account's
+  date wins, a date only the phone has is copied up once, then the device copy is cleared (as the website, My
+  base and the pay grade). A missing column or function = "Not available yet. Your report date stays on this
+  phone." The field's label is "Report date"; the other words about the move date are unchanged.
+  `bg_pcs.base` ("Moving to") and the ticks (`bg_pcs_done`) stay on the phone. WARNING: the PR waits for
+  Chief's approval of the privacy wording; it is not merged before that wording is live.
+- Logs: `[ACCOUNT]`, `[SAVED]`, `[PAYGRADE]`, `[REPORT-DATE]`, masked address, never a code, a password, a
+  grade or a date.
 - Store builds (Capacitor, appId `com.baseguides.app`, same pattern as
   `menucaptain-native-build`): nothing here depends on a URL callback, so the code flow
   works unchanged inside the wrapper; supabase-js must be vendored with React when the
   wrapper precompiles the app (it is a CDN script tag today).
 
 ## A move date that has passed (app 0.33.2, Chris's card "Past date" 2026-11-28)
-Home's next step (nextPcsStep, NextStepBlock): before the move, the first unticked step as always; from move
+Home's next step (nextPcsStep, NextStepBlock; the date is the REPORT DATE store's since 0.36.0): before the move, the first unticked step as always; from move
 day to 30 days after (MOVE_STEPS_GRACE_DAYS), only the Arrival and First 30 days parts; later, no step but
 "Your move date, <date>, has passed." with "Set a new move date" (opens the Plan tab). The date is never cleared
 by itself.
