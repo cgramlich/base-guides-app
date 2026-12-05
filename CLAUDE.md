@@ -286,7 +286,8 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   (`bg_pcs.moveDate`, the old key, so a date typed before is kept) or the account's. At sign-in the account's
   date wins, a date only the phone has is copied up once, then the device copy is cleared (as the website, My
   base and the pay grade). A missing column or function = "Not available yet. Your report date stays on this
-  phone." The field's label is "Report date"; the other words about the move date are unchanged.
+  phone." The field's label is "Report date", and since 0.36.1 every word the reader sees says "report date"
+  (Chief's card "App words", 2026-12-05: "Say report date everywhere").
   `bg_pcs.base` ("Moving to") and the ticks (`bg_pcs_done`) stay on the phone. WARNING: the PR waits for
   Chief's approval of the privacy wording; it is not merged before that wording is live.
 - Logs: `[ACCOUNT]`, `[SAVED]`, `[PAYGRADE]`, `[REPORT-DATE]`, masked address, never a code, a password, a
@@ -299,7 +300,7 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
 ## A move date that has passed (app 0.33.2, Chris's card "Past date" 2026-11-28)
 Home's next step (nextPcsStep, NextStepBlock; the date is the REPORT DATE store's since 0.36.0): before the move, the first unticked step as always; from move
 day to 30 days after (MOVE_STEPS_GRACE_DAYS), only the Arrival and First 30 days parts; later, no step but
-"Your move date, <date>, has passed." with "Set a new move date" (opens the Plan tab). The date is never cleared
+"Your report date, <date>, has passed." with "Set a new report date" (opens the Plan tab; "report date" since 0.36.1). The date is never cleared
 by itself.
 
 ## Side safe areas (app 0.33.1, Chris 2026-11-28)
@@ -351,7 +352,7 @@ match the website"; paid lookups "Free data first, then a cap"; stores "Stay a w
 - **With a My base** (the two MY BASE stores, unchanged): a hero in the website's guide-hero style
   (branch tone from `BRANCH_TONES`, the website's table), local time, weather, "Drive time from where
   you are now" as a button, the next step of the move (the first PCS checklist step not ticked) or
-  "Set your move date", three actions (open the guide; ask a question, which opens the guide with the
+  "Set your report date", three actions (open the guide; ask a question, which opens the guide with the
   Ask field ready and sends nothing; places near the base, which opens the Map tab), then saved bases.
 - **Without one:** one question, "Where are you headed?", with the BASE SEARCH picker; a pick sets
   My base. "Browse all bases" opens the list Home used to be (`BrowseAllBases`, kept whole).
