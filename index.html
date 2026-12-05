@@ -452,6 +452,9 @@
     .faq-item:last-child{border-bottom:0;}
     .faq-q{font-weight:500; font-size:14.5px; color:var(--text); margin-bottom:4px;}
     .faq-a{font-size:14.5px; color:var(--n-dim); line-height:1.55;}
+    /* LINKS IN GUIDE TEXT: a number never breaks across two lines; a long host name may. */
+    .guide-tel{ white-space:nowrap; }
+    .guide-link{ overflow-wrap:anywhere; }
     /* Chips (kit .chip): one you tap has an ink edge; the chosen one is solid ink. */
     .chips{display:flex; flex-wrap:wrap; gap:8px;}
     .chip{background:transparent; border:1px solid var(--n-line); color:var(--n-dim); font-size:13px; padding:5px 11px;}
@@ -1099,19 +1102,159 @@
       );
     }
 
+    /* ---------------- LINKS IN GUIDE TEXT ----------------
+       RULE (audit #80, Chief's card "Next work", 2026-12-05): a web address or an office number in a
+       guide's own words is drawn as something a family can tap, so nobody has to copy it to act. This
+       is a DISPLAY rule only: the stored text, the section's source line and its check date stay as
+       they are.
+       - "Label (https://...)": Label becomes the link and the address in brackets is hidden. Label is
+         the run of capitalised words, or a web name such as MilitaryChildCare.com, just before the
+         bracket. When the words before the bracket are not a name ("... runs it (https://...)"), the
+         bracket stays and holds the site's host name as the link.
+       - A bare address becomes a link named by its host ("31fss.com"), never the whole address.
+       - Only http and https addresses become links.
+       - A telephone link is made only where the number to dial is certain:
+         * a number written with its country code after "+", or after 011 (the exit code dialled from
+           the U.S.): "011-39-0434-30-6084" dials +390434306084;
+         * a U.S. number written 3-3-4 ("(210) 671-1234", "210-671-1234", "1-800-...") in a guide for a
+           U.S. place in the North American plan (the 50 states, DC, the territories): it dials +1.
+       - Never a link: a number written after "DSN" (DSN dials nothing from a phone); a 3-3-4 number in
+         a guide abroad (there it is usually a DSN number written without the word); a number with a
+         trunk 0 after its country code ("+49 06565-..."), whose dialled form would be a guess (Italy,
+         San Marino and the Vatican are the exception: their numbers keep the 0 from abroad); a
+         "+011-..." or "+049-..." number, which no phone dials as written; a number with no country
+         code. No +39 (or any) country code is ever added to a number that does not carry one.
+       ROAD NOT TAKEN: rewriting the stored text into links (the shared database feeds the website, and
+       the words must stay as checked); dropping a trunk 0 to "fix" a number (a guess about a number
+       nobody checked in that form); linking every run of digits that looks like a phone.
+       WARNING: no pattern here may use a lookbehind ("(?<"). A phone browser that cannot parse one
+       fails on the whole script, not just here, so the character before a match is checked in code. */
+    const WEB_ADDRESS = /https?:\/\/[^\s()<>"]+/g;
+    const ADDRESS_TRAILING_PUNCTUATION = /[.,;:!?'"]+$/; // the sentence's, not the address's
+    const NAME_JOINERS = new Set(["of", "and", "for", "the", "&"]);
+    const NAME_MAX_WORDS = 6;
+    function hostName(url) {
+      try { return new URL(url).hostname.replace(/^www\./i, ""); } catch (e) { return url; }
+    }
+    // The name a bracketed address belongs to: the capitalised words right before the bracket.
+    function nameBeforeBracket(text) {
+      const words = text.split(" ");
+      let start = words.length;
+      for (let i = words.length - 1; i >= 0 && words.length - i <= NAME_MAX_WORDS; i--) {
+        if (/^[A-Z0-9][A-Za-z0-9.&'’-]*$/.test(words[i])) { start = i; continue; }
+        if (NAME_JOINERS.has(words[i]) && start < words.length) continue; // "Department of Defense"
+        break;
+      }
+      if (start === words.length) return null;
+      return { name: words.slice(start).join(" "), before: words.slice(0, start).join(" ") + (start > 0 ? " " : "") };
+    }
+    // E.164 country codes are prefix free: 1 and 7 are one digit, these are two, the rest are three.
+    const TWO_DIGIT_COUNTRY_CODES = new Set(["20", "27", "30", "31", "32", "33", "34", "36", "39", "40", "41", "43", "44", "45", "46", "47", "48", "49",
+      "51", "52", "53", "54", "55", "56", "57", "58", "60", "61", "62", "63", "64", "65", "66", "81", "82", "84", "86", "90", "91", "92", "93", "94", "95", "98"]);
+    const KEEPS_ZERO_FROM_ABROAD = new Set(["39", "378", "379"]); // Italy, San Marino, Vatican City
+    function countryCodeOf(digits) {
+      if (digits[0] === "1" || digits[0] === "7") return digits.slice(0, 1);
+      return TWO_DIGIT_COUNTRY_CODES.has(digits.slice(0, 2)) ? digits.slice(0, 2) : digits.slice(0, 3);
+    }
+    // The number to dial for one written with its country code, or null when it cannot be certain.
+    function internationalDial(written) {
+      let digits = written.replace(/\D/g, "");
+      if (written[0] !== "+") digits = digits.replace(/^011/, "");
+      if (!digits || digits[0] === "0") return null;           // "+011-...", "+049-...": not dialable as written
+      if (digits.length < 8 || digits.length > 15) return null; // E.164 numbers are at most 15 digits
+      const countryCode = countryCodeOf(digits);
+      const national = digits.slice(countryCode.length);
+      if (national[0] === "0" && !KEEPS_ZERO_FROM_ABROAD.has(countryCode)) return null; // a trunk 0
+      if (countryCode === "1" && !/^[2-9]\d{2}[2-9]\d{6}$/.test(national)) return null;
+      return "+" + digits;
+    }
+    const INTERNATIONAL_NUMBER = /(?:\+|\b011[\s.-]?)\d(?:[\s.-]?\d){6,16}/g;
+    const US_NUMBER = /(?:\+?1[\s.-])?(?:\([2-9]\d{2}\)\s?|[2-9]\d{2}[\s.-])[2-9]\d{2}[\s.-]\d{4}/g;
+    const DSN_JUST_BEFORE = /\bDSN[:\s]*\(?$/i;
+    const US_PLAN_TERRITORIES = new Set(["Guam", "GU", "Puerto Rico", "PR", "U.S. Virgin Islands", "VI", "Northern Mariana Islands", "MP", "American Samoa", "AS"]);
+    function dialsUsNumbers(states) {
+      const places = (states || []).reduce((all, s) => all.concat(stateTokens(s)), []);
+      return places.length > 0 && places.every((t) => !!STATE_NAMES[t] || US_PLAN_TERRITORIES.has(t));
+    }
+    // Adds the text to the pieces, with each certain telephone number as a { tel, text } piece.
+    function addPhonePieces(text, usNumbers, pieces) {
+      const found = [];
+      for (const m of text.matchAll(INTERNATIONAL_NUMBER)) {
+        if (/[\d+]$/.test(text.slice(0, m.index)) || /^\d/.test(text.slice(m.index + m[0].length))) continue;
+        // An uncertain one is still recorded, so the U.S. pass cannot link a piece of it.
+        found.push({ at: m.index, written: m[0], tel: internationalDial(m[0]) });
+      }
+      if (usNumbers) for (const m of text.matchAll(US_NUMBER)) {
+        const end = m.index + m[0].length;
+        if (found.some((f) => m.index < f.at + f.written.length && f.at < end)) continue;
+        const before = text.slice(0, m.index), after = text.slice(end);
+        if (/[\d+.-]$/.test(before) || /^-?\.?\d/.test(after) || DSN_JUST_BEFORE.test(before)) continue;
+        found.push({ at: m.index, written: m[0], tel: "+1" + m[0].replace(/\D/g, "").slice(-10) });
+      }
+      found.sort((a, b) => a.at - b.at);
+      let done = 0;
+      for (const f of found) {
+        if (!f.tel) continue;
+        if (f.at > done) pieces.push(text.slice(done, f.at));
+        pieces.push({ tel: f.tel, text: f.written });
+        done = f.at + f.written.length;
+      }
+      if (done < text.length) pieces.push(text.slice(done));
+    }
+    // A guide string as pieces: plain strings, { href, text } and { tel, text }.
+    function guideTextPieces(text, usNumbers) {
+      const pieces = [];
+      let done = 0;
+      for (const m of text.matchAll(WEB_ADDRESS)) {
+        if (m.index < done) continue;
+        const url = m[0].replace(ADDRESS_TRAILING_PUNCTUATION, "");
+        const start = m.index, end = start + url.length;
+        if (text[start - 1] === "(" && text[end] === ")") {
+          const lead = text.slice(done, start - 1);
+          const named = nameBeforeBracket(lead.replace(/ $/, ""));
+          if (named) {
+            addPhonePieces(named.before, usNumbers, pieces);
+            pieces.push({ href: url, text: named.name });
+          } else {
+            addPhonePieces(lead + "(", usNumbers, pieces);
+            pieces.push({ href: url, text: hostName(url) }, ")");
+          }
+          done = end + 1;
+        } else {
+          addPhonePieces(text.slice(done, start), usNumbers, pieces);
+          pieces.push({ href: url, text: hostName(url) });
+          done = end;
+        }
+      }
+      addPhonePieces(text.slice(done), usNumbers, pieces);
+      return pieces;
+    }
+    // Whether the guide on screen is for a U.S. place, so its 3-3-4 numbers dial +1. Set by BaseDetail.
+    // Off by default: text drawn outside a guide links no 3-3-4 number.
+    const GuideDialsUsNumbers = React.createContext(false);
+    function GuideText({ text }) {
+      const usNumbers = React.useContext(GuideDialsUsNumbers);
+      if (typeof text !== "string") return text === undefined ? null : text;
+      return guideTextPieces(text, usNumbers).map((p, i) => {
+        if (typeof p === "string") return <React.Fragment key={i}>{p}</React.Fragment>;
+        if (p.href) return <a key={i} className="guide-link" href={p.href} target="_blank" rel="noopener noreferrer">{p.text}</a>;
+        return <a key={i} className="guide-tel" href={"tel:" + p.tel}>{p.text}</a>;
+      });
+    }
+
     /* ---------------- Section renderer (schema-driven, generic) ---------------- */
     function Facts({ data }) {
       return (
         <dl className="facts">
           {Object.keys(data).map((k) => (
-            <React.Fragment key={k}><dt>{k}</dt><dd>{data[k]}</dd></React.Fragment>
+            <React.Fragment key={k}><dt>{k}</dt><dd><GuideText text={data[k]} /></dd></React.Fragment>
           ))}
         </dl>
       );
     }
     function Prose({ data }) {
       const arr = Array.isArray(data) ? data : [data];
-      return <div>{arr.map((p, i) => <p key={i}>{p}</p>)}</div>;
+      return <div>{arr.map((p, i) => <p key={i}><GuideText text={p} /></p>)}</div>;
     }
     function DecisionTable({ table }) {
       return (
@@ -1119,7 +1262,7 @@
           <thead><tr>{table.cols.map((c, i) => <th key={i}>{c}</th>)}</tr></thead>
           <tbody>
             {table.rows.map((row, i) => (
-              <tr key={i}>{row.map((cell, j) => <td key={j}>{cell}</td>)}</tr>
+              <tr key={i}>{row.map((cell, j) => <td key={j}><GuideText text={cell} /></td>)}</tr>
             ))}
           </tbody>
         </table>
@@ -1134,7 +1277,7 @@
           {data.recommendations ? (
             <ul className="lst" style={{ marginTop: 12 }}>
               {data.recommendations.map((r, i) => (
-                <li key={i}><div className="t">{r.who}</div><div className="d">{r.advice}</div></li>
+                <li key={i}><div className="t">{r.who}</div><div className="d"><GuideText text={r.advice} /></div></li>
               ))}
             </ul>
           ) : null}
@@ -1145,7 +1288,7 @@
       return (
         <ul className="lst">
           {data.map((it, i) => (
-            <li key={i}><div className="t">{it.name}</div>{it.detail ? <div className="d">{it.detail}</div> : null}</li>
+            <li key={i}><div className="t">{it.name}</div>{it.detail ? <div className="d"><GuideText text={it.detail} /></div> : null}</li>
           ))}
         </ul>
       );
@@ -1159,17 +1302,17 @@
             {data.rent ? (
               <div className="rb-card">
                 <div className="rb-h">Renting makes sense if&hellip;</div>
-                <ul className="rb-list">{data.rent.map((x, i) => <li key={i}>{x}</li>)}</ul>
+                <ul className="rb-list">{data.rent.map((x, i) => <li key={i}><GuideText text={x} /></li>)}</ul>
               </div>
             ) : null}
             {data.buy ? (
               <div className="rb-card">
                 <div className="rb-h">Buying makes sense if&hellip;</div>
-                <ul className="rb-list">{data.buy.map((x, i) => <li key={i}>{x}</li>)}</ul>
+                <ul className="rb-list">{data.buy.map((x, i) => <li key={i}><GuideText text={x} /></li>)}</ul>
               </div>
             ) : null}
           </div>
-          {data.bottom_line ? <p className="rb-bottom"><strong>Bottom line:</strong> {data.bottom_line}</p> : null}
+          {data.bottom_line ? <p className="rb-bottom"><strong>Bottom line:</strong> <GuideText text={data.bottom_line} /></p> : null}
         </div>
       );
     }
@@ -1181,7 +1324,7 @@
           {data.intro ? <Prose data={data.intro} /> : null}
           <ol className="pcs-steps">
             {steps.map((s, i) => (
-              <li key={i}><div className="pcs-t">{s.title}</div>{s.text ? <div className="pcs-d">{s.text}</div> : null}</li>
+              <li key={i}><div className="pcs-t">{s.title}</div>{s.text ? <div className="pcs-d"><GuideText text={s.text} /></div> : null}</li>
             ))}
           </ol>
         </div>
@@ -1195,7 +1338,7 @@
           {items.map((it, i) => (
             <div className="faq-item" key={i}>
               <div className="faq-q">{it.q}</div>
-              <div className="faq-a">{it.a}</div>
+              <div className="faq-a"><GuideText text={it.a} /></div>
             </div>
           ))}
         </div>
@@ -4281,14 +4424,16 @@
             setTimeout(() => { const el = document.getElementById("sec-" + id); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" }); }, 50);
           }} />
           <div style={{ marginTop: 12 }}>
-            {withStorySection(data.sections || [], story).map((s) => (
-              <React.Fragment key={s.id}>
-                <Accordion s={s} coords={data.coords}
-                  open={openId === s.id}
-                  onToggle={() => setOpenId(openId === s.id ? null : s.id)} />
-                {housingHelpAt === s.id ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
-              </React.Fragment>
-            ))}
+            <GuideDialsUsNumbers.Provider value={dialsUsNumbers(data.states)}>
+              {withStorySection(data.sections || [], story).map((s) => (
+                <React.Fragment key={s.id}>
+                  <Accordion s={s} coords={data.coords}
+                    open={openId === s.id}
+                    onToggle={() => setOpenId(openId === s.id ? null : s.id)} />
+                  {housingHelpAt === s.id ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
+                </React.Fragment>
+              ))}
+            </GuideDialsUsNumbers.Provider>
             {housingHelpAt === HOUSING_HELP_AT_END ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
           </div>
           <div className="feedback">
