@@ -452,6 +452,9 @@
     .faq-item:last-child{border-bottom:0;}
     .faq-q{font-weight:500; font-size:14.5px; color:var(--text); margin-bottom:4px;}
     .faq-a{font-size:14.5px; color:var(--n-dim); line-height:1.55;}
+    /* LINKS IN GUIDE TEXT: a number never breaks across two lines; a long host name may. */
+    .guide-tel{ white-space:nowrap; }
+    .guide-link{ overflow-wrap:anywhere; }
     /* Chips (kit .chip): one you tap has an ink edge; the chosen one is solid ink. */
     .chips{display:flex; flex-wrap:wrap; gap:8px;}
     .chip{background:transparent; border:1px solid var(--n-line); color:var(--n-dim); font-size:13px; padding:5px 11px;}
@@ -815,7 +818,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.34.6";
+    const APP_VERSION = "0.35.1";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1099,19 +1102,170 @@
       );
     }
 
+    /* ---------------- LINKS IN GUIDE TEXT ----------------
+       RULE (audit #80, Chief's card "Next work", 2026-12-05): a web address or an office number in a
+       guide's own words is drawn as something a family can tap, so nobody has to copy it to act. This
+       is a DISPLAY rule only: the stored text, the section's source line and its check date stay as
+       they are.
+       - "Label (https://...)": Label becomes the link and the address in brackets is hidden. Label is
+         the run of capitalised words, or a web name such as MilitaryChildCare.com, just before the
+         bracket. When the words before the bracket are not a name ("... runs it (https://...)"), the
+         bracket stays and holds the site's host name as the link.
+       - A bare address becomes a link named by its host ("31fss.com"), never the whole address.
+       - Only http and https addresses become links.
+       - A telephone link is made only where the number to dial is certain (the lead's rule, 2026-12-05;
+         the website draws the same links):
+         * a number written with its country code after "+", or after 011. 011 is the exit code of the
+           North American plan, and "+" stands for the exit code by definition, so "011-39-0434-30-6084"
+           dials +390434306084: every digit after the exit code is in the text, nothing is guessed.
+           Either way the country code does not start with 0, the number after the exit code has 8 to 15
+           digits (E.164), and the TRUNK 0 RULE below applies;
+         * a U.S. number written 3-3-4 ("(210) 671-1234", "210-671-1234", "1-800-...") in a guide for a
+           U.S. place in the North American plan (the 50 states, DC, the territories): it dials +1 and
+           its ten digits. Only the number is the link; "ext. 2" or "option 3" after it stays text.
+       - THE TRUNK 0 RULE: a "+" or 011 number whose part after the country code starts with 0 stays
+         text, except Italy (39). Most countries drop that 0 (a trunk prefix) when called from abroad, so
+         the dialled form would be a guess. Italy's numbering plan has no trunk prefix: the 0 of an
+         Italian fixed line is part of the number and is dialled from abroad (+39 0434 ...). So
+         "+39-0444-..." and "011-39-0434-..." are links; "+49-0631-..." and "+82-0503-..." stay text.
+       - Never a link: a number written after "DSN" (DSN dials nothing from a phone); a 3-3-4 number in
+         a guide abroad (there it is usually a DSN number written without the word); a "+011-..." or
+         "+049-..." number, which no phone dials as written; a number with no country code. No +39 (or
+         any) country code is ever added to a number that does not carry one.
+       ROAD NOT TAKEN: rewriting the stored text into links (the shared database feeds the website, and
+       the words must stay as checked); dropping a trunk 0 to "fix" a number (a guess about a number
+       nobody checked in that form); linking every run of digits that looks like a phone; excepting the
+       other plans without a trunk prefix (San Marino, the Vatican) as well (the rule is the one the
+       website keeps, and no guide holds such a number).
+       WARNING: no pattern here may use a lookbehind ("(?<"). A phone browser that cannot parse one
+       fails on the whole script, not just here, so the character before a match is checked in code. */
+    const WEB_ADDRESS = /https?:\/\/[^\s()<>"]+/g;
+    const ADDRESS_TRAILING_PUNCTUATION = /[.,;:!?'"]+$/; // the sentence's, not the address's
+    const NAME_JOINERS = new Set(["of", "and", "for", "the", "&"]);
+    const NAME_MAX_WORDS = 6;
+    function hostName(url) {
+      try { return new URL(url).hostname.replace(/^www\./i, ""); } catch (e) { return url; }
+    }
+    // The name a bracketed address belongs to: the capitalised words right before the bracket.
+    function nameBeforeBracket(text) {
+      const words = text.split(" ");
+      let start = words.length;
+      for (let i = words.length - 1; i >= 0 && words.length - i <= NAME_MAX_WORDS; i--) {
+        if (/^[A-Z0-9][A-Za-z0-9.&'’-]*$/.test(words[i])) { start = i; continue; }
+        if (NAME_JOINERS.has(words[i]) && start < words.length) continue; // "Department of Defense"
+        break;
+      }
+      if (start === words.length) return null;
+      return { name: words.slice(start).join(" "), before: words.slice(0, start).join(" ") + (start > 0 ? " " : "") };
+    }
+    // E.164 country codes are prefix free: 1 and 7 are one digit, these are two, the rest are three.
+    const TWO_DIGIT_COUNTRY_CODES = new Set(["20", "27", "30", "31", "32", "33", "34", "36", "39", "40", "41", "43", "44", "45", "46", "47", "48", "49",
+      "51", "52", "53", "54", "55", "56", "57", "58", "60", "61", "62", "63", "64", "65", "66", "81", "82", "84", "86", "90", "91", "92", "93", "94", "95", "98"]);
+    const KEEPS_ZERO_FROM_ABROAD = new Set(["39"]); // Italy: no trunk prefix (THE TRUNK 0 RULE above)
+    function countryCodeOf(digits) {
+      if (digits[0] === "1" || digits[0] === "7") return digits.slice(0, 1);
+      return TWO_DIGIT_COUNTRY_CODES.has(digits.slice(0, 2)) ? digits.slice(0, 2) : digits.slice(0, 3);
+    }
+    // The number to dial for one written with its country code, or null when it cannot be certain.
+    function internationalDial(written) {
+      let digits = written.replace(/\D/g, "");
+      if (written[0] !== "+") digits = digits.replace(/^011/, "");
+      if (!digits || digits[0] === "0") return null;           // "+011-...", "+049-...": not dialable as written
+      if (digits.length < 8 || digits.length > 15) return null; // E.164 numbers are at most 15 digits
+      const countryCode = countryCodeOf(digits);
+      const national = digits.slice(countryCode.length);
+      if (national[0] === "0" && !KEEPS_ZERO_FROM_ABROAD.has(countryCode)) return null; // a trunk 0
+      if (countryCode === "1" && !/^[2-9]\d{2}[2-9]\d{6}$/.test(national)) return null;
+      return "+" + digits;
+    }
+    const INTERNATIONAL_NUMBER = /(?:\+|\b011[\s.-]?)\d(?:[\s.-]?\d){6,16}/g;
+    const US_NUMBER = /(?:\+?1[\s.-])?(?:\([2-9]\d{2}\)\s?|[2-9]\d{2}[\s.-])[2-9]\d{2}[\s.-]\d{4}/g;
+    const DSN_JUST_BEFORE = /\bDSN[:\s]*\(?$/i;
+    const US_PLAN_TERRITORIES = new Set(["Guam", "GU", "Puerto Rico", "PR", "U.S. Virgin Islands", "VI", "Northern Mariana Islands", "MP", "American Samoa", "AS"]);
+    function dialsUsNumbers(states) {
+      const places = (states || []).reduce((all, s) => all.concat(stateTokens(s)), []);
+      return places.length > 0 && places.every((t) => !!STATE_NAMES[t] || US_PLAN_TERRITORIES.has(t));
+    }
+    // Adds the text to the pieces, with each certain telephone number as a { tel, text } piece.
+    function addPhonePieces(text, usNumbers, pieces) {
+      const found = [];
+      for (const m of text.matchAll(INTERNATIONAL_NUMBER)) {
+        const before = text.slice(0, m.index);
+        if (/[\d+]$/.test(before) || /^\d/.test(text.slice(m.index + m[0].length))) continue;
+        // An uncertain one is still recorded, so the U.S. pass cannot link a piece of it.
+        found.push({ at: m.index, written: m[0], tel: DSN_JUST_BEFORE.test(before) ? null : internationalDial(m[0]) });
+      }
+      if (usNumbers) for (const m of text.matchAll(US_NUMBER)) {
+        const end = m.index + m[0].length;
+        if (found.some((f) => m.index < f.at + f.written.length && f.at < end)) continue;
+        const before = text.slice(0, m.index), after = text.slice(end);
+        if (/[\d+.-]$/.test(before) || /^-?\.?\d/.test(after) || DSN_JUST_BEFORE.test(before)) continue;
+        found.push({ at: m.index, written: m[0], tel: "+1" + m[0].replace(/\D/g, "").slice(-10) });
+      }
+      found.sort((a, b) => a.at - b.at);
+      let done = 0;
+      for (const f of found) {
+        if (!f.tel) continue;
+        if (f.at > done) pieces.push(text.slice(done, f.at));
+        pieces.push({ tel: f.tel, text: f.written });
+        done = f.at + f.written.length;
+      }
+      if (done < text.length) pieces.push(text.slice(done));
+    }
+    // A guide string as pieces: plain strings, { href, text } and { tel, text }.
+    function guideTextPieces(text, usNumbers) {
+      const pieces = [];
+      let done = 0;
+      for (const m of text.matchAll(WEB_ADDRESS)) {
+        if (m.index < done) continue;
+        const url = m[0].replace(ADDRESS_TRAILING_PUNCTUATION, "");
+        const start = m.index, end = start + url.length;
+        if (text[start - 1] === "(" && text[end] === ")") {
+          const lead = text.slice(done, start - 1);
+          const named = nameBeforeBracket(lead.replace(/ $/, ""));
+          if (named) {
+            addPhonePieces(named.before, usNumbers, pieces);
+            pieces.push({ href: url, text: named.name });
+          } else {
+            addPhonePieces(lead + "(", usNumbers, pieces);
+            pieces.push({ href: url, text: hostName(url) }, ")");
+          }
+          done = end + 1;
+        } else {
+          addPhonePieces(text.slice(done, start), usNumbers, pieces);
+          pieces.push({ href: url, text: hostName(url) });
+          done = end;
+        }
+      }
+      addPhonePieces(text.slice(done), usNumbers, pieces);
+      return pieces;
+    }
+    // Whether the guide on screen is for a U.S. place, so its 3-3-4 numbers dial +1. Set by BaseDetail.
+    // Off by default: text drawn outside a guide links no 3-3-4 number.
+    const GuideDialsUsNumbers = React.createContext(false);
+    function GuideText({ text }) {
+      const usNumbers = React.useContext(GuideDialsUsNumbers);
+      if (typeof text !== "string") return text === undefined ? null : text;
+      return guideTextPieces(text, usNumbers).map((p, i) => {
+        if (typeof p === "string") return <React.Fragment key={i}>{p}</React.Fragment>;
+        if (p.href) return <a key={i} className="guide-link" href={p.href} target="_blank" rel="noopener noreferrer">{p.text}</a>;
+        return <a key={i} className="guide-tel" href={"tel:" + p.tel}>{p.text}</a>;
+      });
+    }
+
     /* ---------------- Section renderer (schema-driven, generic) ---------------- */
     function Facts({ data }) {
       return (
         <dl className="facts">
           {Object.keys(data).map((k) => (
-            <React.Fragment key={k}><dt>{k}</dt><dd>{data[k]}</dd></React.Fragment>
+            <React.Fragment key={k}><dt>{k}</dt><dd><GuideText text={data[k]} /></dd></React.Fragment>
           ))}
         </dl>
       );
     }
     function Prose({ data }) {
       const arr = Array.isArray(data) ? data : [data];
-      return <div>{arr.map((p, i) => <p key={i}>{p}</p>)}</div>;
+      return <div>{arr.map((p, i) => <p key={i}><GuideText text={p} /></p>)}</div>;
     }
     function DecisionTable({ table }) {
       return (
@@ -1119,7 +1273,7 @@
           <thead><tr>{table.cols.map((c, i) => <th key={i}>{c}</th>)}</tr></thead>
           <tbody>
             {table.rows.map((row, i) => (
-              <tr key={i}>{row.map((cell, j) => <td key={j}>{cell}</td>)}</tr>
+              <tr key={i}>{row.map((cell, j) => <td key={j}><GuideText text={cell} /></td>)}</tr>
             ))}
           </tbody>
         </table>
@@ -1134,7 +1288,7 @@
           {data.recommendations ? (
             <ul className="lst" style={{ marginTop: 12 }}>
               {data.recommendations.map((r, i) => (
-                <li key={i}><div className="t">{r.who}</div><div className="d">{r.advice}</div></li>
+                <li key={i}><div className="t">{r.who}</div><div className="d"><GuideText text={r.advice} /></div></li>
               ))}
             </ul>
           ) : null}
@@ -1145,7 +1299,7 @@
       return (
         <ul className="lst">
           {data.map((it, i) => (
-            <li key={i}><div className="t">{it.name}</div>{it.detail ? <div className="d">{it.detail}</div> : null}</li>
+            <li key={i}><div className="t">{it.name}</div>{it.detail ? <div className="d"><GuideText text={it.detail} /></div> : null}</li>
           ))}
         </ul>
       );
@@ -1159,17 +1313,17 @@
             {data.rent ? (
               <div className="rb-card">
                 <div className="rb-h">Renting makes sense if&hellip;</div>
-                <ul className="rb-list">{data.rent.map((x, i) => <li key={i}>{x}</li>)}</ul>
+                <ul className="rb-list">{data.rent.map((x, i) => <li key={i}><GuideText text={x} /></li>)}</ul>
               </div>
             ) : null}
             {data.buy ? (
               <div className="rb-card">
                 <div className="rb-h">Buying makes sense if&hellip;</div>
-                <ul className="rb-list">{data.buy.map((x, i) => <li key={i}>{x}</li>)}</ul>
+                <ul className="rb-list">{data.buy.map((x, i) => <li key={i}><GuideText text={x} /></li>)}</ul>
               </div>
             ) : null}
           </div>
-          {data.bottom_line ? <p className="rb-bottom"><strong>Bottom line:</strong> {data.bottom_line}</p> : null}
+          {data.bottom_line ? <p className="rb-bottom"><strong>Bottom line:</strong> <GuideText text={data.bottom_line} /></p> : null}
         </div>
       );
     }
@@ -1181,7 +1335,7 @@
           {data.intro ? <Prose data={data.intro} /> : null}
           <ol className="pcs-steps">
             {steps.map((s, i) => (
-              <li key={i}><div className="pcs-t">{s.title}</div>{s.text ? <div className="pcs-d">{s.text}</div> : null}</li>
+              <li key={i}><div className="pcs-t">{s.title}</div>{s.text ? <div className="pcs-d"><GuideText text={s.text} /></div> : null}</li>
             ))}
           </ol>
         </div>
@@ -1195,7 +1349,7 @@
           {items.map((it, i) => (
             <div className="faq-item" key={i}>
               <div className="faq-q">{it.q}</div>
-              <div className="faq-a">{it.a}</div>
+              <div className="faq-a"><GuideText text={it.a} /></div>
             </div>
           ))}
         </div>
@@ -3769,7 +3923,7 @@
       const everyStepTicked = PCS_BUCKETS.every((part) => part.tasks.every((_, index) => tickedById[part.key + "-" + index]));
       return everyStepTicked ? { allDone: true, move } : { noStep: true, move };
     }
-    function NextStepBlock({ bases, onOpenPlan }) {
+    function NextStepBlock({ bases, myBaseSlug, onOpenPlan }) {
       // Read when the screen opens. The plan changes only on the Plan tab, and coming back from
       // there draws this screen anew, so it cannot go stale while it is on screen.
       const [plan] = useState(() => LS.get("bg_pcs", { moveDate: "", base: "" }));
@@ -3794,7 +3948,8 @@
           </section>
         );
       }
-      const movingTo = plan.base ? (bases || []).find((b) => b.slug === plan.base) : null;
+      const movingToSlug = planMovingToSlug(plan, myBaseSlug); // the PCS checklist's "Moving to" (audit #97)
+      const movingTo = movingToSlug ? (bases || []).find((b) => b.slug === movingToSlug) : null;
       const countdown = moveCountdownText(step.move);
       return (
         <section className="fs-section" data-first="move-set">
@@ -3882,19 +4037,26 @@
       );
     }
 
-    // "Saved bases" under the first screen, as a short list. The reader's own base is left out:
-    // it is the screen. RULE kept from the Saved tab (SavedWhereLine; Chris, "After they try a
-    // tool"): the sign-in line is offered only under a list that has something in it.
+    // "Saved bases" under the first screen, as a short list. RULE kept from the Saved tab
+    // (SavedWhereLine; Chris, "After they try a tool"): the sign-in line is offered only under a list
+    // that has something in it.
+    /* RULE (audit #98, Chief's card "Next work", 2026-12-05): this list agrees with the account screen's
+       "Your saved bases": every saved base, in the saved order, and the one that is also My base is
+       listed too, marked "My base" on its line. My base and Saved stay two things (MY_BASE_EXPLAINED,
+       savedExplained): the mark only says that a saved base is also My base.
+       ROAD NOT TAKEN: leaving My base out because the screen above is about it (what this did before 0.35.0):
+       Home then showed one base fewer than the account screen, with nothing to say why. */
     const FIRST_SCREEN_SAVED_SHOWN = 5; // "a short list"; an account keeps at most MAX_SAVED_BASES, a phone's own list has no cap
     function SavedBasesShort({ bases, saved, myBaseSlug, account, inAccount, onOpen, onOpenSavedTab, onOpenAccount }) {
-      const others = (saved || []).filter((slug) => slug !== myBaseSlug);
-      if (!others.length) return null;
-      const rows = others.slice(0, FIRST_SCREEN_SAVED_SHOWN).map((slug) => {
+      const savedSlugs = saved || [];
+      if (!savedSlugs.length) return null;
+      const rows = savedSlugs.slice(0, FIRST_SCREEN_SAVED_SHOWN).map((slug) => {
         const listed = (bases || []).find((b) => b.slug === slug);
+        const myBaseMark = slug === myBaseSlug ? "My base" : "";
         // Before the base list has loaded the slug is all there is; it reads well enough for a moment.
         return listed
-          ? { slug, name: listed.name, meta: [listed.branch, listed.state].filter(Boolean).join(" · "), opens: !!listed.ready }
-          : { slug, name: slug.replace(/-/g, " "), meta: "", opens: true };
+          ? { slug, name: listed.name, meta: [listed.branch, listed.state, myBaseMark].filter(Boolean).join(" · "), opens: !!listed.ready }
+          : { slug, name: slug.replace(/-/g, " "), meta: myBaseMark, opens: true };
       });
       return (
         <section className="fs-section" data-first="saved">
@@ -3913,7 +4075,7 @@
               </li>
             ))}
           </ul>
-          {others.length > rows.length ? <button type="button" className="w-btn-quiet" onClick={onOpenSavedTab}>All {others.length} saved bases</button> : null}
+          {savedSlugs.length > rows.length ? <button type="button" className="w-btn-quiet" onClick={onOpenSavedTab}>All {savedSlugs.length} saved bases</button> : null}
           <p className="w-caption">{savedExplained(inAccount)}</p>
           <SavedWhereLine account={account} inAccount={inAccount} onOpenAccount={onOpenAccount} />
         </section>
@@ -4015,7 +4177,7 @@
           <div className="fs-section fs-hint"><AddToHomeScreenHint /></div>
 
           <DriveTimeFromHere baseName={base.name} lat={lat} lng={lng} recordStatus={record.status} />
-          <NextStepBlock bases={bases} onOpenPlan={() => onOpenTab("plan")} />
+          <NextStepBlock bases={bases} myBaseSlug={base.slug} onOpenPlan={() => onOpenTab("plan")} />
 
           {/* WARNING: My base is stored as {slug, name} only, so its state comes from the bases index. Until
               the index has loaded, the button is left out rather than guessed. */}
@@ -4230,25 +4392,61 @@
       return words ? <div className="localtime">{words} local time</div> : null;
     }
 
+    /* A guide that did not open.
+       RULE (audit #87, Chief's card "Next work", 2026-12-05): a guide that is not on the phone yet and
+       cannot be fetched says so in plain words (never the browser's "Failed to fetch"), offers Try
+       again for the SAME guide, and tries again by itself when the phone comes back online, so nobody
+       has to search for the base a second time. A guide opened before still opens without a
+       connection: the service worker answers it from its cache (sw.js, dataNetworkFirst), so it never
+       reaches this screen.
+       HOW the two cases are told apart: fetch rejects with a TypeError, in every browser, when no
+       answer came at all (no connection, or none in 5 seconds, and no saved copy). Any other failure
+       means the server answered with an error. */
+    const GUIDE_NOT_LOADED_TEXT = {
+      notSavedYet: "This guide is not saved on this phone yet. A guide needs a connection the first time it opens. After that it opens without one. It opens here when you are back online.",
+      serverError: "Could not load this guide. Try again in a few minutes.",
+      tryAgain: "Try again",
+    };
+    function GuideNotLoaded({ notSavedYet, onTryAgain }) {
+      return (
+        <div className="center">
+          <p role="alert" style={{ margin: 0, maxWidth: 420 }}>{notSavedYet ? GUIDE_NOT_LOADED_TEXT.notSavedYet : GUIDE_NOT_LOADED_TEXT.serverError}</p>
+          <button type="button" className="btn-quiet" style={{ marginTop: 12 }} onClick={onTryAgain}>{GUIDE_NOT_LOADED_TEXT.tryAgain}</button>
+        </div>
+      );
+    }
+
     function BaseDetail({ slug, onBack, backLabel, focusAsk, saved, onToggleSave, myBase, onSetMyBase }) {
       const [data, setData] = useState(null);
-      const [err, setErr] = useState(null);
+      const [loadFailure, setLoadFailure] = useState(null); // null, or { notSavedYet }
+      const [attempt, setAttempt] = useState(0);             // a new value fetches the same guide again
       const [openId, setOpenId] = useState(null);
       const [story, setStory] = useState(null);
       useEffect(() => {
         let live = true;
-        setData(null); setErr(null); setStory(null);
+        setData(null); setLoadFailure(null); setStory(null);
         fetchJSON(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
           .then((d) => { if (live) { setData(d); setOpenId(d.sections && d.sections[0] ? d.sections[0].id : null); } })
-          .catch((e) => { if (live) setErr(e.message); });
+          .catch((e) => {
+            if (!live) return;
+            console.warn("[GUIDE] not loaded:", slug, e && e.message);
+            setLoadFailure({ notSavedYet: e instanceof TypeError });
+          });
         // The story is a separate on-demand fetch. Most bases have none (404), and a failed story
         // fetch must never block the guide, so any error just means "no story section".
         const url = storyUrl(slug);
         if (url) fetchJSON(url).then((d) => { if (live) setStory(d); }).catch(() => {});
         return () => { live = false; };
-      }, [slug]);
+      }, [slug, attempt]);
+      const tryAgain = useCallback(() => setAttempt((n) => n + 1), []);
+      // Listens only while the failure shows, so a guide on screen is never fetched again behind the reader.
+      useEffect(() => {
+        if (!loadFailure) return undefined;
+        window.addEventListener("online", tryAgain);
+        return () => window.removeEventListener("online", tryAgain);
+      }, [loadFailure, tryAgain]);
 
-      if (err) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><div className="center">Could not load this guide.<br />{err}</div></div>;
+      if (loadFailure) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><GuideNotLoaded notSavedYet={loadFailure.notSavedYet} onTryAgain={tryAgain} /></div>;
       if (!data) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><div className="center"><div className="spin" /></div></div>;
       // Where "Get housing help near <base>" stands (HOUSING HELP): only on a guide in the 50 states or DC.
       const housingHelpAt = showsHousingHelp(data) ? (housingHelpAfterSectionId(data.sections || []) || HOUSING_HELP_AT_END) : null;
@@ -4281,14 +4479,16 @@
             setTimeout(() => { const el = document.getElementById("sec-" + id); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" }); }, 50);
           }} />
           <div style={{ marginTop: 12 }}>
-            {withStorySection(data.sections || [], story).map((s) => (
-              <React.Fragment key={s.id}>
-                <Accordion s={s} coords={data.coords}
-                  open={openId === s.id}
-                  onToggle={() => setOpenId(openId === s.id ? null : s.id)} />
-                {housingHelpAt === s.id ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
-              </React.Fragment>
-            ))}
+            <GuideDialsUsNumbers.Provider value={dialsUsNumbers(data.states)}>
+              {withStorySection(data.sections || [], story).map((s) => (
+                <React.Fragment key={s.id}>
+                  <Accordion s={s} coords={data.coords}
+                    open={openId === s.id}
+                    onToggle={() => setOpenId(openId === s.id ? null : s.id)} />
+                  {housingHelpAt === s.id ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
+                </React.Fragment>
+              ))}
+            </GuideDialsUsNumbers.Provider>
             {housingHelpAt === HOUSING_HELP_AT_END ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
           </div>
           <div className="feedback">
@@ -4360,22 +4560,32 @@
     // The stored value is unchanged (bg_pcs.base, a slug), so a plan made before this still shows,
     // also one that names the hub.
     const PLAN_BASE_MATCHES_SHOWN = 8; // the same count as the account screen's My base search
-    function PlanBaseField({ bases, slug, onChange }) {
+    /* "Moving to" before the reader has chosen a base for the move.
+       RULE (audit #97, Chief's card "Next work", 2026-12-05): while bg_pcs.base is empty, "Moving to"
+       shows My base (the MY BASE store, through useMyBase), marked "My base". The fallback is only
+       shown, never stored: bg_pcs.base stays empty, so the field follows My base until the reader picks
+       a base, and a base the reader picked is never replaced by My base. Home's next step names the
+       same base (NextStepBlock).
+       ROAD NOT TAKEN: copying My base into bg_pcs.base. It would stop following My base, and it would
+       look like the reader's own choice. */
+    function planMovingToSlug(plan, myBaseSlug) { return (plan && plan.base) || myBaseSlug || ""; }
+    function PlanBaseField({ bases, slug, onChange, fromMyBase, knownName }) {
       const [typed, setTyped] = useState("");
       const [searching, setSearching] = useState(false);
       const chosen = slug ? (bases || []).find((b) => b.slug === slug) : null;
       // Before the base list has loaded the slug is all there is; it reads well enough for a moment.
-      const chosenName = chosen ? chosen.name : (slug ? slug.replace(/-/g, " ") : "");
+      const chosenName = chosen ? chosen.name : (knownName || (slug ? slug.replace(/-/g, " ") : ""));
       const typedLower = typed.trim().toLowerCase();
       const allMatches = typedLower ? (bases || []).filter((b) => baseMatchesSearch(b, typedLower)).sort(byTierThenName) : [];
       const matches = allMatches.slice(0, PLAN_BASE_MATCHES_SHOWN);
       const pick = (b) => { onChange(b.slug); setTyped(""); setSearching(false); };
       if (slug && !searching) {
         return (
-          <div className="plan-base" data-plan-base="set">
-            <span className="plan-base-name">{chosenName}</span>
+          <div className="plan-base" data-plan-base={fromMyBase ? "my-base" : "set"}>
+            <span className="plan-base-name">{chosenName}{fromMyBase ? <span className="pill">My base</span> : null}</span>
             <button type="button" className="btn-quiet" onClick={() => { setTyped(""); setSearching(true); }}>Change</button>
-            <button type="button" className="btn-quiet" onClick={() => onChange("")}>Clear</button>
+            {/* Nothing is stored while My base shows, so there is nothing to clear. */}
+            {fromMyBase ? null : <button type="button" className="btn-quiet" onClick={() => onChange("")}>Clear</button>}
           </div>
         );
       }
@@ -4404,10 +4614,13 @@
     function PlanScreen({ bases, onOpen }) {
       const [pcs, setPcs] = useState(() => LS.get("bg_pcs", { moveDate: "", base: "" }));
       const [done, setDone] = useState(() => LS.get("bg_pcs_done", {}));
+      const myBase = useMyBase();
       const save = (next) => { setPcs(next); LS.set("bg_pcs", next); };
       const toggleDone = (id) => setDone((p) => { const n = { ...p, [id]: !p[id] }; LS.set("bg_pcs_done", n); return n; });
       const move = pcs.moveDate ? new Date(pcs.moveDate + "T00:00:00") : null;
-      const baseObj = bases ? bases.find((b) => b.slug === pcs.base) : null;
+      const movingToSlug = planMovingToSlug(pcs, myBase.slug);
+      const movingToIsMyBase = !pcs.base && !!myBase.slug;
+      const baseObj = bases ? bases.find((b) => b.slug === movingToSlug) : null;
       const until = move ? daysUntil(move) : null;
       return (
         <div className="content">
@@ -4416,7 +4629,8 @@
             <label className="fld-l" htmlFor="plan-move-date">Move date</label>
             <input id="plan-move-date" className="fld" type="date" value={pcs.moveDate} onChange={(e) => save({ ...pcs, moveDate: e.target.value })} />
             <label className="fld-l" htmlFor="plan-base" style={{ marginTop: 12 }}>Moving to</label>
-            <PlanBaseField bases={bases} slug={pcs.base} onChange={(slug) => save({ ...pcs, base: slug })} />
+            <PlanBaseField bases={bases} slug={movingToSlug} fromMyBase={movingToIsMyBase} knownName={movingToIsMyBase ? myBase.name : null}
+              onChange={(slug) => save({ ...pcs, base: slug })} />
           </div>
           {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your move date to put a date on each step.</div> : (
             <div>
