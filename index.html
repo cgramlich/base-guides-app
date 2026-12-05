@@ -818,7 +818,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.34.6";
+    const APP_VERSION = "0.35.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -4033,7 +4033,7 @@
        "Your saved bases": every saved base, in the saved order, and the one that is also My base is
        listed too, marked "My base" on its line. My base and Saved stay two things (MY_BASE_EXPLAINED,
        savedExplained): the mark only says that a saved base is also My base.
-       ROAD NOT TAKEN: leaving My base out because the screen above is about it (what this did to 0.34.6):
+       ROAD NOT TAKEN: leaving My base out because the screen above is about it (what this did before 0.35.0):
        Home then showed one base fewer than the account screen, with nothing to say why. */
     const FIRST_SCREEN_SAVED_SHOWN = 5; // "a short list"; an account keeps at most MAX_SAVED_BASES, a phone's own list has no cap
     function SavedBasesShort({ bases, saved, myBaseSlug, account, inAccount, onOpen, onOpenSavedTab, onOpenAccount }) {
