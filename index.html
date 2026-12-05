@@ -3912,7 +3912,7 @@
       const everyStepTicked = PCS_BUCKETS.every((part) => part.tasks.every((_, index) => tickedById[part.key + "-" + index]));
       return everyStepTicked ? { allDone: true, move } : { noStep: true, move };
     }
-    function NextStepBlock({ bases, onOpenPlan }) {
+    function NextStepBlock({ bases, myBaseSlug, onOpenPlan }) {
       // Read when the screen opens. The plan changes only on the Plan tab, and coming back from
       // there draws this screen anew, so it cannot go stale while it is on screen.
       const [plan] = useState(() => LS.get("bg_pcs", { moveDate: "", base: "" }));
@@ -3937,7 +3937,8 @@
           </section>
         );
       }
-      const movingTo = plan.base ? (bases || []).find((b) => b.slug === plan.base) : null;
+      const movingToSlug = planMovingToSlug(plan, myBaseSlug); // the PCS checklist's "Moving to" (audit #97)
+      const movingTo = movingToSlug ? (bases || []).find((b) => b.slug === movingToSlug) : null;
       const countdown = moveCountdownText(step.move);
       return (
         <section className="fs-section" data-first="move-set">
@@ -4158,7 +4159,7 @@
           <div className="fs-section fs-hint"><AddToHomeScreenHint /></div>
 
           <DriveTimeFromHere baseName={base.name} lat={lat} lng={lng} recordStatus={record.status} />
-          <NextStepBlock bases={bases} onOpenPlan={() => onOpenTab("plan")} />
+          <NextStepBlock bases={bases} myBaseSlug={base.slug} onOpenPlan={() => onOpenTab("plan")} />
 
           {/* WARNING: My base is stored as {slug, name} only, so its state comes from the bases index. Until
               the index has loaded, the button is left out rather than guessed. */}
@@ -4541,22 +4542,32 @@
     // The stored value is unchanged (bg_pcs.base, a slug), so a plan made before this still shows,
     // also one that names the hub.
     const PLAN_BASE_MATCHES_SHOWN = 8; // the same count as the account screen's My base search
-    function PlanBaseField({ bases, slug, onChange }) {
+    /* "Moving to" before the reader has chosen a base for the move.
+       RULE (audit #97, Chief's card "Next work", 2026-12-05): while bg_pcs.base is empty, "Moving to"
+       shows My base (the MY BASE store, through useMyBase), marked "My base". The fallback is only
+       shown, never stored: bg_pcs.base stays empty, so the field follows My base until the reader picks
+       a base, and a base the reader picked is never replaced by My base. Home's next step names the
+       same base (NextStepBlock).
+       ROAD NOT TAKEN: copying My base into bg_pcs.base. It would stop following My base, and it would
+       look like the reader's own choice. */
+    function planMovingToSlug(plan, myBaseSlug) { return (plan && plan.base) || myBaseSlug || ""; }
+    function PlanBaseField({ bases, slug, onChange, fromMyBase, knownName }) {
       const [typed, setTyped] = useState("");
       const [searching, setSearching] = useState(false);
       const chosen = slug ? (bases || []).find((b) => b.slug === slug) : null;
       // Before the base list has loaded the slug is all there is; it reads well enough for a moment.
-      const chosenName = chosen ? chosen.name : (slug ? slug.replace(/-/g, " ") : "");
+      const chosenName = chosen ? chosen.name : (knownName || (slug ? slug.replace(/-/g, " ") : ""));
       const typedLower = typed.trim().toLowerCase();
       const allMatches = typedLower ? (bases || []).filter((b) => baseMatchesSearch(b, typedLower)).sort(byTierThenName) : [];
       const matches = allMatches.slice(0, PLAN_BASE_MATCHES_SHOWN);
       const pick = (b) => { onChange(b.slug); setTyped(""); setSearching(false); };
       if (slug && !searching) {
         return (
-          <div className="plan-base" data-plan-base="set">
-            <span className="plan-base-name">{chosenName}</span>
+          <div className="plan-base" data-plan-base={fromMyBase ? "my-base" : "set"}>
+            <span className="plan-base-name">{chosenName}{fromMyBase ? <span className="pill">My base</span> : null}</span>
             <button type="button" className="btn-quiet" onClick={() => { setTyped(""); setSearching(true); }}>Change</button>
-            <button type="button" className="btn-quiet" onClick={() => onChange("")}>Clear</button>
+            {/* Nothing is stored while My base shows, so there is nothing to clear. */}
+            {fromMyBase ? null : <button type="button" className="btn-quiet" onClick={() => onChange("")}>Clear</button>}
           </div>
         );
       }
@@ -4585,10 +4596,13 @@
     function PlanScreen({ bases, onOpen }) {
       const [pcs, setPcs] = useState(() => LS.get("bg_pcs", { moveDate: "", base: "" }));
       const [done, setDone] = useState(() => LS.get("bg_pcs_done", {}));
+      const myBase = useMyBase();
       const save = (next) => { setPcs(next); LS.set("bg_pcs", next); };
       const toggleDone = (id) => setDone((p) => { const n = { ...p, [id]: !p[id] }; LS.set("bg_pcs_done", n); return n; });
       const move = pcs.moveDate ? new Date(pcs.moveDate + "T00:00:00") : null;
-      const baseObj = bases ? bases.find((b) => b.slug === pcs.base) : null;
+      const movingToSlug = planMovingToSlug(pcs, myBase.slug);
+      const movingToIsMyBase = !pcs.base && !!myBase.slug;
+      const baseObj = bases ? bases.find((b) => b.slug === movingToSlug) : null;
       const until = move ? daysUntil(move) : null;
       return (
         <div className="content">
@@ -4597,7 +4611,8 @@
             <label className="fld-l" htmlFor="plan-move-date">Move date</label>
             <input id="plan-move-date" className="fld" type="date" value={pcs.moveDate} onChange={(e) => save({ ...pcs, moveDate: e.target.value })} />
             <label className="fld-l" htmlFor="plan-base" style={{ marginTop: 12 }}>Moving to</label>
-            <PlanBaseField bases={bases} slug={pcs.base} onChange={(slug) => save({ ...pcs, base: slug })} />
+            <PlanBaseField bases={bases} slug={movingToSlug} fromMyBase={movingToIsMyBase} knownName={movingToIsMyBase ? myBase.name : null}
+              onChange={(slug) => save({ ...pcs, base: slug })} />
           </div>
           {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your move date to put a date on each step.</div> : (
             <div>
