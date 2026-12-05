@@ -4,9 +4,15 @@
   "name": "Minot AFB",
   "short_name": "Minot",
   "branch": "U.S. Air Force",
-  "states": ["ND"],
+  "states": [
+    "ND"
+  ],
   "tagline": "The only base with two legs of the nuclear triad, flying B-52s and operating Minuteman III missiles in northern North Dakota.",
-  "coords": { "lat": 48.42, "lng": -101.36, "label": "Minot, ND" },
+  "coords": {
+    "lat": 48.42,
+    "lng": -101.36,
+    "label": "Minot, ND"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-06-25",
   "_note": "Air Force nuclear base (Minot, northern ND; Central time). CONUS full template (BAH MHA ND191 Minot AFB; RentCast/SchoolDigger work). 5th Bomb Wing (B-52H) + 91st Missile Wing (Minuteman III ICBMs); the only base hosting two legs of the nuclear triad. Extreme cold winters; remote northern plains. Medical: 5th Medical Group clinic. Facts verified from official sources (minot.af.mil, 5 MDG/TRICARE, DeCA/AAFES, Wikipedia for corroborated headline facts). North Dakota is TRICARE West. 'Why Not Minot' local saying. Medium-confidence flags: base coords (approx), off-base ZIP 58701 (Minot).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Minot, ND (north-central North Dakota)",
-        "Major units": "5th Bomb Wing (B-52H) and 91st Missile Wing (Minuteman III ICBMs)",
-        "Distinction": "The only base with two legs of the nuclear triad",
-        "Climate": "Northern plains: long, very cold, snowy winters",
-        "Setting": "Remote, tight-knit; locals say 'Why Not Minot'"
+        "Location": "The base is located in Ward County, 13 miles north of Minot, North Dakota and only 50 miles from the Canadian border",
+        "Directory address": "196 Missile Avenue, Minot AFB ND 58705-5003"
       },
-      "source": { "label": "Minot AFB (official)", "url": "https://www.minot.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/minot-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Minot AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/minot-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Minot AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Minot Air Force Base is unique as the only base hosting two legs of the U.S. nuclear triad: the 5th Bomb Wing flies the B-52H Stratofortress, and the 91st Missile Wing operates Minuteman III intercontinental ballistic missiles across the surrounding region.",
         "In north-central North Dakota, it's a remote, mission-serious posting known for extreme winters and a famously tight-knit community that rallies around the 'Why Not Minot' spirit."
       ],
-      "source": { "label": "Minot AFB (official)", "url": "https://www.minot.af.mil/" },
+      "source": {
+        "url": "https://www.minot.af.mil/",
+        "label": "Minot AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,42 +57,71 @@
       "title": "A Remote Northern-Plains Tour: Embrace the Cold",
       "type": "killer",
       "data": {
-        "subtitle": "Minot is remote and brutally cold in winter, which shapes the tour. On-base housing is popular; the real key is preparing for the climate and leaning into the community.",
         "intro": [
           "Northern North Dakota means long, deep-cold winters and a remote location, so engine block heaters and serious gear are part of life. Many families choose on-base housing for the short commute and easier winters.",
           "Off base, the city of Minot offers housing, schools, and amenities a short drive away, with an affordable cost of living."
         ],
+        "subtitle": "Minot is remote and brutally cold in winter, which shapes the tour. On-base housing is popular; the real key is preparing for the climate and leaning into the community.",
         "recommendations": [
-          { "who": "Easiest winters", "advice": "On-base housing keeps the commute short and life simpler through the deep cold; it's a popular choice." },
-          { "who": "Off-base option", "advice": "The city of Minot offers more housing, schools, and amenities a short drive from base." },
-          { "who": "Prepare for the cold", "advice": "Budget for cold-weather gear, plug-in vehicles (block heaters), and higher heating costs; this is the biggest adjustment." },
-          { "who": "Embrace the community", "advice": "The remote setting makes the base community close; lean into unit and family programs and the local 'Why Not Minot' spirit." }
+          {
+            "who": "Easiest winters",
+            "advice": "On-base housing keeps the commute short and life simpler through the deep cold; it's a popular choice."
+          },
+          {
+            "who": "Off-base option",
+            "advice": "The city of Minot offers more housing, schools, and amenities a short drive from base."
+          },
+          {
+            "who": "Prepare for the cold",
+            "advice": "Budget for cold-weather gear, plug-in vehicles (block heaters), and higher heating costs; this is the biggest adjustment."
+          },
+          {
+            "who": "Embrace the community",
+            "advice": "The remote setting makes the base community close; lean into unit and family programs and the local 'Why Not Minot' spirit."
+          }
         ]
       },
-      "source": { "label": "Minot AFB (official)", "url": "https://www.minot.af.mil/" },
+      "source": {
+        "url": "https://www.minot.af.mil/",
+        "label": "Minot AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Minot AFB site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Minot AFB (official)", "url": "https://www.minot.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.minot.af.mil/",
+        "label": "Minot AFB (official)"
+      }
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "Minot AFB has privatized on-base family housing across several neighborhoods, popular for the convenience through North Dakota's harsh winters.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "At Minot Air Force Base family housing is privatized.",
+        "Balfour Beatty Communities owns the family housing and is responsible for maintaining, repairing, constructing and managing the community.",
+        "The Military Housing Office has comprehensive listings of off-base properties for rent or purchase.",
+        "Housing office: Minot AFB Housing, 445 Peacekeeper Place, Suite 141, Minot AFB, ND 58705 (701-723-4661)."
       ],
-      "source": { "label": "Minot AFB (official)", "url": "https://www.minot.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/minot-afb/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Minot AFB: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Minot AFB: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +132,106 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA ND191 (Minot AFB)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ND191 (Minot AFB)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "58701", "label": "Minot, ND" }
+      "data": {
+        "zip": "58701",
+        "label": "Minot, ND"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Minot Public Schools serves the base and the city, including campuses near the installation.",
-        "Your assigned schools depend on your address, so confirm the campus for any neighborhood you are considering."
+        "The Minot Public School system operates the public schools that the base children will be attending.",
+        "There are two middle schools in Minot and one on base.",
+        "There is one high school on two campuses: Central Campus (for grades 9 and 10) and Minot High School (for grades 11 and 12)."
       ],
-      "source": { "label": "Minot Public Schools (official)", "url": "https://www.minot.k12.nd.us/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/minot-afb/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Minot AFB: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "ND", "city": "Minot" }
+      "data": {
+        "city": "Minot",
+        "state": "ND"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "5th Medical Group (Minot AFB Clinic)",
-        "Care": "Outpatient primary and some specialty care on base; inpatient, emergency, and complex care via the Minot-area network",
-        "TRICARE region": "West (TriWest)"
+        "Appointments": "Hospital Appointments, 10 Missile Ave, Minot AFB, ND 58705 (701-723-5633)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "Minot AFB / 5th Medical Group (TRICARE)", "url": "https://www.tricare.mil/mtf/Minot" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Minot AFB: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Minot AFB Commissary (DeCA)",
-        "Exchange": "Minot AFB Exchange (AAFES / BX)"
+        "Exchange": "Minot AFB Exchange (AAFES / BX)",
+        "Commissary": "Minot AFB Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/minot-afb/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Minot AFB: health care (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. At remote Minot many families take on-base housing to simplify winters, but here's the framework if you're weighing the city."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "You're comfortable maintaining a home through extreme winters.",
+          "You've found a place and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "You prefer on-base housing for the short commute through the deep cold.",
           "You'd rather not own in a smaller, remote market.",
           "Your BAH comfortably covers rent if you go off base."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "You're comfortable maintaining a home through extreme winters.",
-          "You've found a place and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. At remote Minot many families take on-base housing to simplify winters, but here's the framework if you're weighing the city."
         ],
         "bottom_line": "There is no universal right answer, and many Minot families take on-base housing to ease the winters. If you buy, weigh heating costs, maintenance, and a smaller resale market. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +240,193 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics, and a northern-plains move adds winter prep. Start early."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics, and a northern-plains move adds winter prep. Start early."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-base housing is popular for easier winters; get on the list early and get the office's read on the city of Minot." },
-          { "title": "Winterize and register your vehicle", "text": "Handle North Dakota vehicle registration and base access, and prep for the cold: block heater, winter tires, and an emergency kit. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact Minot Public Schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the 5th Medical Group clinic or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-base housing is popular for easier winters; get on the list early and get the office's read on the city of Minot.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle North Dakota vehicle registration and base access, and prep for the cold: block heater, winter tires, and an emergency kit. Bring your registration and insurance.",
+            "title": "Winterize and register your vehicle"
+          },
+          {
+            "text": "Contact Minot Public Schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the 5th Medical Group clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "About the programs": "The accredited Child Development Center cares for children 6 weeks to 5 years, full-time and hourly. Certified Family Child Care providers care for children from birth to 12 years. The directory says some age groups have a waiting list",
+        "Child Development Center": "Child Development Center, 166 Missile Ave, Minot AFB, ND 58705"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/minot-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/minot-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Minot AFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Child & Youth Extension Office, 164 Summit Drive, Minot AFB, ND 58705",
+        "EFMP enrollment": "EFMP-Medical/Enrollment, 5 MDG Clinic, 194 Missile Avenue, Minot AFB, ND 58705",
+        "EFMP enrollment 1": "EFMP-Medical/Enrollment, 5 MDG Clinic, 194 Missile Avenue, Minot AFB, ND 58705",
+        "EFMP family support": "EFMP-Family Support, 291 Peacekeeper Place, Minot AFB, ND 58705"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Base housing residents must have every dog and cat microchipped within 30 days of moving in, at the base Veterinary Treatment Facility or off base, and registered with the VTF. A household may keep at most three four-legged pets. Exotic pets (wolves, wolf hybrids, birds of prey, reptiles) need prior approval from the 5th Support Group Commander.",
+        "Minot AFB Instruction 31-203 bans Pit Bulls, American and English Staffordshire Bull Terriers, Rottweilers (full or mixed) and any other breed with dominant aggressive traits on the base. Pets from overseas need no quarantine with a valid veterinarian's certificate and a current rabies vaccination.",
+        "The VTF (Base Veterinary Clinic, 284 Missile Avenue) cares first for the military working dogs and also serves the base community. Base lodging has 18 pet-friendly family units, two dogs or cats per room; there are no kennels on base."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/minot-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Minot AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/minot-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Minot AFB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Minot AFB Housing: 701-723-4661",
+        "School liaison": "School Liaison: 701-723-1447",
+        "Clinic or hospital": "Hospital Appointments: 701-723-5633",
+        "Family support center": "Military and Family Readiness Center: 701-723-3950",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 701-723-1342"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=minot-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Minot AFB known for?", "a": "It's the only base hosting two legs of the nuclear triad: the 5th Bomb Wing (B-52H bombers) and the 91st Missile Wing (Minuteman III ICBMs)." },
-        { "q": "How cold does it get?", "a": "Very. Northern North Dakota has long, deep-cold, snowy winters. Cold-weather prep, including a vehicle block heater, is the biggest adjustment." },
-        { "q": "Where do families live?", "a": "Many take on-base housing for easier winters; the city of Minot offers more options a short drive away, with an affordable cost of living." },
-        { "q": "What is the BAH area?", "a": "Minot is MHA ND191. Use the calculator above for your grade." }
+        {
+          "a": "It's the only base hosting two legs of the nuclear triad: the 5th Bomb Wing (B-52H bombers) and the 91st Missile Wing (Minuteman III ICBMs).",
+          "q": "What is Minot AFB known for?"
+        },
+        {
+          "a": "Very. Northern North Dakota has long, deep-cold, snowy winters. Cold-weather prep, including a vehicle block heater, is the biggest adjustment.",
+          "q": "How cold does it get?"
+        },
+        {
+          "a": "Many take on-base housing for easier winters; the city of Minot offers more options a short drive away, with an affordable cost of living.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Minot is MHA ND191. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Scandinavian Heritage Park", "category": "In town", "blurb": "A park celebrating Minot's Nordic roots, with a stave church replica.", "maps_query": "Scandinavian Heritage Park, Minot ND" },
-        { "name": "North Dakota State Fair", "category": "Annual event", "blurb": "A big summer fair held in Minot each year.", "maps_query": "North Dakota State Fair, Minot ND" },
-        { "name": "Lake Sakakawea", "category": "Outdoors", "blurb": "A huge reservoir for boating and fishing south of Minot.", "maps_query": "Lake Sakakawea, ND" },
-        { "name": "Roosevelt Park Zoo", "category": "Family", "blurb": "A family-friendly zoo in Minot.", "maps_query": "Roosevelt Park Zoo, Minot ND" }
-      ]
+        {
+          "name": "Scandinavian Heritage Park",
+          "blurb": "A park celebrating Minot's Nordic roots, with a stave church replica.",
+          "category": "In town",
+          "maps_query": "Scandinavian Heritage Park, Minot ND"
+        },
+        {
+          "name": "North Dakota State Fair",
+          "blurb": "A big summer fair held in Minot each year.",
+          "category": "Annual event",
+          "maps_query": "North Dakota State Fair, Minot ND"
+        },
+        {
+          "name": "Lake Sakakawea",
+          "blurb": "A huge reservoir for boating and fishing south of Minot.",
+          "category": "Outdoors",
+          "maps_query": "Lake Sakakawea, ND"
+        },
+        {
+          "name": "Roosevelt Park Zoo",
+          "blurb": "A family-friendly zoo in Minot.",
+          "category": "Family",
+          "maps_query": "Roosevelt Park Zoo, Minot ND"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

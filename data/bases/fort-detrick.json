@@ -4,9 +4,15 @@
   "name": "Fort Detrick",
   "short_name": "Detrick",
   "branch": "U.S. Army",
-  "states": ["MD"],
+  "states": [
+    "MD"
+  ],
   "tagline": "The Army's biomedical research and biodefense hub in Frederick, Maryland.",
-  "coords": { "lat": 39.44, "lng": -77.43, "label": "Frederick, MD" },
+  "coords": {
+    "lat": 39.44,
+    "lng": -77.43,
+    "label": "Frederick, MD"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-25",
   "_note": "Army biomedical research / biodefense hub (Frederick MD; Eastern time). CONUS full template (BAH MHA MD130 Fort Detrick; RentCast/SchoolDigger work). Home of USAMRIID and Army medical research/development (MRDC) + interagency biomedical campus. Heavily research/civilian/contractor workforce; most live off post in Frederick. Medical: Barquist Army Health Clinic. Facts verified from official sources (home.army.mil/detrick, Barquist AHC/TRICARE, DeCA/AAFES, Wikipedia for corroborated headline facts). Maryland is TRICARE East. Near DC/Baltimore. Medium-confidence flags: base coords (approx), off-base ZIP 21702 (Frederick).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Frederick, MD (north-central Maryland)",
-        "Role": "Biomedical research, development, and biodefense",
-        "Major tenants": "USAMRIID and Army Medical Research & Development Command (MRDC), plus interagency partners",
-        "Workforce": "Heavily research, civilian, and contractor",
-        "Setting": "A historic Maryland city near DC and Baltimore"
+        "Major units": "7th Signal Command, Space Operations Command, US Army Medical Research and Development Command, Air Force Medical Logistics, Defense Health Agency, Marine Corp",
+        "Directory address": "1520 Freedman Drive, Room 125, Fort Detrick MD 21702"
       },
-      "source": { "label": "Fort Detrick (official)", "url": "https://home.army.mil/detrick/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,27 +46,45 @@
         "Fort Detrick is the Army's center for biomedical research and biodefense, home to the U.S. Army Medical Research Institute of Infectious Diseases (USAMRIID) and the Army's medical research and development enterprise, alongside interagency partners on a major biomedical campus.",
         "In the historic city of Frederick in north-central Maryland, it has a heavily research, civilian, and contractor workforce, giving it a settled, professional feel, with Washington, D.C., and Baltimore both within reach."
       ],
-      "source": { "label": "Fort Detrick (official)", "url": "https://home.army.mil/detrick/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-detrick",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: in-depth overview (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "detrick_decision",
       "title": "Living in Frederick: Historic, Settled, and Commutable",
       "type": "killer",
       "data": {
-        "subtitle": "Detrick is a research hub with limited on-post housing, so the real question is which Frederick-area neighborhood fits your commute and schools, with many families choosing to buy.",
         "intro": [
           "Because the workforce is largely civilian and contractor with longer tenures, most people live off post in and around Frederick, a historic, growing city. The area is more affordable than the close-in DC suburbs.",
           "Where you live mostly comes down to commute and schools across Frederick and Frederick County, with DC and Baltimore commutable for some."
         ],
+        "subtitle": "Detrick is a research hub with limited on-post housing, so the real question is which Frederick-area neighborhood fits your commute and schools, with many families choosing to buy.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "The city of Frederick surrounds the post for a short commute and lots of amenities." },
-          { "who": "Family suburbs", "advice": "Frederick County communities like Urbana and Walkersville are popular with families for schools." },
-          { "who": "On-post option", "advice": "On-post housing is limited; most live off post, so start your Frederick search early." },
-          { "who": "Value vs. DC", "advice": "Frederick is more affordable than the close-in DC suburbs, a draw for those who can commute or work locally." }
+          {
+            "who": "Closest to the gate",
+            "advice": "The city of Frederick surrounds the post for a short commute and lots of amenities."
+          },
+          {
+            "who": "Family suburbs",
+            "advice": "Frederick County communities like Urbana and Walkersville are popular with families for schools."
+          },
+          {
+            "who": "On-post option",
+            "advice": "On-post housing is limited; most live off post, so start your Frederick search early."
+          },
+          {
+            "who": "Value vs. DC",
+            "advice": "Frederick is more affordable than the close-in DC suburbs, a draw for those who can commute or work locally."
+          }
         ]
       },
-      "source": { "label": "Fort Detrick (official)", "url": "https://home.army.mil/detrick/" },
+      "source": {
+        "url": "https://home.army.mil/detrick/",
+        "label": "Fort Detrick (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +92,39 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Fort Detrick site before you go."
+        "The welcome and visitors center contact is Welcome/Visitors Center, Building 9000, Amber Drive, Fort Detrick, MD 21702 (301-619-0101)."
       ],
-      "source": { "label": "Fort Detrick (official)", "url": "https://home.army.mil/detrick/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: contacts, welcome center (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "Fort Detrick has a limited amount of on-post family housing, so the great majority of personnel live off post in and around Frederick.",
-        "Start with the housing office for the current on-post options and for help finding a place off post in the surrounding area."
+        "Military personnel reporting for duty at Fort Detrick are REQUIRED to report to the Housing Office prior to seeking off-post rental housing.",
+        "Balfour Beatty Communities is responsible for the operation and maintenance of family housing.",
+        "Housing office: Housing Division, 1520 Freedman Drive, Room 226, Fort Detrick, MD 21702 (301-619-2780).",
+        "Housing referral or privatized housing office: Balfour Beatty Communities, 6000 Ditto Avenue, Fort Detrick, MD 21702 (240-379-6410)."
       ],
-      "source": { "label": "Fort Detrick (official)", "url": "https://home.army.mil/detrick/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +135,110 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA MD130 (Fort Detrick)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MD130 (Fort Detrick)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "21702", "label": "Frederick, MD" }
+      "data": {
+        "zip": "21702",
+        "label": "Frederick, MD"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Frederick County Public Schools serves the post and the surrounding area.",
-        "Your assigned schools depend on your address, so confirm the campus for any neighborhood you are considering."
+        "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
-      "source": { "label": "Frederick County Public Schools (official)", "url": "https://www.fcps.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.fcps.org/",
+        "label": "Frederick County Public Schools (official)"
+      }
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "MD", "city": "Frederick" }
+      "data": {
+        "city": "Frederick",
+        "state": "MD"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Barquist Army Health Clinic",
         "Care": "Outpatient primary and some specialty care on post; inpatient, emergency, and complex care via Frederick-area and DC/Baltimore network hospitals",
+        "Clinic": "Barquist Army Health Clinic",
         "TRICARE region": "East (Humana Military)"
       },
-      "source": { "label": "Barquist Army Health Clinic (TRICARE)", "url": "https://www.tricare.mil/mtf/Detrick" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/base-essentials/major-units",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: major units (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: education (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Detrick Commissary (DeCA)",
-        "Exchange": "Fort Detrick Exchange (AAFES / PX)"
+        "Exchange": "Fort Detrick Exchange (AAFES / PX)",
+        "Commissary": "Fort Detrick Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Detrick: contacts, exchange (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and at Detrick the longer (often civilian) tenures and growing Frederick market lead many families to buy."],
+        "buy": [
+          "You expect to be here three or more years, common at a research hub.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The growing Frederick market fits your budget for a home you like.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn Frederick County before committing.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years, common at a research hub.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The growing Frederick market fits your budget for a home you like.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and at Detrick the longer (often civilian) tenures and growing Frederick market lead many families to buy."
         ],
         "bottom_line": "There is no universal right answer, but Detrick's longer tenures and Frederick's growth make buying worth a serious look. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +247,198 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-post lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-post housing is limited; get the housing office's read on Frederick and the county before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Maryland vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact Frederick County Public Schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Barquist Army Health Clinic or network providers." }
+          {
+            "text": "Book on-post lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-post housing is limited; get the housing office's read on Frederick and the county before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Maryland vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact Frederick County Public Schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Barquist Army Health Clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Care offered": "The Fort Detrick CDC takes children 6 weeks to 5 years, with full-day care and hourly care when available",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Service (SAS) Program, 955 Sultan Drive, Fort Detrick, MD 21702",
+        "Child Development Center 1": "Child Development Center (CDC), Frederick Location, 1776 Ditto Avenue, Fort Detrick, MD 21702",
+        "Child Development Center 2": "Child Development Center (CDC), Forest Glen Location:, 2461 Linden Lane,, Building 169, (Take 5003 Robert Grant Ave. Gate), Silver Spring, MD 20901"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 949 A Sultan Drive, Building 949 A, Fort Detrick, MD 21702",
+        "EFMP enrollment": "Health Clinic - EFMP Enrollment, 1434 Porter St., Fort Detrick, MD 21702-5000",
+        "EFMP family support": "EFMP Family Support, 1520 Freedman Dr., Suite 125, Fort Detrick, MD 21702"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "In Fort Detrick family housing (Balfour Beatty Communities), two uncaged pets are allowed per home, and only dogs, cats, birds or fish. Restricted dog breeds: Akita, Chow, Doberman, Pit Bull, Rottweiler, American Staffordshire Terrier, English Staffordshire Bull Terrier, wolf hybrids and other breeds with aggressive traits. All pets must be current on vaccinations, registered on the installation, and have a current photo on file with Balfour Beatty.",
+        "In Frederick County, all dogs and cats over four months must be licensed and vaccinated against rabies; apply to the Frederick County Animal Control Center with the rabies certificate. The garrison runs a Pet Kennel and Doggie Daycare, by reservation only, with vaccination records required before drop-off. The directory's veterinary card, Fort Detrick Veterinary, gives an address on Fort Meade (2018 Annapolis Road); confirm where to go before your first visit."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/housing/government-housing",
+          "label": "Military OneSource installation directory, Fort Detrick government housing (pets)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-detrick/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Detrick temporary housing (pet lodging)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Division: 301-619-2780",
+        "School liaison": "School Liaison: 301-619-7143",
+        "Visitor center": "Welcome/Visitors Center: 301-619-0101",
+        "Clinic or hospital": "Barquist Army Health Clinic: 301-619-7175",
+        "Family support center": "Army Community Service: 301-619-2197",
+        "ID card office (DEERS / RAPIDS)": "ID Cards: 301-619-7311"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-detrick/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What happens at Fort Detrick?", "a": "It's the Army's biomedical research and biodefense hub, home to USAMRIID and the Army's medical research and development enterprise, along with interagency partners. The workforce is largely civilian." },
-        { "q": "Where do families live?", "a": "Mostly off post in and around Frederick, since on-post housing is limited. Frederick County communities like Urbana and Walkersville are popular with families." },
-        { "q": "Is it a good place to buy?", "a": "Often. Tenures are long (many civilian) and Frederick is growing, so buying is common, and it's more affordable than the close-in DC suburbs." },
-        { "q": "What is the BAH area?", "a": "Fort Detrick is MHA MD130. Use the calculator above for your grade." }
+        {
+          "a": "It's the Army's biomedical research and biodefense hub, home to USAMRIID and the Army's medical research and development enterprise, along with interagency partners. The workforce is largely civilian.",
+          "q": "What happens at Fort Detrick?"
+        },
+        {
+          "a": "Mostly off post in and around Frederick, since on-post housing is limited. Frederick County communities like Urbana and Walkersville are popular with families.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Often. Tenures are long (many civilian) and Frederick is growing, so buying is common, and it's more affordable than the close-in DC suburbs.",
+          "q": "Is it a good place to buy?"
+        },
+        {
+          "a": "Fort Detrick is MHA MD130. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Downtown Frederick", "category": "In town", "blurb": "A historic, walkable downtown with the Carroll Creek promenade, dining, and shops.", "maps_query": "Downtown Frederick, MD" },
-        { "name": "Catoctin Mountain Park", "category": "Outdoors", "blurb": "Mountain trails and waterfalls north of the city.", "maps_query": "Catoctin Mountain Park, MD" },
-        { "name": "Gettysburg", "category": "Day trip", "blurb": "The famous Civil War battlefield is a short drive north into Pennsylvania.", "maps_query": "Gettysburg National Military Park, PA" },
-        { "name": "Washington, D.C.", "category": "Day trip", "blurb": "The capital's museums and monuments are about an hour southeast.", "maps_query": "Washington, DC" }
-      ]
+        {
+          "name": "Downtown Frederick",
+          "blurb": "A historic, walkable downtown with the Carroll Creek promenade, dining, and shops.",
+          "category": "In town",
+          "maps_query": "Downtown Frederick, MD"
+        },
+        {
+          "name": "Catoctin Mountain Park",
+          "blurb": "Mountain trails and waterfalls north of the city.",
+          "category": "Outdoors",
+          "maps_query": "Catoctin Mountain Park, MD"
+        },
+        {
+          "name": "Gettysburg",
+          "blurb": "The famous Civil War battlefield is a short drive north into Pennsylvania.",
+          "category": "Day trip",
+          "maps_query": "Gettysburg National Military Park, PA"
+        },
+        {
+          "name": "Washington, D.C.",
+          "blurb": "The capital's museums and monuments are about an hour southeast.",
+          "category": "Day trip",
+          "maps_query": "Washington, DC"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

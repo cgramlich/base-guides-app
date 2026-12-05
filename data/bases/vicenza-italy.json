@@ -4,10 +4,15 @@
   "name": "Vicenza, Italy",
   "short_name": "Vicenza",
   "branch": "U.S. Army",
-  "states": ["Italy"],
-  "region": "OCONUS",
+  "states": [
+    "Italy"
+  ],
   "tagline": "USAG Italy, home of the 173rd Airborne 'Sky Soldiers' and the classic European tour.",
-  "coords": { "lat": 45.5388, "lng": 11.5738, "label": "Vicenza, Italy" },
+  "coords": {
+    "lat": 45.5388,
+    "lng": 11.5738,
+    "label": "Vicenza, Italy"
+  },
   "tz": "Europe/Rome",
   "last_full_review": "2026-06-24",
   "_note": "First OCONUS base (MVP). US-only feeds intentionally omitted (no BAH calculator [overseas uses OHA], no RentCast real-estate, no SchoolDigger). Weather comes via the Open-Meteo global fallback. Verified from official sources (home.army.mil/italy, setaf-africa.army.mil, mhs-europe.tricare.mil, dodea.edu/europe, DeCA/AAFES). DoDEA schools verified 2026-06-24 (Vicenza Community Schools: Vicenza ES PK-5, Vicenza MS, Vicenza HS 9-12, per dodea.edu). Medium-confidence flag remaining: coords are Vicenza city center (labeled as such) for map centering, not a specific caserma (Ederle and Del Din are a few km apart).",
@@ -17,14 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Army (USAG Italy)",
-        "Location": "Vicenza, Italy",
-        "Posts": "Caserma Ederle and Caserma Del Din",
-        "Signature unit": "173rd Airborne Brigade (Sky Soldiers)",
-        "Also hosts": "SETAF-AF headquarters"
+        "Branch": "U.S. Army",
+        "Major units": "CSB - Contracting Support Brigade, 509th SIG BN HHD, AFN - American Forces Network",
+        "Directory address": "Viale Della Pace 193 Vicenza Italy 36100"
       },
-      "source": { "label": "USAG Italy (official)", "url": "https://home.army.mil/italy/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-italy",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: major units (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -34,57 +46,85 @@
         "USAG Italy is the Army's power-projection platform south of the Alps, providing base support to the Vicenza Military Community across Caserma Ederle and Caserma Del Din.",
         "Vicenza is home to the 173rd Airborne Brigade, the 'Sky Soldiers,' the Army's only airborne brigade in Europe, along with U.S. Army Southern European Task Force, Africa (SETAF-AF) and supporting units. SETAF-AF and several 173rd battalions are based at the newer Caserma Del Din."
       ],
-      "source": { "label": "USAG Italy (official)", "url": "https://home.army.mil/italy/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://home.army.mil/italy/",
+        "label": "USAG Italy (official) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "european_tour",
       "title": "The European Tour",
       "type": "killer",
       "data": {
-        "subtitle": "Vicenza is the classic overseas assignment. Most families live off post on the Italian economy, with Venice, the Dolomites, and the rest of Europe a short drive or a cheap flight away.",
         "intro": [
           "An assignment to Vicenza is as much a lifestyle as a duty station. The community around the 173rd Airborne and SETAF-AF is famously tight knit, and families tend to leave with a few years of travel and a real fondness for the Veneto.",
           "The trade for all that adventure is learning to live overseas. Your housing allowance is OHA instead of BAH, much of your medical care runs through Italian hospitals on referral, your children attend DoDEA schools, and renting follows Italian customs. That learning curve is exactly where good local guidance helps the most."
         ],
+        "subtitle": "Vicenza is the classic overseas assignment. Most families live off post on the Italian economy, with Venice, the Dolomites, and the rest of Europe a short drive or a cheap flight away.",
         "recommendations": [
-          { "who": "Most families live off post", "advice": "The Housing Office helps you work through Italian rentals. OHA offsets rent and utilities up to a ceiling set by your rank and dependents." },
-          { "who": "Plan to travel", "advice": "Venice is about an hour away, the Dolomites a bit farther, and budget flights put much of Europe within a long weekend." },
-          { "who": "Build in time to settle", "advice": "Driving permits, the rental process, and host-nation medical referrals all take getting used to. Start early and lean on the in-processing brief." }
+          {
+            "who": "Most families live off post",
+            "advice": "The Housing Office helps you work through Italian rentals. OHA offsets rent and utilities up to a ceiling set by your rank and dependents."
+          },
+          {
+            "who": "Plan to travel",
+            "advice": "Venice is about an hour away, the Dolomites a bit farther, and budget flights put much of Europe within a long weekend."
+          },
+          {
+            "who": "Build in time to settle",
+            "advice": "Driving permits, the rental process, and host-nation medical referrals all take getting used to. Start early and lean on the in-processing brief."
+          }
         ]
       },
-      "source": { "label": "USAG Italy PCS guide (official)", "url": "https://home.army.mil/italy/my-garrison-Italy/pcsguidevic" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://home.army.mil/italy/my-garrison-Italy/pcsguidevic",
+        "label": "USAG Italy PCS guide (official) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access and in-processing for USAG Italy are handled through the garrison, and overseas access rules differ from stateside posts.",
-        "Confirm the current visitor and access requirements on the official USAG Italy site before you arrive."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "USAG Italy PCS guide (official)", "url": "https://home.army.mil/italy/my-garrison-Italy/pcsguidevic" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://home.army.mil/italy/my-garrison-Italy/pcsguidevic",
+        "label": "USAG Italy PCS guide (official)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing & OHA",
       "type": "prose",
       "data": [
-        "Families have two paths at Vicenza: on-post government housing through the Army Family Housing office, or off-post rentals on the Italian economy, where the Housing Office helps you through the local rental process.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH. OHA is individualized, based on your rank, dependents, and actual rent up to a ceiling, so there is no single rate to quote. The Housing Office can walk you through your specific entitlement."
+        "Army Family Housing (AFH): Based on availability, accompanied military personnel may be offered government-controlled family housing.",
+        "The United States Army Garrison Italy Housing Office provides assistance for rental contracts only.",
+        "Housing referral or privatized housing office: Housing Office (Government Housing and Housing Referral), Via Casermette 107, Vicenza Italy 36100."
       ],
-      "source": { "label": "USAG Italy housing (official)", "url": "https://home.army.mil/italy/about/Garrison/directorate-public-works-1/housing" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: contacts, housing referral and privatization (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "schools",
+      "title": "Schools",
+      "type": "prose",
       "data": [
         "Vicenza Elementary, Middle and High Schools are located in the Villaggio housing complex."
       ],
-      "type": "prose",
-      "title": "Schools",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/education/education",
         "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: education (read 2026-11-23)"
@@ -96,63 +136,239 @@
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Vicenza Army Health Clinic",
         "Care": "Outpatient primary care, behavioral health, pharmacy, lab",
-        "Hospital / specialty": "Referred to Italian host-nation hospitals",
-        "Coverage": "TRICARE Overseas"
+        "Clinic": "Vicenza Army Health Clinic",
+        "Coverage": "TRICARE Overseas",
+        "Hospital / specialty": "Referred to Italian host-nation hospitals"
       },
-      "source": { "label": "Vicenza Army Health Clinic (official)", "url": "https://mhs-europe.tricare.mil/Vicenza" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-italy",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: health care (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Commissary (DeCA) on Caserma Ederle",
-        "Exchange": "Exchange / PX (AAFES) on Caserma Ederle"
+        "Exchange": "Exchange / PX (AAFES) on Caserma Ederle",
+        "Commissary": "Commissary (DeCA) on Caserma Ederle"
       },
-      "source": { "label": "USAG Italy welcome (official)", "url": "https://home.army.mil/italy/my-garrison-Italy/pcsguidevic/living-vicenza/welcome-usag-italy" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: contacts, commissary (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-italy",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Italy - VMC: in-depth overview (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Child and Youth Services School Age Center (SAC), Villaggio della Pace, Building #703, Vicenza Italy 36100",
+        "About the programs": "The DoD-certified Caserma Ederle Child and Youth Services program, for children 6 weeks to 18 years, includes the Child Development Centers (Ederle and Villaggio), the School Age Center, the Middle School and Teen Program and Youth Sports and Fitness",
+        "Child Development Center": "Child Development Centers (Ederle and Villaggio CDC), Caserma Ederle, Building #398, Villaggio Della Pace, Building #703, Vicenza Italy 36100"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, USAG Italy, Vicenza child care (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Viale Della Pace 193, Caserma Ederle, Bldg. 108, Davis Soldier and Family Readiness Center, Vicenza Italy 36100",
+        "EFMP enrollment": "EFMP Case Coordinator, Caserma Ederle, Bldg # 2310, Vicenza Italy 36100",
+        "EFMP family support": "EFMP System Coordinator, Army Community Service, Caserma Ederle, Bldg. 108, Davis Soldier and Family Readiness Center, Vicenza Italy 36100"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Registering every pet with the Vicenza Veterinary Treatment Facility (Building 2310, behind the health clinic) within 14 days of arrival is mandatory, by email or in person; register with the city by getting an EU pet passport, which also lets you travel in Europe with your pet. The VTF serves active-duty members, DoD civilians and retirees, by appointment, and has no emergency service: find a private 24-hour clinic near you.",
+        "Caserma Ederle has no boarding or kennel; the VTF keeps a list of kennels on the economy. The Ederle Inn has pet-friendly rooms, two cats or dogs per family per room.",
+        "Italy is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/moving/shipping-pets",
+        "label": "Military OneSource installation directory, USAG Italy, Vicenza shipping pets (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-italy/housing/temporary-housing",
+          "label": "Military OneSource installation directory, USAG Italy, Vicenza temporary housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        },
+        {
+          "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+          "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office (Government Housing and Housing Referral): +011-39-0444-71-2725",
+        "School liaison": "School Liaison: +011-39-444-71-5836",
+        "Clinic or hospital": "United States Army Health Center, Vicenza: +011-39-0444-61-9000",
+        "Family support center": "Army Community Service: +011-39-0444-71-5056",
+        "ID card office (DEERS / RAPIDS)": "ID Card Section: +011-39-0444-71-5135"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-italy/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-          {"q": "Do most families live on or off post?", "a": "Most live off post on the Italian economy. The Housing Office helps you through the local rental process, and OHA offsets rent and utilities up to a ceiling set by your rank and dependents."},
-          {"q": "How does housing pay work overseas?", "a": "Overseas you receive OHA instead of BAH. It is individualized by rank, dependents, and your actual rent up to a ceiling, so there is no single rate to quote."},
-          {"q": "What about schools?", "a": "Children attend DoDEA schools: Vicenza Elementary, Vicenza Middle, and Vicenza High, grouped as Vicenza Community Schools."},
-          {"q": "What is healthcare like?", "a": "Routine care is at the Vicenza Army Health Clinic; hospital and specialty care is referred to Italian host-nation hospitals under TRICARE Overseas."}
+        {
+          "a": "Most live off post on the Italian economy. The Housing Office helps you through the local rental process, and OHA offsets rent and utilities up to a ceiling set by your rank and dependents.",
+          "q": "Do most families live on or off post?"
+        },
+        {
+          "a": "Overseas you receive OHA instead of BAH. It is individualized by rank, dependents, and your actual rent up to a ceiling, so there is no single rate to quote.",
+          "q": "How does housing pay work overseas?"
+        },
+        {
+          "a": "Children attend DoDEA schools: Vicenza Elementary, Vicenza Middle, and Vicenza High, grouped as Vicenza Community Schools.",
+          "q": "What about schools?"
+        },
+        {
+          "a": "Routine care is at the Vicenza Army Health Clinic; hospital and specialty care is referred to Italian host-nation hospitals under TRICARE Overseas.",
+          "q": "What is healthcare like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Piazza dei Signori & Basilica Palladiana", "category": "In town", "blurb": "Vicenza's grand central square, anchored by Andrea Palladio's basilica. The city is a UNESCO World Heritage Site for its Palladian architecture.", "maps_query": "Piazza dei Signori, Vicenza Italy" },
-        { "name": "Venice", "category": "Day trip", "blurb": "About an hour east by car or train, one of the world's most famous cities.", "maps_query": "Venice Italy" },
-        { "name": "Verona", "category": "Day trip", "blurb": "Roughly an hour west, home to a Roman arena and the Juliet legend.", "maps_query": "Verona Italy" },
-        { "name": "The Dolomites", "category": "Outdoors", "blurb": "Dramatic mountain ranges a couple of hours north, for hiking in summer and skiing in winter.", "maps_query": "Dolomites Italy" }
-      ]
+        {
+          "name": "Piazza dei Signori & Basilica Palladiana",
+          "blurb": "Vicenza's grand central square, anchored by Andrea Palladio's basilica. The city is a UNESCO World Heritage Site for its Palladian architecture.",
+          "category": "In town",
+          "maps_query": "Piazza dei Signori, Vicenza Italy"
+        },
+        {
+          "name": "Venice",
+          "blurb": "About an hour east by car or train, one of the world's most famous cities.",
+          "category": "Day trip",
+          "maps_query": "Venice Italy"
+        },
+        {
+          "name": "Verona",
+          "blurb": "Roughly an hour west, home to a Roman arena and the Juliet legend.",
+          "category": "Day trip",
+          "maps_query": "Verona Italy"
+        },
+        {
+          "name": "The Dolomites",
+          "blurb": "Dramatic mountain ranges a couple of hours north, for hiking in summer and skiing in winter.",
+          "category": "Outdoors",
+          "maps_query": "Dolomites Italy"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

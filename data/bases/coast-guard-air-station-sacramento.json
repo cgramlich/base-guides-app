@@ -1,0 +1,106 @@
+{
+  "slug": "coast-guard-air-station-sacramento",
+  "schema_version": "0.1",
+  "name": "Coast Guard Air Station Sacramento",
+  "short_name": "CG Air Station Sacramento",
+  "branch": "U.S. Coast Guard",
+  "states": [
+    "CA"
+  ],
+  "tagline": "The Coast Guard's HC-27J Spartan air station at Sacramento McClellan Airfield, covering the Pacific coast from Washington to San Diego.",
+  "coords": {
+    "lat": 38.6647,
+    "lng": -121.4095,
+    "label": "McClellan, Sacramento, CA"
+  },
+  "last_full_review": "2026-11-22",
+  "_note": "Written on 2026-11-22 by scripts/guides/write_gap_coast_guard_guides.py from the official pages named in each section (gap guides, Chris, decision card 2026-11-22 \"Add all 104\"; gaps.json key cg-air-station-sacramento). uscg.mil pages were read through the lead's Firecrawl fetch or, where labelled, through search results. The ZIP used for the housing allowance area (95652) is the ZIP of the OpenStreetMap point for McClellan Airfield.",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Branch": "U.S. Coast Guard (Southwest District)",
+        "Aircraft": "Six HC-27J Spartan medium range surveillance aircraft",
+        "Location": "Sacramento McClellan Airfield, California",
+        "Missions": "Search and rescue, drug interdiction, law and treaty enforcement, marine environmental protection, homeland security and medium-range airlift along nearly 1,300 miles of coast",
+        "Housing allowance area": "CA034 (Sacramento, CA)"
+      },
+      "source": {
+        "url": "https://pacificarea.uscg.mil/Our-Organization/District-11/District-Units/Air-Station-Sacramento/Public-Affairs-Requests",
+        "label": "Coast Guard Air Station Sacramento, Public Affairs Requests"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "about_this_guide",
+      "title": "About this guide",
+      "type": "prose",
+      "data": [
+        "Air Station Sacramento flies medium range surveillance aircraft for the Pacific coast. Its page says nothing about housing, so this guide is short.",
+        "Ask your sponsor and the Coast Guard area housing office before you move."
+      ],
+      "source": {
+        "url": "https://pacificarea.uscg.mil/Our-Organization/District-11/District-Units/Air-Station-Sacramento/Public-Affairs-Requests",
+        "label": "Coast Guard Air Station Sacramento, Public Affairs Requests"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "prose",
+      "data": [
+        "MilitaryChildCare.com (https://militarychildcare.com) lists nine Coast Guard child development centers: the Coast Guard Academy, Base Borinquen, Base Cape Cod, Base National Capital Region, Base San Juan, Base Alameda, Base Kodiak, Training Center Cape May and Training Center Petaluma. None of them is at Air Station Sacramento.",
+        "For care off base, Coast Guard members on active duty, and reservists on active-duty orders of 180 days or more, can request Military Child Care in Your Neighborhood (MCCYN) fee assistance, which pays part of the cost of an approved community provider. Request it through MilitaryChildCare.com (https://militarychildcare.com)."
+      ],
+      "source": {
+        "url": "https://public.militarychildcare.csd.disa.mil/mcc-central/mcchome/coast-guard-child-care",
+        "label": "MilitaryChildCare.com (Department of Defense), Coast Guard Child Care"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "prose",
+      "data": [
+        "The Coast Guard Special Needs Program contact list (February 9, 2026) assigns Northern California to the Family Resource Specialist of the Health, Safety and Work-Life Regional Practice Alameda, Coast Guard Island, Building 1, Alameda, California.",
+        "Ask that office about enrolling a family member with special needs before your move."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Portals/10/CG-1/cg111/docs/pdf/Special%20Needs%20Contact%209%20Feb%202026.pdf",
+        "label": "Coast Guard Workforce and Family Services (CG-WFS), Special Needs Program points of contact (list dated February 9, 2026)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "bah",
+      "title": "BAH Calculator",
+      "type": "bah",
+      "data": {
+        "mha": "CA034",
+        "year": 2026,
+        "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+      },
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA034 (Sacramento, CA), looked up for ZIP 95652"
+      },
+      "verified": "2026-11-22"
+    }
+  ],
+  "_left_out": {
+    "pets": "No pet rules on the pages read.",
+    "shopping": "No exchange or commissary named on the pages read.",
+    "child_care": "No child care on the pages read.",
+    "healthcare": "No clinic or medical page read for this unit.",
+    "gates_access": "No gate or visitor rules on the pages read.",
+    "special_needs": "No EFMP office on the pages read.",
+    "on_base_housing": "No housing page for the air station; the Base Alameda housing page covers Bay Area sites only.",
+    "first_week_contacts": "The page lists only a public affairs email."
+  },
+  "guide_kind": "sourced",
+  "coords_source": "approximate point at McClellan Airfield (OpenStreetMap), where the air station is, from public maps (OpenStreetMap); not a survey point"
+}

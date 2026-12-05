@@ -13,7 +13,6 @@
     "lng": -75.9638,
     "label": "Virginia Beach, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,196 @@
         "Housing allowance area": "VA298"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Oceana Dam Neck Annex: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The Dam Neck Annex main gate is at 400-420 Dam Neck Rd., Virginia Beach, the address the directory gives for directions. Students and everyone else checking in should contact their gaining command before arrival to confirm check-in procedures.",
+        "The Dam Neck Annex ID Card Lab is in Building 524, 1977 Terrier Ave. The directory gives no visitor pass rules; confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-oceana-dam-neck-annex",
+        "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Families may live in privatized (Public-Private Venture) family housing, run with Liberty Military Housing, or in the community. Every member reporting to Hampton Roads, married or single, must check in at the Navy Housing Service Center before signing a lease; for Oceana and Dam Neck it is in Building 280, 1956 Tomcat Blvd. The center processes applications and refers you to Liberty, which assigns the homes.",
+        "Apply early: with PCS orders, send a copy of your orders, your Page 2 and DD Form 1746 to the Housing Service Center, or use the Housing Early Assistance Tool before you leave your current command. There are over 4,000 privatized family homes in Hampton Roads; waits depend on rank, application date and bedroom entitlement.",
+        "Single Sailors in pay grades E-1 to E-4 live in unaccompanied housing (Dam Neck: Building 550, 1960 Terrier Avenue); E-4 over 4 years may live in town. Single members and geographic bachelors should check in with housing before searching on their own."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex/housing/government-housing",
+        "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex/housing/housing",
+          "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Medical Clinic, Dam Neck Annex, Building 504, 1885 Terrier Avenue: open to TRICARE-eligible patients",
+        "Dental": "Branch Dental Clinic, Dam Neck, for active duty only; after hours go to the emergency room at Naval Medical Center Portsmouth",
+        "Hospital": "Naval Medical Center Portsmouth, the Navy's oldest continuously operating hospital",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex/health/health-care",
+        "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "NEX Dam Neck and Mini-Mart, Building 524, 1977 Terrier Avenue",
+        "Commissary": "The nearest commissary is at NAS Oceana: Oceana NAS Commissary (DeCA), 1300 Oceana Blvd., Virginia Beach"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/oceana-nas-commissary",
+          "label": "DeCA, Oceana NAS commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Register at MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system, as soon as you get orders.",
+        "School Age Care": "NAS Oceana Child and Youth Program, Building 526, 872 Hornet Dr.: before and after school for full-day kindergarten to grade seven",
+        "Child Development Center": "Dam Neck CDC, Building 202, 1789 Regulus Avenue: full-time care for children 6 weeks to 5 years, with preschool and pre-K, and drop-in care when space allows (reserve up to 30 days ahead)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Fleet and Family Support Center Oceana, Exceptional Family Member Liaison, Building 531, 1896 Laser Rd, Suite 120",
+        "School liaison": "School Liaison, Building 531, 875 D Avenue, NAS Oceana",
+        "EFMP enrollment": "Oceana Branch Medical Clinic, Suite 150, 1550 Tomcat Blvd"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Military housing allows two pets per family. Chows, Doberman Pinschers, Presa Canarios, Pit Bulls, Rottweilers, wolf hybrids and mixes of them are not permitted, nor are barnyard or exotic pets such as chickens, ducks, ferrets, rabbits and reptiles.",
+        "Dogs and cats over four months old must be licensed with the Virginia Beach City Treasurer; new residents have 30 days. The directory lists no veterinary clinic for the annex."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex/housing/government-housing",
+        "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex government housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-oceana-dam-neck-annex/moving/shipping-pets",
+          "label": "Military OneSource installation directory, NAS Oceana Dam Neck Annex shipping pets"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Service Center: NAS Oceana: 757-433-3068",
+        "School liaison": "School Liaison: 757-433-2496",
+        "Clinic or hospital": "TRICARE: Branch Medical Clinic - Dam Neck Annex: 757-953-9915",
+        "Family support center": "Fleet and Family Support Center: 757-492-6342",
+        "ID card office (DEERS / RAPIDS)": "Personnel Support (CSD): ID/CAC Cards: 757-492-6163"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-oceana-dam-neck-annex/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +226,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA298",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298"
       }
     },
     {
@@ -67,16 +244,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Virginia Beach"
+        "city": "Virginia Beach",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

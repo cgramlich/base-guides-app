@@ -13,7 +13,6 @@
     "lng": -118.4016,
     "label": "El Segundo, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,220 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory lists 1,340 active duty, 1,700 family members and 1,850 civilians, and says Space Systems Command, headquartered there, \"employs an estimated 6,400 people including military, civilians and contractors at LAAFB and other locations worldwide.\"",
         "Branch": "U.S. Space Force",
         "Location": "El Segundo, CA",
-        "Housing allowance area": "CA037",
-        "Size": "The official directory says it 1,340 active duty; center employs ~6,400."
+        "Housing allowance area": "CA037"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Los Angeles SFB: installation page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/los-angeles-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Los Angeles SFB: in-depth overview (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From I-405, take the El Segundo Blvd. exit west and turn right on Douglas Street; the base entrance is on your right (for GPS, 200 N. Douglas St, El Segundo). Show your military ID to the gate guard; you need a military or DoD ID to enter.",
+        "Visitors without a military ID get a day pass at the Visitor Control Center, the white building at the entrance to the gate: present a REAL ID driver's license, car registration and proof of insurance, and have your sponsor's name and phone number, since the sponsor must call or come to the center. The directory notes California licenses must be REAL ID compliant.",
+        "The directory says the base has no 24-hour reporting station: if you fly in, arrange for your sponsor to meet you at the airport. Many parking spaces are reserved during duty hours. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/los-angeles-afb",
+        "label": "Military OneSource installation directory, Los Angeles AFB in-depth overview (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Los Angeles AFB check-in procedures (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Military family housing is privatized and located at Fort MacArthur in San Pedro, about 20 miles south of the base: 613 two-, three- and four-bedroom units for all ranks in historic Fort MacArthur, Pacific Heights and Pacific Crest. The Military Housing Office is in Bldg 410, Suite 100C, Arthur MacArthur Rd, Fort MacArthur.",
+        "Single first-term Airmen contact their First Sergeant for housing; the Enlisted Dormitory is at 33 Patton Quadrangle, San Pedro. The directory warns that housing and transportation are the biggest concern in the Los Angeles area, with a cost of living well above the national average.",
+        "There is no longer any temporary lodging at Los Angeles AFB or Fort MacArthur: the Department of the Air Force closed the Fort MacArthur Inn. Get a Non-Availability Statement before booking off-base lodging."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb/housing/housing",
+        "label": "Military OneSource installation directory, Los Angeles AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/los-angeles-afb",
+          "label": "Military OneSource installation directory, Los Angeles AFB in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Los Angeles AFB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Los Angeles AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "At the El Segundo clinic: general dentistry, root canals, gum care, crowns, limited orthodontics (retainers), extractions, denture repairs and hygiene; no braces or bleaching",
+        "Clinics": "61st Medical Squadron, Building 210, 483 N. Aviation Boulevard, El Segundo, and a satellite clinic in the Fort MacArthur housing area: routine adult and pediatric care; no emergency rooms",
+        "Emergencies": "Go to the nearest emergency room or call 911",
+        "TRICARE region": "West (the directory and tricare.mil both put the base / California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb/health/health-care",
+        "label": "Military OneSource installation directory, Los Angeles AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES exchange, Building 252, 483 N. Aviation Boulevard, El Segundo, CA 90245",
+        "Commissary": "Commissary, Building 251, 483 N. Aviation Blvd., El Segundo, CA 90245"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care, Bldg 425, 2901 Arthur MacArthur Rd., San Pedro",
+        "Family Child Care": "Licensed home-based care for ages 2 weeks through 12 years; the provider list is at the CDC, Youth Center and Military and Family Readiness Center",
+        "Child Development Center": "Building 281, 483 N. Aviation Blvd, El Segundo (there is no CDC at Fort MacArthur): full-day care for ages 6 weeks through 5 (not in kindergarten), NAEYC accredited, for children of military, DoD civilian and contractor families; no dedicated part-time slots"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Los Angeles AFB child care (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-11-24)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program Manager, Building 272, Rm C2-302",
+        "EFMP enrollment": "EFMP-Medical Enrollment, 61 MDS Mental Health Clinic, Building 210, 483 N. Aviation Boulevard",
+        "EFMP family support": "Military and Family Readiness Center, Bldg. 272, Room C1-209"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There are no veterinary services and no temporary lodging for pets at Los Angeles AFB or Fort MacArthur; find a kennel near El Segundo or San Pedro before you arrive. Kennels require proof of vaccinations: for dogs Bordetella (about 14 days before), rabies, distemper, hepatitis, parainfluenza and parvovirus; for cats rabies and FVRCP.",
+        "The City of Los Angeles requires dog licenses and requires dogs and cats to be spayed or neutered, with few exceptions. California has no pet quarantine, and ferrets, gerbils and some other animals are not sold in the state; check state law before moving an unusual pet."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/los-angeles-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Los Angeles AFB shipping pets (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Housing Office (Fort MacArthur): 310-653-8460",
+        "School liaison": "School Liaison Program Manager: 310-653-5262",
+        "Clinic or hospital": "61st Medical Squadron clinic: 310-653-2873",
+        "Family support center": "Military and Family Readiness Center: 310-653-5290",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 310-653-5114"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=los-angeles-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +245,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA037",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA037"
       }
     },
     {
@@ -68,16 +263,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "El Segundo"
+        "city": "El Segundo",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

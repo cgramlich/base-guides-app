@@ -13,7 +13,6 @@
     "lng": -122.6739,
     "label": "Portland, OR"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "OR243"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-portland-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-portland-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Portland Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,88 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says the battalion's recruiting stations are in high-cost areas and there are no installations of any service in the continental part of its area. Fort Lewis, Washington, is the nearest, 130 miles from the nearest recruiting station. Recruiters on Oahu, Hawaii, and on Guam can use the large installations there; the other islands have no military installation support of any kind."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-portland-battalion",
+        "label": "Military OneSource installation directory, Portland Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Through the TRICARE Dental Program and its network",
+        "TRICARE": "All recruiters must enroll in TRICARE Prime Remote, which handles medical bills as Prime outside a normal Prime service area; family members choose their own TRICARE plan",
+        "TRICARE region": "West (tricare.mil lists Oregon in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-portland-battalion",
+        "label": "Military OneSource installation directory, Portland Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Shoppette": "Vancouver Barracks Shoppette, 754 Hatheway Road, Vancouver, WA 98661"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-portland-battalion/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Child care": "The directory says child care is not usually available except through civilian sources, and recommends checking with Military OneSource and Child Care Aware",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-portland-battalion",
+        "label": "Military OneSource installation directory, Portland Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Family support center": "Soldier and Family Assistance Manager: 503-416-8944"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-portland-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +129,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OR243",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OR243"
       }
     },
     {
@@ -67,16 +147,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OR",
-        "city": "Portland"
+        "city": "Portland",
+        "state": "OR"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

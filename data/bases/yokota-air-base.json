@@ -4,10 +4,15 @@
   "name": "Yokota Air Base",
   "short_name": "Yokota",
   "branch": "U.S. Air Force",
-  "states": ["Japan"],
-  "region": "OCONUS",
+  "states": [
+    "Japan"
+  ],
   "tagline": "Headquarters of U.S. Forces Japan and the 374th Airlift Wing, on the Kanto Plain near Tokyo.",
-  "coords": { "lat": 35.748, "lng": 139.348, "label": "Fussa, Japan (Tokyo area)" },
+  "coords": {
+    "lat": 35.748,
+    "lng": 139.348,
+    "label": "Fussa, Japan (Tokyo area)"
+  },
   "tz": "Asia/Tokyo",
   "last_full_review": "2026-06-25",
   "_note": "OCONUS (Japan). US-only feeds intentionally omitted (overseas uses OHA + COLA, not BAH; no RentCast or SchoolDigger). Weather via the Open-Meteo global fallback. Facts verified from official sources (yokota.af.mil, usfj.mil, dodea.edu/pacific, TRICARE Overseas, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Fussa, Japan (about 28 miles NW of Tokyo)",
-        "Host wing": "374th Airlift Wing",
-        "Also hosts": "Headquarters U.S. Forces Japan and Fifth Air Force",
-        "Role": "Strategic airlift hub for the western Pacific",
-        "Region": "OCONUS (overseas tour; OHA and COLA, not BAH)"
+        "Location": "Yokota Air Base is located on the island of Honshu, Japan, on the Kanto Plain, 28 miles northwest of Tokyo at the foothills of the Okutama Mountains",
+        "Directory address": "374 FSS/FSH Yokota AB (Fussa) Japan 197-0001"
       },
-      "source": { "label": "Yokota Air Base (official)", "url": "https://www.yokota.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/yokota-ab",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Yokota Air Base sits on the Kanto Plain near Tokyo and is the headquarters of U.S. Forces Japan and Fifth Air Force. The host 374th Airlift Wing flies tactical airlift and aeromedical evacuation and serves as a key strategic airlift hub for the western Pacific.",
         "With its command headquarters and Tokyo-area location, Yokota is one of the most visible U.S. installations in Japan and a common gateway for personnel moving through the theater."
       ],
-      "source": { "label": "Yokota Air Base (official)", "url": "https://www.yokota.af.mil/" },
+      "source": {
+        "url": "https://www.yokota.af.mil/",
+        "label": "Yokota Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,42 +57,71 @@
       "title": "A Tokyo-Area Tour: Cost, Sponsorship, and Living Off Base",
       "type": "killer",
       "data": {
-        "subtitle": "Yokota puts you near one of the world's great cities. Command sponsorship and the on-base versus off-base choice shape the tour, and Japan's allowances (OHA plus COLA) help with a high cost of living.",
         "intro": [
           "As with all overseas tours, command sponsorship determines whether your family comes at government expense and gets housing, schools, and full benefits. Confirm it early through your gaining command.",
           "On-base housing is convenient and in demand; off-base, you rent on the Japanese economy with OHA, plus an overseas cost-of-living allowance (COLA) that helps with the expensive Tokyo region. Living off base is an immersive experience with a different rental system and language to navigate."
         ],
+        "subtitle": "Yokota puts you near one of the world's great cities. Command sponsorship and the on-base versus off-base choice shape the tour, and Japan's allowances (OHA plus COLA) help with a high cost of living.",
         "recommendations": [
-          { "who": "Confirm sponsorship first", "advice": "Command sponsorship is what brings your family and unlocks housing, DoDEA schools, and benefits; sort it through your unit early." },
-          { "who": "On-base living", "advice": "On-base housing keeps you close to schools and amenities and removes the language barrier from daily life; demand is high, so get on the list early." },
-          { "who": "Off-base immersion", "advice": "Renting in the towns around Fussa offers a fuller Japanese experience; OHA offsets rent and utilities up to a ceiling, and COLA helps with everyday costs." },
-          { "who": "Explore Japan", "advice": "Tokyo, Mount Fuji, and Japan's famous rail network are all close; many families say exploring Japan is the highlight of the tour." }
+          {
+            "who": "Confirm sponsorship first",
+            "advice": "Command sponsorship is what brings your family and unlocks housing, DoDEA schools, and benefits; sort it through your unit early."
+          },
+          {
+            "who": "On-base living",
+            "advice": "On-base housing keeps you close to schools and amenities and removes the language barrier from daily life; demand is high, so get on the list early."
+          },
+          {
+            "who": "Off-base immersion",
+            "advice": "Renting in the towns around Fussa offers a fuller Japanese experience; OHA offsets rent and utilities up to a ceiling, and COLA helps with everyday costs."
+          },
+          {
+            "who": "Explore Japan",
+            "advice": "Tokyo, Mount Fuji, and Japan's famous rail network are all close; many families say exploring Japan is the highlight of the tour."
+          }
         ]
       },
-      "source": { "label": "Yokota Air Base (official)", "url": "https://www.yokota.af.mil/" },
+      "source": {
+        "url": "https://www.yokota.af.mil/",
+        "label": "Yokota Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access and in-processing are handled through the installation, and overseas access rules differ from stateside bases. You will need status documents under the U.S.-Japan SOFA.",
-        "Confirm the current visitor and access requirements on the official Yokota site before you arrive."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Yokota Air Base (official)", "url": "https://www.yokota.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.yokota.af.mil/",
+        "label": "Yokota Air Base (official)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing, OHA & COLA",
       "type": "prose",
       "data": [
-        "Families choose between on-base housing and renting on the Japanese economy around Fussa. On-base housing is convenient and in high demand.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH for off-base rentals, individualized by rank, dependents, and actual rent up to a ceiling. An overseas cost-of-living allowance (COLA) also helps offset the high cost of the Tokyo region. The Housing Office assigns on-base housing and helps with off-base rentals."
+        "There are 2,059 military family housing units available for all ranks at Yokota Air Base, including garden units and tower units.",
+        "The average waiting period for on-base housing is dependent upon the type of housing required, the member's rank, bedroom entitlement and time of year of arrival.",
+        "All Unaccompanied members are required to report to the Military Housing Office NLT 48 hours after arrival.",
+        "Housing office: Housing Management Office, Building 937, Yokota AB (Fussa) Japan 197-0001 (011-81-42-552-2510)."
       ],
-      "source": { "label": "Yokota Air Base newcomers (official)", "url": "https://www.yokota.af.mil/Newcomers-Sponsors/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
@@ -91,75 +134,261 @@
         "A school near the base is not a promise of a place. Who may enroll in a DoDEA school overseas, and who pays tuition, is set by federal law (20 U.S.C. 921-932) and DoDEA Administrative Instruction 1344.01. Children of command-sponsored active duty members and DoD civilians enroll on a \"space-required, tuition-free basis.\" For other children, whether a seat is guaranteed and who pays tuition depend on the sponsor's category. For example, children of active duty members and DoD civilians who are not command sponsored may enroll \"on a space-available, tuition-free basis\" (section 3.4). Ask the school registrar or the School Liaison which category your child is in before you plan around a school.",
         "Yokota School Liaison Program: Military & Family Readiness Center, Building 535, Room 207, DSN 315-225-7917, 374FSS.FSY.SLP@us.af.mil, https://yokota374fss.com/schoolliaisonprogram/."
       ],
-      "source": { "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: education (read 2026-11-29)", "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/education/education" },
-      "verified": "2026-11-29",
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: education (read 2026-11-29)"
+      },
       "more_sources": [
-        { "label": "374th Force Support Squadron, Yokota Air Base: School Liaison Program (read 2026-11-29)", "url": "https://yokota374fss.com/schoolliaisonprogram/" },
-        { "label": "MilitaryINSTALLATIONS (Defense Department), Ramstein AB: education, eligibility for DoDEA Europe and DoDEA Pacific schools (read 2026-11-29)", "url": "https://installations.militaryonesource.mil/military-installation/ramstein-ab/education/education" },
-        { "label": "DoDEA Administrative Instruction 1344.01, Change 2 (May 2, 2025): sections 3.1 and 3.4 (read 2026-11-30)", "url": "https://dodea.widen.net/content/eldparn3lz/original/ai-1344-01-eligibility-and-enrollment-requirements-in-dodea-schools-change-2-signed-20250502-v-2.pdf" }
-      ]
+        {
+          "url": "https://yokota374fss.com/schoolliaisonprogram/",
+          "label": "374th Force Support Squadron, Yokota Air Base: School Liaison Program (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/ramstein-ab/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Ramstein AB: education, eligibility for DoDEA Europe and DoDEA Pacific schools (read 2026-11-29)"
+        },
+        {
+          "url": "https://dodea.widen.net/content/eldparn3lz/original/ai-1344-01-eligibility-and-enrollment-requirements-in-dodea-schools-change-2-signed-20250502-v-2.pdf",
+          "label": "DoDEA Administrative Instruction 1344.01, Change 2 (May 2, 2025): sections 3.1 and 3.4 (read 2026-11-30)"
+        }
+      ],
+      "verified": "2026-11-29"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
-        "Clinic": "374th Medical Group (Yokota)",
-        "Care": "Outpatient care on base; inpatient and specialty care referred to U.S. Naval Hospital Yokosuka or host-nation facilities",
-        "Coverage": "TRICARE Overseas"
+        "What to do": "Ask your sponsor or the installation where your family will get care, and check your TRICARE plan before you move."
       },
-      "source": { "label": "Yokota Air Base (official)", "url": "https://www.yokota.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.yokota.af.mil/",
+        "label": "Yokota Air Base (official)"
+      }
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Yokota Commissary (DeCA)",
-        "Exchange": "Yokota Exchange (AAFES / BX)"
+        "Exchange": "Yokota Exchange (AAFES / BX)",
+        "Commissary": "Yokota Commissary (DeCA)"
       },
-      "source": { "label": "Yokota Air Base (official)", "url": "https://www.yokota.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: contacts, commissary (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Yokota AB: check in procedures (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."],
+        "intro": [
+          "An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining command." },
-          { "title": "Get no-fee passports and SOFA documents", "text": "Apply for no-fee passports for family members and the U.S.-Japan SOFA documents that let you live in-country. Tourist passports are separate." },
-          { "title": "Line up lodging and a sponsor", "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA)." },
-          { "title": "Plan household goods and your vehicle", "text": "Overseas shipments go by sea with weight limits, and importing a vehicle to Japan involves inspections (JCI) and costs. Many families buy a local vehicle instead; confirm the rules." },
-          { "title": "Register the kids with DoDEA", "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations." },
-          { "title": "Set up TRICARE Overseas", "text": "Enroll in TRICARE Overseas and get a primary care manager at the 374th Medical Group clinic." }
+          {
+            "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining command.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Apply for no-fee passports for family members and the U.S.-Japan SOFA documents that let you live in-country. Tourist passports are separate.",
+            "title": "Get no-fee passports and SOFA documents"
+          },
+          {
+            "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA).",
+            "title": "Line up lodging and a sponsor"
+          },
+          {
+            "text": "Overseas shipments go by sea with weight limits, and importing a vehicle to Japan involves inspections (JCI) and costs. Many families buy a local vehicle instead; confirm the rules.",
+            "title": "Plan household goods and your vehicle"
+          },
+          {
+            "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations.",
+            "title": "Register the kids with DoDEA"
+          },
+          {
+            "text": "Enroll in TRICARE Overseas and get a primary care manager at the 374th Medical Group clinic.",
+            "title": "Set up TRICARE Overseas"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Child Development Programs - Yokota School Aged Programs, Building 1592 - KIBO SAC, Building 3258 - WAKAMONO SAC, Yokota AB (Fussa) Japan",
+        "About the programs": "The Child Development Center (Yume, Building 3015) cares for infants through preschoolers. Two COA-accredited School Age Programs serve elementary children: Kibo SAC on the east side and Wakamono SAC on the west side. Licensed Family Child Care homes include care for shift workers' children two weeks to 12 years",
+        "Child Development Center": "Child Development Program / CDC, Building 3015 (Yume), Yokota AB (Fussa) Japan"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Yokota AB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 535 Room 207, Yokota AB (Fussa) Japan",
+        "EFMP enrollment": "Medical - EFMP Enrollment, Building 4408, Yokota AB (Fussa) Japan",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, Building 535, Yokota AB (Fussa) Japan"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "In family housing, garden units and the first three floors of designated towers allow up to two dogs and/or cats in total; aggressive or potentially aggressive dog breeds are not allowed on the installation under Air Force policy. Ask a Military Housing Office counselor about a pet-friendly tower unit before you ship a pet: one is not guaranteed, and if you wait for one your Temporary Lodging Allowance may end.",
+        "In temporary lodging, pets are allowed only on the second and third floors of Building 4304, two per room, and the Kanto Lodge shuttle cannot carry pets. The directory lists Veterinary Services in Building 4145-C.",
+        "Japan's Animal Quarantine Service sets the rules for dogs and cats from the mainland United States (Japan's designated regions are only Iceland, Australia, New Zealand, Fiji, Hawaii and Guam): an ISO microchip before the first rabies vaccination, at least two rabies vaccinations at least 30 days apart, a rabies antibody test at a designated laboratory with a result of 0.5 IU/ml or more, and arrival at least 180 days after that blood sample; a pet that has waited less is held in quarantine for the rest. Notify the Animal Quarantine Service at the port of entry at least 40 days before arrival, and have a veterinarian examine the pet within 10 days before departure. Dogs enter only through designated airports and seaports."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/housing/government-housing",
+        "label": "Military OneSource installation directory, Yokota AB government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Yokota AB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Yokota AB shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+          "label": "Animal Quarantine Service, Japan (MAFF), import of dogs and cats from non-designated regions"
+        },
+        {
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+          "label": "Animal Quarantine Service, Japan (MAFF), designated regions"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison: 011-81-42-552-7917",
+        "Housing, family readiness and clinic": "Housing Management Office, Military and Family Readiness Center and Getting Medical Care cards all list: 011-81-42-552-2510"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=yokota-ab/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Yokota?", "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, plus an overseas cost-of-living allowance (COLA) for the expensive Tokyo region. On-base housing is government-provided." },
-        { "q": "Why does command sponsorship matter?", "a": "It's what brings your family at government expense and unlocks on-base housing, DoDEA schools, and benefits. Confirm it before making plans." },
-        { "q": "Should I ship my car?", "a": "Often it's easier to buy a vehicle locally. Importing a car to Japan involves inspections (JCI) and costs, so weigh shipping against buying once you arrive." },
-        { "q": "What's there to do?", "a": "A lot. Tokyo is close, with Mount Fuji, Hakone, and Japan's rail network within easy reach. Many families call exploring Japan the best part of the tour." }
+        {
+          "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, plus an overseas cost-of-living allowance (COLA) for the expensive Tokyo region. On-base housing is government-provided.",
+          "q": "Do I get BAH at Yokota?"
+        },
+        {
+          "a": "It's what brings your family at government expense and unlocks on-base housing, DoDEA schools, and benefits. Confirm it before making plans.",
+          "q": "Why does command sponsorship matter?"
+        },
+        {
+          "a": "Often it's easier to buy a vehicle locally. Importing a car to Japan involves inspections (JCI) and costs, so weigh shipping against buying once you arrive.",
+          "q": "Should I ship my car?"
+        },
+        {
+          "a": "A lot. Tokyo is close, with Mount Fuji, Hakone, and Japan's rail network within easy reach. Many families call exploring Japan the best part of the tour.",
+          "q": "What's there to do?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Tokyo (Shibuya)", "category": "Day trip", "blurb": "The heart of the world's largest metro area, about an hour away by train.", "maps_query": "Shibuya, Tokyo Japan" },
-        { "name": "Mount Fuji", "category": "Outdoors", "blurb": "Japan's iconic peak, with the Fuji Five Lakes region for hiking and views.", "maps_query": "Mount Fuji, Japan" },
-        { "name": "Showa Kinen Park", "category": "Outdoors", "blurb": "A huge national garden park in nearby Tachikawa, great for families.", "maps_query": "Showa Kinen Park, Tachikawa Japan" },
-        { "name": "Hakone", "category": "Day trip", "blurb": "A hot-spring resort area with views of Mount Fuji, southwest of Tokyo.", "maps_query": "Hakone, Japan" }
-      ]
+        {
+          "name": "Tokyo (Shibuya)",
+          "blurb": "The heart of the world's largest metro area, about an hour away by train.",
+          "category": "Day trip",
+          "maps_query": "Shibuya, Tokyo Japan"
+        },
+        {
+          "name": "Mount Fuji",
+          "blurb": "Japan's iconic peak, with the Fuji Five Lakes region for hiking and views.",
+          "category": "Outdoors",
+          "maps_query": "Mount Fuji, Japan"
+        },
+        {
+          "name": "Showa Kinen Park",
+          "blurb": "A huge national garden park in nearby Tachikawa, great for families.",
+          "category": "Outdoors",
+          "maps_query": "Showa Kinen Park, Tachikawa Japan"
+        },
+        {
+          "name": "Hakone",
+          "blurb": "A hot-spring resort area with views of Mount Fuji, southwest of Tokyo.",
+          "category": "Day trip",
+          "maps_query": "Hakone, Japan"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

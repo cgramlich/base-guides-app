@@ -13,7 +13,6 @@
     "lng": -70.7338,
     "label": "Kittery, ME"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,202 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 1,000 officers and enlisted; ~8,000 civilians.",
         "Branch": "U.S. Navy",
         "Location": "Kittery, ME",
-        "Housing allowance area": "NH194",
-        "Size": "The official directory says it about 1,000 officers and enlisted; ~8,000 civilians."
+        "Housing allowance area": "NH194"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/portsmouth-naval-shipyard"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/portsmouth-naval-shipyard",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Maine: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/portsmouth-naval-shipyard",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Maine: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Welcome Center, Visitor's Center and Pass and ID (military IDs, DEERS and DBIDS) in Building 384, 1 Walker Street. Public buses drop off and pick up in front of Gate 1.",
+        "The directory gives no other visitor rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/portsmouth-naval-shipyard",
+          "label": "Military OneSource installation directory, Portsmouth Naval Shipyard in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing is privatized with Balfour Beatty Military Housing, at the shipyard's family housing site off base in Kittery, Maine; Balfour Beatty and the Housing Referral Office are both at 67 Philbrick Avenue, Kittery.",
+        "Single members and temporary stays: the Combined Bachelor Quarters (Navy Gateway Inns & Suites), Building H-23, Goodrich Avenue. The directory notes living costs on the New Hampshire seacoast and in southern Maine are higher than inland, and many people live farther inland and commute."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=7",
+        "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/portsmouth-naval-shipyard",
+          "label": "Military OneSource installation directory, Portsmouth Naval Shipyard in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Medical Clinic (Navy Medicine Readiness and Training Unit Portsmouth), 402 Goodrich Ave., Kittery, ME",
+        "TRICARE region": "East (tricare.mil lists Maine in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building 168, Beaumont Street",
+        "Commissary": "Portsmouth NSY NH/ME Commissary (DeCA), 167 Beaumont Street, Kittery, ME"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "Before and after school program, Boys and Girls Club Youth Center, Building H-10, Goodrich Avenue",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Building 342, Meade Ave, Kittery, ME"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building H10",
+        "EFMP enrollment": "Naval Branch Health Clinic Portsmouth, 402 Goodrich Ave., Kittery, ME",
+        "EFMP family support": "Fleet and Family Support Center, Building 241"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "facts",
+      "data": {
+        "Veterinary clinic": "The nearest military veterinary clinic the directory lists is at Hanscom AFB, Massachusetts (Building 1216, 7 Kirtland Street)",
+        "Rentals and hotels": "The overview warns that rentals allowing pets are limited and many area hotels do not allow pets, including the bachelor quarters; the Navy Gateway Inns & Suites says it is pet friendly under its pet policy"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/portsmouth-naval-shipyard",
+        "label": "Military OneSource installation directory, Portsmouth Naval Shipyard in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/portsmouth-naval-shipyard/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Portsmouth Naval Shipyard temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Referral Office: 207-438-2732",
+        "School liaison": "School Liaison: 207-438-2466",
+        "Visitor center": "Welcome Center: 207-438-2640",
+        "Clinic or hospital": "Branch Medical Clinic: 207-438-1781",
+        "Family support center": "INFORMATION AND REFERRALS: 207-438-1835",
+        "ID card office (DEERS / RAPIDS)": "Welcome Center: 207-438-2640"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=portsmouth-naval-shipyard/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +227,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NH194",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NH194"
       }
     },
     {
@@ -68,16 +245,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "ME",
-        "city": "Kittery"
+        "city": "Kittery",
+        "state": "ME"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

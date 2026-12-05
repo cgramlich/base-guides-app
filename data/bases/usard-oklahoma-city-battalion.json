@@ -13,7 +13,6 @@
     "lng": -97.5191,
     "label": "Oklahoma City, OK"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "OK239"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-oklahoma-city-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-oklahoma-city-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Oklahoma City Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,28 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates, on-base housing or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "West (tricare.mil lists Oklahoma in the West Region)",
+        "Near a military clinic": "Recruiters living within 50 miles of a military treatment facility must check in at that installation's TRICARE Service Center to complete the medical and dental enrollment forms (TRICARE Prime enrollment and PCM change form)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-oklahoma-city-battalion",
+        "label": "Military OneSource installation directory, Oklahoma City Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +69,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OK239",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OK239"
       }
     },
     {
@@ -67,16 +87,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OK",
-        "city": "Oklahoma City"
+        "city": "Oklahoma City",
+        "state": "OK"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

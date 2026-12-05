@@ -4,9 +4,15 @@
   "name": "NAS Lemoore",
   "short_name": "Lemoore",
   "branch": "U.S. Navy",
-  "states": ["CA"],
+  "states": [
+    "CA"
+  ],
   "tagline": "The Navy's West Coast master jet base in California's Central Valley, home of the Pacific Fleet's strike fighters.",
-  "coords": { "lat": 36.33, "lng": -119.95, "label": "Lemoore, CA (Central Valley)" },
+  "coords": {
+    "lat": 36.33,
+    "lng": -119.95,
+    "label": "Lemoore, CA (Central Valley)"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "Navy master jet base (Lemoore, Kings County, CA Central Valley; rural/agricultural). CONUS full template (BAH MHA CA023 Lemoore NAS; RentCast/SchoolDigger work). Home of Pacific Fleet strike fighters (F/A-18E/F Super Hornet, F-35C). Affordable Central Valley; many live on base or in Lemoore/Hanford/Visalia. Medical: Naval Hospital Lemoore. Facts verified from official sources (cnic.navy.mil NAS Lemoore, Naval Hospital Lemoore, DeCA/NEX, Wikipedia for corroborated headline facts). California is TRICARE West. Medium-confidence flags: base coords (approx), off-base ZIP 93245 (Lemoore).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Navy",
-        "Location": "Lemoore, CA (Kings County, San Joaquin / Central Valley)",
-        "Role": "The Navy's West Coast master jet base",
-        "Aircraft": "F/A-18E/F Super Hornet and F-35C Lightning II strike fighters",
-        "Setting": "Rural, agricultural Central Valley (affordable, hot summers)",
-        "Note": "A self-contained base somewhat removed from big cities"
+        "Major units": "CSFWP Lemoore, CVW-11 Speed and Violence, CVW-17 Team Quicksand, CVW-2 For Liberty We Fight, CVW-9 Team Shogun, FRC WEST",
+        "Directory address": "Franklin Ave & Enterprise Ave, Lemoore CA 93246"
       },
-      "source": { "label": "NAS Lemoore (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrsw/installations/nas_lemoore.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: installation page (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: major units (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Naval Air Station Lemoore is the Navy's West Coast master jet base, home to the Pacific Fleet's strike fighter squadrons flying the F/A-18E/F Super Hornet and the F-35C Lightning II. It's a large, modern air station central to carrier aviation.",
         "It sits in California's rural Central Valley near the town of Lemoore, an agricultural area that's affordable and quiet, but a fair drive from major cities and coastlines."
       ],
-      "source": { "label": "NAS Lemoore (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrsw/installations/nas_lemoore.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrsw/installations/nas_lemoore.html",
+        "label": "NAS Lemoore (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +57,34 @@
       "title": "Affordable, Self-Contained Valley Living",
       "type": "killer",
       "data": {
-        "subtitle": "Lemoore is one of the more affordable California postings, but it's rural and a bit isolated. The choice is on-base housing versus the nearby Central Valley towns.",
         "intro": [
           "Unlike coastal California, the Central Valley is genuinely affordable, so BAH stretches and many families do well here. The trade-off is the rural setting and distance from big cities. On-base housing is extensive and popular.",
           "Where you live mostly comes down to commute and schools across Lemoore, Hanford, and the broader valley, with bigger amenities a drive away."
         ],
+        "subtitle": "Lemoore is one of the more affordable California postings, but it's rural and a bit isolated. The choice is on-base housing versus the nearby Central Valley towns.",
         "recommendations": [
-          { "who": "Most convenient", "advice": "On-base housing is extensive and popular here; with the rural location, it's a common, easy choice." },
-          { "who": "Closest town", "advice": "Lemoore sits right by the base; Hanford, a bit east, is larger with more shopping and dining." },
-          { "who": "More amenities", "advice": "Visalia and the Fresno area offer big-city options, a longer drive north and east." },
-          { "who": "Plan for the setting", "advice": "Summers are hot and the coast and mountains are a couple of hours away; plan trips accordingly." }
+          {
+            "who": "Most convenient",
+            "advice": "On-base housing is extensive and popular here; with the rural location, it's a common, easy choice."
+          },
+          {
+            "who": "Closest town",
+            "advice": "Lemoore sits right by the base; Hanford, a bit east, is larger with more shopping and dining."
+          },
+          {
+            "who": "More amenities",
+            "advice": "Visalia and the Fresno area offer big-city options, a longer drive north and east."
+          },
+          {
+            "who": "Plan for the setting",
+            "advice": "Summers are hot and the coast and mountains are a couple of hours away; plan trips accordingly."
+          }
         ]
       },
-      "source": { "label": "NAS Lemoore (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrsw/installations/nas_lemoore.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrsw/installations/nas_lemoore.html",
+        "label": "NAS Lemoore (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +92,44 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official NAS Lemoore site before you go."
+        "The welcome and visitors center contact is Fleet and Family Support Center, 966 Franklin Avenue, Naval Air Station, Lemoore, CA 93246 (559-998-4042)."
       ],
-      "source": { "label": "NAS Lemoore (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrsw/installations/nas_lemoore.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, welcome center (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "NAS Lemoore has extensive privatized on-base family housing, and given the rural location it's a popular choice for many families.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "On-base family housing at NAS Lemoore is managed by Liberty Military Housing (LMH), a Public-Private Venture partner of Navy Region Southwest.",
+        "GBs must submit an application for review and, if approved, will be placed on a waiting list.",
+        "Government housing at NAS Lemoore is managed through a Public-Private Venture with Liberty Military Housing.",
+        "Housing office: Military Housing Office, 800 Bon Homme Richard Road, Naval Air Station, Lemoore, CA 93246-5001 (559-998-4949).",
+        "Housing referral or privatized housing office: HOUSING SERVICE CENTER, 800 Bon Homme Richard Road, Naval Air Station, Lemoore, CA 93246-5001 (559-998-4949)."
       ],
-      "source": { "label": "NAS Lemoore (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrsw/installations/nas_lemoore.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: housing (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: government housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, housing office (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, housing referral and privatization (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "bah",
@@ -88,14 +140,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CA023 (Lemoore NAS)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA023 (Lemoore NAS)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "93245", "label": "Lemoore, CA" }
+      "data": {
+        "zip": "93245",
+        "label": "Lemoore, CA"
+      }
     },
     {
       "id": "schools",
@@ -105,55 +163,83 @@
         "There is no DoDEA district here; children attend the local civilian public schools, including campuses serving the base. Lemoore-area districts and, to the east, Hanford districts serve most military families depending on where you live.",
         "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
       ],
-      "source": { "label": "Lemoore Union Elementary School District (official)", "url": "https://www.luesd.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: education (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CA", "city": "Lemoore" }
+      "data": {
+        "city": "Lemoore",
+        "state": "CA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Naval Hospital Lemoore",
         "Care": "Primary and specialty outpatient care on base; inpatient, emergency, and complex care via Central Valley network hospitals",
+        "Hospital": "Naval Hospital Lemoore",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Naval Hospital Lemoore (official)", "url": "https://lemoore.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "NAS Lemoore Commissary (DeCA)",
-        "Exchange": "Navy Exchange (NEX) Lemoore"
+        "Exchange": "Navy Exchange (NEX) Lemoore",
+        "Commissary": "NAS Lemoore Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, exchange (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and Lemoore's affordable Central Valley market makes buying a real option, though many take on-base housing."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable valley market fits your budget for a home you like.",
+          "You've found a town and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You prefer on-base housing for convenience in a rural area.",
           "You want time to learn the valley before committing.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable valley market fits your budget for a home you like.",
-          "You've found a town and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and Lemoore's affordable Central Valley market makes buying a real option, though many take on-base housing."
         ],
         "bottom_line": "There is no universal right answer. The Central Valley is affordable, so BAH stretches and buying can pencil out, but the small, rural market affects resale. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +248,218 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book Navy Gateway Inns & Suites or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-base housing is popular here; get on the list early and get the office's read on Lemoore and Hanford before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Lemoore or Hanford area) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Naval Hospital Lemoore or network providers." }
+          {
+            "text": "Book Navy Gateway Inns & Suites or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-base housing is popular here; get on the list early and get the office's read on Lemoore and Hanford before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Lemoore or Hanford area) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Naval Hospital Lemoore or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Services, 995 Franklin Avenue, Lemoore, CA 93246",
+        "About the programs": "The CDC offers full-time and hourly or drop-in care for children 6 weeks to 5 years in 25 classrooms; Youth Programs serve ages 5 to 12; Family Child Care homes take children 6 weeks to 12 years",
+        "Child Development Center": "Child Development Center (CDC), 965 Franklin Avenue, Naval Air Station, Lemoore, CA 93246-5001"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care (read 2026-12-04)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NAS Lemoore child care (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program, 737 Avenger Ave., Naval Air Station Lemoore, CA 93246",
+        "EFMP enrollment": "Naval Branch Health Clinic - EFMP Enrollment, 937 Franklin Avenue, Naval Air Station Lemoore, Lemoore, CA 93246-5004",
+        "EFMP family support": "Fleet and Family Support Center - EFMP Liaison, 966 Franklin Avenue, Bldg. 966, Lemoore, CA 93246"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Every dog on base, as in the local community, needs a current Kings County license. Pets on base also need a microchip and their core vaccines (distemper/parvovirus and kennel cough for dogs, feline distemper for cats). Several dog breeds are banned from on-base housing: ask Navy Housing for the list.",
+        "The Veterinary Treatment Facility is at 780 Franklin Avenue. Pets from overseas need no quarantine with a valid health certificate from a veterinarian. The directory notes that many Kings County landlords prohibit pets or restrict breeds and numbers; the Navy Lodge takes small dogs."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS Lemoore shipping pets (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/housing/government-housing",
+          "label": "Military OneSource installation directory, NAS Lemoore government housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NAS Lemoore temporary housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Housing Office: 559-998-4949",
+        "School liaison": "School Liaison Program: 559-998-2242",
+        "Clinic or hospital": "Naval Health Clinic Lemoore: 559-998-0889",
+        "Family support center": "Fleet and Family Support Center: 559-998-4042",
+        "ID card office (DEERS / RAPIDS)": "Personnel Support Detachment: 559-998-4004"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=26",
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What flies out of Lemoore?", "a": "It's the Navy's West Coast master jet base, home to Pacific Fleet strike fighter squadrons flying the F/A-18E/F Super Hornet and the F-35C Lightning II." },
-        { "q": "Where do families live?", "a": "On-base housing is extensive and popular. Off base, Lemoore is closest and Hanford is a larger town nearby; Visalia and Fresno offer more amenities a drive away." },
-        { "q": "Is it affordable?", "a": "Yes, by California standards. The Central Valley is genuinely affordable, so BAH stretches, though it's rural and a couple of hours from the coast." },
-        { "q": "What is the BAH area?", "a": "NAS Lemoore is MHA CA023. Use the calculator above for your grade." }
+        {
+          "a": "It's the Navy's West Coast master jet base, home to Pacific Fleet strike fighter squadrons flying the F/A-18E/F Super Hornet and the F-35C Lightning II.",
+          "q": "What flies out of Lemoore?"
+        },
+        {
+          "a": "On-base housing is extensive and popular. Off base, Lemoore is closest and Hanford is a larger town nearby; Visalia and Fresno offer more amenities a drive away.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Yes, by California standards. The Central Valley is genuinely affordable, so BAH stretches, though it's rural and a couple of hours from the coast.",
+          "q": "Is it affordable?"
+        },
+        {
+          "a": "NAS Lemoore is MHA CA023. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Hanford (historic downtown)", "category": "In town", "blurb": "A walkable historic downtown with shops and dining near the base.", "maps_query": "Downtown Hanford, CA" },
-        { "name": "Sequoia & Kings Canyon National Parks", "category": "Outdoors", "blurb": "Giant sequoias and mountains a couple of hours east.", "maps_query": "Sequoia National Park, CA" },
-        { "name": "Pismo Beach / Central Coast", "category": "Day trip", "blurb": "The nearest beaches are roughly a couple of hours west.", "maps_query": "Pismo Beach, CA" },
-        { "name": "Fresno", "category": "Day trip", "blurb": "The Central Valley's largest city, with big-city shopping and dining to the north.", "maps_query": "Fresno, CA" }
-      ]
+        {
+          "name": "Hanford (historic downtown)",
+          "blurb": "A walkable historic downtown with shops and dining near the base.",
+          "category": "In town",
+          "maps_query": "Downtown Hanford, CA"
+        },
+        {
+          "name": "Sequoia & Kings Canyon National Parks",
+          "blurb": "Giant sequoias and mountains a couple of hours east.",
+          "category": "Outdoors",
+          "maps_query": "Sequoia National Park, CA"
+        },
+        {
+          "name": "Pismo Beach / Central Coast",
+          "blurb": "The nearest beaches are roughly a couple of hours west.",
+          "category": "Day trip",
+          "maps_query": "Pismo Beach, CA"
+        },
+        {
+          "name": "Fresno",
+          "blurb": "The Central Valley's largest city, with big-city shopping and dining to the north.",
+          "category": "Day trip",
+          "maps_query": "Fresno, CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

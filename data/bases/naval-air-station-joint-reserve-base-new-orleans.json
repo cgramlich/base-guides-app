@@ -13,7 +13,6 @@
     "lng": -90.071,
     "label": "New Orleans, LA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,205 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it nearly 5,400 military, civilians and contractors work daily.",
         "Branch": "U.S. Navy",
         "Location": "New Orleans, LA",
-        "Housing allowance area": "LA116",
-        "Size": "The official directory says it nearly 5,400 military, civilians and contractors work daily."
+        "Housing allowance area": "LA116"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Joint Reserve Base New Orleans: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-joint-reserve-base-new-orleans",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Joint Reserve Base New Orleans: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "NAS JRB New Orleans has two gates. The main gate is on Barriere Road and the directory says it is open 24 hours a day. The back gate is on Louisiana Highway 23, about 5 miles from the tunnel after three stoplights; look for the Blue Angels airplane on the right.",
+        "Arriving personnel show their ID card and a copy of their orders to the sentry, then report to their command quarterdeck. The directory gives no visitor pass rules; confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-joint-reserve-base-new-orleans",
+        "label": "Military OneSource installation directory, NAS JRB New Orleans in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Navy family housing in New Orleans is privatized (Public-Private Venture) with Patrician Management: 936 two-, three- and four-bedroom homes at two sites, the air station in Belle Chasse and The Village at Federal City in Algiers. About 1,700 family members live on the base.",
+        "Residents sign a 12-month lease and pay rent by allotment of their BAH; rent equals BAH minus the average utility allowance. Tell the management office when your BAH changes. Patrician Management is at 303 Russell Avenue; the Navy Housing Office, Building 370, 400 Russell Drive, helps with referrals in the community.",
+        "Single members on PCS orders check in at Building 562 with a copy of their orders. E-1 to E-4 get a furnished private bedroom in unaccompanied housing; E-5 and above are housed when space allows."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans/housing/housing",
+        "label": "Military OneSource installation directory, NAS JRB New Orleans housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans/housing/government-housing",
+          "label": "Military OneSource installation directory, NAS JRB New Orleans government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NAS JRB New Orleans temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Health Clinic Belle Chasse (NMRTU Belle Chasse), Building 41, 400 Russell Avenue: ambulatory care for active-duty members and family members, with a dental clinic for active duty",
+        "Hospital": "The nearest military hospital is at Keesler Air Force Base; emergencies go to West Jefferson Medical Center or other civilian hospitals under TRICARE",
+        "TRICARE region": "West (tricare.mil lists Louisiana in the West Region)",
+        "TRICARE enrollment": "Family members enroll in TRICARE Prime at the TRICARE Service Center in the clinic after you report in"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans/health/health-care",
+        "label": "Military OneSource installation directory, NAS JRB New Orleans health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building 502A, 400 Russell Ave (the exchange and commissary opened in 2011)",
+        "Commissary": "Commissary, Building 502B, 400 Russell Ave"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "After-school care at most schools for kindergarten to age 12; Youth Services is in Building 561",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Waiting list": "Families moving in fill out a form to join the waiting list; places go by date received and family situation, with single parents and dual-military families first",
+        "Family Child Care": "Certified Navy Child Development Home providers in government quarters",
+        "Child Development Center": "Building 528, 400 Russell Avenue: ages 6 weeks to 5 years, full-day care, hourly care when space allows, and a pre-K class for children who turn 4 by September 1"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NAS JRB New Orleans child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 561, 400 Russell Avenue",
+        "EFMP enrollment": "NMRTU Belle Chasse Clinic, Building 41, 400 Russell Avenue",
+        "EFMP family support": "Fleet and Family Support Center, Building 555, 400 Russell Avenue"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Cats and dogs in New Orleans and Plaquemines Parish need a license and tags, which require a rabies shot from a licensed veterinarian. Pets must be leashed and under control outside a fenced yard or kennel run.",
+        "The NAS JRB Veterinary Clinic is in Building 56, 400 Russell Avenue. There are no kennels on the installation. The housing partner's website has its pet policy for base housing."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-new-orleans/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS JRB New Orleans shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Housing Office: 504-678-3280",
+        "School liaison": "School Liaison: 504-678-3310",
+        "Visitor center": "Fleet & Family Support Center: 504-678-7569",
+        "Clinic or hospital": "NMRTU Belle Chasse Clinic: 504-678-3660",
+        "Family support center": "Fleet and Family Support Center: 504-678-7569",
+        "ID card office (DEERS / RAPIDS)": "ID Cards (DEERS): 504-678-9235"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-new-orleans/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +230,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA LA116",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA LA116"
       }
     },
     {
@@ -68,16 +248,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "LA",
-        "city": "New Orleans"
+        "city": "New Orleans",
+        "state": "LA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

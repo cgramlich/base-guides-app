@@ -13,7 +13,6 @@
     "lng": -100.4032,
     "label": "GAFB, TX"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,229 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it serves 12,500 incl. ~3,500 students at a time.",
         "Branch": "U.S. Air Force",
         "Location": "GAFB, TX",
-        "Housing allowance area": "TX284",
-        "Size": "The official directory says it serves 12,500 incl. ~3,500 students at a time."
+        "Housing allowance area": "TX284"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Goodfellow AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/goodfellow-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Goodfellow AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Goodfellow AFB has two gates: the North Gate off Paint Rock Road and the South Gate off S Chadbourne St. Everyone needs a government-issued picture ID or a pass to enter; people with no military affiliation get a pass at the Visitor Control Center. The directory says the North Gate is currently open 24 hours and issues weekend passes outside duty hours.",
+        "The 24-hour arrival point is the San Angelo Inn, Building 3305, whose staff can help you reach your sponsor. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/goodfellow-afb",
+        "label": "Military OneSource installation directory, Goodfellow AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Goodfellow AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Before you secure housing on or off base, contact the 17th Civil Engineer Squadron Military Housing Office (Building 3511, Canberra Street E) to discuss your options.",
+        "On-base family housing is privatized and run by Hunt Military Communities (Goodfellow Family Housing); if you are eligible, apply with Hunt. The directory says the number of privatized units is limited. Unaccompanied permanent party members in grades E-4 and below with less than three years of service must live in the dorms.",
+        "Temporary lodging is at the Angelo Inn; members on PCS orders have priority. If there is no room on base, you get a non-availability statement and a list of government-contracted hotels."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/goodfellow-afb",
+        "label": "Military OneSource installation directory, Goodfellow AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/housing/housing",
+          "label": "Military OneSource installation directory, Goodfellow AFB housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Goodfellow AFB check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Goodfellow AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "17th Medical Group (Ross Clinic), Building 1001, 271 Ft. Richardson Avenue: an ambulatory clinic with no emergency room; life-threatening conditions are stabilized for transport",
+        "Dental": "Active-duty members only; family members are referred to dentists off base",
+        "Services": "Family health, dental, public health, a student clinic, flight medicine, physical therapy, bioengineering and mental health",
+        "Emergencies": "Emergency care is provided off base by Shannon Medical Center; active-duty members need a referral before using urgent care",
+        "Who is seen": "Active-duty members first, then TRICARE Prime enrollees; all other beneficiaries when space is available",
+        "TRICARE region": "West (tricare.mil lists Texas in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/health/health-care",
+        "label": "Military OneSource installation directory, Goodfellow AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Base Exchange, Bldg 222, 130 Valiant St, Goodfellow AFB, TX 76908",
+        "Commissary": "Commissary, Building 213, 110 Valiant St., Goodfellow AFB, TX 76908"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "To enroll": "A current immunization record and a birth certificate or proof of military or DoD dependency",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School-Age Program, Bldg 927, 113 Scherz: kindergarten to age 12",
+        "Family Child Care": "A list of certified family child care providers is available at the CDC and the Family Child Care Office; when the CDC is full it refers families to them",
+        "Child Development Center": "Bldg 906, 215 Mitchell St: ages 6 months through pre-kindergarten, with weekly care, part-day enrichment for ages 3 and 4, and hourly care by reservation up to 2 weeks ahead; for children of military members, military retirees and DoD civilians"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Goodfellow AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg. 145, 171 Valiant St",
+        "EFMP enrollment": "Exceptional Family Member Program (EFMP) Enrollment, Ross Clinic, Building 1001, 271 Ft. Richardson Avenue",
+        "EFMP family support": "Military and Family Readiness Center, Building 145, 171 Valiant Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Goodfellow AFB has no veterinarian on base; the directory suggests contacting a San Angelo veterinary clinic before you arrive, since some have limited appointments. Ask the Angelo Inn about pet-friendly rooms, and the Housing Office or your landlord about pet restrictions and deposits before you sign a lease.",
+        "Plan for the West Texas heat: never leave a pet in a vehicle, and expect airlines to limit pet transport in hot weather."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Goodfellow AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/goodfellow-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Goodfellow AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Housing Office: 325-654-3498",
+        "School liaison": "School Liaison: 325-654-1845",
+        "Visitor center": "Visitor Control Center/Pass and ID: 325-654-4122",
+        "Clinic or hospital": "Health Care Operations Squadron: 325-654-3149",
+        "Family support center": "Military and Family Readiness Center 17 FSS/FSFR: 325-654-3893",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Section: 325-654-1801"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=goodfellow-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +254,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA TX284",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX284"
       }
     },
     {
@@ -68,16 +272,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TX",
-        "city": "GAFB"
+        "city": "GAFB",
+        "state": "TX"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

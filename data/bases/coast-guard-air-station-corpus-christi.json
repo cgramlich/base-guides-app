@@ -4,9 +4,15 @@
   "name": "Coast Guard Air Station Corpus Christi",
   "short_name": "Corpus Christi",
   "branch": "U.S. Coast Guard",
-  "states": ["TX"],
+  "states": [
+    "TX"
+  ],
   "tagline": "The Coast Guard's South Texas air station, flying rescue and patrol missions over the western Gulf.",
-  "coords": { "lat": 27.69, "lng": -97.29, "label": "Corpus Christi, TX" },
+  "coords": {
+    "lat": 27.69,
+    "lng": -97.29,
+    "label": "Corpus Christi, TX"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-06-25",
   "_note": "Coast Guard Air Station Corpus Christi (on NAS Corpus Christi, South TX Gulf coast; Central time). CONUS full template (BAH MHA TX275 Corpus Christi; RentCast/SchoolDigger work). CG uses same BAH tables. SAR + patrol over the western Gulf. Medical: CG clinic + TRICARE network + access to the Navy clinic at NAS Corpus Christi. Facts verified from official sources (uscg.mil, TRICARE, CGX, Wikipedia for corroborated headline facts). Texas moved to TRICARE West in 2024; no state income tax. Medium-confidence flags: base coords (approx), off-base ZIP 78418 (Flour Bluff/Corpus Christi).",
@@ -15,16 +21,15 @@
       "id": "quick_facts",
       "title": "Quick Facts",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
-        "Branch": "U.S. Coast Guard",
-        "Location": "Corpus Christi, TX (on NAS Corpus Christi)",
-        "Role": "South Texas Coast Guard air station",
-        "Mission": "Search and rescue and patrol over the western Gulf of Mexico",
-        "Setting": "Affordable South Texas Gulf coast",
-        "Note": "Texas has no state income tax"
+        "Who to ask": "Your sponsor and the air station, before you arrive."
       },
-      "source": { "label": "Coast Guard Air Station Corpus Christi (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Corpus Christi (official)"
+      }
     },
     {
       "id": "mission",
@@ -34,7 +39,10 @@
         "Coast Guard Air Station Corpus Christi flies search-and-rescue and patrol missions over the western Gulf of Mexico, operating from NAS Corpus Christi on the South Texas coast.",
         "It's in the Corpus Christi area, an affordable Gulf-Coast city with beaches and warm weather, and no Texas state income tax."
       ],
-      "source": { "label": "Coast Guard Air Station Corpus Christi (official)", "url": "https://www.uscg.mil/" },
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Corpus Christi (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,42 +50,63 @@
       "title": "Affordable South Texas Coast Living",
       "type": "killer",
       "data": {
-        "subtitle": "The Corpus Christi area is affordable and on the Gulf. The main choice is which part of the metro fits your commute and schools, with the beach close by.",
         "intro": [
           "Corpus Christi's cost of living is low, so BAH stretches well. Coast Guard housing is limited, so most families live off base, with some access to Navy housing at NAS Corpus Christi.",
           "Where you live mostly comes down to commute and schools across Flour Bluff (near the base), the city, and the suburbs, with hurricane season a planning factor."
         ],
+        "subtitle": "The Corpus Christi area is affordable and on the Gulf. The main choice is which part of the metro fits your commute and schools, with the beach close by.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Flour Bluff sits right by NAS Corpus Christi for the shortest commute." },
-          { "who": "Family areas", "advice": "Calallen, the Southside, and Portland (across the bay) are popular with families for schools." },
-          { "who": "Beach access", "advice": "Padre Island and Mustang Island beaches are close for weekends." },
-          { "who": "Plan for storms", "advice": "It's the Gulf Coast; budget for coastal insurance and know your evacuation plan." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Flour Bluff sits right by NAS Corpus Christi for the shortest commute."
+          },
+          {
+            "who": "Family areas",
+            "advice": "Calallen, the Southside, and Portland (across the bay) are popular with families for schools."
+          },
+          {
+            "who": "Beach access",
+            "advice": "Padre Island and Mustang Island beaches are close for weekends."
+          },
+          {
+            "who": "Plan for storms",
+            "advice": "It's the Gulf Coast; budget for coastal insurance and know your evacuation plan."
+          }
         ]
       },
-      "source": { "label": "Coast Guard Air Station Corpus Christi (official)", "url": "https://www.uscg.mil/" },
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Corpus Christi (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the air station",
       "data": [
-        "The air station is on NAS Corpus Christi. Visitors without a DoD/CG ID need a visitor pass from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official site before you go."
+        "If family or guests don't have a military ID, ask the air station how visitors get on base before they come."
       ],
-      "source": { "label": "Coast Guard Air Station Corpus Christi (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Corpus Christi (official)"
+      }
     },
     {
       "id": "housing",
-      "title": "On-Base Housing",
+      "title": "Housing",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the Coast Guard housing office",
       "data": [
-        "Coast Guard family housing is limited; some families access Navy military housing at NAS Corpus Christi, and many live off base in the affordable local market.",
-        "Eligibility and availability vary, so start with the housing office for current options and waitlists."
+        "Ask your sponsor and the Coast Guard housing office what housing is open to your family, and whether there is a wait, before you sign a lease."
       ],
-      "source": { "label": "Coast Guard Air Station Corpus Christi (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Corpus Christi (official)"
+      }
     },
     {
       "id": "bah",
@@ -88,72 +117,93 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA TX275 (Corpus Christi) — Coast Guard uses the same BAH tables", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX275 (Corpus Christi) — Coast Guard uses the same BAH tables"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "78418", "label": "Flour Bluff (Corpus Christi), TX" }
+      "data": {
+        "zip": "78418",
+        "label": "Flour Bluff (Corpus Christi), TX"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Corpus Christi ISD, Flour Bluff ISD, and nearby districts (including Gregory-Portland across the bay) serve military families depending on where you live.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
-      "source": { "label": "Flour Bluff ISD (official)", "url": "https://www.flourbluffschools.net/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.flourbluffschools.net/",
+        "label": "Flour Bluff ISD (official)"
+      }
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "TX", "city": "Corpus Christi" }
+      "data": {
+        "city": "Corpus Christi",
+        "state": "TX"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
-        "Clinic": "Coast Guard clinic / Navy clinic at NAS Corpus Christi",
-        "Care": "On-base clinic care for the assigned population, with access to the Navy clinic; family care also via the TRICARE network and area hospitals",
-        "TRICARE region": "West (TriWest)"
+        "What to do": "Ask your sponsor or the air station where your family will get care, and check your TRICARE plan before you move."
       },
-      "source": { "label": "TRICARE", "url": "https://www.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.tricare.mil/",
+        "label": "TRICARE"
+      }
     },
     {
       "id": "shopping",
-      "title": "On-Base Shopping",
+      "title": "Shopping",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
-        "Exchange": "Coast Guard Exchange (CGX) / Navy Exchange at NAS Corpus Christi",
-        "Commissary": "Access to the commissary at NAS Corpus Christi"
+        "What to do": "Ask your sponsor or the air station where the nearest commissary and exchange are."
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      }
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and Corpus Christi's affordable market (no state income tax) makes buying a real option for many families."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable Corpus Christi market fits your budget for a home you like.",
+          "You're comfortable with coastal insurance and have found a place you trust."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing.",
           "You'd rather not take on coastal insurance and storm risk as an owner.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable Corpus Christi market fits your budget for a home you like.",
-          "You're comfortable with coastal insurance and have found a place you trust."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and Corpus Christi's affordable market (no state income tax) makes buying a real option for many families."
         ],
         "bottom_line": "There is no universal right answer. The area is affordable with no income tax, so buying can pencil out, but factor in Gulf Coast insurance and hurricane risk. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,15 +212,37 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Check housing", "text": "Get the housing office's read on Flour Bluff, the city, and Portland before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Texas vehicle registration, and learn the visitor process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Corpus Christi ISD, Flour Bluff ISD, or Gregory-Portland) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment and pick a network provider; the NAS Corpus Christi clinic is available for some care." }
+          {
+            "text": "Book lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Get the housing office's read on Flour Bluff, the city, and Portland before you sign anything.",
+            "title": "Check housing"
+          },
+          {
+            "text": "Handle base access and Texas vehicle registration, and learn the visitor process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Corpus Christi ISD, Flour Bluff ISD, or Gregory-Portland) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment and pick a network provider; the NAS Corpus Christi clinic is available for some care.",
+            "title": "Set up healthcare"
+          }
         ]
       }
     },
@@ -178,24 +250,58 @@
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Air Station Corpus Christi?", "a": "It's the Coast Guard's South Texas air station, flying search-and-rescue and patrol missions over the western Gulf from NAS Corpus Christi." },
-        { "q": "Do Coast Guard families get BAH?", "a": "Yes, the same BAH tables as the rest of the military. It's MHA TX275 (Corpus Christi). Texas also has no state income tax." },
-        { "q": "Where do families live?", "a": "Mostly off base. Flour Bluff is closest; Calallen, the Southside, and Portland across the bay are popular for schools. Some access Navy housing at NAS Corpus Christi." },
-        { "q": "What about hurricanes?", "a": "It's the Gulf Coast, so budget for coastal insurance and know your evacuation plan." }
+        {
+          "a": "It's the Coast Guard's South Texas air station, flying search-and-rescue and patrol missions over the western Gulf from NAS Corpus Christi.",
+          "q": "What is Air Station Corpus Christi?"
+        },
+        {
+          "a": "Yes, the same BAH tables as the rest of the military. It's MHA TX275 (Corpus Christi). Texas also has no state income tax.",
+          "q": "Do Coast Guard families get BAH?"
+        },
+        {
+          "a": "Mostly off base. Flour Bluff is closest; Calallen, the Southside, and Portland across the bay are popular for schools. Some access Navy housing at NAS Corpus Christi.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "It's the Gulf Coast, so budget for coastal insurance and know your evacuation plan.",
+          "q": "What about hurricanes?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Padre Island National Seashore", "category": "Outdoors", "blurb": "The longest stretch of undeveloped barrier island in the world.", "maps_query": "Padre Island National Seashore, TX" },
-        { "name": "USS Lexington Museum", "category": "Museum", "blurb": "A WWII aircraft carrier museum on Corpus Christi Bay.", "maps_query": "USS Lexington Museum, Corpus Christi TX" },
-        { "name": "Texas State Aquarium", "category": "Family", "blurb": "A popular aquarium on the bayfront.", "maps_query": "Texas State Aquarium, Corpus Christi TX" },
-        { "name": "Mustang Island / Port Aransas", "category": "Beach", "blurb": "Beaches and a laid-back island town nearby.", "maps_query": "Port Aransas, TX" }
-      ]
+        {
+          "name": "Padre Island National Seashore",
+          "blurb": "The longest stretch of undeveloped barrier island in the world.",
+          "category": "Outdoors",
+          "maps_query": "Padre Island National Seashore, TX"
+        },
+        {
+          "name": "USS Lexington Museum",
+          "blurb": "A WWII aircraft carrier museum on Corpus Christi Bay.",
+          "category": "Museum",
+          "maps_query": "USS Lexington Museum, Corpus Christi TX"
+        },
+        {
+          "name": "Texas State Aquarium",
+          "blurb": "A popular aquarium on the bayfront.",
+          "category": "Family",
+          "maps_query": "Texas State Aquarium, Corpus Christi TX"
+        },
+        {
+          "name": "Mustang Island / Port Aransas",
+          "blurb": "Beaches and a laid-back island town nearby.",
+          "category": "Beach",
+          "maps_query": "Port Aransas, TX"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

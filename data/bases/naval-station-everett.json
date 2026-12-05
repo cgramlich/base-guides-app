@@ -13,7 +13,6 @@
     "lng": -122.2242,
     "label": "Everett, WA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,223 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 6,500 Sailors and civil service personnel at commands.",
         "Branch": "U.S. Navy",
         "Location": "Everett, WA",
-        "Housing allowance area": "WA307",
-        "Size": "The official directory says it about 6,500 Sailors and civil service personnel at commands."
+        "Housing allowance area": "WA307"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Everett: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-station-everett",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Everett: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory's directions follow West Marine View Drive to the Naval Station Everett main gate. Newly arriving personnel can be met at the Visitor Control Center or at Building 2000; Sailors attached to a ship go straight to the ship. The Navy Support Complex at Smokey Point, 11 miles north, has the commissary, exchange and Navy Lodge.",
+        "The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, Naval Station Everett check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-station-everett",
+          "label": "Military OneSource installation directory, Naval Station Everett in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "All Navy family housing in Navy Region Northwest is privatized (Public/Private Venture) with Hunt Military Communities. Everett's family housing is Constitution Park in Lake Stevens, about 10 miles east of the station: 141 single-family homes with three to five bedrooms, each with a two-car garage. BAH covers rent and utilities, and renter's insurance with liability coverage is required.",
+        "Apply as soon as you have orders with DD Form 1746, a copy of your orders, your Page 2 and the other forms the Family Housing Office sends you; you can apply in advance. Visit the Housing Service Center (Building 2028, Room 115, 2000 West Marine View Drive) within 30 days of arrival to activate your application. Orders direct you to report there before committing to any rental or purchase.",
+        "Single Sailors: unaccompanied housing for active-duty E-4 and below, three buildings with space for 516 Sailors plus an apartment-style complex with 504 more; check in at the front desk, Building 2029. Families can stay at the Navy Lodge at Smokey Point, which is pet friendly with notice."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/housing/housing",
+        "label": "Military OneSource installation directory, Naval Station Everett housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/housing/government-housing",
+          "label": "Military OneSource installation directory, Naval Station Everett government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Naval Station Everett temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Health Clinic Everett (David R. Ray Health Center), Building 2010, 2000 West Marine View Drive",
+        "Dental": "Branch Dental Clinic in Building 2010, for active duty",
+        "Services": "Primary care for active-duty members and enrolled families: preventive care, screening, acute and chronic care for all ages, basic laboratory, radiology and pharmacy; physical therapy, mental health and optometry for active duty only",
+        "Emergency": "No ambulance or emergency services at the clinic: dial 911. Providence Medical Center in Everett has inpatient hospital care",
+        "TRICARE region": "West (tricare.mil lists Washington in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/health/health-care",
+        "label": "Military OneSource installation directory, Naval Station Everett health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, 13904 45th Avenue NE, Marysville (Smokey Point)",
+        "Commissary": "Commissary - Smokey Point, 13900 45th Ave NE, Marysville, at the Navy Support Complex 11 miles north of the station"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=ALL",
+          "label": "Military OneSource installation directory, contacts (all; the exchange is filed under Beauty/Barber Shops)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-station-everett",
+          "label": "Military OneSource installation directory, Naval Station Everett in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "Subsidized care through contracts with local Boys and Girls Clubs, YMCAs and other centers (Military Child Care in Your Neighborhood)",
+        "Request care": "Create a profile and request care at MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system; the request puts you on the wait list.",
+        "Family Child Care": "Washington-licensed, Navy-certified home providers in the local area, ages 6 weeks to 12 years",
+        "Child Development Center": "Building 1980, 2000 West Marine View Drive: NAEYC accredited, ages 6 weeks to 5 years, full-time and hourly care, capacity 162"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Naval Station Everett child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Child care": "Children with identified special needs are cared for in the child and youth programs when the care meets the child's needs, decided with the Inclusion Action Team",
+        "EFMP liaison": "Exceptional Family Member Program Liaison, Fleet and Family Support Center, Building 2000, Room 133",
+        "School liaison": "School Liaison, Building 2000, Room 156",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building 2010, 2000 West Marine View Drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Naval Station Everett child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Hunt family housing allows at most two pets per household, with a refundable pet deposit. Restricted dog breeds, including mixes, are not allowed: Pit Bull (American and English Staffordshire Bull Terriers), Rottweiler, Presa Canario, Doberman Pinscher, Chow Chow, Akita, Mastiff, Great Dane, Alaskan Malamute and wolf hybrids. Washington State and Snohomish County have their own rules on potentially dangerous dogs.",
+        "There is no veterinary clinic at Everett in the directory; the nearest military clinics listed are the Naval Base Kitsap clinic in Silverdale and the NAS Whidbey Island clinic in Oak Harbor."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-everett/housing/housing",
+        "label": "Military OneSource installation directory, Naval Station Everett housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-station-everett",
+          "label": "Military OneSource installation directory, Naval Station Everett in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Center/Government Housing: 425-304-3402",
+        "School liaison": "School Liaison: 360-328-9839",
+        "Clinic or hospital": "David R. Ray Branch Medical Clinic (Everett): 425-304-4060",
+        "Family support center": "Fleet and Family Support Center: 425-304-3735",
+        "ID card office (DEERS / RAPIDS)": "Everett ID Card Office: 425-304-4256"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-everett/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +248,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA WA307",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA WA307"
       }
     },
     {
@@ -68,16 +266,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "WA",
-        "city": "Everett"
+        "city": "Everett",
+        "state": "WA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

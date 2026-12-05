@@ -13,7 +13,6 @@
     "lng": -104.9828,
     "label": "Denver, CO"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "CO045"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-denver-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-denver-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Denver Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,57 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Housing contact": "The directory's housing card for the battalion is its S-4/Facilities Management, 621 17th St, Suite 400, Denver, CO 80203"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-denver-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "EFMP": "Tell the battalion in advance if you have an exceptional family member, so you are assigned where the needed services and education exist; the Soldier and Family Assistance Program Manager helps",
+        "TRICARE": "Several of the battalion's families are enrolled in TRICARE Prime Remote",
+        "Altitude": "The directory warns about altitude sickness: symptoms (headache, nausea, fatigue, dizziness, poor sleep) usually start 8 to 24 hours after arriving; anyone with heart or lung problems should check with a doctor before moving",
+        "TRICARE region": "West (tricare.mil lists Colorado in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-denver-battalion",
+        "label": "Military OneSource installation directory, Denver Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "S-4/Facilities Management: 303-832-8834",
+        "Family support center": "Soldier & Family Assistance Program Manager: 303-863-8362"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-denver-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +98,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CO045",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CO045"
       }
     },
     {
@@ -67,16 +116,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CO",
-        "city": "Denver"
+        "city": "Denver",
+        "state": "CO"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

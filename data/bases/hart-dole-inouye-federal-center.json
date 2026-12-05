@@ -13,7 +13,6 @@
     "lng": -85.2492,
     "label": "Battle Creek, MI"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it over 1,200 civilian, military and contract personnel.",
         "Branch": "Defense Logistics Agency",
         "Location": "Battle Creek, MI",
-        "Housing allowance area": "MI152",
-        "Size": "The official directory says it over 1,200 civilian, military and contract personnel."
+        "Housing allowance area": "MI152"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Hart-Dole-Inouye Federal Center: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/hart-dole-inouye-federal-center",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Hart-Dole-Inouye Federal Center: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,123 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover shopping. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The federal center is at 74 Washington St. N., Battle Creek. On arrival, park in the Washington Street Visitor's Parking Lot on the west side of the street, across from the center; inside the building, security staff give you a temporary parking pass.",
+        "The Common Access Card is the main credential: DoD and contractor employees swipe their CAC at the card readers at every entrance and show it to the security officer. The ID Card Office is in room 2-1-41, by appointment (book on the ID Card Office Online site) or walk-in; the directory says it no longer has a monitored phone number, so email DLA_Battle_Creek_ID_Card_Office@dla.mil with questions. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/hart-dole-inouye-federal-center",
+        "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hart-dole-inouye-federal-center/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says government housing is not available on this installation or in the community. Battle Creek has rental apartments, homes, condos, duplexes and mobile home communities; the Family Program Manager can email a relocation package and is the contact for landlord disputes or discrimination complaints.",
+        "Short-term government lodging is at the Fort Custer Education Center (Michigan National Guard), about a 10-minute drive, with single and double rooms; some local apartment complexes offer month-to-month leases. All need advance reservations."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/housing/government-housing",
+        "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/housing/housing",
+          "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Local care": "Grace Health is the primary health care provider for eligible military beneficiaries in TRICARE Prime Remote in Battle Creek; Bronson Battle Creek Hospital provides specialty care to active-duty members",
+        "TRICARE region": "East (tricare.mil lists Michigan in the East Region)",
+        "On the installation": "The directory says there are no medical or dental facilities",
+        "Nearest military facility": "Wright-Patterson Air Force Base, Dayton, Ohio"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/health/health-care",
+        "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Waiting list": "Some age groups have a waiting list, so apply as soon as you know your arrival date; military and federal families have priority",
+        "Child Development Center": "Stars & Stripes Learning Station, 100 Washington Avenue North, on the installation: run by the U.S. General Services Administration and NAEYC accredited; infant and toddler care, pre-school, kindergarten readiness, before and after school care and summer camp"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hart-dole-inouye-federal-center/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All lower Michigan counties require dog licenses and Battle Creek also requires cat licenses; you need a current rabies certificate and proof of spaying or neutering. Michigan has no quarantine for pets from overseas with a current vaccination record and an official health certificate (see https://www.michigan.gov/mdard/animals).",
+        "Most Battle Creek kennels require proof of vaccinations, including kennel cough. Ask about pets when you book temporary lodging; some places allow them and others do not."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hart-dole-inouye-federal-center/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Hart-Dole-Inouye Federal Center temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +171,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MI152",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MI152"
       }
     },
     {
@@ -68,16 +189,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MI",
-        "city": "Battle Creek"
+        "city": "Battle Creek",
+        "state": "MI"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

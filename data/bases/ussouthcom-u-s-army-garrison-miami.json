@@ -13,7 +13,6 @@
     "lng": -80.3649,
     "label": "Doral, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it SOUTHCOM: more than 2,100 military and civilian personnel.",
         "Branch": "U.S. Army",
         "Location": "Doral, FL",
-        "Housing allowance area": "FL061",
-        "Size": "The official directory says it SOUTHCOM: more than 2,100 military and civilian personnel."
+        "Housing allowance area": "FL061"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Miami: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/ussouthcom-u-s-army-garrison-miami",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Miami: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,157 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover shopping. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Visitors and anyone arriving by public transportation use Gate 2, closest to NW 97th Avenue and 33rd Street, and go to the visitor center there. Taxis and ride shares may not drive onto the garrison; they drop off and pick up at the Badging Office parking lot at Gate 2.",
+        "A guest of an access holder must show the visitor center two unexpired government-issued IDs with photo, full name, date of birth and issue and expiration dates. The sponsor parks at the visitor center and walks in with the guest; do not try to drive a guest without a valid DoD ID or guest pass through the gate.",
+        "Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/ussouthcom-u-s-army-garrison-miami",
+        "label": "Military OneSource installation directory, USAG Miami in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says privatized military housing by Cadence Communities is being built on NW 33rd St., Doral, across the street from USAG Miami, in phases: a first phase for single and unaccompanied service members projected for June/July 2026, a second phase with more single units and family duplexes and townhomes projected for December 2026, and the last phase in mid to late 2027. When complete it will have 60 two-bedroom quarters for service members and 70 to 80 family quarters, not enough for everyone assigned.",
+        "Until then, government-leased housing is only for designated key and essential personnel. The current unaccompanied housing, furnished two-bedroom apartments 2 to 5 miles from the headquarters, is being phased out from June 2026. There is no temporary lodging or transient housing at USAG Miami.",
+        "Report to the Housing Office (9301 NW 33rd Street, B1011) before you rent, lease or buy, and do not send deposits first; the directory asks newcomers to email the office at least 90 days before arrival."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami/housing/housing",
+        "label": "Military OneSource installation directory, USAG Miami housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/ussouthcom-u-s-army-garrison-miami",
+          "label": "Military OneSource installation directory, USAG Miami in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami/housing/temporary-housing",
+          "label": "Military OneSource installation directory, USAG Miami temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=ussouthcom-u-s-army-garrison-miami/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Army Health Clinic SOUTHCOM, 9301 NW 33rd Street, Suite A1040, Doral, FL (in the garrison building at SOUTHCOM headquarters)",
+        "Pharmacy": "Fills only prescriptions from the clinic's own providers for enrolled patients; others go to network pharmacies (the directory says CVS is not one)",
+        "Who it serves": "Enrolled active-duty members, adult active-duty family members and TRICARE Prime-eligible retirees and their families; behavioral health and substance use care for active duty",
+        "TRICARE region": "East (tricare.mil lists Florida in the East Region)",
+        "When the clinic is closed": "Use a TRICARE network urgent care facility; for emergencies call 911"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami/health/health-care",
+        "label": "Military OneSource installation directory, USAG Miami health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=ussouthcom-u-s-army-garrison-miami/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Child and Youth Services office, 9301 NW 33rd Street, Suite E-2111, Doral, FL",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Center": "At the CDC: before and after school care and camps for teacher planning days and spring, summer and winter breaks, with drop-off and pick-up at selected schools",
+        "Child Development Center": "Full-day program for children 6 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, USAG Miami child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Officer, 9301 NW 33rd Street, Suite E2111, Doral, FL 33172; agreements with Miami-Dade County and Broward County public schools"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=ussouthcom-u-s-army-garrison-miami/program-service=12",
+        "label": "Military OneSource installation directory, contacts: School Liaison Program"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, USAG Miami child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "USAG Miami allows properly supervised dogs on the installation. There are no veterinary services or pet boarding on the garrison.",
+        "Miami-Dade and Broward counties require rabies vaccination for dogs and cats and county registration: Miami-Dade requires a license tag for every dog older than four months, and Broward requires all dogs and cats four months or older to be registered and wear a rabies tag. There is no arrival quarantine; in Miami-Dade an animal that bites a person is quarantined for 10 days. Neither county bans a breed, but landlords may.",
+        "The new Cadence Communities housing will allow authorized pets approved by Cadence; pets are not allowed in the current unaccompanied housing."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami/moving/shipping-pets",
+        "label": "Military OneSource installation directory, USAG Miami shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/ussouthcom-u-s-army-garrison-miami/housing/housing",
+          "label": "Military OneSource installation directory, USAG Miami housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 305-437-2000",
+        "School liaison": "School Liaison: 305-437-2633",
+        "Clinic or hospital": "Army Health Clinic SOUTHCOM: 305-437-1188",
+        "ID card office (DEERS / RAPIDS)": "ID DEERS Office: 305-437-0900"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=ussouthcom-u-s-army-garrison-miami/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +205,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL061",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL061"
       }
     },
     {
@@ -68,16 +223,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Doral"
+        "city": "Doral",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

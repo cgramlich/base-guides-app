@@ -13,7 +13,6 @@
     "lng": -103.3169,
     "label": "Cannon AFB, NM"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,246 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it more than 20,000 in the Cannon community.",
         "Branch": "U.S. Air Force",
         "Location": "Cannon AFB, NM",
-        "Housing allowance area": "NM207",
-        "Size": "The official directory says it more than 20,000 in the Cannon community."
+        "Housing allowance area": "NM207"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Cannon AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/cannon-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Cannon AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The main gate is just off U.S. Highway 60-84. Arriving on U.S. Highway 70 from the south, take State Highway 467 to the Portales gate. The directory says both gates are open 24 hours.",
+        "The directory lists the Welcome/Visitors Center at Building 2220, 601 Chindit Ave. After duty hours, on weekends or holidays, contact your sponsor; lodging is the Caprock Inn, Building 1900 on Eagle Claw Blvd. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/cannon-afb",
+        "label": "Military OneSource installation directory, Cannon AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Cannon AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base family housing is privatized: Cannon Family Homes, run by Balfour Beatty Communities, with its office in Building 9982, 401 James Boatwright, Chavez Housing Area. The wait for on-base housing varies; the directory says to contact them directly about the wait and to get on the wait list.",
+        "The base Housing Office (Military Housing) helps with off-base rentals, keeps a list of available apartments and houses in the local communities, and runs a roommate finder for military members and eligible civilians who work at Cannon. You can start applying before you move through the Housing Early Assistance Tool (HEAT). The directory warns that furnished rentals are extremely limited and most landlords do not allow pets.",
+        "Dormitories are managed by Barracks/Dorm Management, Building 1285, 104 W. Cunningham. Temporary lodging is the Caprock Inn (Building 1900); families may stay in its temporary lodging facilities for up to 30 days, and PCS reservations should be made in advance."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/cannon-afb",
+        "label": "Military OneSource installation directory, Cannon AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/housing/housing",
+          "label": "Military OneSource installation directory, Cannon AFB housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Cannon AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "27th Special Operations Medical Group clinic, Building 1408, D.L. Ingram Ave: an ambulatory care clinic (no emergency room), seen by appointment",
+        "Services": "Family practice, aerospace medicine, pediatrics, life skills support, family advocacy, substance abuse, women's health, physical therapy, dietary consultations, immunizations and optometry, with a laboratory, diagnostic imaging and pharmacy",
+        "Referrals": "Care the clinic cannot give is referred to other military or civilian facilities in the area",
+        "Emergencies": "There is 24-hour ambulance service on base; the nearest emergency rooms are in Clovis and Portales",
+        "TRICARE region": "West (the directory and tricare.mil both put Cannon AFB / New Mexico in the West Region)",
+        "Water and teeth": "The area water has a high fluoride content that can affect children's teeth; treated water is free at the Water Treatment Plant, Building 336, 107 Engineers Way"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/health/health-care",
+        "label": "Military OneSource installation directory, Cannon AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES exchange, 102 W. Levitow Street, Cannon AFB, NM 88103",
+        "Shoppette": "Shoppette, 108 N. Eagle Claw, Bldg 1111",
+        "Commissary": "Commissary, 102 Levitow Ave., Bldg. 77, Cannon AFB, NM 88103"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Ages and care": "Both centers take children 6 weeks to 5 years (NAEYC accredited) and offer full-day and hourly care; fees follow a sliding scale based on total family income",
+        "School Age Care": "School Age Care Facility, Bldg. 1434, 333 D.L. Ingram: kindergarten to age 12, before and after school, with a summer camp",
+        "Child Care for PCS": "The Air Force Aid Society pays for 20 hours of care per child at both the losing and gaining base, used within 60 days, with a licensed Family Child Care provider",
+        "Child Development Center 1": "Child Development Center #1, Bldg. 1435, 335 D.L. Ingram Ave., main base",
+        "Child Development Center 2": "Chavez Child Development Center #2, Bldg. 7019, 101 James Boatwright Ave., Chavez housing area"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Cannon AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Families with members enrolled in EFMP may ask the Housing Office for housing flexibility options for a move within the United States, such as early move-in when space is available",
+        "School liaison": "School Liaison, Military & Family Readiness Center, Bldg. 1433, 331 D.L. Ingram",
+        "Before you move": "The directory warns that many medical specialists are two hours or more from Cannon, Clovis and Portales, which can affect family members with special medical needs; talk to the EFMP family support representative at your losing base or your primary care manager",
+        "EFMP enrollment": "EFMP-Medical Enrollment, Building 1408, 244 West D.L. Ingram Ave",
+        "EFMP family support": "M&FRC EFMP Family Support, Building 1433, 331 D.L. Ingram Ave"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/cannon-afb",
+        "label": "Military OneSource installation directory, Cannon AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/housing/housing",
+          "label": "Military OneSource installation directory, Cannon AFB housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Base housing follows the Air Force pet policy the directory quotes: no dogs of breeds deemed aggressive or potentially aggressive (Pit Bull, including American and English Staffordshire Bull Terrier, Rottweiler, Doberman Pinscher, Chow and wolf hybrids, including mixed breeds), and no exotic animals or farm animals. Only two dogs or cats, or one of each, per household; they wear a collar or harness with current rabies and distemper tags. Bring proof of vaccinations for each pet to the Housing Office, and register a pet you get later within 72 hours.",
+        "Clovis requires cats and dogs within city limits to be licensed and microchipped. There is no veterinary clinic and no kennel on Cannon AFB.",
+        "The Caprock Inn has a limited number of rooms that allow cats and dogs (no more than two per room), with proof of vaccinations at check-in; book early. The nearest airports for shipping pets are Lubbock and Amarillo, Texas, about two hours away; in summer, check with the airline, since pets may not fly when the tarmac is too hot."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/cannon-afb",
+        "label": "Military OneSource installation directory, Cannon AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Cannon AFB shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/cannon-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Cannon AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Government Housing: 575-904-5462",
+        "School liaison": "School Liaison: 575-904-6117",
+        "Visitor center": "Welcome/Visitors Center: 575-784-2400",
+        "Clinic or hospital": "Medical clinic, Building 1408: 575-784-2778",
+        "Family support center": "Military and Family Readiness Center: 575-784-4228",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Processing, Building 600: 575-784-2658"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=cannon-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +271,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NM207",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NM207"
       }
     },
     {
@@ -68,16 +289,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NM",
-        "city": "Cannon AFB"
+        "city": "Cannon AFB",
+        "state": "NM"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

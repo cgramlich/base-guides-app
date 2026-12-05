@@ -13,7 +13,6 @@
     "lng": -86.0093,
     "label": "Indianapolis, IN"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "IN094"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-indianapolis-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-indianapolis-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Indianapolis Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,107 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory's housing page points recruiters to the U.S. Army Recruiting Command's Leased Government Housing program (recruiting.army.mil/fhp). It is for soldiers assigned where the Basic Allowance for Housing does not cover local housing costs and military housing is not within a reasonable commute. The page says all ranks and both active duty and reserve soldiers may take part, with no credit check and no security deposit, and pets are welcome under the program's pet policy. Applications need the station's RSID and address.",
+        "The directory's housing card is the Leased Housing point of contact at Fort Knox. For stations near Scott Air Force Base, Illinois, it also lists Scott Family Housing (4570 George Washington Drive) and the Military Housing Referral Office (2351 Ash Creek Dr), both on Scott AFB."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-indianapolis-battalion/housing/housing",
+        "label": "Military OneSource installation directory, Indianapolis Recruiting Battalion housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-indianapolis-battalion/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-indianapolis-battalion/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Indiana": "Companies and stations in Indiana are in the TRICARE East Region",
+        "Illinois": "Companies and stations in Illinois are in the TRICARE West Region (TriWest)",
+        "Scott AFB": "Part of the Fairview Heights Company gets direct care at Scott Air Force Base; check with your sponsor"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-indianapolis-battalion/health/health-care",
+        "label": "Military OneSource installation directory, Indianapolis Recruiting Battalion health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Child care": "The directory says families use civilian providers through Child Care Aware of America, which handles Army fee assistance and helps find a certified provider",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-indianapolis-battalion/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Indianapolis Recruiting Battalion child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Family support": "Soldier & Family Assistance Program Manager, 9152 Kent Avenue, Indianapolis, IN 46216",
+        "EFMP enrollment": "Battalion Headquarters EFMP, 9152 Kent Ave, Ste 401B, Indianapolis, IN 46216"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-indianapolis-battalion/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-indianapolis-battalion/program-service=26",
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Leased Housing Point of Contact: 502-626-0997",
+        "Family support center": "Soldier & Family Assistance Program Manager: 317-608-4409"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-indianapolis-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +148,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA IN094",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA IN094"
       }
     },
     {
@@ -67,16 +166,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "IN",
-        "city": "Indianapolis"
+        "city": "Indianapolis",
+        "state": "IN"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

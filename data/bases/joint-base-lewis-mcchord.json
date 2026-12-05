@@ -4,9 +4,15 @@
   "name": "Joint Base Lewis-McChord",
   "short_name": "JBLM",
   "branch": "U.S. Army / U.S. Air Force",
-  "states": ["WA"],
+  "states": [
+    "WA"
+  ],
   "tagline": "Army (Lewis) and Air Force (McChord) joined south of Tacoma: I Corps, the 7th Infantry Division, and C-17 airlift in the Pacific Northwest.",
-  "coords": { "lat": 47.1, "lng": -122.58, "label": "Tacoma, WA" },
+  "coords": {
+    "lat": 47.1,
+    "lng": -122.58,
+    "label": "Tacoma, WA"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "Large Pacific Northwest joint base (Army Fort Lewis + McChord AFB, merged 2010), south of Tacoma. Facts verified from official sources (home.army.mil/lewis-mcchord, housing.af.mil, jointbaselewismcchordhousing.com, livelmh.com, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA WA311 (Tacoma) via the bah_rates single source of truth. Housing operated by Liberty Military Housing (Lewis-McChord Communities), 5,159 homes. Medium-confidence flags: base coords (approx), representative off-base ZIP 98516 (Lacey).",
@@ -16,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "Army + Air Force (joint base)",
-        "Location": "South of Tacoma, WA (Puget Sound)",
-        "Army (Lewis)": "I Corps and the 7th Infantry Division",
-        "Air Force (McChord)": "62nd Airlift Wing (C-17), with the Reserve 446th",
-        "Formed": "Fort Lewis + McChord AFB merged in 2010",
-        "Population": "One of the largest military communities on the West Coast"
+        "Branch": "U.S. Army / U.S. Air Force",
+        "Location": "Joint Base Lewis-McChord is located in the Pacific Northwest; 45 miles south of Seattle on Interstate 5",
+        "Directory address": "2140 Liggett Ave., Waller Hall (Lewis Main), Joint Base Lewis McChord WA 98433"
       },
-      "source": { "label": "Joint Base Lewis-McChord (official)", "url": "https://home.army.mil/lewis-mcchord/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-lewis-mcchord",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-lewis-mcchord",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Joint Base Lewis-McChord combines the Army's Fort Lewis and the Air Force's McChord Field, merged in 2010. The Army side is led by I Corps, a three-star headquarters overseeing forces across the Pacific, and is home to the 7th Infantry Division.",
         "The Air Force side flies the C-17 Globemaster III with the 62nd Airlift Wing and its Reserve partner, the 446th Airlift Wing. Together they make JBLM the Pacific Northwest's largest military community."
       ],
-      "source": { "label": "Joint Base Lewis-McChord (official)", "url": "https://home.army.mil/lewis-mcchord/" },
+      "source": {
+        "url": "https://home.army.mil/lewis-mcchord/",
+        "label": "Joint Base Lewis-McChord (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +57,34 @@
       "title": "Lewis or McChord, and Living in the Pacific Northwest",
       "type": "killer",
       "data": {
-        "subtitle": "JBLM joins an Army post and an Air Force field, so which side you report to plus the realities of I-5 traffic and Pacific Northwest weather shape where you settle along the south Puget Sound.",
         "intro": [
           "The base has two main centers: Lewis (Army) and McChord (Air Force). They share services but sit a few minutes apart, so which gate you use daily nudges where it makes sense to live.",
           "Life here is green and outdoorsy, with Mount Rainier on the horizon, but it rains a lot and the I-5 corridor between Olympia and Tacoma gets congested. Most families weigh commute against community as they choose between the south-end and north-end suburbs."
         ],
+        "subtitle": "JBLM joins an Army post and an Air Force field, so which side you report to plus the realities of I-5 traffic and Pacific Northwest weather shape where you settle along the south Puget Sound.",
         "recommendations": [
-          { "who": "South of base", "advice": "Lacey, Olympia, and DuPont sit just south with an easy commute and are popular with families." },
-          { "who": "North and east", "advice": "Lakewood, Puyallup, and Spanaway are close on the Tacoma side; Yelm is a quieter option to the southeast." },
-          { "who": "Beat the I-5 traffic", "advice": "Living on the same side as your gate, and near an on-ramp, makes a real difference given corridor congestion." },
-          { "who": "On-base option", "advice": "On-base housing (Liberty Military Housing, Lewis-McChord Communities) is large and convenient to both sides." }
+          {
+            "who": "South of base",
+            "advice": "Lacey, Olympia, and DuPont sit just south with an easy commute and are popular with families."
+          },
+          {
+            "who": "North and east",
+            "advice": "Lakewood, Puyallup, and Spanaway are close on the Tacoma side; Yelm is a quieter option to the southeast."
+          },
+          {
+            "who": "Beat the I-5 traffic",
+            "advice": "Living on the same side as your gate, and near an on-ramp, makes a real difference given corridor congestion."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing (Liberty Military Housing, Lewis-McChord Communities) is large and convenient to both sides."
+          }
         ]
       },
-      "source": { "label": "Joint Base Lewis-McChord (official)", "url": "https://home.army.mil/lewis-mcchord/" },
+      "source": {
+        "url": "https://home.army.mil/lewis-mcchord/",
+        "label": "Joint Base Lewis-McChord (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +92,45 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Each side of the base has its own gates off I-5. Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official JBLM site before you go."
+        "Vehicles with an adult, authorized Department of Defense (DoD) ID cardholder (age 18 or older) may enter JBLM through any open gate.",
+        "The welcome and visitors center contact is Lewis Main Liberty Gate, 5901 41st Division Dr., I-5, Exit 120A, Joint Base Lewis-McChord, WA 98433 (253-967-4794)."
       ],
-      "source": { "label": "Joint Base Lewis-McChord (official)", "url": "https://home.army.mil/lewis-mcchord/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: contacts, welcome center (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-lewis-mcchord",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: in depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "On-base family housing is privatized, operated by Liberty Military Housing (branded Lewis-McChord Communities), with roughly 5,100 homes across both sides of the base.",
-        "Eligibility and availability vary by rank and family size, so start with the Housing Division and the partner for current options and waitlists."
+        "Service members are placed on the waiting list for on-base housing based on their rank, bedroom requirements and communities chosen.",
+        "Housing office: Housing Services Office (HSO), 5128 Pendleton Ave., Joint Base Lewis-McChord, WA 98433 (253-967-3581).",
+        "Housing referral or privatized housing office: Liberty Military Housing, 5128 Pendleton Ave., Joint Base Lewis-McChord, WA 98433 (360-858-6097)."
       ],
-      "source": { "label": "JBLM housing (partner)", "url": "https://www.jointbaselewismcchordhousing.com/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-lewis-mcchord/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +141,105 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA WA311 (Tacoma)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA WA311 (Tacoma)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "98516", "label": "Lacey, WA" }
+      "data": {
+        "zip": "98516",
+        "label": "Lacey, WA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools, and the district depends on where you live. Clover Park serves Lakewood and parts of the base; North Thurston (Lacey), Yelm, Steilacoom, and Puyallup serve other popular areas.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "JBLM students who reside on Joint Base Lewis-McChord are served by the Clover Park School District.",
+        "There are six elementary schools on the base: five on Lewis Main and Lewis North and one on McChord Field.",
+        "Middle and high school students living on-base attend school off-base."
       ],
-      "source": { "label": "Clover Park School District (official)", "url": "https://www.cloverpark.k12.wa.us/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-lewis-mcchord/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "WA", "city": "Lacey" }
+      "data": {
+        "city": "Lacey",
+        "state": "WA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Madigan Army Medical Center",
         "Care": "One of the Army's largest medical centers: inpatient, emergency, and specialty care",
+        "Hospital": "Madigan Army Medical Center",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Madigan Army Medical Center (official)", "url": "https://madigan.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-lewis-mcchord",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: in-depth overview (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-lewis-mcchord/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lewis-McChord: health care (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Commissary (DeCA) on both the Lewis and McChord sides",
-        "Exchange": "Exchange (AAFES) on base"
+        "Exchange": "Exchange (AAFES) on base",
+        "Commissary": "Commissary (DeCA) on both the Lewis and McChord sides"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood, or to a side of the base.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. The Puget Sound market is solid and commute matters a lot here. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +248,196 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Madigan Army Medical Center or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Madigan Army Medical Center or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Programs": "Child Development Centers, School Age Centers, Family Child Care (certified providers in on-base homes), a Youth Center, Youth Sports and Fitness, and School Support Services",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Cascade School Age Center, 2402 Bitar Ave., Joint Base Lewis-McChord, WA 98433",
+        "Child Development Center 1": "McChord Field Child Development Centers, McChord CDC East, 578 Lincoln Blvd., Joint Base Lewis-McChord, WA 98438",
+        "Child Development Center 2": "Clarkmoor Child Development Center - Lewis Main, 2095 Bitar Ave., Joint Base Lewis-McChord, WA 98433",
+        "Child Development Center 3": "Madigan Child Development Center - Lewis Main, 6995 Jackson Ave., Joint Base Lewis-McChord, WA 98433"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-lewis-mcchord/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Support Services, 2295 S.12th St., Joint Base Lewis-McChord, WA 98433",
+        "EFMP enrollment (Army)": "Madigan Army Medical Center - Exceptional Family Member Program (EFMP), 9040 Jackson Ave, Tacoma, WA 98431",
+        "EFMP family support (Army)": "Exceptional Family Member Program - Family Support, 2013 North 3rd St, JBLM, WA 98433",
+        "EFMP (Air Force, McChord Field)": "AF EFMP-Family Support and AF EFMP-Medical Contacts (McChord Field), 100 Col Joe Jackson Blvd, Suite 1091, McChord Field, WA 98438"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Personnel living on JBLM must register their pets on arrival with the Housing Services Office and with the Veterinary Treatment Facility, 768 Warehouse Road, JBLM-McChord. Pets in base housing need proof of current rabies vaccination, a microchip, and a DAPP vaccination for dogs or FVRCP for cats. Off base, follow your city or county rules.",
+        "The Pet Brigade at 04907 Pendleton Avenue offers boarding on base, and the Holiday Inn Express Rainier Inn on Lewis Main is pet-friendly. The Veterinary Treatment Facility works by appointment only and has no emergency care."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-lewis-mcchord/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-lewis-mcchord/housing/temporary-housing",
+          "label": "Military OneSource installation directory, JBLM temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office (HSO): 253-967-3581",
+        "School liaison": "School Support Services: 253-967-7195",
+        "Visitor center": "Lewis Main Liberty Gate: 253-967-4794",
+        "Clinic or hospital": "Madigan Army Medical Center - Lewis Main: 253-968-1110",
+        "Family support center": "Armed Forces Community Service- Lewis Main: 253-967-7166",
+        "ID card office (DEERS / RAPIDS)": "ID Card Issuing Facility: 253-967-5065"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-lewis-mcchord/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's the difference between Lewis and McChord?", "a": "Lewis is the Army side (I Corps and the 7th Infantry Division); McChord is the Air Force side (62nd Airlift Wing, flying C-17s). They merged into one joint base in 2010 and sit a few minutes apart off I-5." },
-        { "q": "Where do families live?", "a": "Lacey, Olympia, and DuPont are popular to the south; Lakewood, Puyallup, and Spanaway to the north; Yelm a bit southeast. On-base housing (Liberty Military Housing) is large." },
-        { "q": "What's day-to-day life like?", "a": "Green and outdoorsy with Mount Rainier nearby, but rainy, and I-5 traffic is a real factor, so living near your gate helps." },
-        { "q": "What is the BAH area?", "a": "JBLM is MHA WA311 (Tacoma). Use the calculator above for your grade." }
+        {
+          "a": "Lewis is the Army side (I Corps and the 7th Infantry Division); McChord is the Air Force side (62nd Airlift Wing, flying C-17s). They merged into one joint base in 2010 and sit a few minutes apart off I-5.",
+          "q": "What's the difference between Lewis and McChord?"
+        },
+        {
+          "a": "Lacey, Olympia, and DuPont are popular to the south; Lakewood, Puyallup, and Spanaway to the north; Yelm a bit southeast. On-base housing (Liberty Military Housing) is large.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Green and outdoorsy with Mount Rainier nearby, but rainy, and I-5 traffic is a real factor, so living near your gate helps.",
+          "q": "What's day-to-day life like?"
+        },
+        {
+          "a": "JBLM is MHA WA311 (Tacoma). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Mount Rainier National Park", "category": "Outdoors", "blurb": "The iconic glaciated volcano and its trails, about an hour and a half from base.", "maps_query": "Mount Rainier National Park, WA" },
-        { "name": "Point Defiance Park & Zoo", "category": "Family", "blurb": "A large waterfront park in Tacoma with a zoo and aquarium.", "maps_query": "Point Defiance Park, Tacoma WA" },
-        { "name": "LeMay - America's Car Museum", "category": "Museum", "blurb": "One of the largest auto museums in the country, in Tacoma.", "maps_query": "LeMay America's Car Museum, Tacoma WA" },
-        { "name": "Northwest Trek Wildlife Park", "category": "Family", "blurb": "A drive-through wildlife park with native Northwest animals near Eatonville.", "maps_query": "Northwest Trek Wildlife Park, Eatonville WA" }
-      ]
+        {
+          "name": "Mount Rainier National Park",
+          "blurb": "The iconic glaciated volcano and its trails, about an hour and a half from base.",
+          "category": "Outdoors",
+          "maps_query": "Mount Rainier National Park, WA"
+        },
+        {
+          "name": "Point Defiance Park & Zoo",
+          "blurb": "A large waterfront park in Tacoma with a zoo and aquarium.",
+          "category": "Family",
+          "maps_query": "Point Defiance Park, Tacoma WA"
+        },
+        {
+          "name": "LeMay - America's Car Museum",
+          "blurb": "One of the largest auto museums in the country, in Tacoma.",
+          "category": "Museum",
+          "maps_query": "LeMay America's Car Museum, Tacoma WA"
+        },
+        {
+          "name": "Northwest Trek Wildlife Park",
+          "blurb": "A drive-through wildlife park with native Northwest animals near Eatonville.",
+          "category": "Family",
+          "maps_query": "Northwest Trek Wildlife Park, Eatonville WA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

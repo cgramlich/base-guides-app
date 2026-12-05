@@ -4,9 +4,15 @@
   "name": "Naval Station Norfolk",
   "short_name": "Norfolk",
   "branch": "U.S. Navy",
-  "states": ["VA"],
+  "states": [
+    "VA"
+  ],
   "tagline": "The largest naval complex in the world and the heart of the Atlantic Fleet, on Hampton Roads.",
-  "coords": { "lat": 36.9467, "lng": -76.33, "label": "Norfolk, VA (Sewells Point)" },
+  "coords": {
+    "lat": 36.9467,
+    "lng": -76.33,
+    "label": "Norfolk, VA (Sewells Point)"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-24",
   "_note": "First Navy base. Facts verified from official + well-corroborated sources (cnrma.cnic.navy.mil, portsmouth.tricare.mil, DeCA/NEX). BAH: full VA298 (Norfolk/Portsmouth) 2026 table, verified value-for-value against the official DoD 2026 BAH rate table (all locations, all pay grades, effective 2026-01-01) on 2026-06-24. Corrected 2026-11-09 from the website-page research (Base Guides/page-builder/research/norfolk-facts.md): housing is Liberty Military Housing (Lincoln renamed itself in 2021; norfolknavalhousing.com is an unofficial site still saying Lincoln), Navy Housing Service Center 757-445-2832; waterfront per NAVFAC is 13 piers and about 3,100 ship movements a year (ship counts conflict between sources, so none is given); HRBT expansion contract completion 2027; Downtown/Midtown tunnel tolls 2026; NOAA high-tide flood outlook; drive times are OSRM routing estimates with no traffic. Medium-confidence flags: base coords (approx Sewells Point), representative off-base ZIP 23505.",
@@ -16,14 +22,17 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Fleet": "Homeport for Atlantic Fleet carrier strike groups",
         "Branch": "U.S. Navy",
-        "Location": "Sewells Point, Norfolk, VA (Hampton Roads)",
-        "Known as": "Largest naval complex in the world",
-        "Waterfront": "13 piers, about 3,100 ship movements a year (NAVFAC)",
         "Airfield": "Chambers Field (about 134 aircraft, 11 hangars)",
-        "Fleet": "Homeport for Atlantic Fleet carrier strike groups"
+        "Known as": "Largest naval complex in the world",
+        "Location": "Sewells Point, Norfolk, VA (Hampton Roads)",
+        "Waterfront": "13 piers, about 3,100 ship movements a year (NAVFAC)"
       },
-      "source": { "label": "Naval Station Norfolk (official); NAVFAC for the waterfront", "url": "https://cnrma.cnic.navy.mil/Installations/NAVSTA-Norfolk/" },
+      "source": {
+        "url": "https://cnrma.cnic.navy.mil/Installations/NAVSTA-Norfolk/",
+        "label": "Naval Station Norfolk (official); NAVFAC for the waterfront"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -34,7 +43,10 @@
         "Naval Station Norfolk is the largest naval complex in the world, occupying Sewells Point where the Elizabeth River and the James meet the Chesapeake Bay. It is the center of gravity for the U.S. Atlantic Fleet.",
         "Its 13 piers handle about 3,100 ship movements a year, from aircraft carriers and submarines to surface combatants and Military Sealift Command vessels, plus the air operations at the adjacent Chambers Field. For a huge share of the Navy, a Norfolk tour is simply part of the career."
       ],
-      "source": { "label": "Naval Station Norfolk (official); NAVFAC Norfolk NS", "url": "https://cnrma.cnic.navy.mil/Installations/NAVSTA-Norfolk/" },
+      "source": {
+        "url": "https://cnrma.cnic.navy.mil/Installations/NAVSTA-Norfolk/",
+        "label": "Naval Station Norfolk (official); NAVFAC Norfolk NS"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -42,20 +54,38 @@
       "title": "Which Side of the Water? The Hampton Roads Commute",
       "type": "killer",
       "data": {
-        "subtitle": "Hampton Roads is a cluster of cities wrapped around the water. For a sailor at Norfolk, where you live decides whether your daily commute includes a tunnel, and the tunnels here are famous for traffic.",
         "intro": [
           "The base sits at Sewells Point in north Norfolk, on the 'Southside' of Hampton Roads. The region is really several cities knit together by bridges and tunnels, so the neighborhood you pick sets your commute for the entire tour.",
           "The single biggest factor is the Hampton Roads Bridge-Tunnel (HRBT) on Interstate 64, the link to the Peninsula. It is being widened, with contract completion set for 2027, and a backup there can stall the whole drive. Living on the Peninsula, in Hampton or Newport News, makes the HRBT part of your routine. Portsmouth and Suffolk usually mean a tolled tunnel instead."
         ],
+        "subtitle": "Hampton Roads is a cluster of cities wrapped around the water. For a sailor at Norfolk, where you live decides whether your daily commute includes a tunnel, and the tunnels here are famous for traffic.",
         "recommendations": [
-          { "who": "Shortest commute", "advice": "Live in Norfolk itself. From Ghent the drive is about 20 minutes with no traffic by a map estimate, with no tunnel." },
-          { "who": "Suburban feel, still no tunnel", "advice": "Virginia Beach (Kempsville) and Chesapeake (Greenbrier, Great Bridge) are about 25 to 35 minutes with no traffic, with no tunnel crossing." },
-          { "who": "Portsmouth and Suffolk", "advice": "The Downtown and Midtown tunnels are tolled: in 2026, $3.40 each way at peak times and $2.42 off-peak with E-ZPass, rising to $3.52 and $2.50 on January 1, 2027, and more without E-ZPass. There is no military discount." },
-          { "who": "Think hard before the Peninsula", "advice": "Hampton and Newport News can be more affordable, but a daily HRBT crossing through a work zone is the least predictable commute in the region." },
-          { "who": "Check flood risk", "advice": "NOAA expects 23 to 27 high-tide flood days at Sewells Point between May 2026 and April 2027. Look up any address in Virginia's VFRIS flood map and price flood insurance before you offer." }
+          {
+            "who": "Shortest commute",
+            "advice": "Live in Norfolk itself. From Ghent the drive is about 20 minutes with no traffic by a map estimate, with no tunnel."
+          },
+          {
+            "who": "Suburban feel, still no tunnel",
+            "advice": "Virginia Beach (Kempsville) and Chesapeake (Greenbrier, Great Bridge) are about 25 to 35 minutes with no traffic, with no tunnel crossing."
+          },
+          {
+            "who": "Portsmouth and Suffolk",
+            "advice": "The Downtown and Midtown tunnels are tolled: in 2026, $3.40 each way at peak times and $2.42 off-peak with E-ZPass, rising to $3.52 and $2.50 on January 1, 2027, and more without E-ZPass. There is no military discount."
+          },
+          {
+            "who": "Think hard before the Peninsula",
+            "advice": "Hampton and Newport News can be more affordable, but a daily HRBT crossing through a work zone is the least predictable commute in the region."
+          },
+          {
+            "who": "Check flood risk",
+            "advice": "NOAA expects 23 to 27 high-tide flood days at Sewells Point between May 2026 and April 2027. Look up any address in Virginia's VFRIS flood map and price flood insurance before you offer."
+          }
         ]
       },
-      "source": { "label": "VDOT HRBT Expansion; Elizabeth River Crossings 2026 tolls; NOAA high tide flooding outlook", "url": "https://www.vdot.virginia.gov/projects/major-projects/64expresslanes/" },
+      "source": {
+        "url": "https://www.vdot.virginia.gov/projects/major-projects/64expresslanes/",
+        "label": "VDOT HRBT Expansion; Elizabeth River Crossings 2026 tolls; NOAA high tide flooding outlook"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -67,7 +97,10 @@
         "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID, arranged through the installation's Visitor Control Center.",
         "Gate hours and visitor requirements change, so confirm the current details on the official Naval Station Norfolk site before you go."
       ],
-      "source": { "label": "Naval Station Norfolk gate hours (official)", "url": "https://cnrma.cnic.navy.mil/Installations/NAVSTA-Norfolk/About/Gate-Hours/" },
+      "source": {
+        "url": "https://cnrma.cnic.navy.mil/Installations/NAVSTA-Norfolk/About/Gate-Hours/",
+        "label": "Naval Station Norfolk gate hours (official)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -78,7 +111,10 @@
         "On-base family housing at Naval Station Norfolk is privatized and run by Liberty Military Housing, which was called Lincoln Military Housing until 2021. Liberty lists more than 1,600 family homes for Naval Station Norfolk.",
         "Ask the Navy Housing Service Center how to apply and what the current wait is: 757-445-2832 (toll-free 1-800-628-7510), 7924 14th Street, Norfolk, 7:30 a.m. to 4 p.m. on weekdays."
       ],
-      "source": { "label": "Liberty Military Housing, Naval Station Norfolk; Military OneSource housing", "url": "https://livelmh.com/installations/naval-station-norfolk/overview/" },
+      "source": {
+        "url": "https://livelmh.com/installations/naval-station-norfolk/overview/",
+        "label": "Liberty Military Housing, Naval Station Norfolk; Military OneSource housing"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -90,74 +126,105 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA VA298 (Norfolk/Portsmouth)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298 (Norfolk/Portsmouth)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "23505", "label": "Norfolk, VA" }
+      "data": {
+        "zip": "23505",
+        "label": "Norfolk, VA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district in Hampton Roads, so children attend the local civilian public schools. On and near the base, that is Norfolk Public Schools.",
-        "Because families spread across Norfolk, Virginia Beach, Chesapeake, Portsmouth, and Suffolk, and each city runs its own school division, your assigned schools depend entirely on your address. Confirm the division and campus for any neighborhood you are considering."
+        "There are no DOD Schools or private schools on any of the installations in the Hampton Roads region.",
+        "The School Liaison is located at 9475 Bacon Avenue, Bldg. C-9, Rm. 129B, Norfolk, VA 23511-0001 and can be reached at 757-445-0350."
       ],
-      "source": { "label": "Norfolk Public Schools (official)", "url": "https://www.npsk12.com/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-norfolk/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Norfolk: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "VA", "city": "Norfolk" }
+      "data": {
+        "city": "Norfolk",
+        "state": "VA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Naval Medical Center Portsmouth (NMCP)",
-        "Address": "620 John Paul Jones Circle, Portsmouth, VA 23708",
-        "On base": "NAVSTA Norfolk Branch Health Clinic",
-        "Distinction": "Oldest naval hospital in the U.S. (since 1830)",
-        "TRICARE region": "East (Humana Military)"
+        "Hospital": "Naval Medical Center Portsmouth, 620 John Paul Jones Cir, Portsmouth, VA 23708-2197 (757-953-5000)",
+        "TRICARE region": "East"
       },
-      "source": { "label": "Naval Medical Center Portsmouth (official)", "url": "https://portsmouth.tricare.mil/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Norfolk: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Naval Station Norfolk Commissary (DeCA)",
-        "Exchange": "Navy Exchange (NEX) Norfolk, one of the largest in the Navy"
+        "Exchange": "Navy Exchange (NEX) Norfolk, one of the largest in the Navy",
+        "Commissary": "Naval Station Norfolk Commissary (DeCA)"
       },
-      "source": { "label": "DeCA Commissary - Naval Station Norfolk", "url": "https://corp.commissaries.com/shopping/store-locations/norfolk-nb" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-station-norfolk",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Norfolk: in-depth overview (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=3",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Norfolk: contacts, commissary (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. Run your BAH against the rent and home prices above, weigh your tour length and the local market, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -166,40 +233,199 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "About the programs": "The DoD-certified CDC has full-time weekly care for children 6 weeks through five years, including preschool and pre-kindergarten, and drop-in care when space allows; School Age Care serves children to 12 years",
+        "Child Development Center": "Child Development Center (Willoughby), 8800 O'conner Crescent, Bldg WB-200, Norfolk, VA 23511"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-norfolk/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-norfolk/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NS Norfolk child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 9475 Bacon Ave., Bldg C-9 Room 129 B, Norfolk, VA 23511",
+        "EFMP enrollment": "Naval Medical Center Portsmouth - EFMP Enrollment, 620 John Paul Jones Circle, Bldg 3, 2nd Floor, Central Screening Committee (Code 0465C), Portsmouth, VA 23708",
+        "EFMP family support": "Exceptional Family Member Liaison FFSC Norfolk, 7928 14th Street, Suite 102, Bldg. SDA 344, Norfolk, VA 23505-1219"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Government housing allows two pets per family, with breed and animal restrictions; check with the housing manager for permission and insurance requirements. Military leased housing can differ: Midway Manor has some no-pet units. The 30-day unaccompanied housing for newly reporting officers does not allow pets.",
+        "Pet licensing depends on the city you live in (Norfolk, Virginia Beach, Hampton, Newport News or Chesapeake). Navy Lodges accept pets up to 50 pounds, and the Navy Gateway Inns and Suites is pet friendly. The directory lists Norfolk Branch Veterinary Services in Building U-239, 1100 Tower Street."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-norfolk/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NS Norfolk shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-norfolk/housing/government-housing",
+          "label": "Military OneSource installation directory, NS Norfolk government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-norfolk/housing/housing",
+          "label": "Military OneSource installation directory, NS Norfolk housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-norfolk/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NS Norfolk temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Housing Service Center: 757-445-2832",
+        "School liaison": "School Liaison: 757-445-0350",
+        "Clinic or hospital": "Naval Medical Center Portsmouth: 757-953-5000",
+        "Family support center": "Fleet and Family Support Center: 757-444-2102",
+        "ID card office (DEERS / RAPIDS)": "Navy Exchange ID / CAC Card Processing: 757-444-8263"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-norfolk/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-          {"q": "Which side of the water should I live on?", "a": "Families who want a predictable drive usually live on the Southside without a tunnel: Norfolk, Virginia Beach or Chesapeake. See the commute section above."},
-          {"q": "Do the tunnels charge tolls?", "a": "The Downtown and Midtown tunnels between Portsmouth and Norfolk do: $3.40 at peak and $2.42 off-peak with E-ZPass in 2026, rising to $3.52 and $2.50 on January 1, 2027, with no military discount. The HRBT's general lanes are free; it is being widened until 2027."},
-          {"q": "Who runs on-base housing?", "a": "Liberty Military Housing (formerly Lincoln Military Housing). Call the Navy Housing Service Center at 757-445-2832."},
-          {"q": "What is the BAH area?", "a": "Naval Station Norfolk is MHA VA298 (Norfolk/Portsmouth). Use the calculator above for your grade."}
+        {
+          "a": "Families who want a predictable drive usually live on the Southside without a tunnel: Norfolk, Virginia Beach or Chesapeake. See the commute section above.",
+          "q": "Which side of the water should I live on?"
+        },
+        {
+          "a": "The Downtown and Midtown tunnels between Portsmouth and Norfolk do: $3.40 at peak and $2.42 off-peak with E-ZPass in 2026, rising to $3.52 and $2.50 on January 1, 2027, with no military discount. The HRBT's general lanes are free; it is being widened until 2027.",
+          "q": "Do the tunnels charge tolls?"
+        },
+        {
+          "a": "Liberty Military Housing (formerly Lincoln Military Housing). Call the Navy Housing Service Center at 757-445-2832.",
+          "q": "Who runs on-base housing?"
+        },
+        {
+          "a": "Naval Station Norfolk is MHA VA298 (Norfolk/Portsmouth). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Nauticus & Battleship Wisconsin", "category": "Waterfront", "blurb": "A maritime science center on the Norfolk waterfront, home to the battleship USS Wisconsin.", "maps_query": "Nauticus, Norfolk VA" },
-        { "name": "Chrysler Museum of Art", "category": "Museum", "blurb": "A well-regarded art museum in Norfolk's Ghent district, free to enter.", "maps_query": "Chrysler Museum of Art, Norfolk VA" },
-        { "name": "Norfolk Botanical Garden", "category": "Outdoors", "blurb": "A large garden next to the airport, just minutes from the base.", "maps_query": "Norfolk Botanical Garden, VA" },
-        { "name": "Virginia Beach Oceanfront", "category": "Day trip", "blurb": "The classic boardwalk and beach, about a half hour southeast on a clear day.", "maps_query": "Virginia Beach Oceanfront Boardwalk, VA" }
-      ]
+        {
+          "name": "Nauticus & Battleship Wisconsin",
+          "blurb": "A maritime science center on the Norfolk waterfront, home to the battleship USS Wisconsin.",
+          "category": "Waterfront",
+          "maps_query": "Nauticus, Norfolk VA"
+        },
+        {
+          "name": "Chrysler Museum of Art",
+          "blurb": "A well-regarded art museum in Norfolk's Ghent district, free to enter.",
+          "category": "Museum",
+          "maps_query": "Chrysler Museum of Art, Norfolk VA"
+        },
+        {
+          "name": "Norfolk Botanical Garden",
+          "blurb": "A large garden next to the airport, just minutes from the base.",
+          "category": "Outdoors",
+          "maps_query": "Norfolk Botanical Garden, VA"
+        },
+        {
+          "name": "Virginia Beach Oceanfront",
+          "blurb": "The classic boardwalk and beach, about a half hour southeast on a clear day.",
+          "category": "Day trip",
+          "maps_query": "Virginia Beach Oceanfront Boardwalk, VA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

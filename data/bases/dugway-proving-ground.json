@@ -13,7 +13,6 @@
     "lng": -112.6403,
     "label": "Dugway, UT"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,215 @@
         "Housing allowance area": "ZZ790"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Dugway Proving Ground: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory says Dugway Proving Ground is a closed post. Access is limited, visitors must have a sponsor, and visitors undergo a background check before they are granted access.",
+        "Contract guards at the main gate can help with directions. Civilian employees and contractors who arrive after working hours or on a weekend must make sure their employer has put them on the access entry roster. Pass and ID is at 5910 Stark Rd.",
+        "Dugway is the most remote duty station in the continental United States, the directory says: the last vehicle services are about 70 miles out, the side roads are unlit, and cattle and wildlife are often on them. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/dugway-proving-ground",
+        "label": "Military OneSource installation directory, Dugway Proving Ground in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Dugway Proving Ground check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "All military personnel must live on post at Dugway, so the Basic Allowance for Housing does not apply. The housing is government-owned and government-managed; military and key and essential personnel are normally assigned to the Mountain View units. The directory says soldiers almost never wait for housing; civilian employees may wait a short time.",
+        "Homes range from studio apartments to six-bedroom houses. Apartments are furnished, houses are not. Power, heat, cooling, water, sewer and trash are included; AT&T is the only cell provider on post. Furnished and unfurnished bachelor quarters are available to unaccompanied service members and Dugway employees.",
+        "Housing priority is active-duty soldiers, then Department of War employees, then Dugway contractors. Contact the Family Housing Office, 5031 Fifth Avenue, as soon as you start planning the move. Civilians and contractors may live off post; the nearest major town, Tooele, is about a 60-minute drive.",
+        "Until your quarters are ready, the IHG Army Hotels Desert Lodge on post has rooms; after hours, guests with reservations pick up keys at the police station, Building 5240."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/housing/housing",
+        "label": "Military OneSource installation directory, Dugway Proving Ground housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/housing/government-housing",
+          "label": "Military OneSource installation directory, Dugway Proving Ground government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Dugway Proving Ground temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On post": "U.S. Army Dugway Occupational Health Clinic, 5116 Kister Avenue: limited services, emergency care on call 24 hours; no general medical care, pharmacy or dental services",
+        "TRICARE": "Soldiers must enroll in TRICARE Prime Remote; military members and families use it in Tooele, Salt Lake City or at the clinic on Hill Air Force Base",
+        "TRICARE region": "West (tricare.mil lists Utah in the West Region)",
+        "Pharmacy and dental": "In Tooele (about 40 miles) or at Hill AFB",
+        "Nearest military clinic": "U.S. Air Force Clinic, Hill AFB, Layton, about 110 miles northeast: outpatient care; specialty and overnight hospital care go to civilian medical centers"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/health/health-care",
+        "label": "Military OneSource installation directory, Dugway Proving Ground health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES service station, 5440 Valdez Circle, Dugway, UT 84022",
+        "Commissary": "Dugway Commissary (DeCA), Bldg. 5114, East Knight Street (DeCA gives Second Street), Dugway, UT 84022"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/dugway-pg",
+          "label": "DeCA, Dugway PG commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Who may use it": "Active-duty, Department of War personnel and contractors affiliated with Dugway",
+        "Family Child Care": "None at Dugway (the directory says so)",
+        "School Age Services": "Bldg 5124: before and after school and full days during school breaks, for 1st to 5th grade; children are escorted to and from the Dugway School",
+        "Child Development Center": "Child Development Center, 5124 Kister Avenue: full-day, part-day preschool (2 and 4 day) and hourly care for children 6 weeks to 5 years; the preschool is NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Dugway Proving Ground child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Families with special needs should contact the housing office for help",
+        "On post": "The directory says there are no special needs resources on the installation and limited resources in Tooele County; soldiers with exceptional family members should discuss the assignment before arrival",
+        "School liaison": "School Liaison, 5124 Kister Ave, Room 208",
+        "EFMP coordinator": "EFMP Program Coordinator, 5124 Kister Avenue, Bldg 5124, Room 233"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/health/health-care",
+        "label": "Military OneSource installation directory, Dugway Proving Ground health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/housing/government-housing",
+          "label": "Military OneSource installation directory, Dugway Proving Ground government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The IHG Army Hotels Desert Lodge on post has designated pet rooms; a shot record and registration are required and the lodge charges pet fees. The directory lists no veterinary clinic on Dugway."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dugway-proving-ground/housing/temporary-housing",
+        "label": "Military OneSource installation directory, Dugway Proving Ground temporary housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office: 435-849-3231",
+        "School liaison": "School Liaison: 435-831-2270",
+        "Clinic or hospital": "U.S. Army Health Clinic Personnel: 435-831-2211",
+        "Family support center": "Army Community Service: 435-831-2260",
+        "ID card office (DEERS / RAPIDS)": "Pass and ID: 435-831-2718"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=dugway-proving-ground/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +245,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA ZZ790",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ZZ790"
       }
     },
     {
@@ -67,16 +263,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "UT",
-        "city": "Dugway"
+        "city": "Dugway",
+        "state": "UT"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,10 +4,15 @@
   "name": "Joint Base Elmendorf-Richardson",
   "short_name": "JBER",
   "branch": "U.S. Air Force / U.S. Army",
-  "states": ["AK"],
-  "region": "OCONUS",
+  "states": [
+    "AK"
+  ],
   "tagline": "Alaska's joint base in Anchorage: the 11th Airborne Division, the 3rd Wing and Alaskan Command.",
-  "coords": { "lat": 61.25, "lng": -149.79, "label": "Anchorage, AK" },
+  "coords": {
+    "lat": 61.25,
+    "lng": -149.79,
+    "label": "Anchorage, AK"
+  },
   "tz": "America/Anchorage",
   "last_full_review": "2026-11-14",
   "_note": "Alaska joint base (Elmendorf AFB + Fort Richardson, merged 2010) inside the Municipality of Anchorage. Marked OCONUS but BAH-rated: MHA AK404 (Anchorage), so the full live template stays. Housing: Aurora Military Housing (JL Properties and Hunt), 3,262 family units. Schools: Anchorage School District runs the three elementary schools on base; the Mat-Su district enrolls families in Palmer and Wasilla; no DoDEA. Corrected 2026-11-14 from Military OneSource, Aurora, the Alaska PFD Division, Alaska DMV, DeCA, UAF Earthquake Center, Alaska Public Media and ADN (page-builder research/jber-facts.md). Gate hours and hospital details rest on search summaries (jber.jb.mil and the TRICARE site refuse automated readers). Medium-confidence flags: base coords (approx), off-base ZIP 99504.",
@@ -17,14 +22,17 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "Air Force + Army (joint base)",
-        "Location": "Inside the Municipality of Anchorage, AK",
         "Army": "11th Airborne Division ('Arctic Angels')",
+        "Branch": "Air Force + Army (joint base)",
+        "Region": "Alaska (BAH-rated; ask finance about the cost-of-living allowance)",
+        "Location": "Inside the Municipality of Anchorage, AK",
         "Air Force": "3rd Wing (and the 673d Air Base Wing as host)",
-        "Also hosts": "Alaskan Command, Alaskan NORAD Region, 11th Air Force",
-        "Region": "Alaska (BAH-rated; ask finance about the cost-of-living allowance)"
+        "Also hosts": "Alaskan Command, Alaskan NORAD Region, 11th Air Force"
       },
-      "source": { "label": "Military OneSource, JBER overview", "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-elmendorf-richardson-jber" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-elmendorf-richardson-jber",
+        "label": "Military OneSource, JBER overview"
+      },
       "verified": "2026-11-14"
     },
     {
@@ -35,7 +43,10 @@
         "Joint Base Elmendorf-Richardson combines the Air Force's Elmendorf and the Army's Fort Richardson, merged in 2010, on the edge of Anchorage. The Army side is home to the 11th Airborne Division (the 'Arctic Angels'), and the Air Force side flies with the 3rd Wing.",
         "JBER hosts Alaskan Command, the Alaskan NORAD Region and Eleventh Air Force. Military OneSource counts a military-affiliated community of over 40,000 people, more than 10% of the local population."
       ],
-      "source": { "label": "Military OneSource, JBER overview", "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-elmendorf-richardson-jber" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-elmendorf-richardson-jber",
+        "label": "Military OneSource, JBER overview"
+      },
       "verified": "2026-11-14"
     },
     {
@@ -43,19 +54,34 @@
       "title": "Anchorage, Eagle River or the Mat-Su Valley?",
       "type": "killer",
       "data": {
-        "subtitle": "The area you live in sets the school district, the sales tax and the winter commute.",
         "intro": [
           "The Municipality of Anchorage says Eagle River and Chugiak are part of it, and their high schools are Anchorage School District schools; Anchorage had no city sales tax when we checked. Military OneSource says the Mat-Su district enrolls JBER families living in Palmer or Wasilla. Wasilla's city sales tax is 2.5%, and Palmer raised its rate from 3% to 4% on April 1, 2026, a temporary increase through October 31, 2027.",
           "Our drive times from Eagle River and the Mat-Su Valley are to Richardson Gate, which the base lists as open 24 hours. Alaska has no state income tax (Alaska Tax Facts). The 2026 Permanent Fund Dividend is $1,200; the amount changes each year, a family arriving now would first qualify for a later year's, and claiming it means making Alaska your legal residence."
         ],
+        "subtitle": "The area you live in sets the school district, the sales tax and the winter commute.",
         "recommendations": [
-          { "who": "On-base convenience", "advice": "Aurora Military Housing (JL Properties and Hunt) counts 3,262 family housing units. Military OneSource lists no pet, move-in or application fee and a utility program; ask Aurora what it covers." },
-          { "who": "Anchorage and Eagle River", "advice": "Muldoon and downtown Anchorage are about 7 to 10 minutes from Boniface Gate, and Eagle River about 11 from Richardson Gate (estimates, no traffic). Confirm the zoned school for any address." },
-          { "who": "The Mat-Su Valley", "advice": "Wasilla and Palmer are about 43 minutes from Richardson Gate (estimates, no traffic), with the Mat-Su Borough School District and city sales tax." },
-          { "who": "Plan for winter and quakes", "advice": "Enstar says gas heating bills will likely rise in future winters, and the 2018 magnitude 7.1 earthquake caused significant damage in Anchorage, Eagle River and the Mat-Su Valley. Ask about heating costs and the foundation." }
+          {
+            "who": "On-base convenience",
+            "advice": "Aurora Military Housing (JL Properties and Hunt) counts 3,262 family housing units. Military OneSource lists no pet, move-in or application fee and a utility program; ask Aurora what it covers."
+          },
+          {
+            "who": "Anchorage and Eagle River",
+            "advice": "Muldoon and downtown Anchorage are about 7 to 10 minutes from Boniface Gate, and Eagle River about 11 from Richardson Gate (estimates, no traffic). Confirm the zoned school for any address."
+          },
+          {
+            "who": "The Mat-Su Valley",
+            "advice": "Wasilla and Palmer are about 43 minutes from Richardson Gate (estimates, no traffic), with the Mat-Su Borough School District and city sales tax."
+          },
+          {
+            "who": "Plan for winter and quakes",
+            "advice": "Enstar says gas heating bills will likely rise in future winters, and the 2018 magnitude 7.1 earthquake caused significant damage in Anchorage, Eagle River and the Mat-Su Valley. Ask about heating costs and the foundation."
+          }
         ]
       },
-      "source": { "label": "Military OneSource, JBER education", "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/education/education" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/education/education",
+        "label": "Military OneSource, JBER education"
+      },
       "verified": "2026-11-14"
     },
     {
@@ -66,7 +92,10 @@
         "The base's access page lists Boniface Gate and Richardson Gate as open 24 hours; the Muldoon, Post Road and Government Hill gates keep set hours. Our drive times from Eagle River and the Mat-Su Valley are to Richardson Gate.",
         "Visitors requesting unescorted access need a REAL ID-compliant ID, per the base. Gate hours and visitor rules change, so confirm them before you go."
       ],
-      "source": { "label": "JBER base access (read in search results)", "url": "https://www.jber.jb.mil/Info/Base-Access" },
+      "source": {
+        "url": "https://www.jber.jb.mil/Info/Base-Access",
+        "label": "JBER base access (read in search results)"
+      },
       "verified": "2026-11-14"
     },
     {
@@ -77,7 +106,10 @@
         "Aurora Military Housing, a partnership of JL Properties and Hunt, says it is responsible for 3,262 family housing units on JBER. Military OneSource lists no pet, move-in or application fee, a utility program (ask Aurora what it covers), snow removal and offices on both the Elmendorf and Richardson sides.",
         "Incoming members not in the dorms must visit the Military Housing Office within two duty days of arrival (Richardson: Building 600, Room 106, 907-384-3907). You can apply to Aurora before you arrive (contact address 8517 20th Street, 907-552-1797). Family housing assignment isn't mandatory, except for key and essential positions."
       ],
-      "source": { "label": "Military OneSource, JBER housing", "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/housing/housing" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/housing/housing",
+        "label": "Military OneSource, JBER housing"
+      },
       "verified": "2026-11-14"
     },
     {
@@ -89,14 +121,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA AK404 (Anchorage)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AK404 (Anchorage)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "99504", "label": "Anchorage, AK" }
+      "data": {
+        "zip": "99504",
+        "label": "Anchorage, AK"
+      }
     },
     {
       "id": "schools",
@@ -106,25 +144,34 @@
         "Military OneSource says there are no DoDEA schools on JBER. The Anchorage School District runs the three elementary schools on base, with middle and high schools off base, and the Mat-Su Borough School District enrolls JBER families living in Palmer or Wasilla.",
         "Your assigned school depends on your address. The School Liaison is at 600 Richardson Drive, Building 600, 907-384-1505, Monday to Friday 7:30 a.m. to 4:30 p.m."
       ],
-      "source": { "label": "Military OneSource, JBER education", "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/education/education" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/education/education",
+        "label": "Military OneSource, JBER education"
+      },
       "verified": "2026-11-14"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "AK", "city": "Anchorage" }
+      "data": {
+        "city": "Anchorage",
+        "state": "AK"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "JBER hospital, run by the 673d Medical Group",
         "Care": "TRICARE's JBER site describes inpatient care and a labor and delivery unit, and an older base page lists a 24-hour emergency department; confirm services there",
+        "Hospital": "JBER hospital, run by the 673d Medical Group",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "TRICARE, JBER hospital", "url": "https://elmendorfrichardson.tricare.mil/" },
+      "source": {
+        "url": "https://elmendorfrichardson.tricare.mil/",
+        "label": "TRICARE, JBER hospital"
+      },
       "verified": "2026-11-14"
     },
     {
@@ -132,29 +179,36 @@
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "5800 Westover Ave., 907-213-6455; Monday to Saturday 8 a.m. to 8 p.m., Sunday 8 a.m. to 7 p.m. (DeCA)",
-        "Exchange": "JBER Exchange (AAFES / BX)"
+        "Exchange": "JBER Exchange (AAFES / BX)",
+        "Commissary": "5800 Westover Ave., 907-213-6455; Monday to Saturday 8 a.m. to 8 p.m., Sunday 8 a.m. to 7 p.m. (DeCA)"
       },
-      "source": { "label": "DeCA, JBER commissary", "url": "https://corp.commissaries.com/node/903" },
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations/jber-anchorage-commissary",
+        "label": "DeCA, JBER commissary (store page, read 2026-11-23)"
+      },
       "verified": "2026-11-14"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "You've checked heating costs, the foundation and the winter drive for the exact address.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn Anchorage and the winters before committing.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Typical rents ($1,843 in Wasilla to $2,384 in Eagle River, Zillow, September 2026) sit below E-5 BAH with dependents ($2,874)."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "You've checked heating costs, the foundation and the winter drive for the exact address.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. Zillow's typical home value rose 5% to 7% across Anchorage, Eagle River, Chugiak, Wasilla and Palmer in the year to September 2026, and Stacker, citing Redfin, put the Anchorage area at about 2 months of supply in early 2026. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -163,42 +217,200 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An Alaska PCS has extra logistics, even though it's a U.S. state. Start these early."],
+        "intro": [
+          "An Alaska PCS has extra logistics, even though it's a U.S. state. Start these early."
+        ],
         "steps": [
-          { "title": "Plan your vehicle and household goods", "text": "Alaska shipments take time; arrange your vehicle and household-goods shipment early, and plan interim transportation until they arrive." },
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current so TRICARE and base access work. Confirm your cost-of-living allowance (COLA)." },
-          { "title": "Start with the Housing Office", "text": "Visit the Military Housing Office within two duty days of arrival (unless you're in the dorms), and apply to Aurora before you arrive if you want base housing." },
-          { "title": "Enroll the kids in school", "text": "Call the School Liaison (907-384-1505). Families in Palmer or Wasilla use the Mat-Su district; otherwise contact the Anchorage School District early and bring records and immunizations." },
-          { "title": "Gear up for winter and set up healthcare", "text": "Plan for cold-weather gear and studded tires, and update TRICARE so you can be seen at the JBER hospital or network providers." }
+          {
+            "text": "Alaska shipments take time; arrange your vehicle and household-goods shipment early, and plan interim transportation until they arrive.",
+            "title": "Plan your vehicle and household goods"
+          },
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current so TRICARE and base access work. Confirm your cost-of-living allowance (COLA).",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Visit the Military Housing Office within two duty days of arrival (unless you're in the dorms), and apply to Aurora before you arrive if you want base housing.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Call the School Liaison (907-384-1505). Families in Palmer or Wasilla use the Mat-Su district; otherwise contact the Anchorage School District early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Plan for cold-weather gear and studded tires, and update TRICARE so you can be seen at the JBER hospital or network providers.",
+            "title": "Gear up for winter and set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Flexible care in Family Child Care homes: full day, hourly, before and after school, extended (overnight and weekend) and special needs care, on and off post",
+        "School Age Centers": "Ketchikan School Age Center, Bldg. 7163 11th St., JBER-Elmendorf, AK 99506; Illa School Age Center, Bldg. 36100 Grady Hwy, JBER, AK 99506 (before and after school care for kindergarten to 12 years, full-time in summer and school breaks)",
+        "Child Development Centers": "The directory lists: Katmai CDC, 7181 11th Street, JBER, AK 99506; Talkeetna Child Development Center (CDC), Building 11 5th St., JBER, AK 99505; Denali Child Development Center, 7377 15th Street, JBER, AK 99506; Sitka Child Development Center, Bldg. 6376 15th Street, JBER, AK 99506-2500"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-elmendorf-richardson-jber/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-elmendorf-richardson-jber/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 600 Richardson Drive, Building 600, Room A115 & A118, JBER, AK 99505",
+        "EFMP medical (Army)": "Army EFMP Medical, Soldier Center Medical Home, 786 D St., Joint Base Elmendorf-Richardson, AK 99505",
+        "EFMP family support (Army)": "EFMP Family Support - Army, Bldg 600 Richardson Drive, Room A130, JBER, AK 99505",
+        "EFMP medical (Air and Space Force)": "EFMP Medical Office- Air and Space Force, 5955 Zeamer Avenue, Bear Wing, First Floor, JBER, AK 99506",
+        "EFMP family support (Air and Space Force)": "EFMP Family Support - Air and Space Force, 4984 Zuckert Ave., JBER, AK 99504"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-elmendorf-richardson-jber/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-elmendorf-richardson-jber/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-elmendorf-richardson-jber/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There are no pet quarantine requirements for Alaska. Aurora Military Housing, the privatized on-base housing, allows pets, but some breeds are not allowed on the installation. All pets must be registered with the Joint Base Elmendorf Vet Clinic within 30 days of moving into a housing unit.",
+        "Lodging has a limited number of pet units, by reservation only, and asks for shot records to reserve and check in. There are no kennels on JBER. If you drive the Alaska-Canada Highway or take the Alaska Marine Highway ferry, check pet rules ahead: on the ferry, animals ride on the car deck. The directory lists Veterinary Services in Building 47815, Davis Highway (between 5th and 6th Street)."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-elmendorf-richardson-jber/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-elmendorf-richardson-jber/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Aurora Military Housing: 907-552-1797",
+        "School liaison": "School Liaison: 907-384-1505",
+        "Visitor center": "Boniface Gate / Visitor Control Center: 907-552-5665",
+        "Clinic or hospital": "673 Medical Group - JBER: 907-580-2778",
+        "Family support center": "Military & Family Readiness Center-Elmendorf: 907-552-4943",
+        "ID card office (DEERS / RAPIDS)": "DEERS/ID/CAC Processing- Army: 907-384-2956"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-elmendorf-richardson-jber/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is Alaska an OCONUS move?", "a": "In practice it has overseas-style steps: ask your transportation office about shipping a vehicle and household goods, and finance about the cost-of-living allowance, which changes. You still get BAH (set by Anchorage), not OHA." },
-        { "q": "What's based at JBER?", "a": "The Army's 11th Airborne Division and the Air Force's 3rd Wing, plus Alaskan Command, the Alaskan NORAD Region, and Eleventh Air Force." },
-        { "q": "How bad are the winters?", "a": "Long and dark, with short bright summers. Most families embrace it for the outdoors (hiking, fishing, skiing) and note Anchorage is a full-size city, so amenities are close." },
-        { "q": "Can my family get the Permanent Fund Dividend?", "a": "Possibly, but not right away. The 2026 dividend is $1,200, including a $200 energy relief payment, and the amount changes each year. An active-duty member must claim Alaska as their legal residence with the military by December 31 of the year before the qualifying year, be in Alaska by that date, take at least one more step such as an Alaska driver's license or voter registration, and keep Alaska residency through the qualifying year. Family members must meet the rules too, and the state warns that changing legal residence may affect benefits in your current state. Check pfd.alaska.gov and ask legal assistance." },
-        { "q": "Do I have to register my car in Alaska?", "a": "No, not if you're a service member whose legal residence is another state: the Alaska DMV says you can keep your home-state registration. If you register in Alaska, an LES from the last 90 days showing state taxes paid elsewhere means you pay only the state fee, not the community registration tax." },
-        { "q": "What is the BAH area?", "a": "JBER is MHA AK404 (Anchorage). Use the calculator above for your grade." }
+        {
+          "a": "In practice it has overseas-style steps: ask your transportation office about shipping a vehicle and household goods, and finance about the cost-of-living allowance, which changes. You still get BAH (set by Anchorage), not OHA.",
+          "q": "Is Alaska an OCONUS move?"
+        },
+        {
+          "a": "The Army's 11th Airborne Division and the Air Force's 3rd Wing, plus Alaskan Command, the Alaskan NORAD Region, and Eleventh Air Force.",
+          "q": "What's based at JBER?"
+        },
+        {
+          "a": "Long and dark, with short bright summers. Most families embrace it for the outdoors (hiking, fishing, skiing) and note Anchorage is a full-size city, so amenities are close.",
+          "q": "How bad are the winters?"
+        },
+        {
+          "a": "Possibly, but not right away. The 2026 dividend is $1,200, including a $200 energy relief payment, and the amount changes each year. An active-duty member must claim Alaska as their legal residence with the military by December 31 of the year before the qualifying year, be in Alaska by that date, take at least one more step such as an Alaska driver's license or voter registration, and keep Alaska residency through the qualifying year. Family members must meet the rules too, and the state warns that changing legal residence may affect benefits in your current state. Check pfd.alaska.gov and ask legal assistance.",
+          "q": "Can my family get the Permanent Fund Dividend?"
+        },
+        {
+          "a": "No, not if you're a service member whose legal residence is another state: the Alaska DMV says you can keep your home-state registration. If you register in Alaska, an LES from the last 90 days showing state taxes paid elsewhere means you pay only the state fee, not the community registration tax.",
+          "q": "Do I have to register my car in Alaska?"
+        },
+        {
+          "a": "JBER is MHA AK404 (Anchorage). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Chugach State Park", "category": "Outdoors", "blurb": "A half-million-acre wilderness park on Anchorage's doorstep, with hiking and wildlife.", "maps_query": "Chugach State Park, AK" },
-        { "name": "Tony Knowles Coastal Trail", "category": "Outdoors", "blurb": "A scenic Anchorage trail along Cook Inlet with mountain and water views.", "maps_query": "Tony Knowles Coastal Trail, Anchorage AK" },
-        { "name": "Alaska Native Heritage Center", "category": "History", "blurb": "A cultural center showcasing Alaska's Native peoples, in Anchorage.", "maps_query": "Alaska Native Heritage Center, Anchorage AK" },
-        { "name": "Portage Glacier / Turnagain Arm", "category": "Day trip", "blurb": "Glaciers, beluga whales, and dramatic scenery south of Anchorage along the Seward Highway.", "maps_query": "Portage Glacier, AK" }
-      ]
+        {
+          "name": "Chugach State Park",
+          "blurb": "A half-million-acre wilderness park on Anchorage's doorstep, with hiking and wildlife.",
+          "category": "Outdoors",
+          "maps_query": "Chugach State Park, AK"
+        },
+        {
+          "name": "Tony Knowles Coastal Trail",
+          "blurb": "A scenic Anchorage trail along Cook Inlet with mountain and water views.",
+          "category": "Outdoors",
+          "maps_query": "Tony Knowles Coastal Trail, Anchorage AK"
+        },
+        {
+          "name": "Alaska Native Heritage Center",
+          "blurb": "A cultural center showcasing Alaska's Native peoples, in Anchorage.",
+          "category": "History",
+          "maps_query": "Alaska Native Heritage Center, Anchorage AK"
+        },
+        {
+          "name": "Portage Glacier / Turnagain Arm",
+          "blurb": "Glaciers, beluga whales, and dramatic scenery south of Anchorage along the Seward Highway.",
+          "category": "Day trip",
+          "maps_query": "Portage Glacier, AK"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

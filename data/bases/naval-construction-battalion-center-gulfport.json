@@ -13,7 +13,6 @@
     "lng": -89.0992,
     "label": "Gulfport, MS"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 4,000 active duty personnel and their families.",
         "Branch": "U.S. Navy",
         "Location": "Gulfport, MS",
-        "Housing allowance area": "MS168",
-        "Size": "The official directory says it 4,000 active duty personnel and their families."
+        "Housing allowance area": "MS168"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Construction Battalion Center Gulfport: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-construction-battalion-center-gulfport",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Construction Battalion Center Gulfport: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,172 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "NCBC Gulfport housing is managed by Balfour Beatty Communities with the Navy Family Housing Office, in seven areas; two are off base, one of them in Slidell, LA, for Stennis Space Center and Coast Guard units from New Orleans. The Navy Family Housing Office keeps the referral lists by rank and bedroom size and refers homes as they open.",
+        "Apply before you arrive or within 30 days of reporting, to keep a government-paid local move into base housing. Your control date is your detachment date from your last duty station. A spouse applying alone needs a special power of attorney. Keep your information current or you can be removed from the waiting list.",
+        "The Housing Service Center is in Building 452, 22 Olson Ave; ask it about the Rental Partnership Program for off-base rentals. Single members: unaccompanied housing, Building 309, 5th Street. Temporary lodging: the Navy Lodge on First Street and the Navy Inn, Building 313, 385 Fifth St."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/housing/government-housing",
+        "label": "Military OneSource installation directory, NCBC Gulfport government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/housing/housing",
+          "label": "Military OneSource installation directory, NCBC Gulfport housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NCBC Gulfport temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Medical Clinic, Marvin Shields Blvd: most routine care for active-duty members and their families, family practice, and a pharmacy for military, dependents and retirees",
+        "Dental": "Branch Dental Clinic, next to the medical clinic: routine care for active duty; specialty care is often referred to Keesler Air Force Base",
+        "Enrollment": "All eligible members must be enrolled at Gulfport Family Practice through TRICARE to be seen",
+        "Not offered": "The directory says the clinic does not see obstetrics and gynecology or Senior Prime patients; the closest facility for them is Keesler Medical Center in Biloxi",
+        "TRICARE region": "East (tricare.mil lists Mississippi in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/health/health-care",
+        "label": "Military OneSource installation directory, NCBC Gulfport health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange gas station and mini mart, 470 7th Street; Military Clothing, Facility 448, 336 First Street",
+        "Commissary": "Commissary, Building 32, 337 CBC Second St."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Priority": "Children of single parents and dual-military families come first; update your child's request monthly to stay active on the waiting list",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Building 335, 145 S. Bainbridge Ave",
+        "Child Development Center": "Building 31, 313 Snead St.: full and part day care for children 6 weeks to 5 years, hourly care when space allows, and special needs care"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NCBC Gulfport child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Fleet and Family Support Center, Facility 30, 245 Moreell Avenue; respite care for special needs children is available once the child is enrolled in EFMP",
+        "School liaison": "School Liaison, Building 335A, 159 S. Bainbridge Avenue",
+        "EFMP enrollment": "Naval Branch Health Clinic, Marvin Shields Boulevard"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NCBC Gulfport child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "NCBC Gulfport has a leash law, pets must be kept current on vaccinations, and dogs and cats must wear current rabies tags. If you will live in base housing, contact the Housing Service Center before you arrive for the approved breeds, pet size and number of pets.",
+        "The nearest military veterinary clinic is at NAS Pensacola, Florida, about a two-hour drive. The Navy Lodge and Navy Inn allow pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NCBC Gulfport shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-construction-battalion-center-gulfport/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NCBC Gulfport check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Service Center: 228-871-2586",
+        "School liaison": "School Liaison: 228-871-2117",
+        "Clinic or hospital": "Naval Branch Medical Clinic: 228-871-4033",
+        "Family support center": "Fleet and Family Support Center: 228-871-3000",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing Office: 228-871-2331"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-construction-battalion-center-gulfport/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +220,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MS168",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MS168"
       }
     },
     {
@@ -68,16 +238,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MS",
-        "city": "Gulfport"
+        "city": "Gulfport",
+        "state": "MS"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -116.2214,
     "label": "Boise, ID"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "ID084"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/124fw"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/124fw",
+        "label": "MilitaryINSTALLATIONS (Defense Department), 124 FW: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -40,6 +40,19 @@
       ]
     },
     {
+      "id": "camp_orchard",
+      "title": "Training area nearby: Camp Orchard",
+      "type": "prose",
+      "data": [
+        "The Idaho Military Division says Camp Orchard, a 173,000-acre training area used by the Idaho National Guard and the Army Reserve, is 18 miles south of Boise. MilSpo Living has a short guide to it: Camp Orchard (Orchard Combat Training Center)."
+      ],
+      "source": {
+        "url": "https://www.imd.idaho.gov/camp-orchard/",
+        "label": "Idaho Military Division, Camp Orchard (page updated 2026-08-19, read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
+    },
+    {
       "id": "bah",
       "title": "BAH Calculator",
       "type": "bah",
@@ -49,8 +62,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA ID084",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ID084"
       }
     },
     {
@@ -67,16 +80,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "ID",
-        "city": "Boise"
+        "city": "Boise",
+        "state": "ID"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

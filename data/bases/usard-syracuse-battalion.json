@@ -13,7 +13,6 @@
     "lng": -76.1507,
     "label": "Syracuse, NY"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "NY223"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-syracuse-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-syracuse-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Syracuse Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,102 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Area": "The battalion covers more than 32,000 square miles of western, central and northern New York and northeastern Pennsylvania, so many soldiers live far from any installation",
+        "Battalion": "S4-Facilities/Management, 2 S. Clinton Square, Ste 230, Syracuse, NY 13202 (the directory's housing card)",
+        "Fort Drum": "Fort Drum Mountain Community Homes Welcome Center, 10720 Mount Belvedere Boulevard, Building P-10720 Clark Hall, Fort Drum, NY 13602"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-syracuse-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-syracuse-battalion/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-syracuse-battalion",
+          "label": "Military OneSource installation directory, Syracuse Recruiting Battalion in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "East (tricare.mil lists New York and Pennsylvania in the East Region)",
+        "TRICARE Prime Remote": "The directory says that for many soldiers this is their first time with TRICARE Prime Remote and United Concordia dental; the battalion's Soldier and Family Assistance Program Manager helps before and after arrival"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-syracuse-battalion",
+        "label": "Military OneSource installation directory, Syracuse Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchanges": "Post Exchange, 10730A Enduring Freedom Drive, Building P-10730A, Fort Drum, NY 13602; Post Exchange, 11 Hap Arnold Blvd., Tobyhanna, PA 18466"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-syracuse-battalion/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Tobyhanna": "Child, Youth & School Services/Central Enrollment, Building 335, Tobyhanna, PA",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-syracuse-battalion/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Government Housing: 315-479-8764",
+        "School liaison": "School Liaison: 315-772-3214",
+        "Family support center": "Army Community Service, Fort Drum: 315-772-6557",
+        "ID card office (DEERS / RAPIDS)": "ID Card: 315-233-2496"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-syracuse-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +143,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NY223",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NY223"
       }
     },
     {
@@ -67,16 +161,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NY",
-        "city": "Syracuse"
+        "city": "Syracuse",
+        "state": "NY"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,9 +4,15 @@
   "name": "Vandenberg SFB",
   "short_name": "Vandenberg",
   "branch": "U.S. Space Force",
-  "states": ["CA"],
+  "states": [
+    "CA"
+  ],
   "tagline": "The Space Force's West Coast launch base on California's Central Coast, gateway to polar-orbit space launches.",
-  "coords": { "lat": 34.74, "lng": -120.57, "label": "Lompoc, CA (Central Coast)" },
+  "coords": {
+    "lat": 34.74,
+    "lng": -120.57,
+    "label": "Lompoc, CA (Central Coast)"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "Space Force launch base (Lompoc, Santa Barbara County, CA Central Coast). CONUS full template (BAH MHA CA026 Vandenberg SFB; RentCast/SchoolDigger work). Space Launch Delta 30 operates the Western Range; primary US site for polar/sun-synchronous orbit launches. 2nd Space Force base in app (after Peterson SFB) -> Space Force filter chip. Medical: on-base clinic. Facts verified from official sources (vandenberg.spaceforce.mil, TRICARE clinic, DeCA/AAFES, Wikipedia for corroborated headline facts). California is TRICARE West. Medium-confidence flags: base coords (approx), off-base ZIP 93436 (Lompoc).",
@@ -16,15 +22,24 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Space Force",
-        "Location": "Lompoc, CA (Santa Barbara County, Central Coast)",
-        "Major unit": "Space Launch Delta 30 (operates the Western Range)",
+        "Note": "One of the Space Force's premier launch installations",
         "Role": "West Coast space launch; primary US site for polar/sun-synchronous orbits",
+        "Branch": "U.S. Space Force",
         "Setting": "Coastal Central California",
-        "Note": "One of the Space Force's premier launch installations"
+        "Location": "Lompoc, CA (Santa Barbara County, Central Coast)",
+        "Major unit": "Space Launch Delta 30 (operates the Western Range)"
       },
-      "source": { "label": "Vandenberg SFB (official)", "url": "https://www.vandenberg.spaceforce.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/vandenberg-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: in-depth overview (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/vandenberg-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,27 +49,45 @@
         "Vandenberg Space Force Base is the Space Force's main West Coast launch installation, run by Space Launch Delta 30, which operates the Western Range. Its coastal geography makes it the primary U.S. site for launching satellites into polar and sun-synchronous orbits.",
         "On California's Central Coast near Lompoc, it combines a high-tech launch mission with a relatively quiet, scenic coastal setting between Santa Barbara and San Luis Obispo."
       ],
-      "source": { "label": "Vandenberg SFB (official)", "url": "https://www.vandenberg.spaceforce.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/vandenberg-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: in-depth overview (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "vandenberg_decision",
       "title": "Central Coast Living: Scenic, Quieter, and Pricey",
       "type": "killer",
       "data": {
-        "subtitle": "The Central Coast is beautiful but California-expensive. The main choice is on-base housing or the nearby towns, balancing the higher cost of living against the lifestyle.",
         "intro": [
           "The area is scenic and mild but carries California coastal prices, so budgets matter. On-base housing is a popular, cost-effective choice; off base, most families settle in the nearby towns to keep the commute short.",
           "Where you live mostly comes down to commute and schools across Lompoc, Santa Maria, and the surrounding Central Coast communities."
         ],
+        "subtitle": "The Central Coast is beautiful but California-expensive. The main choice is on-base housing or the nearby towns, balancing the higher cost of living against the lifestyle.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Lompoc sits right by the base for the shortest commute and the most affordable local option." },
-          { "who": "More amenities", "advice": "Santa Maria, a bit north, is larger with more shopping, dining, and housing choices." },
-          { "who": "On-base option", "advice": "On-base housing is convenient and cost-effective in this pricey area; get on the list early." },
-          { "who": "Enjoy the coast", "advice": "Wine country, beaches, and Santa Barbara are all within reach for weekends." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Lompoc sits right by the base for the shortest commute and the most affordable local option."
+          },
+          {
+            "who": "More amenities",
+            "advice": "Santa Maria, a bit north, is larger with more shopping, dining, and housing choices."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing is convenient and cost-effective in this pricey area; get on the list early."
+          },
+          {
+            "who": "Enjoy the coast",
+            "advice": "Wine country, beaches, and Santa Barbara are all within reach for weekends."
+          }
         ]
       },
-      "source": { "label": "Vandenberg SFB (official)", "url": "https://www.vandenberg.spaceforce.mil/" },
+      "source": {
+        "url": "https://www.vandenberg.spaceforce.mil/",
+        "label": "Vandenberg SFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +95,33 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, especially around launch operations, so confirm the current details on the official Vandenberg SFB site before you go."
+        "The welcome and visitors center contact is Visitor Center, 6 California Blvd., Bldg 17595, Vandenberg SFB, CA 93437 (805-606-7663)."
       ],
-      "source": { "label": "Vandenberg SFB (official)", "url": "https://www.vandenberg.spaceforce.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: contacts, welcome center (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "Vandenberg has privatized on-base family housing across several neighborhoods, a cost-effective option on the pricey Central Coast.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "Housing office: Housing Office, 602 Juniper Street, Vandenberg SFB, CA 93437 (805-606-3434).",
+        "Housing referral or privatized housing office: Balfour Beatty Communities, 602 Juniper Street, Vandenberg AFB, CA 93437-6011 (805-734-1445)."
       ],
-      "source": { "label": "Vandenberg SFB (official)", "url": "https://www.vandenberg.spaceforce.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=8",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: contacts, housing office (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +132,110 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CA026 (Vandenberg SFB)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA026 (Vandenberg SFB)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "93436", "label": "Lompoc, CA" }
+      "data": {
+        "zip": "93436",
+        "label": "Lompoc, CA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Lompoc Unified serves the area nearest the base, with Santa Maria-area districts also serving military families depending on where you live.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Children residing on Vandenberg SFB may attend schools in the Lompoc Unified School District (LUSD).",
+        "There is one elementary school on main base.",
+        "A middle school and one charter school are located in the old East Housing area across from the Main gate."
       ],
-      "source": { "label": "Lompoc Unified School District (official)", "url": "https://www.lusd.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/vandenberg-afb/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CA", "city": "Lompoc" }
+      "data": {
+        "city": "Lompoc",
+        "state": "CA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Vandenberg SFB Clinic",
-        "Care": "Outpatient primary and some specialty care on base; inpatient, emergency, and complex care via Central Coast network hospitals",
-        "TRICARE region": "West (TriWest)"
+        "Clinic": "30th Medical Group Family Practice, 338 South Dakota Ave., Bldg 13850, Vandenberg AFB, CA 93437 (805-606-2273)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "Vandenberg SFB Clinic (TRICARE)", "url": "https://www.tricare.mil/mtf/Vandenberg" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Vandenberg SFB Commissary (DeCA)",
-        "Exchange": "Vandenberg SFB Exchange (AAFES / BX)"
+        "Exchange": "AAFES Base Exchange, Community Loop, Building 10400, Vandenberg, CA 93437 (805-734-5521)",
+        "Commissary": "Vandenberg SFB Commissary (DeCA), 135 Wyoming Avenue, Building 14300, Vandenberg SFB, CA 93437 (805-944-9902)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations/vandenberg-sfb",
+        "label": "Defense Commissary Agency (DeCA), Vandenberg SFB store page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=3",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: contacts, commissary (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Vandenberg SFB: contacts, exchanges (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and on the pricey Central Coast many families lean toward on-base housing or renting."],
+        "buy": [
+          "You expect a long tour or repeat Central Coast assignments.",
+          "You can afford the entry price and want to build equity with your VA loan.",
+          "You've found a town and commute you're confident about.",
+          "You're comfortable owning (and possibly renting out) in a higher-cost market."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "California coastal prices put a purchase out of comfortable reach.",
           "You prefer on-base housing for the short commute and cost.",
           "You want flexibility in an expensive market."
         ],
-        "buy": [
-          "You expect a long tour or repeat Central Coast assignments.",
-          "You can afford the entry price and want to build equity with your VA loan.",
-          "You've found a town and commute you're confident about.",
-          "You're comfortable owning (and possibly renting out) in a higher-cost market."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and on the pricey Central Coast many families lean toward on-base housing or renting."
         ],
         "bottom_line": "There is no universal right answer, and Central Coast prices make buying a bigger commitment. Many families take on-base housing or rent. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +244,193 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-base housing is cost-effective here; get on the list early and get the office's read on Lompoc and Santa Maria before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Lompoc Unified or a Santa Maria-area district) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the Vandenberg clinic or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-base housing is cost-effective here; get on the list early and get the office's read on Lompoc and Santa Maria before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Lompoc Unified or a Santa Maria-area district) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the Vandenberg clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care Program - Youth Center, 16170 Summersill Ave, Bldg 16170, Vandenberg SFB, CA 93437",
+        "About the programs": "The NAEYC-accredited CDC cares for children 6 weeks to 5 years: weekly full-time care, part-day preschool, hourly care and special needs care. School Age Care is at the Youth Center",
+        "Child Development Center": "Child Development Center, 1036 California Blvd, Bldg 16177, Vandenberg AFB, CA 93437"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/vandenberg-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/vandenberg-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Vandenberg SFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 641 Utah Ave, Building 13640 Ste. 242, Vandenberg SFB, CA 93437",
+        "EFMP enrollment": "EFMP Enrollment, 338 South Dakota Avenue, Bldg 13850, 30 MDG/SGHH, Vandenberg SFB, CA 93437",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, 706 Washington Avenue, Bldg. 10122, 30 FSS/FSFR, Vandenberg SFB, CA 93437-6223"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All military personnel must register their pets at the base veterinary clinic (Building 10314, Community Loop); the pet does not need to come. Dogs and cats need a current rabies vaccination (and distemper/parvo), with a certificate showing the vaccine's brand and lot number.",
+        "Base Instruction 31-107 allows at most three dogs and cats per household, plus birds, fish and common caged pets; exotic or wild animals such as snakes, wolves and wolf hybrids are not allowed. A Space Command policy bars these dogs from military family housing: pit bull breeds (American Pit Bull Terrier, Staffordshire Bull Terrier, American Staffordshire Terrier), Rottweilers, Presa Canarios, Doberman Pinschers, Chow Chows, Akitas, Mastiffs, Alaskan Malamutes and wolf hybrids. Some temporary lodging rooms take pets; book well ahead."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/vandenberg-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Vandenberg SFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/vandenberg-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Vandenberg SFB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 805-606-3434",
+        "School liaison": "School Liaison: 805-606-5698",
+        "Visitor center": "Visitor Center: 805-606-7663",
+        "Clinic or hospital": "30th Medical Group Family Practice: 805-606-2273",
+        "Family support center": "Military and Family Readiness Center: 805-606-0039",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 805-606-2276"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vandenberg-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Vandenberg?", "a": "It's the Space Force's West Coast launch base, operated by Space Launch Delta 30. Its coastal location makes it the primary U.S. site for launching satellites into polar and sun-synchronous orbits." },
-        { "q": "Where do families live?", "a": "On-base housing is popular and cost-effective. Off base, Lompoc is closest; Santa Maria offers more amenities a bit north." },
-        { "q": "Is it expensive?", "a": "It's California coastal, so prices are higher than many bases. On-base housing or renting helps BAH stretch." },
-        { "q": "What is the BAH area?", "a": "Vandenberg is MHA CA026. Use the calculator above for your grade." }
+        {
+          "a": "It's the Space Force's West Coast launch base, operated by Space Launch Delta 30. Its coastal location makes it the primary U.S. site for launching satellites into polar and sun-synchronous orbits.",
+          "q": "What is Vandenberg?"
+        },
+        {
+          "a": "On-base housing is popular and cost-effective. Off base, Lompoc is closest; Santa Maria offers more amenities a bit north.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "It's California coastal, so prices are higher than many bases. On-base housing or renting helps BAH stretch.",
+          "q": "Is it expensive?"
+        },
+        {
+          "a": "Vandenberg is MHA CA026. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Santa Barbara Wine Country (Santa Ynez)", "category": "Day trip", "blurb": "Rolling vineyards and tasting towns just inland.", "maps_query": "Santa Ynez Valley wineries, CA" },
-        { "name": "Pismo Beach", "category": "Beach", "blurb": "A classic Central Coast beach town with dunes and a pier, a short drive north.", "maps_query": "Pismo Beach, CA" },
-        { "name": "La Purisima Mission", "category": "History", "blurb": "A beautifully restored Spanish mission and state park near Lompoc.", "maps_query": "La Purisima Mission State Historic Park, Lompoc CA" },
-        { "name": "Santa Barbara", "category": "Day trip", "blurb": "The 'American Riviera' with beaches, dining, and Spanish architecture about an hour south.", "maps_query": "Santa Barbara, CA" }
-      ]
+        {
+          "name": "Santa Barbara Wine Country (Santa Ynez)",
+          "blurb": "Rolling vineyards and tasting towns just inland.",
+          "category": "Day trip",
+          "maps_query": "Santa Ynez Valley wineries, CA"
+        },
+        {
+          "name": "Pismo Beach",
+          "blurb": "A classic Central Coast beach town with dunes and a pier, a short drive north.",
+          "category": "Beach",
+          "maps_query": "Pismo Beach, CA"
+        },
+        {
+          "name": "La Purisima Mission",
+          "blurb": "A beautifully restored Spanish mission and state park near Lompoc.",
+          "category": "History",
+          "maps_query": "La Purisima Mission State Historic Park, Lompoc CA"
+        },
+        {
+          "name": "Santa Barbara",
+          "blurb": "The 'American Riviera' with beaches, dining, and Spanish architecture about an hour south.",
+          "category": "Day trip",
+          "maps_query": "Santa Barbara, CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

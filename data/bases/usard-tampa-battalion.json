@@ -13,7 +13,6 @@
     "lng": -82.4984,
     "label": "Tampa, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "FL066"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-tampa-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-tampa-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Tampa Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,94 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or on-base housing. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Help": "The battalion's Soldier and Family Assistance Program Manager briefs TRICARE medical and dental at in-processing",
+        "TRICARE": "Part of the battalion is served by TRICARE Prime and part by TRICARE Prime Remote; soldiers and families who live and work 50 miles or more from a military treatment facility are eligible for Prime Remote. The remote areas are all of the Orlando and Sarasota companies and a few stations of the Central Florida and St. Petersburg companies",
+        "TRICARE region": "East (the directory and tricare.mil list Florida in the East Region)",
+        "Military treatment facilities": "MacDill AFB and Patrick SFB"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-tampa-battalion",
+        "label": "Military OneSource installation directory, Tampa Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Nearest exchanges": "MacDill AFB and Patrick SFB (the directory says so)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-tampa-battalion",
+        "label": "Military OneSource installation directory, Tampa Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Remote stations": "Child Care Aware is available for remote stations or when the CDC is not an option",
+        "Child Development Center": "MacDill AFB Child Development Center, 7813 Hangar Loop Drive, MacDill AFB, FL 33621; the directory says it usually has a waiting list for infants six months and older"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-tampa-battalion",
+        "label": "Military OneSource installation directory, Tampa Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-tampa-battalion/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, 8105 Condor Street, Bldg. 18, MacDill AFB; and 842 Falcon Ave., Bldg. 722B, Patrick SFB"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-tampa-battalion/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Family support center": "Airman and Family Readiness Center, MacDill AFB: 813-828-0145"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-tampa-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +135,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL066",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL066"
       }
     },
     {
@@ -67,16 +153,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Tampa"
+        "city": "Tampa",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,10 +4,15 @@
   "name": "Marine Corps Base Camp Butler (Camp Foster)",
   "short_name": "Camp Foster",
   "branch": "U.S. Marine Corps",
-  "states": ["Japan"],
-  "region": "OCONUS",
+  "states": [
+    "Japan"
+  ],
   "tagline": "The heart of the Marine Corps on Okinawa: III Marine Expeditionary Force and the island's network of Marine camps.",
-  "coords": { "lat": 26.28, "lng": 127.78, "label": "Okinawa, Japan" },
+  "coords": {
+    "lat": 26.28,
+    "lng": 127.78,
+    "label": "Okinawa, Japan"
+  },
   "tz": "Asia/Tokyo",
   "last_full_review": "2026-06-25",
   "_note": "OCONUS (Okinawa, Japan). Marine Corps Base Camp Smedley D. Butler is a network of camps (Foster, Courtney, Hansen, Schwab, Kinser) plus MCAS Futenma; Camp Foster is the headquarters hub. US-only feeds omitted (OHA + COLA, not BAH; no RentCast/SchoolDigger). Weather via Open-Meteo fallback. Facts verified from official sources (mcbbutler.marines.mil, dodea.edu/pacific, U.S. Naval Hospital Okinawa, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Marine Corps",
-        "Location": "Okinawa, Japan",
-        "Signature command": "III Marine Expeditionary Force (III MEF)",
-        "Also hosts": "3rd Marine Division, 1st Marine Aircraft Wing, 3rd Marine Logistics Group, MCIPAC",
-        "Footprint": "A network of camps (Foster, Courtney, Hansen, Schwab, Kinser) plus MCAS Futenma",
-        "Region": "OCONUS (overseas tour; OHA and COLA, not BAH)"
+        "Major units": "3d MAR DIV, III MEF, 3d MLG",
+        "Directory address": "Bldg. 1 MCB CAMP BUTLER Japan"
       },
-      "source": { "label": "MCB Camp Butler (official)", "url": "https://www.mcbbutler.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): major units (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Camp Foster is the headquarters hub of Marine Corps Base Camp Smedley D. Butler, the network of Marine installations across Okinawa. It hosts the headquarters of III Marine Expeditionary Force and Marine Corps Installations Pacific.",
         "Okinawa is the center of Marine Corps presence in the Indo-Pacific, home to the 3rd Marine Division, the 1st Marine Aircraft Wing, and the 3rd Marine Logistics Group, spread across camps from Kinser in the south to Schwab in the north."
       ],
-      "source": { "label": "MCB Camp Butler (official)", "url": "https://www.mcbbutler.marines.mil/" },
+      "source": {
+        "url": "https://www.mcbbutler.marines.mil/",
+        "label": "MCB Camp Butler (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,19 +57,34 @@
       "title": "Marine Life on Okinawa: On Base or Off",
       "type": "killer",
       "data": {
-        "subtitle": "Okinawa is a subtropical island packed with Marine camps. Command sponsorship and the on-base versus off-base choice define the tour, with OHA and COLA helping in a dense, island setting.",
         "intro": [
           "Command sponsorship is what brings your family at government expense and unlocks housing, DoDEA schools, and benefits, so confirm it early. Which camp you report to (Foster, Courtney, Hansen, Schwab, Kinser, or MCAS Futenma) shapes where it makes sense to live.",
           "Housing splits between on-base and renting on the Okinawan economy. On-base is convenient and removes the language barrier from daily life; off-base offers a fuller island experience, with OHA covering rent up to a ceiling and COLA helping with costs. The island is compact, with beaches and dive sites close, but expect typhoon season and heavy traffic."
         ],
+        "subtitle": "Okinawa is a subtropical island packed with Marine camps. Command sponsorship and the on-base versus off-base choice define the tour, with OHA and COLA helping in a dense, island setting.",
         "recommendations": [
-          { "who": "Confirm sponsorship first", "advice": "Command sponsorship determines whether your family comes and gets housing, schools, and benefits; sort it through your unit early." },
-          { "who": "Match your camp", "advice": "Okinawa's camps run from Kinser in the south to Schwab in the north; live with your specific camp and commute in mind." },
-          { "who": "On-base or off", "advice": "On-base housing is convenient and in demand (get on the list early); off-base rentals on the local economy are common, with OHA and COLA helping." },
-          { "who": "Embrace the island", "advice": "Okinawa's beaches, diving, and culture are a highlight; plan around typhoon season and the island's traffic." }
+          {
+            "who": "Confirm sponsorship first",
+            "advice": "Command sponsorship determines whether your family comes and gets housing, schools, and benefits; sort it through your unit early."
+          },
+          {
+            "who": "Match your camp",
+            "advice": "Okinawa's camps run from Kinser in the south to Schwab in the north; live with your specific camp and commute in mind."
+          },
+          {
+            "who": "On-base or off",
+            "advice": "On-base housing is convenient and in demand (get on the list early); off-base rentals on the local economy are common, with OHA and COLA helping."
+          },
+          {
+            "who": "Embrace the island",
+            "advice": "Okinawa's beaches, diving, and culture are a highlight; plan around typhoon season and the island's traffic."
+          }
         ]
       },
-      "source": { "label": "MCB Camp Butler (official)", "url": "https://www.mcbbutler.marines.mil/" },
+      "source": {
+        "url": "https://www.mcbbutler.marines.mil/",
+        "label": "MCB Camp Butler (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -63,22 +92,40 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Access and in-processing are handled through the installation, and overseas access rules differ from stateside bases. You will need status documents under the U.S.-Japan SOFA.",
-        "Confirm the current visitor and access requirements on the official MCB Camp Butler site before you arrive."
+        "The welcome and visitors center contact is Joint Reception Center (JRC) or Reception and Orientation (R&O), Stillwill Drive Bldg.494, Camp Foster Unit 35002, MCB Camp Butler, FPO, AP 96373 (011-81-98-970-5769)."
       ],
-      "source": { "label": "MCB Camp Butler (official)", "url": "https://www.mcbbutler.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): contacts, welcome center (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
       "title": "Housing, OHA & COLA",
       "type": "prose",
       "data": [
-        "Families choose between on-base housing (spread across the Okinawa camps, with Camp Lester near the Naval Hospital among the family areas) and renting on the Okinawan economy. On-base housing is convenient and in demand.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH for off-base rentals, individualized by rank, dependents, and actual rent up to a ceiling, with an overseas cost-of-living allowance (COLA) on top. The Housing Office assigns on-base housing and helps with off-base rentals."
+        "All accompanied personnel are required to report to the Kadena Housing Office after completion of their restriction of movement to begin the housing assignment process.",
+        "If government family housing is at or above 95% occupancy, accompanied personnel can be authorized and given the option to reside off base.",
+        "Exotic animals such as, but not limited to, reptiles, rodents (other than hamsters and guinea pigs), ferrets, hedgehogs, skunks, rats, raccoons, squirrels, pot bellied pigs, monkeys, arachnids, or any farm animals are not permitted in government housing.",
+        "Housing office: Camp Foster Regional Housing Office, Camp Foster, Bldg. 361, FPO, AP 96398 (011-81-98-970-2474).",
+        "Housing referral or privatized housing office: Housing Management Office - Kadena, Douglas Boulevard KAB, 718 CES/CEH, Unit 5261, APO, AP 96368 (011-81-98-938-1110)."
       ],
-      "source": { "label": "MCB Camp Butler (official)", "url": "https://www.mcbbutler.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): contacts, housing office (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): contacts, housing referral and privatization (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "schools",
@@ -90,77 +137,271 @@
         "A school near the base is not a promise of a place. Who may enroll in a DoDEA school overseas, and who pays tuition, is set by federal law (20 U.S.C. 921-932) and DoDEA Administrative Instruction 1344.01. Children of command-sponsored active duty members and DoD civilians enroll on a \"space-required, tuition-free basis.\" For other children, whether a seat is guaranteed and who pays tuition depend on the sponsor's category. For example, children of active duty members and DoD civilians who are not command sponsored may enroll \"on a space-available, tuition-free basis\" (section 3.4). Ask the school registrar or the School Liaison which category your child is in before you plan around a school. Home schooled students must meet the same eligibility rules to use DoDEA services. To register, the sponsor and the child must be on Okinawa. Bring the sponsor's orders, the area clearance or dependent entry approval, the child's passport or birth certificate, immunization records, the housing assignment letter, lease or lodging receipt, and earlier school records.",
         "The MCB Camp Butler School Liaison, on Camp Foster, helps families with school moves, records and home schooling: 011-81-98-970-3205 (DSN 315-645-3205), schoolliaison@okinawa.usmc-mccs.org, https://www.okinawa.usmc-mccs.org/marine-family-support/child-and-youth/school-liaison."
       ],
-      "source": { "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): education (read 2026-11-29)", "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/education/education" },
-      "verified": "2026-11-29",
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): education (read 2026-11-29)"
+      },
       "more_sources": [
-        { "label": "MCCS Okinawa, MCB Camp Butler School Liaison Program: DoDEA schools and registration (PDF, July 2025) (read 2026-11-29)", "url": "https://www.okinawa.usmc-mccs.org/modules/media/?do=download&id=c0644182-81e8-4ef3-8281-fbe64a50ead8&v=1" },
-        { "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: education (Okinawa private schools and home schooling) (read 2026-11-29)", "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/education/education" },
-        { "label": "MCCS Okinawa, Home-school quick facts: DoDEA support for home-school students (PDF, July 2025) (read 2026-11-29)", "url": "https://www.okinawa.usmc-mccs.org/modules/media/?do=inline&id=ebc761fc-d2ae-4e3b-b4b9-d8ac2baef236&v=1" },
-        { "label": "MilitaryINSTALLATIONS (Defense Department), Ramstein AB: education, eligibility for DoDEA Europe and DoDEA Pacific schools (read 2026-11-29)", "url": "https://installations.militaryonesource.mil/military-installation/ramstein-ab/education/education" },
-        { "label": "DoDEA Administrative Instruction 1344.01, Change 2 (May 2, 2025): sections 3.1 and 3.4 (read 2026-11-30)", "url": "https://dodea.widen.net/content/eldparn3lz/original/ai-1344-01-eligibility-and-enrollment-requirements-in-dodea-schools-change-2-signed-20250502-v-2.pdf" }
-      ]
+        {
+          "url": "https://www.okinawa.usmc-mccs.org/modules/media/?do=download&id=c0644182-81e8-4ef3-8281-fbe64a50ead8&v=1",
+          "label": "MCCS Okinawa, MCB Camp Butler School Liaison Program: DoDEA schools and registration (PDF, July 2025) (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: education (Okinawa private schools and home schooling) (read 2026-11-29)"
+        },
+        {
+          "url": "https://www.okinawa.usmc-mccs.org/modules/media/?do=inline&id=ebc761fc-d2ae-4e3b-b4b9-d8ac2baef236&v=1",
+          "label": "MCCS Okinawa, Home-school quick facts: DoDEA support for home-school students (PDF, July 2025) (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/ramstein-ab/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Ramstein AB: education, eligibility for DoDEA Europe and DoDEA Pacific schools (read 2026-11-29)"
+        },
+        {
+          "url": "https://dodea.widen.net/content/eldparn3lz/original/ai-1344-01-eligibility-and-enrollment-requirements-in-dodea-schools-change-2-signed-20250502-v-2.pdf",
+          "label": "DoDEA Administrative Instruction 1344.01, Change 2 (May 2, 2025): sections 3.1 and 3.4 (read 2026-11-30)"
+        }
+      ],
+      "verified": "2026-11-29"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "U.S. Naval Hospital Okinawa (on Camp Foster)",
-        "Care": "Inpatient and outpatient care serving all services on the island, with branch clinics across the camps",
-        "Coverage": "TRICARE Overseas"
+        "Hospital": "U.S. Naval Hospital Customer Relations, Tarawa Rd Bldg. 960 Camp Foster, PSC 482 Box 1600, FPO, AP 96362 (011-81-98-971-9355)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "U.S. Naval Hospital Okinawa (official)", "url": "https://okinawa.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): contacts, hospitals and clinics (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Commissary (DeCA) at Camp Foster and other camps",
-        "Exchange": "Marine Corps Exchange (MCX) on the Okinawa camps"
+        "Exchange": "Army & Air Force Exchange Service (AAFES) Personnel Office, HQ AAFES Pacific Region, Guadal Canal RD, Bldg. 490, Camp Foster Unit 35163, APO, AP 96378 (011-81-98-970-7802)",
+        "Commissary": "Defense Commissary Agency, Camp Foster, Bldg. 5675, Camp Foster, MCB Camp Butler, Okinawa Japan 9040117 (011-81-98-970-3861)"
       },
-      "source": { "label": "MCB Camp Butler (official)", "url": "https://www.mcbbutler.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): contacts, commissary (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp S D Butler (Camp Foster, Kinser, Courtney, Hansen, Schwab and MCAS Futenma): contacts, exchanges (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."],
+        "intro": [
+          "An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your command." },
-          { "title": "Get no-fee passports and SOFA documents", "text": "Apply for no-fee passports for family members and the U.S.-Japan SOFA documents that let you live in-country. Tourist passports are separate." },
-          { "title": "Line up lodging and a sponsor", "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA)." },
-          { "title": "Plan household goods and your vehicle", "text": "Overseas shipments go by sea with weight limits. Many families buy a local vehicle rather than ship one; confirm the rules and inspections." },
-          { "title": "Register the kids with DoDEA", "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations." },
-          { "title": "Set up TRICARE Overseas", "text": "Enroll in TRICARE Overseas and get a primary care manager at U.S. Naval Hospital Okinawa." }
+          {
+            "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your command.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Apply for no-fee passports for family members and the U.S.-Japan SOFA documents that let you live in-country. Tourist passports are separate.",
+            "title": "Get no-fee passports and SOFA documents"
+          },
+          {
+            "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA).",
+            "title": "Line up lodging and a sponsor"
+          },
+          {
+            "text": "Overseas shipments go by sea with weight limits. Many families buy a local vehicle rather than ship one; confirm the rules and inspections.",
+            "title": "Plan household goods and your vehicle"
+          },
+          {
+            "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations.",
+            "title": "Register the kids with DoDEA"
+          },
+          {
+            "text": "Enroll in TRICARE Overseas and get a primary care manager at U.S. Naval Hospital Okinawa.",
+            "title": "Set up TRICARE Overseas"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Resource and Referral": "Resource and Referral, Childcare Services, Mexico Street, Camp Foster, Bldg. 495, Unit 35023, FPO, AP 96373 (child care registration and information)",
+        "Child Development Center 1": "Yuimaru Child Development Center, MCCS, Camp Kinser, Perimeter Rd Bldg. 866, Camp Kinser Unit 35023, FPO, AP 96373",
+        "Child Development Center 2": "Camp Foster Child Development Center - Chimugukuru, Guadal Canal Rd Bldg. 499, Camp Foster Unit 35023, FPO, AP 96373",
+        "Child Development Center 3": "Camp Courtney Child Development Center, 22nd Marine Drive Bldg. 4456, Camp Courtney Unit 35023, FPO, AP 96373"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg. 495 Unit 35023, Camp Foster, APO, AP 96373",
+        "EFMP enrollment": "Exceptional Family Member Program (EFMP), Mexico Street Bldg. 495, Camp Foster Unit 35023, FPO, AP 96373"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Japan's Animal Quarantine Service sets the rules. Its designated regions are Iceland, Australia, New Zealand, Fiji, Hawaii and Guam; a dog or cat from anywhere else, the US mainland included, needs an ISO microchip, at least two rabies vaccinations after the microchip, a rabies antibody test at a designated laboratory with a result of at least 0.5 IU/ml, and then a wait of at least 180 days after the blood sample before it arrives in Japan.",
+        "Notify the Animal Quarantine Service at your port of entry at least 40 days before arrival. A veterinarian must examine the animal within 10 days before departure, and the certificates must be issued by the government authorities of the exporting country. A dog or cat that does not meet the rules is held in quarantine for up to 180 days, at the owner's expense, or sent back. Dogs may enter only through designated airports and seaports.",
+        "On Okinawa a Joint Service Pet Policy covers all military family housing. Not all housing is pet-friendly, and having a pet does not guarantee a particular house. Two pets per household (cats, dogs or one of each) are allowed; in towers, cats may live on any floor but dogs only on the first and second floors. Reptiles, rodents other than hamsters and guinea pigs, ferrets, hedgehogs and farm animals are not allowed. Register dogs and cats with the base veterinary facility within 72 hours of arrival.",
+        "Marine Corps temporary lodging on Okinawa takes no pets except service animals, so plan kennel care; the Shogun Inn on Kadena Air Base has pet-friendly rooms. The directory lists the Kadena Veterinary Clinic (Okinawa Branch Veterinary Services), Davis Ave., Kadena Air Base."
+      ],
+      "source": {
+        "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+        "label": "Japan Animal Quarantine Service (Ministry of Agriculture, Forestry and Fisheries), import of dogs and cats from non-designated regions (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+          "label": "Japan Animal Quarantine Service, designated regions (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/housing/housing",
+          "label": "Military OneSource installation directory, Camp Butler housing (pets) (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Camp Butler temporary housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Camp Foster Regional Housing Office: 011-81-98-970-2474",
+        "School liaison": "School Liaison: 011-81-98-970-3205",
+        "Visitor center": "Joint Reception Center (JRC) or Reception and Orientation (R&O): 011-81-98-970-5769",
+        "Clinic or hospital": "U.S. Naval Hospital Customer Relations: 011-81-98-971-9355",
+        "Family support center": "Marine & Family Program - Resources, MCCS: 011-81-98-970-2104"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's on Okinawa?", "a": "It's the center of Marine Corps presence in the Indo-Pacific: III Marine Expeditionary Force, the 3rd Marine Division, the 1st Marine Aircraft Wing, and the 3rd Marine Logistics Group, across a network of camps under MCB Camp Butler." },
-        { "q": "Do I get BAH here?", "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, plus an overseas cost-of-living allowance (COLA). On-base housing is government-provided." },
-        { "q": "On base or off base?", "a": "Both are common. On-base is convenient and in demand; off-base rentals on the Okinawan economy offer a fuller island experience, with OHA and COLA helping." },
-        { "q": "What's island life like?", "a": "Subtropical and beautiful, with beaches and diving close by, but the island is dense with heavy traffic and a real typhoon season. Match where you live to your camp." }
+        {
+          "a": "It's the center of Marine Corps presence in the Indo-Pacific: III Marine Expeditionary Force, the 3rd Marine Division, the 1st Marine Aircraft Wing, and the 3rd Marine Logistics Group, across a network of camps under MCB Camp Butler.",
+          "q": "What's on Okinawa?"
+        },
+        {
+          "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, plus an overseas cost-of-living allowance (COLA). On-base housing is government-provided.",
+          "q": "Do I get BAH here?"
+        },
+        {
+          "a": "Both are common. On-base is convenient and in demand; off-base rentals on the Okinawan economy offer a fuller island experience, with OHA and COLA helping.",
+          "q": "On base or off base?"
+        },
+        {
+          "a": "Subtropical and beautiful, with beaches and diving close by, but the island is dense with heavy traffic and a real typhoon season. Match where you live to your camp.",
+          "q": "What's island life like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "American Village (Mihama)", "category": "Food & shopping", "blurb": "A seaside entertainment and shopping district in Chatan, near Camp Foster.", "maps_query": "American Village, Chatan Okinawa" },
-        { "name": "Okinawa Churaumi Aquarium", "category": "Family", "blurb": "One of the world's great aquariums, on the island's north end.", "maps_query": "Okinawa Churaumi Aquarium, Japan" },
-        { "name": "Shurijo Castle Park", "category": "History", "blurb": "The historic Ryukyu Kingdom castle site in Naha.", "maps_query": "Shuri Castle, Naha Okinawa" },
-        { "name": "Cape Manzamo", "category": "Outdoors", "blurb": "A famous coastal cliff and viewpoint on Okinawa's west coast.", "maps_query": "Cape Manzamo, Okinawa Japan" }
-      ]
+        {
+          "name": "American Village (Mihama)",
+          "blurb": "A seaside entertainment and shopping district in Chatan, near Camp Foster.",
+          "category": "Food & shopping",
+          "maps_query": "American Village, Chatan Okinawa"
+        },
+        {
+          "name": "Okinawa Churaumi Aquarium",
+          "blurb": "One of the world's great aquariums, on the island's north end.",
+          "category": "Family",
+          "maps_query": "Okinawa Churaumi Aquarium, Japan"
+        },
+        {
+          "name": "Shurijo Castle Park",
+          "blurb": "The historic Ryukyu Kingdom castle site in Naha.",
+          "category": "History",
+          "maps_query": "Shuri Castle, Naha Okinawa"
+        },
+        {
+          "name": "Cape Manzamo",
+          "blurb": "A famous coastal cliff and viewpoint on Okinawa's west coast.",
+          "category": "Outdoors",
+          "maps_query": "Cape Manzamo, Okinawa Japan"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

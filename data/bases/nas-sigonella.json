@@ -4,10 +4,15 @@
   "name": "NAS Sigonella",
   "short_name": "Sigonella",
   "branch": "U.S. Navy",
-  "states": ["Italy"],
-  "region": "OCONUS",
+  "states": [
+    "Italy"
+  ],
   "tagline": "The 'Hub of the Med': a strategic Navy air station in Sicily supporting operations across three continents.",
-  "coords": { "lat": 37.4, "lng": 14.92, "label": "Sigonella, Sicily, Italy" },
+  "coords": {
+    "lat": 37.4,
+    "lng": 14.92,
+    "label": "Sigonella, Sicily, Italy"
+  },
   "tz": "Europe/Rome",
   "last_full_review": "2026-06-25",
   "_note": "OCONUS (Sicily, Italy). US-only feeds omitted (overseas uses OHA, not BAH; no RentCast or SchoolDigger). Weather via Open-Meteo fallback. Facts verified from official sources (cnreurafcent.cnic.navy.mil, sigonella.tricare.mil, dodea.edu/europe, Wikipedia for corroborated headline facts). Two sites: NAS I (support/housing/hospital) and NAS II (airfield). Medium-confidence flags: base coords (approx).",
@@ -17,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Navy (on an Italian Air Force base)",
-        "Location": "Sicily, Italy (near Catania)",
-        "Nickname": "The Hub of the Med",
-        "Role": "Supports U.S., NATO, and allied operations across Europe, Africa, and the Middle East",
-        "Layout": "NAS I (support, housing, hospital) and NAS II (airfield)",
-        "Region": "OCONUS (overseas tour; OHA, not BAH)"
+        "Branch": "U.S. Navy",
+        "Major units": "NAVAL MEDIA CENTER, RED CROSS, Base Educations & Training Department, CNE DET MAST, COMMUNITY BANK, DEFENSE COURIER STATION (DCS)",
+        "Directory address": "US Naval Air Station Sigonella Sigonella Italy 95030"
       },
-      "source": { "label": "NAS Sigonella (official)", "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Naval Air Station Sigonella, on the Italian Air Force base in Sicily, is known as the 'Hub of the Med' for its strategic location supporting U.S. Navy, NATO, and allied operations across Europe, Africa, and the Middle East.",
         "It hosts maritime patrol and reconnaissance aircraft and serves as landlord to more than 40 other commands, split between NAS I (support, housing, and the hospital) and NAS II (the airfield)."
       ],
-      "source": { "label": "NAS Sigonella (official)", "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/" },
+      "source": {
+        "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/",
+        "label": "NAS Sigonella (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,19 +57,34 @@
       "title": "Living in Sicily: On Base or the Italian Economy",
       "type": "killer",
       "data": {
-        "subtitle": "Sigonella is a beloved Mediterranean tour. Command sponsorship and the on-base versus off-base choice shape it, with OHA covering off-base rent and Sicily's history and coast at your doorstep.",
         "intro": [
           "Command sponsorship is what brings your family at government expense and unlocks housing, DoDEA schools, and benefits, so confirm it early. The base supports a large community despite its remote-feeling Sicilian setting.",
           "Housing splits between on-base options (including the Marinai housing community) and renting in the towns around the base. On-base is convenient and removes the language barrier from daily life; off-base immerses you in Sicilian life, with OHA covering rent up to a ceiling."
         ],
+        "subtitle": "Sigonella is a beloved Mediterranean tour. Command sponsorship and the on-base versus off-base choice shape it, with OHA covering off-base rent and Sicily's history and coast at your doorstep.",
         "recommendations": [
-          { "who": "Confirm sponsorship first", "advice": "Command sponsorship brings your family and unlocks housing, DoDEA schools, and benefits; sort it through your command early." },
-          { "who": "On-base / Marinai", "advice": "On-base and the Marinai housing community are convenient and in demand; get on the list early." },
-          { "who": "Off-base immersion", "advice": "Renting in the surrounding towns offers a fuller Sicilian experience; OHA offsets rent and utilities up to a ceiling, and the Housing Office helps with Italian leases." },
-          { "who": "Explore Sicily and beyond", "advice": "Mount Etna, beaches, Greek and Roman ruins, and cheap flights across Europe make this a travel-rich tour." }
+          {
+            "who": "Confirm sponsorship first",
+            "advice": "Command sponsorship brings your family and unlocks housing, DoDEA schools, and benefits; sort it through your command early."
+          },
+          {
+            "who": "On-base / Marinai",
+            "advice": "On-base and the Marinai housing community are convenient and in demand; get on the list early."
+          },
+          {
+            "who": "Off-base immersion",
+            "advice": "Renting in the surrounding towns offers a fuller Sicilian experience; OHA offsets rent and utilities up to a ceiling, and the Housing Office helps with Italian leases."
+          },
+          {
+            "who": "Explore Sicily and beyond",
+            "advice": "Mount Etna, beaches, Greek and Roman ruins, and cheap flights across Europe make this a travel-rich tour."
+          }
         ]
       },
-      "source": { "label": "NAS Sigonella (official)", "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/" },
+      "source": {
+        "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/",
+        "label": "NAS Sigonella (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -63,30 +92,47 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Access and in-processing are handled through the installation, and overseas access rules differ from stateside bases. You will need status documents under the NATO SOFA.",
-        "Confirm the current visitor and access requirements on the official NAS Sigonella site before you arrive."
+        "The welcome and visitors center contact is Welcome to Naval Air Station Sigonella, Sicily, Sigonella NAS 1, Bldg. 319, PSC 824 BOX 10, Fleet & Family Support Center, FPO Italy 09623-0001 (011-39-095-56-4291)."
       ],
-      "source": { "label": "NAS Sigonella (official)", "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: contacts, welcome center (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "Housing & OHA",
       "type": "prose",
       "data": [
-        "Families choose between on-base housing (including the Marinai community) and renting in the Sicilian towns around the base. On-base housing is convenient and in demand.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH for off-base rentals, individualized by rank, dependents, and actual rent up to a ceiling, with allowances for utilities and move-in costs. The Housing Office assigns on-base housing and helps with the Italian rental process."
+        "Accompanied personnel reporting to Naval Air Station Sigonella have the option to reside in government family housing or off-base in the community via referral.",
+        "Any accompanied personnel have the option to live off-base or in government family housing.",
+        "Marinai includes three- and four-bedroom units for all grade categories.",
+        "Housing office: Housing Department, Sigonella - Catania, Italy, Housing Dept - Bldg. 319, NAS 1, Italy 80121 (011-39-095-56-4311)."
       ],
-      "source": { "label": "NAS Sigonella (official)", "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: government housing (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
+      "title": "Schools",
+      "type": "prose",
       "data": [
         "Sigonella offers a Department of Defense Education Activity (DoDEA) which serves children from Pre-School through 12th grade."
       ],
-      "type": "prose",
-      "title": "Schools",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/education/education",
         "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: education (read 2026-11-23)"
@@ -98,62 +144,232 @@
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "U.S. Naval Hospital Sigonella",
-        "Care": "A community hospital on NAS I with outpatient and limited inpatient care; some specialty care referred to Italian host-nation facilities or Landstuhl",
-        "Coverage": "TRICARE Overseas"
+        "Hospital": "U.S. NAVAL HOSPITAL SIGONELLA, Sigonella, NAS 1, Bldg. 273, Italy 80121 (011-39-095-56-3842)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "U.S. Naval Hospital Sigonella (official)", "url": "https://sigonella.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Sigonella Commissary (DeCA) on NAS I",
-        "Exchange": "Navy Exchange (NEX) Sigonella"
+        "Exchange": "Navy Exchange (NEX) Sigonella",
+        "Commissary": "Sigonella Commissary (DeCA) on NAS I"
       },
-      "source": { "label": "NAS Sigonella (official)", "url": "https://cnreurafcent.cnic.navy.mil/Installations/NAS-Sigonella/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: contacts, commissary (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Sigonella: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."],
+        "intro": [
+          "An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your command." },
-          { "title": "Get no-fee passports and SOFA documents", "text": "Apply for no-fee passports for family members and the NATO SOFA documents that let you live in Italy. Tourist passports are separate." },
-          { "title": "Line up lodging and a sponsor", "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA)." },
-          { "title": "Plan household goods and your vehicle", "text": "Overseas shipments go by sea with weight limits, and there are steps to register a vehicle in Italy. Confirm what you can bring." },
-          { "title": "Register the kids with DoDEA", "text": "Children attend DoDEA Europe schools; start registration early and bring records and immunizations." },
-          { "title": "Set up TRICARE Overseas", "text": "Enroll in TRICARE Overseas and get a primary care manager at U.S. Naval Hospital Sigonella." }
+          {
+            "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your command.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Apply for no-fee passports for family members and the NATO SOFA documents that let you live in Italy. Tourist passports are separate.",
+            "title": "Get no-fee passports and SOFA documents"
+          },
+          {
+            "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA).",
+            "title": "Line up lodging and a sponsor"
+          },
+          {
+            "text": "Overseas shipments go by sea with weight limits, and there are steps to register a vehicle in Italy. Confirm what you can bring.",
+            "title": "Plan household goods and your vehicle"
+          },
+          {
+            "text": "Children attend DoDEA Europe schools; start registration early and bring records and immunizations.",
+            "title": "Register the kids with DoDEA"
+          },
+          {
+            "text": "Enroll in TRICARE Overseas and get a primary care manager at U.S. Naval Hospital Sigonella.",
+            "title": "Set up TRICARE Overseas"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care, Sigonella, NAS 1, Bldg. 318, Italy",
+        "About the programs": "The NAS Sigonella CDCs, accredited by NAEYC, offer full-time and hourly care for children 6 weeks to 5 years (before kindergarten). The directory says waiting times vary by age group",
+        "Child Development Center": "Child Development Center (CDC), NAS Sigonella, Marinai Gov. Housing, Bldg. Youth Complex, FPO AE Italy 09623-0001"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NAS Sigonella child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, NAS 1, Building 220 Room 130A, FPO Italy 09623-0001",
+        "EFMP enrollment": "U.S. Naval Hospital Sigonella - EFMP Enrollment, NAS 1 Sigonella, Hospital, 2nd floor Rm 2A111, Italy 09627"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Base housing allows two pets (two cats, two dogs, or one of each); the Marinai complex has two dog parks and two fenced pet play areas. Register your pets within five days of arrival at the NAS 1 veterinary clinic (only their records are needed), and within 90 days at the Catania ASP office, where the pet must come to show its microchip.",
+        "Every animal needs an ISO (15-digit) microchip to use the Veterinary Treatment Facility, which sees pets by appointment and is often limited by mission needs. Airlines carry fewer pets in the summer months.",
+        "Italy is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS Sigonella shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-sigonella/housing/government-housing",
+          "label": "Military OneSource installation directory, NAS Sigonella government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+          "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Department: 011-39-095-56-4311",
+        "School liaison": "School Liaison: 011-39-095-56-3732",
+        "Clinic or hospital": "U.S. NAVAL HOSPITAL SIGONELLA: 011-39-095-56-3842",
+        "Family support center": "Fleet and Family Support Center: 011-39-095-56-4291",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Lab Card Processing (TSC): 011-39-095-56-7404"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-sigonella/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Why the 'Hub of the Med'?", "a": "Sigonella's location in Sicily makes it a strategic hub supporting U.S., NATO, and allied operations across Europe, Africa, and the Middle East, with maritime patrol aircraft and 40-plus tenant commands." },
-        { "q": "Do I get BAH here?", "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, individualized by rank, dependents, and actual rent up to a ceiling, plus utility and move-in allowances." },
-        { "q": "On base or off base?", "a": "Both are common. On-base (including the Marinai community) is convenient; renting in the Sicilian towns offers a fuller local experience with OHA covering the cost." },
-        { "q": "What's the tour like?", "a": "An immersive Mediterranean tour with Mount Etna, beaches, ancient ruins, and easy travel across Europe. The trade is adjusting to life and the rental system in Sicily." }
+        {
+          "a": "Sigonella's location in Sicily makes it a strategic hub supporting U.S., NATO, and allied operations across Europe, Africa, and the Middle East, with maritime patrol aircraft and 40-plus tenant commands.",
+          "q": "Why the 'Hub of the Med'?"
+        },
+        {
+          "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, individualized by rank, dependents, and actual rent up to a ceiling, plus utility and move-in allowances.",
+          "q": "Do I get BAH here?"
+        },
+        {
+          "a": "Both are common. On-base (including the Marinai community) is convenient; renting in the Sicilian towns offers a fuller local experience with OHA covering the cost.",
+          "q": "On base or off base?"
+        },
+        {
+          "a": "An immersive Mediterranean tour with Mount Etna, beaches, ancient ruins, and easy travel across Europe. The trade is adjusting to life and the rental system in Sicily.",
+          "q": "What's the tour like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Mount Etna", "category": "Outdoors", "blurb": "Europe's most active volcano, with hiking and tours, near Catania.", "maps_query": "Mount Etna, Sicily Italy" },
-        { "name": "Catania", "category": "In town", "blurb": "Sicily's lively baroque port city, close to the base.", "maps_query": "Catania, Sicily Italy" },
-        { "name": "Taormina", "category": "Day trip", "blurb": "A clifftop resort town with a Greek theater and sea views.", "maps_query": "Taormina, Sicily Italy" },
-        { "name": "Syracuse (Siracusa)", "category": "History", "blurb": "Ancient Greek ruins and the island of Ortigia, south of the base.", "maps_query": "Syracuse, Sicily Italy" }
-      ]
+        {
+          "name": "Mount Etna",
+          "blurb": "Europe's most active volcano, with hiking and tours, near Catania.",
+          "category": "Outdoors",
+          "maps_query": "Mount Etna, Sicily Italy"
+        },
+        {
+          "name": "Catania",
+          "blurb": "Sicily's lively baroque port city, close to the base.",
+          "category": "In town",
+          "maps_query": "Catania, Sicily Italy"
+        },
+        {
+          "name": "Taormina",
+          "blurb": "A clifftop resort town with a Greek theater and sea views.",
+          "category": "Day trip",
+          "maps_query": "Taormina, Sicily Italy"
+        },
+        {
+          "name": "Syracuse (Siracusa)",
+          "blurb": "Ancient Greek ruins and the island of Ortigia, south of the base.",
+          "category": "History",
+          "maps_query": "Syracuse, Sicily Italy"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

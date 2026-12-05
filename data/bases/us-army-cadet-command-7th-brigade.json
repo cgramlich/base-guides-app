@@ -13,7 +13,6 @@
     "lng": -85.9598,
     "label": "Fort Knox, KY"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "KY110"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/us-army-cadet-command-7th-brigade"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/us-army-cadet-command-7th-brigade",
+        "label": "MilitaryINSTALLATIONS (Defense Department), US Army Cadet Command 7th Brigade: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,36 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates, healthcare or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory's housing page for the brigade describes the Army's Leased Government Housing (LGH) program, which offsets the high cost of finding a home for soldiers in geographically dispersed locations: the soldier gives up the Basic Allowance for Housing, and the Corps of Engineers leases a home from the owner and pays the rent and basic utilities.",
+        "It is open to all ranks of soldiers with dependents who draw BAH at the with-dependents rate and are accompanied by family, where the permanent duty station is more than a one-hour commute from an installation with government housing. Total yearly housing and utility cost must stay under the Corps of Engineers' cap. A soldier who declines adequate housing the Corps of Engineers finds is dropped from the program until the next PCS orders. LGH has no homes set aside and a limited number of leases each year; it is not an option where suitable rentals exist within BAH plus 5 percent and a 60-minute peak-hour commute.",
+        "To apply, email the Cadet Command G1 (usarmy.knox.usacc.mbx.usacclgh@army.mil) when you are notified of the PCS. The application needs the PCS orders, DD Form 1172, the LGH statement of understanding and the application page; once Cadet Command submits it, the Corps of Engineers takes at least 45 days."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/us-army-cadet-command-7th-brigade/housing/housing",
+        "label": "Military OneSource installation directory, housing (Leased Government Housing)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Family support center": "U.S. Army Cadet Command Soldier and Family Programs: 502-624-5297"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=us-army-cadet-command-7th-brigade/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +77,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA KY110",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA KY110"
       }
     },
     {
@@ -67,16 +95,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "KY",
-        "city": "Fort Knox"
+        "city": "Fort Knox",
+        "state": "KY"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

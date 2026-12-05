@@ -4,9 +4,15 @@
   "name": "West Point (USMA)",
   "short_name": "West Point",
   "branch": "U.S. Army",
-  "states": ["NY"],
+  "states": [
+    "NY"
+  ],
   "tagline": "The United States Military Academy on the Hudson River, the Army's oldest post and its officer-producing institution.",
-  "coords": { "lat": 41.39, "lng": -73.96, "label": "West Point, NY (Hudson Valley)" },
+  "coords": {
+    "lat": 41.39,
+    "lng": -73.96,
+    "label": "West Point, NY (Hudson Valley)"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-25",
   "_note": "United States Military Academy + USAG West Point (Hudson Valley, NY). CONUS full template (BAH MHA NY217 West Point; RentCast/SchoolDigger work). Population is cadets plus faculty/staff. On-post schools operated by DoDEA Americas (West Point Elementary & Middle); HS via Highland Falls. Medical: Keller Army Community Hospital. Facts verified from official sources (westpoint.edu, home.army.mil/westpoint, Keller ACH, DeCA/AAFES, DoDEA Americas, Wikipedia for corroborated headline facts). New York is TRICARE East. Medium-confidence flags: base coords (approx), off-base ZIP 10996 (West Point) / Highland Falls.",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "West Point, NY (Hudson Valley, ~50 mi north of NYC)",
-        "Role": "The United States Military Academy (USMA), the Army's four-year officer academy",
-        "Founded": "1802; the Army's oldest continuously operating post",
-        "Population": "Cadets plus assigned faculty, staff, and their families",
-        "Setting": "Historic campus on the Hudson River"
+        "Major units": "United States Military Academy, Army Cyber Institute (ACI), U. S. Army Criminal Investigation Command, West Point Dental Activity (DENTAC), United States Military Academy, West Point Admissions, Logistics Readiness Center-West Point",
+        "Directory address": "2107 New South Post Road, West Point NY 10996-1985"
       },
-      "source": { "label": "USMA West Point (official)", "url": "https://www.westpoint.edu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point",
+        "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,27 +46,51 @@
         "West Point is the United States Military Academy, the Army's four-year college that educates and commissions new officers, and it is the Army's oldest continuously operating post. The cadet population defines the place, supported by a large faculty and staff.",
         "It sits on the Hudson River about 50 miles north of New York City, a historic, scenic campus where assignments are typically as faculty, staff, or in the garrison rather than an operational unit."
       ],
-      "source": { "label": "USMA West Point (official)", "url": "https://www.westpoint.edu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.westpoint.edu/",
+        "label": "USMA West Point (official)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/united-states-military-academy-at-west-point",
+          "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "westpoint_decision",
       "title": "A Faculty/Staff Tour in the Hudson Valley",
       "type": "killer",
       "data": {
-        "subtitle": "West Point is a staff-and-faculty posting, not an operational one. The main choice is on-post housing for the short commute versus the Hudson Valley towns, with New York City within reach.",
         "intro": [
           "Most families here are assigned as faculty, staff, or garrison, and many take on-post housing given the historic, somewhat enclosed campus. Off post means the Hudson Valley, which is scenic but can be pricey closer to the city.",
           "Where you live is a balance of commute, schools, and how much Hudson Valley (or NYC) access you want, since the metro area is roughly an hour-plus south."
         ],
+        "subtitle": "West Point is a staff-and-faculty posting, not an operational one. The main choice is on-post housing for the short commute versus the Hudson Valley towns, with New York City within reach.",
         "recommendations": [
-          { "who": "Shortest commute", "advice": "On-post housing keeps you minutes from work and the academy's schools and services; it's a popular choice here." },
-          { "who": "Nearby towns", "advice": "Highland Falls sits right outside the gate; Cornwall, New Windsor, and the Newburgh area offer more options a short drive out." },
-          { "who": "More space for the money", "advice": "Heading north and west in the Hudson Valley generally trades a longer commute for lower costs." },
-          { "who": "Use NYC sparingly", "advice": "New York City is about an hour-plus south by car or train, great for visits but a long daily commute." }
+          {
+            "who": "Shortest commute",
+            "advice": "On-post housing keeps you minutes from work and the academy's schools and services; it's a popular choice here."
+          },
+          {
+            "who": "Nearby towns",
+            "advice": "Highland Falls sits right outside the gate; Cornwall, New Windsor, and the Newburgh area offer more options a short drive out."
+          },
+          {
+            "who": "More space for the money",
+            "advice": "Heading north and west in the Hudson Valley generally trades a longer commute for lower costs."
+          },
+          {
+            "who": "Use NYC sparingly",
+            "advice": "New York City is about an hour-plus south by car or train, great for visits but a long daily commute."
+          }
         ]
       },
-      "source": { "label": "USMA West Point (official)", "url": "https://www.westpoint.edu/" },
+      "source": {
+        "url": "https://www.westpoint.edu/",
+        "label": "USMA West Point (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +98,40 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "West Point is a controlled-access historic post. Visitors without a DoD ID need a pass and a REAL ID-compliant ID, typically processed through the Visitors Control Center; tourism to the academy is also coordinated through the visitor center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official West Point site before you go."
+        "The welcome and visitors center contact is West Point Visitors Center, 2107 New South Post Road, West Point, NY 10996 (845-938-2638)."
       ],
-      "source": { "label": "USMA West Point (official)", "url": "https://www.westpoint.edu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: contacts, welcome center (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "West Point has on-post family housing across historic and newer neighborhoods, popular with faculty and staff for the short commute.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "On Aug. 1, 2008, on-post family housing transitioned to privatized operations under the Army's Residential Communities Initiative program.",
+        "West Point Family Homes (WPFH) is the West Point privatization partner.",
+        "WPFH will perform all the traditional family housing functions: assignments, terminations, operations and maintenance.",
+        "Housing office: Army Housing Office, Bldg 695 Buckner Loop, West Point, NY 10996 (520-718-0293).",
+        "Housing referral or privatized housing office: West Point Family Homes - On Post Housing, 126 Washington Road, West Point, NY 10996 (845-446-6407)."
       ],
-      "source": { "label": "USMA West Point (official)", "url": "https://www.westpoint.edu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +142,111 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA NY217 (West Point)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NY217 (West Point)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "10996", "label": "West Point / Highland Falls, NY" }
+      "data": {
+        "zip": "10996",
+        "label": "West Point / Highland Falls, NY"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "West Point has on-post schools operated by DoDEA Americas (West Point Elementary and West Point Middle School). High-school students typically attend James I. O'Neill High School in the Highland Falls-Fort Montgomery district just outside the gate.",
-        "Other Hudson Valley districts serve families who live farther out, so confirm the campus for any neighborhood you are considering."
+        "The West Point School District consists of two schools; the West Point Elementary School accommodates children from full-day universal pre-kindergarten through fifth grade while West Point Middle School is home to sixth grade through eighth grade.",
+        "Children who do not live on post will attend school in the district respective to the location in which they reside.",
+        "Approximately 600 children are enrolled in schools located on West Point."
       ],
-      "source": { "label": "DoDEA Americas (official)", "url": "https://www.dodea.edu/americas" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "NY", "city": "Highland Falls" }
+      "data": {
+        "city": "Highland Falls",
+        "state": "NY"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Keller Army Community Hospital",
         "Care": "Primary and specialty outpatient care with some inpatient services on post; complex care referred to the regional network",
+        "Hospital": "Keller Army Community Hospital",
         "TRICARE region": "East (Humana Military)"
       },
-      "source": { "label": "Keller Army Community Hospital (official)", "url": "https://keller.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/base-essentials/check-in-procedures",
+        "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: check in procedures (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: health care (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "West Point Commissary (DeCA)",
-        "Exchange": "West Point Exchange (AAFES / PX)"
+        "Exchange": "West Point Exchange (AAFES / PX)",
+        "Commissary": "West Point Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/united-states-military-academy-at-west-point",
+          "label": "MilitaryINSTALLATIONS (Defense Department), United States Military Academy at West Point: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and at West Point many staff and faculty take on-post housing rather than buy in the Hudson Valley."],
+        "buy": [
+          "You expect a longer tour or repeat assignments in the area.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "You've found a Hudson Valley town and commute you're confident about.",
+          "You're comfortable owning and possibly renting it out later."
+        ],
         "rent": [
           "Your tour is a standard length (often three years for faculty) and you'll PCS out.",
           "You prefer on-post housing for the short commute and community.",
           "You'd rather not navigate a varied Hudson Valley market on a fixed timeline.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect a longer tour or repeat assignments in the area.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "You've found a Hudson Valley town and commute you're confident about.",
-          "You're comfortable owning and possibly renting it out later."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and at West Point many staff and faculty take on-post housing rather than buy in the Hudson Valley."
         ],
         "bottom_line": "There is no universal right answer, and many West Point families simply take on-post housing. If you buy, weigh Hudson Valley prices and your tour length. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +255,183 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book the on-post Five Star Inn or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-post housing is popular here; get on the list early and get the office's read on the Hudson Valley before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and New York vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact DoDEA Americas (on-post schools) or the Highland Falls district for high school early, and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Keller Army Community Hospital or network providers." }
+          {
+            "text": "Book the on-post Five Star Inn or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-post housing is popular here; get on the list early and get the office's read on the Hudson Valley before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and New York vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact DoDEA Americas (on-post schools) or the Highland Falls district for high school early, and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Keller Army Community Hospital or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Services (SAS), 140 Buckner Loop, West Point, NY 10996",
+        "About the programs": "The NAEYC-accredited Stony CDC offers full-day care for children 6 weeks through pre-kindergarten, in mixed-age classrooms and a separate pre-K program. The accredited School Age Center serves kindergarten through fifth grade",
+        "Child Development Center": "Stony Child Development Center (CDC), 1207 Patrick Trail, West Point, NY 10996"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, West Point child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 500 Washington Road, West Point, NY 10996",
+        "EFMP enrollment": "Keller Army Community Hospital (KACH) - EFMP Enrollment/Overseas screening, Keller Army Community Hospital, 900 Washington Road, West Point, NY 10996"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All dogs and cats living on West Point must be registered at the Veterinary Treatment Facility (West Point Veterinary Clinic, 630 Hodges Place) within 30 days of arrival, even if you use an off-post veterinarian; registration is walk-in with proof of vaccinations. The clinic offers sick call, surgery, vaccinations and health certificates by appointment to active-duty members, families, retirees, 100% disabled veterans and reservists with a DoD ID card; most emergencies are better served by a full-service civilian hospital.",
+        "There is no quarantine at West Point except for an animal involved in a bite. Most nearby townships require a pet license or registration. The IHG Army Hotel takes pets under a signed pet agreement, with vaccination records on hand."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/moving/shipping-pets",
+        "label": "Military OneSource installation directory, West Point shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/united-states-military-academy-at-west-point/housing/temporary-housing",
+          "label": "Military OneSource installation directory, West Point temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Visitor center": "West Point Visitors Center: 845-938-2638"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=united-states-military-academy-at-west-point/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What kind of assignment is West Point?", "a": "It's the United States Military Academy. Tours here are typically as faculty, staff, or garrison supporting cadet education, not operational units." },
-        { "q": "Where do families live?", "a": "Many take on-post housing for the short commute. Off post, Highland Falls is right outside the gate, with Cornwall, Newburgh, and the wider Hudson Valley farther out." },
-        { "q": "What about schools?", "a": "On-post elementary and middle schools are run by DoDEA Americas; high-school students generally attend O'Neill High School in Highland Falls." },
-        { "q": "What is the BAH area?", "a": "West Point is MHA NY217. Use the calculator above for your grade." }
+        {
+          "a": "It's the United States Military Academy. Tours here are typically as faculty, staff, or garrison supporting cadet education, not operational units.",
+          "q": "What kind of assignment is West Point?"
+        },
+        {
+          "a": "Many take on-post housing for the short commute. Off post, Highland Falls is right outside the gate, with Cornwall, Newburgh, and the wider Hudson Valley farther out.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "On-post elementary and middle schools are run by DoDEA Americas; high-school students generally attend O'Neill High School in Highland Falls.",
+          "q": "What about schools?"
+        },
+        {
+          "a": "West Point is MHA NY217. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "West Point campus & Trophy Point", "category": "History", "blurb": "The historic academy grounds and Hudson River overlook (visitor center access).", "maps_query": "Trophy Point, West Point NY" },
-        { "name": "Bear Mountain State Park", "category": "Outdoors", "blurb": "Hiking, lakes, and Hudson views just south of West Point.", "maps_query": "Bear Mountain State Park, NY" },
-        { "name": "Storm King Art Center", "category": "Family", "blurb": "A famous outdoor sculpture park in the Hudson Valley.", "maps_query": "Storm King Art Center, New Windsor NY" },
-        { "name": "New York City", "category": "Day trip", "blurb": "The city is about an hour-plus south by car or Metro-North/rail.", "maps_query": "New York, NY" }
-      ]
+        {
+          "name": "West Point campus & Trophy Point",
+          "blurb": "The historic academy grounds and Hudson River overlook (visitor center access).",
+          "category": "History",
+          "maps_query": "Trophy Point, West Point NY"
+        },
+        {
+          "name": "Bear Mountain State Park",
+          "blurb": "Hiking, lakes, and Hudson views just south of West Point.",
+          "category": "Outdoors",
+          "maps_query": "Bear Mountain State Park, NY"
+        },
+        {
+          "name": "Storm King Art Center",
+          "blurb": "A famous outdoor sculpture park in the Hudson Valley.",
+          "category": "Family",
+          "maps_query": "Storm King Art Center, New Windsor NY"
+        },
+        {
+          "name": "New York City",
+          "blurb": "The city is about an hour-plus south by car or Metro-North/rail.",
+          "category": "Day trip",
+          "maps_query": "New York, NY"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

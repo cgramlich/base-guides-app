@@ -13,7 +13,6 @@
     "lng": -81.9217,
     "label": "Key West, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,212 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it core active-duty population around 1,650.",
         "Branch": "U.S. Navy",
         "Location": "Key West, FL",
-        "Housing allowance area": "FL069",
-        "Size": "The official directory says it core active-duty population around 1,650."
+        "Housing allowance area": "FL069"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Key West: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-key-west",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Key West: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Visitor Center with Pass and ID at the NAS Key West main gate, Building A641, Saratoga Avenue, Boca Chica Field. Boca Chica Field is the operational center; the Sigsbee, Truman and Trumbo annexes are in the city of Key West, 5 miles further along US-1.",
+        "New arrivals report first to the administration office on Boca Chica. The directory gives no visitor pass rules; confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-key-west",
+          "label": "Military OneSource installation directory, NAS Key West in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "NAS Key West housing is privatized (Public/Private Venture) and managed with Balfour Beatty Communities, in four areas in the city of Key West. All military members and civilian employees of NAS Key West are eligible; homes are assigned by family size and availability. Rents off base are very high, and the directory says most service members live on base for that reason.",
+        "Send DD Form 1746 with a copy of your orders to the NAS Key West housing office before you arrive; Balfour Beatty contacts you when a home is available. You must check in with the Housing Welcome Center (Sigsbee Park, Building V4059, 800 Sigsbee Road) before signing for any off-base housing.",
+        "The command and the housing office recommend that families not come until housing is secured. Single members: bachelor quarters, Building V4059, Sigsbee Park. Book temporary lodging early, especially November to April."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west/housing/government-housing",
+        "label": "Military OneSource installation directory, NAS Key West government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west/housing/housing",
+          "label": "Military OneSource installation directory, NAS Key West housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NAS Key West temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Health Clinic, 1300 Douglas Drive: ambulatory care for active-duty members and family members, with a VA clinic attached for retirees",
+        "Dental": "For active duty and activated reservists only; family members and retirees use dental insurance in town",
+        "Hospital": "The nearest military hospital is at NAS Jacksonville",
+        "TRICARE region": "East (tricare.mil lists Florida in the East Region)",
+        "Before you move": "Members with PCS orders to Key West, and their family members, must complete an overseas screening before transferring"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west/health/health-care",
+        "label": "Military OneSource installation directory, NAS Key West health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building V4111, 815 Sigsbee Road, Sigsbee Park",
+        "Commissary": "Commissary, Building V4111, 811 Sigsbee Road, Sigsbee Park",
+        "Mini marts": "Boca Chica Mini Mart (Building A322, Langley Avenue) and Trumbo Mini Mart (Building C7, Chevalier Avenue)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/key-west-nas",
+          "label": "DeCA, Key West NAS commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Pre-K": "Not offered by the base child and youth programs; local elementary schools have pre-K",
+        "School age": "Youth Center, Building 4187, Arthur Sawyer Road",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Certified private providers in base housing or off-base homes",
+        "Child Development Center": "Building V4187, Arthur Sawyer Road, Sigsbee Park: ages 6 weeks to 5 years, full-time weekly care (up to ten hours a day) and hourly drop-in care; full-time priority goes to single and dual-military families"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NAS Key West child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, A332 Forrestal Ave",
+        "EFMP enrollment": "Naval Branch Health Clinic, 1300 Douglas Drive",
+        "Overseas screening": "Key West requires an overseas screening for members and family members before the move, as the health page says"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west/health/health-care",
+          "label": "Military OneSource installation directory, NAS Key West health care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "In military housing you may keep two pets in total: dogs, cats, birds and fish are allowed if registered and cared for. Pit Bulls, Akitas, American Bulldogs, Chows, Dobermans and Rottweilers are not allowed, nor are rabbits, poultry, ferrets, snakes, rodents or wild animals, and breeding animals for sale is prohibited.",
+        "Register pets for government quarters with a copy of a current rabies vaccination; the NAS Key West tag is good for one year. Monroe County requires rabies shots every year. Dogs must be leashed on base; there is a fenced dog park on Sigsbee.",
+        "Pets may not stay behind in a hurricane evacuation, and boarding kennels close. The MWR rentals and the Navy Lodge allow two pets up to 45 pounds for families arriving on PCS."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-key-west/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS Key West shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Welcome Center: 305-293-4466",
+        "School liaison": "School Liaison: 305-293-4442",
+        "Visitor center": "Visitor Center: 305-293-2806",
+        "Clinic or hospital": "Naval Branch Health Clinic: 305-293-4600",
+        "Family support center": "Fleet and Family Support Center: 305-293-4408",
+        "ID card office (DEERS / RAPIDS)": "ID Card Lab: 305-293-2571"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-key-west/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +237,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL069",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL069"
       }
     },
     {
@@ -68,16 +255,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Key West"
+        "city": "Key West",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

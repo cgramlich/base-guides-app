@@ -4,10 +4,15 @@
   "name": "USAG Daegu",
   "short_name": "Daegu",
   "branch": "U.S. Army",
-  "states": ["South Korea"],
-  "region": "OCONUS",
+  "states": [
+    "South Korea"
+  ],
   "tagline": "The Army's logistics and sustainment hub in southeastern South Korea, centered on Camp Walker and Camp Henry.",
-  "coords": { "lat": 35.84, "lng": 128.59, "label": "Daegu, South Korea" },
+  "coords": {
+    "lat": 35.84,
+    "lng": 128.59,
+    "label": "Daegu, South Korea"
+  },
   "tz": "Asia/Seoul",
   "last_full_review": "2026-06-25",
   "_note": "True OCONUS (South Korea). OHA housing, DoDEA schools, command-sponsorship/SOFA notes, no BAH/RentCast/SchoolDigger/rent-buy sections (US-only feeds). USAG Daegu = Camp Walker, Camp Henry, Camp George, Camp Carroll (Waegwan); 19th Expeditionary Sustainment Command. Note tours can be unaccompanied or accompanied; command sponsorship is key. Facts verified from official sources (home.army.mil/daegu, Brian Allgood ACH / Camp Humphreys medicine + Daegu clinic, DeCA/AAFES, DoDEA Pacific, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx, Camp Walker).",
@@ -18,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Daegu, South Korea (southeast of the peninsula)",
-        "Main sites": "Camp Walker, Camp Henry, Camp George, and Camp Carroll (Waegwan)",
-        "Major command": "19th Expeditionary Sustainment Command",
-        "Role": "Logistics and sustainment hub for U.S. forces in Korea",
-        "Tour type": "Accompanied or unaccompanied; command sponsorship matters"
+        "Major units": "65th Medical Brigade, 168th Multifuctional Medical Battalion, 19th ESC, 35th Air Defense Artillery Brigade, CID Command",
+        "Directory address": "Soldier Support Center Bldg 330 Daegu South Korea 96218"
       },
-      "source": { "label": "USAG Daegu (official)", "url": "https://home.army.mil/daegu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: installation page (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: major units (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "mission",
@@ -35,123 +46,338 @@
         "U.S. Army Garrison Daegu supports U.S. forces across southeastern South Korea and is home to the 19th Expeditionary Sustainment Command, making it the Army's main logistics and sustainment hub on the peninsula. It spans several camps, including Camp Walker, Camp Henry, Camp George, and Camp Carroll near Waegwan.",
         "Daegu is one of South Korea's largest cities, offering a fully urban Korean experience: extensive transit, dining, and culture, with the rest of the country, including Seoul, reachable by high-speed rail."
       ],
-      "source": { "label": "USAG Daegu (official)", "url": "https://home.army.mil/daegu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/daegu/",
+        "label": "USAG Daegu (official) (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "daegu_decision",
       "title": "A Korea Tour: Command Sponsorship Shapes Everything",
       "type": "killer",
       "data": {
-        "subtitle": "The biggest factor in a Daegu tour is whether your family is command-sponsored, which determines your housing, OHA, and whether dependents can come on the government's dime.",
         "intro": [
           "Korea tours can be accompanied or unaccompanied. If your family is command-sponsored, you'll get on-base housing or live off base on the Korean economy with the Overseas Housing Allowance (OHA); if not, options are more limited.",
           "On-base housing across the Daegu camps is convenient and community-focused. Living off base immerses you in a major Korean city, with OHA to offset rent, balanced against a Korean lease and the language."
         ],
+        "subtitle": "The biggest factor in a Daegu tour is whether your family is command-sponsored, which determines your housing, OHA, and whether dependents can come on the government's dime.",
         "recommendations": [
-          { "who": "Confirm sponsorship first", "advice": "Command sponsorship determines your entitlements, housing, OHA, and DoDEA enrollment; nail this down before anything else." },
-          { "who": "Easiest transition", "advice": "On-base housing on the Daegu camps keeps you close to work, schools, and services." },
-          { "who": "City immersion", "advice": "Living off base in Daegu offers a vibrant Korean city experience with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns on-base housing and approves off-base rentals, and helps with leases and OHA, so start there." }
+          {
+            "who": "Confirm sponsorship first",
+            "advice": "Command sponsorship determines your entitlements, housing, OHA, and DoDEA enrollment; nail this down before anything else."
+          },
+          {
+            "who": "Easiest transition",
+            "advice": "On-base housing on the Daegu camps keeps you close to work, schools, and services."
+          },
+          {
+            "who": "City immersion",
+            "advice": "Living off base in Daegu offers a vibrant Korean city experience with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns on-base housing and approves off-base rentals, and helps with leases and OHA, so start there."
+          }
         ]
       },
-      "source": { "label": "USAG Daegu (official)", "url": "https://home.army.mil/daegu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/daegu/",
+        "label": "USAG Daegu (official) (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access follows U.S. and host-nation (SOFA) rules. Visitors without a DoD ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements for overseas installations can be stricter and change with force-protection levels, so confirm the current details on the official USAG Daegu site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "USAG Daegu (official)", "url": "https://home.army.mil/daegu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/daegu/",
+        "label": "USAG Daegu (official)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing (On-Base & OHA)",
       "type": "prose",
       "data": [
-        "The Daegu camps have on-base family housing for command-sponsored families. Others live off base on the Korean economy and receive the Overseas Housing Allowance (OHA) to offset rent and utilities, rather than the stateside BAH.",
-        "Whether and how your family can be housed depends heavily on command sponsorship. The housing office assigns on-base housing, approves off-base rentals, and helps with leases and OHA. Start there as soon as you have orders."
+        "AR 420-1 requires all service members, civilians and their families report to the housing office upon arrival to U.S. Army Garrison Daegu.",
+        "Personnel will be advised of the local housing conditions, government housing, and will be assisted in applying for and locating housing.",
+        "Waiting time for government housing depends on the soldier and their family's arrival.",
+        "Housing office: Housing Office, Camp Walker, Soldier Support Center, APO South Korea 96218-0562 (+011-82-503-363-4573).",
+        "Housing referral or privatized housing office: USAG Daegu, Camp Walker, Soldier Support Center, Daegu South Korea 96218-0562 (011-82-53-470-4547)."
       ],
-      "source": { "label": "USAG Daegu (official)", "url": "https://home.army.mil/daegu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: housing (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: contacts, housing office (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: contacts, housing referral and privatization (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "schools",
       "title": "Schools (DoDEA)",
       "type": "prose",
       "data": [
-        "Children of command-sponsored personnel attend Department of Defense Education Activity (DoDEA) schools in the Daegu community, including campuses at Camp George, serving elementary through high school.",
-        "Confirm current schools, boundaries, and registration through DoDEA Pacific and the garrison, and bring records and immunizations when you register."
+        "Daegu Elementary School is located on Camp George with an enrollment of approximately 150 students."
       ],
-      "source": { "label": "DoDEA Pacific (official)", "url": "https://www.dodea.edu/pacific" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: education (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Camp Walker Health Clinic (Daegu)",
-        "Care": "Outpatient primary and specialty care on the camps; inpatient and complex care via Brian Allgood Army Community Hospital at Camp Humphreys and host-nation hospitals",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "Wood Medical Clinic, USAG DaeGu Bldg 100, Daegu South Korea 96218",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "Brian Allgood Army Community Hospital (official)", "url": "https://humphreys.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: contacts, hospitals and clinics (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Camp Walker Commissary (DeCA)",
-        "Exchange": "Camp Walker / Daegu Exchange (AAFES / PX)"
+        "Exchange": "Exchange (AAFES), USAG Daegu, Daegu, South Korea",
+        "Commissary": "Daegu Commissary (DeCA), Camp Walker, Daegu, South Korea"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: contacts, commissary (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Daegu: contacts, exchanges (read 2026-12-04)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/daegu",
+          "label": "Defense Commissary Agency (DeCA), Daegu store page (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS to Korea has extra steps beyond a stateside move, and command sponsorship shapes many of them. Get these sorted early."],
+        "intro": [
+          "An overseas PCS to Korea has extra steps beyond a stateside move, and command sponsorship shapes many of them. Get these sorted early."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "This is the big one in Korea: it drives whether your family can join you on the government's dime, your OHA, on-base housing, and DoDEA enrollment. Verify it as early as possible." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose on-base housing or get approval and help to rent off base with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Handle SOFA, license, and transport", "text": "Complete SOFA documentation and get a USFK driver's license if you'll drive. Many families rely on Korea's excellent public transit instead of a car." },
-          { "title": "Enroll the kids in school", "text": "If command-sponsored, register with the DoDEA Daegu schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at the Camp Walker clinic, with Camp Humphreys hospital and host-nation providers for specialty care." }
+          {
+            "text": "This is the big one in Korea: it drives whether your family can join you on the government's dime, your OHA, on-base housing, and DoDEA enrollment. Verify it as early as possible.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose on-base housing or get approval and help to rent off base with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Complete SOFA documentation and get a USFK driver's license if you'll drive. Many families rely on Korea's excellent public transit instead of a car.",
+            "title": "Handle SOFA, license, and transport"
+          },
+          {
+            "text": "If command-sponsored, register with the DoDEA Daegu schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at the Camp Walker clinic, with Camp Humphreys hospital and host-nation providers for specialty care.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Child and Youth Service (CYS), Bldg 5257 Camp Walker, USAG DaeGu, DaeGu South Korea",
+        "About the programs": "The Child Development Center on Camp Walker, across from Wood Medical Clinic, has room for 126 children and offers full-day care, part-day preschool, hourly care, before and after kindergarten care and the Strong Beginnings program. Family Child Care providers live in government housing",
+        "Child Development Center": "Child Development Center, USAG Daegu, Camp Walker, APO South Korea 96218-0562"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care (read 2026-12-04)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, USAG Daegu child care (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, USAG DaeGu, Bldg 257 Camp Walker, APO South Korea 96218",
+        "EFMP enrollment": "Wood Medical Clinic - EFMP Enrollment, USAG DaeGu, Daegu South Korea 96218",
+        "EFMP family support": "EFMP Family Support, USAG Daegu, Soldier Support Center, Bldg 330, APO, AP 96218-0562"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Register dogs and cats at the veterinary clinic within 10 working days of their arrival or acquisition. Dogs need yearly vaccinations against rabies, distemper, adenovirus type 2, leptospirosis, parvovirus, parainfluenza and coronavirus. Army Family Housing allows two pets per household.",
+        "Pets shipped to Korea are subject to Korean customs and quarantine requirements, and pets flying as cargo are picked up at the pet quarantine area at Incheon Airport; the directory's shipping-pets page explains the paperwork."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu/moving/shipping-pets",
+        "label": "Military OneSource installation directory, USAG Daegu shipping pets (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-daegu/housing/housing",
+          "label": "Military OneSource installation directory, USAG Daegu housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-daegu",
+          "label": "Military OneSource installation directory, USAG Daegu in-depth overview (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: +011-82-503-363-4573",
+        "School liaison": "School Liaison: +011-82-53-470-4560",
+        "ID card office (DEERS / RAPIDS)": "ID Cards/DEERS/CAC: +011-82-503-363-4879"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-daegu/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Daegu?", "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for off-base rentals, or you live in on-base housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables." },
-        { "q": "Why does command sponsorship matter so much?", "a": "In Korea it determines whether your family can come on the government's dime and unlocks on-base housing, OHA, and DoDEA schools. Confirm your status early; it shapes the whole tour." },
-        { "q": "Where do families live?", "a": "Command-sponsored families live in on-base housing on the Daegu camps or off base in the city using OHA." },
-        { "q": "What's Daegu like?", "a": "It's one of South Korea's largest cities, fully urban with great transit, food, and culture, and high-speed rail to Seoul and the rest of the country." }
+        {
+          "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for off-base rentals, or you live in on-base housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables.",
+          "q": "Do I get BAH at Daegu?"
+        },
+        {
+          "a": "In Korea it determines whether your family can come on the government's dime and unlocks on-base housing, OHA, and DoDEA schools. Confirm your status early; it shapes the whole tour.",
+          "q": "Why does command sponsorship matter so much?"
+        },
+        {
+          "a": "Command-sponsored families live in on-base housing on the Daegu camps or off base in the city using OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "It's one of South Korea's largest cities, fully urban with great transit, food, and culture, and high-speed rail to Seoul and the rest of the country.",
+          "q": "What's Daegu like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Seomun Market", "category": "In town", "blurb": "One of Daegu's largest traditional markets, famous for street food.", "maps_query": "Seomun Market, Daegu South Korea" },
-        { "name": "Apsan Park", "category": "Outdoors", "blurb": "A mountain park with a cable car and city views, near Camp Walker.", "maps_query": "Apsan Park, Daegu South Korea" },
-        { "name": "Donggseong-ro Street", "category": "Food & shopping", "blurb": "Daegu's bustling downtown shopping and dining district.", "maps_query": "Dongseong-ro, Daegu South Korea" },
-        { "name": "Seoul (KTX high-speed rail)", "category": "Day trip", "blurb": "The capital is under two hours away by KTX bullet train.", "maps_query": "Seoul, South Korea" }
-      ]
+        {
+          "name": "Seomun Market",
+          "blurb": "One of Daegu's largest traditional markets, famous for street food.",
+          "category": "In town",
+          "maps_query": "Seomun Market, Daegu South Korea"
+        },
+        {
+          "name": "Apsan Park",
+          "blurb": "A mountain park with a cable car and city views, near Camp Walker.",
+          "category": "Outdoors",
+          "maps_query": "Apsan Park, Daegu South Korea"
+        },
+        {
+          "name": "Donggseong-ro Street",
+          "blurb": "Daegu's bustling downtown shopping and dining district.",
+          "category": "Food & shopping",
+          "maps_query": "Dongseong-ro, Daegu South Korea"
+        },
+        {
+          "name": "Seoul (KTX high-speed rail)",
+          "blurb": "The capital is under two hours away by KTX bullet train.",
+          "category": "Day trip",
+          "maps_query": "Seoul, South Korea"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

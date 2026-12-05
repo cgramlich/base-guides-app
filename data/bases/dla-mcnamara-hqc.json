@@ -13,7 +13,6 @@
     "lng": -77.1575,
     "label": "Fort Belvoir, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "DC053"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc",
+        "label": "MilitaryINSTALLATIONS (Defense Department), DLA McNamara HQC: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,139 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover shopping. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The McNamara Headquarters Complex is on John J. Kingman Road at Fort Belvoir: from I-95 take Exit 166A (Fort Belvoir/Newington) to the Fairfax County Parkway, then turn left onto John J. Kingman Road. Visitors use the Main Gate (Gate 1), the second gate into the HQC.",
+        "Anyone without a DoD credential must stop at the McNamara HQC Visitors Control Center, and Defense Department rules require visitors to be cleared before they enter; online pre-registration is recommended (HQVisitorAccess.HQDLA@dla.mil). The HQC Pass and ID Office (8725 John J. Kingman Road, Suite 1515) gives walk-in CAC service to HQC-assigned employees only; retirees and dependents book through RAPIDS. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/dla-mcnamara-hqc",
+        "label": "Military OneSource installation directory, DLA McNamara HQC in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dla-mcnamara-hqc/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "There is no housing on the McNamara complex. Fort Belvoir's Housing Services Office (9851 Harding Place, Building 258) covers off-post rental help, the McRee Barracks for single junior enlisted members, and The Villages at Belvoir, the privatized partner, whose homes are open to members of all services assigned to Fort Belvoir and the National Capital Region. EFMP housing is available on Fort Belvoir.",
+        "At Fort Belvoir, ranks E-6 and above qualify for a three-bedroom home; E-1 to E-5 homes allow at most two people per bedroom. You may apply before you arrive with a copy of your PCS orders, but must have signed into your unit before signing a lease; if no home is free you go on a wait list by your departure date. Military members must process through the Housing Referral Office before signing any rental or sales agreement.",
+        "Temporary lodging is on Fort Belvoir through IHG Army Hotels (Holiday Inn Express - Knadle Hall, Building 470, 9775 Gaillard Road, and Staybridge Suites, Building 1208, 9215 Woodbury Road); there is none on the complex and no hotel within walking distance."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc/housing/housing",
+        "label": "Military OneSource installation directory, DLA McNamara HQC housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc/housing/temporary-housing",
+          "label": "Military OneSource installation directory, DLA McNamara HQC temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, DLA McNamara HQC check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Hospital": "Alexander T. Augusta Military Medical Center (formerly Fort Belvoir Community Hospital), 9300 DeWitt Loop, Fort Belvoir",
+        "Who is seen": "Active duty and TRICARE Prime enrollees first; TRICARE Select patients when space is available",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)",
+        "Family health centers": "Fairfax Family Health Center, 4375 Fair Lakes Court, Fairfax; Dumfries Health Center, 3700 Fettler Park Drive, Dumfries: outpatient, primary and specialty care"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc/health/health-care",
+        "label": "Military OneSource installation directory, DLA McNamara HQC health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dla-mcnamara-hqc/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "The HQC has no youth or school-age program; Fort Belvoir Child and Youth Services serves children of HQC military and DoD civilian employees (Parent Central, Bldg. 200, 9800 Belvoir Road)",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Also available": "Fort Belvoir Child and Youth centers and other DoD centers within commuting distance",
+        "Child Development Center": "DLA McNamara HQC CDC, Bldg. 2468, 8715 Wills Rd.: full-day care for about 250 children from six weeks through kindergarten, NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, DLA McNamara HQC child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dla-mcnamara-hqc/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dla-mcnamara-hqc/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There are no veterinary services on the McNamara complex; the Fort Belvoir Veterinary Clinic offers minor veterinary care for pets of active duty and other eligible patrons. Fort Belvoir temporary lodging allows pets for members on PCS orders.",
+        "Off post, Fairfax County and Prince William County require a license for every dog four months or older (a current rabies certificate is needed). Virginia and Maryland have leash and curb laws. No quarantine is required if vaccinations are current."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dla-mcnamara-hqc/moving/shipping-pets",
+        "label": "Military OneSource installation directory, DLA McNamara HQC shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Fort Belvoir Housing Services Office: 703-805-3019",
+        "Clinic or hospital": "Alexander T. Augusta Military Medical Center: 571-231-3224",
+        "Family support center": "Family Services Center: 571-231-7001",
+        "ID card office (DEERS / RAPIDS)": "Security Office - Pass & ID - DLA McNamara HQC: 571-767-4036"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=dla-mcnamara-hqc/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +180,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA DC053",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA DC053"
       }
     },
     {
@@ -67,16 +198,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Fort Belvoir"
+        "city": "Fort Belvoir",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,9 +4,15 @@
   "name": "Travis AFB",
   "short_name": "Travis",
   "branch": "U.S. Air Force",
-  "states": ["CA"],
+  "states": [
+    "CA"
+  ],
   "tagline": "The 'Gateway to the Pacific': the largest air-mobility wing in the Air Force, between San Francisco and Sacramento.",
-  "coords": { "lat": 38.27, "lng": -121.93, "label": "Fairfield, CA" },
+  "coords": {
+    "lat": 38.27,
+    "lng": -121.93,
+    "label": "Fairfield, CA"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "Air Force airlift base (Fairfield, Solano County, NorCal). Facts verified from official sources (travis.af.mil, David Grant MC, Balfour Beatty, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA CA036 (Vallejo/Travis AFB) via the bah_rates single source of truth. Housing operated by Balfour Beatty. California is TRICARE West. Medium-confidence flags: base coords (approx), representative off-base ZIP 94533 (Fairfield).",
@@ -17,14 +23,25 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Fairfield, CA (Solano County)",
-        "Host wing": "60th Air Mobility Wing (largest in Air Mobility Command)",
-        "Aircraft": "C-5 Galaxy, KC-46 Pegasus, and C-17 Globemaster III",
-        "Nickname": "Gateway to the Pacific",
-        "Setting": "Between San Francisco and Sacramento"
+        "Location": "Travis Air Force Base is located in Solano County in Northern California near the cities of Fairfield, Suisun City, and Vacaville",
+        "Major units": "60th Operations Group, 349th Operations Group, 349th Medical Group, 349th Air Mobility Wing assigned to Fourth Air Force, 349th Maintenance Group",
+        "Directory address": "Air Base Parkway, Bldg. 615, Travis AFB CA 94535"
       },
-      "source": { "label": "Travis Air Force Base (official)", "url": "https://www.travis.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/travis-air-force-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: in-depth overview (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +51,10 @@
         "Travis is the 'Gateway to the Pacific,' home to the 60th Air Mobility Wing, the largest wing in Air Mobility Command, flying a mix of C-5, KC-46, and C-17 aircraft for global airlift and air refueling.",
         "It sits in Fairfield in Solano County, in the corridor between San Francisco and Sacramento, and is the largest employer in the county."
       ],
-      "source": { "label": "Travis Air Force Base (official)", "url": "https://www.travis.af.mil/" },
+      "source": {
+        "url": "https://www.travis.af.mil/",
+        "label": "Travis Air Force Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +62,34 @@
       "title": "Northern California on a Budget",
       "type": "killer",
       "data": {
-        "subtitle": "Travis offers Northern California living at a lower cost than the Bay Area core. Where you live trades commute against price across Solano County, with the Bay Area and wine country close by.",
         "intro": [
           "The base sits in a relatively affordable pocket of Northern California: Solano County prices are well below San Francisco's, while still putting the Bay Area, Sacramento, Napa, and the coast within reach.",
           "Most families weigh commute and schools among the nearby towns. Fairfield and Suisun City are closest; Vacaville is a popular family choice a bit north; some commute from farther out for more space."
         ],
+        "subtitle": "Travis offers Northern California living at a lower cost than the Bay Area core. Where you live trades commute against price across Solano County, with the Bay Area and wine country close by.",
         "recommendations": [
-          { "who": "Closest to base", "advice": "Fairfield and Suisun City sit right by Travis with the shortest commutes." },
-          { "who": "Schools and newer homes", "advice": "Vacaville, just north, is popular with families for its schools and neighborhoods." },
-          { "who": "On-base option", "advice": "On-base housing (Balfour Beatty) spans several neighborhoods and can be a strong value given California rents." },
-          { "who": "Explore the region", "advice": "The Bay Area, Sacramento, Napa Valley, and Lake Tahoe are all within day-trip range." }
+          {
+            "who": "Closest to base",
+            "advice": "Fairfield and Suisun City sit right by Travis with the shortest commutes."
+          },
+          {
+            "who": "Schools and newer homes",
+            "advice": "Vacaville, just north, is popular with families for its schools and neighborhoods."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing (Balfour Beatty) spans several neighborhoods and can be a strong value given California rents."
+          },
+          {
+            "who": "Explore the region",
+            "advice": "The Bay Area, Sacramento, Napa Valley, and Lake Tahoe are all within day-trip range."
+          }
         ]
       },
-      "source": { "label": "Travis Air Force Base (official)", "url": "https://www.travis.af.mil/" },
+      "source": {
+        "url": "https://www.travis.af.mil/",
+        "label": "Travis Air Force Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +97,39 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Travis AFB site before you go."
+        "The welcome and visitors center contact is Visitors Center, Air Base Pkwy, Bldg. 615, Travis AFB, CA 94535 (707-424-1462)."
       ],
-      "source": { "label": "Travis Air Force Base (official)", "url": "https://www.travis.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: contacts, welcome center (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "On-base family housing is privatized, operated by Balfour Beatty Communities, across five neighborhoods.",
-        "Given California rents, on-base can be a strong value. Eligibility and availability vary by rank and family size, so start with the housing office and the partner for current options and waitlists."
+        "Travis Air Force Base offers privatized housing managed by Travis Family Homes.",
+        "Housing includes two-, three- and four-bedroom units located in five different neighborhoods.",
+        "Housing office: Travis Housing Office, 344 Hanger Ave., Bldg. 576, Travis AFB, CA 94535 (707-424-1746).",
+        "Housing referral or privatized housing office: Travis Family Housing, 1000 First Street, Travis AFB, CA 94535 (707-437-4571)."
       ],
-      "source": { "label": "Travis Air Force Base (official)", "url": "https://www.travis.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +140,111 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CA036 (Vallejo/Travis AFB)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA036 (Vallejo/Travis AFB)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "94533", "label": "Fairfield, CA" }
+      "data": {
+        "zip": "94533",
+        "label": "Fairfield, CA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Travis Unified serves on-base and nearby families; Fairfield-Suisun Unified and Vacaville Unified cover the surrounding towns.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "The majority of military students connected to Travis AFB attend Travis Unified School District.",
+        "If residing on Travis AFB the elementary children may attend Scandia or Travis Elementary School.",
+        "Those students who live on base and are at middle and high school levels will attend Golden West Middle School or Vanden High School."
       ],
-      "source": { "label": "Travis Unified School District (official)", "url": "https://www.travisusd.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CA", "city": "Fairfield" }
+      "data": {
+        "city": "Fairfield",
+        "state": "CA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "David Grant USAF Medical Center",
         "Care": "The largest Air Force medical facility on the West Coast, with inpatient, emergency, surgery, and specialty care",
+        "Hospital": "David Grant USAF Medical Center",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "David Grant USAF Medical Center (official)", "url": "https://travis.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/travis-air-force-base",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: in-depth overview (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: health care (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Travis AFB Commissary (DeCA)",
-        "Exchange": "Travis AFB Exchange (AAFES / BX)"
+        "Exchange": "Travis AFB Exchange (AAFES / BX)",
+        "Commissary": "Travis AFB Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Travis Air Force Base: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. In Northern California it leans toward renting for shorter tours, though Solano County is more attainable than the Bay Area core for longer stays."],
+        "buy": [
+          "You expect to be here several years and can carry California prices.",
+          "You want to use your VA loan and start building equity.",
+          "Solano County (Fairfield, Vacaville) fits your budget better than the Bay.",
+          "You've found a home and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "California home prices are out of reach for your budget right now.",
           "On-base or off-base renting keeps your housing costs predictable.",
           "You'd rather not gamble on resale timing in a pricey market."
         ],
-        "buy": [
-          "You expect to be here several years and can carry California prices.",
-          "You want to use your VA loan and start building equity.",
-          "Solano County (Fairfield, Vacaville) fits your budget better than the Bay.",
-          "You've found a home and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. In Northern California it leans toward renting for shorter tours, though Solano County is more attainable than the Bay Area core for longer stays."
         ],
         "bottom_line": "There is no universal right answer. Solano County is cheaper than San Francisco but still California-priced; on-base can be a strong value. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +253,190 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on Solano County before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Travis, Fairfield-Suisun, or Vacaville) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at David Grant USAF Medical Center or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on Solano County before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Travis, Fairfield-Suisun, or Vacaville) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at David Grant USAF Medical Center or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Center, 310 Fairchild Drive, Building 7763, Travis AFB, CA 94535",
+        "About the programs": "Three NAEYC-accredited Child Development Centers care for children 6 weeks through 5 years: CDC I (Buildings 664 and 665, 190 children), CDC II (Building 668, 202 children) and CDC III (Building 7690, 90 children). Certified Family Child Care homes offer expanded care for shift workers and families with deployed members",
+        "Child Development Center 1": "Child Development Center II, 4 Illinois Street, Building 668, Travis AFB, CA 94535",
+        "Child Development Center 2": "Child Development Center III, 100 Upson Street, Building 7690, Travis AFB, CA 94535",
+        "Child Development Center 3": "Child Development Center I, 2 Illinois Street, Building 665, Travis AFB, CA 94535"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Travis AFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 540 Airlift Dr., Bldg. 381, Room A-102, Travis AFB, CA 94535-1903",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, 351 Travis Avenue, Bldg. 660, 60 FSS/FSFR, Travis AFB, CA 94535-1903"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All pets living on base must be registered with the Veterinary Treatment Facility on arrival, and dogs and cats must be currently vaccinated against rabies to live at Travis. On-base housing may limit the number and breeds of pets: check with housing before you move. The VTF (Travis Veterinary Clinic, Building 543, 411 Lane Street), staffed by the Army Veterinary Corps, gives no emergency care; emergencies go to a civilian veterinary hospital.",
+        "There is no quarantine for pets coming to the continental United States. Base lodging has 29 pet-friendly units, and you must show your pet's shot records at check-in. Patriot Express flights carry pets (dogs and cats only) with PCS travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Travis AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/travis-air-force-base/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Travis AFB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Travis Housing Office: 707-424-1746",
+        "School liaison": "School Liaison: 707-424-4345",
+        "Visitor center": "Visitors Center: 707-424-2800",
+        "Clinic or hospital": "David Grant Medical Center: 707-423-3000",
+        "Family support center": "Military and Family Readiness Center: 707-424-2486",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 707-424-8480"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=travis-air-force-base/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's the mission at Travis?", "a": "It's the largest air-mobility wing in the Air Force (the 60th AMW), flying C-5, KC-46, and C-17 aircraft for global airlift and refueling, the 'Gateway to the Pacific.'" },
-        { "q": "Where do families live?", "a": "Fairfield and Suisun City are closest; Vacaville is popular for schools. On-base housing (Balfour Beatty) can be a strong value given California rents." },
-        { "q": "Is it as expensive as the Bay Area?", "a": "No. Solano County is well below San Francisco prices while still putting the Bay Area, Sacramento, and Napa within reach, though it's still California-priced." },
-        { "q": "What is the BAH area?", "a": "Travis is MHA CA036 (Vallejo/Travis AFB). Use the calculator above for your grade." }
+        {
+          "a": "It's the largest air-mobility wing in the Air Force (the 60th AMW), flying C-5, KC-46, and C-17 aircraft for global airlift and refueling, the 'Gateway to the Pacific.'",
+          "q": "What's the mission at Travis?"
+        },
+        {
+          "a": "Fairfield and Suisun City are closest; Vacaville is popular for schools. On-base housing (Balfour Beatty) can be a strong value given California rents.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "No. Solano County is well below San Francisco prices while still putting the Bay Area, Sacramento, and Napa within reach, though it's still California-priced.",
+          "q": "Is it as expensive as the Bay Area?"
+        },
+        {
+          "a": "Travis is MHA CA036 (Vallejo/Travis AFB). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Napa Valley", "category": "Food & drink", "blurb": "World-famous wine country, just to the west.", "maps_query": "Napa Valley, CA" },
-        { "name": "San Francisco", "category": "Day trip", "blurb": "The city by the bay, about an hour southwest.", "maps_query": "San Francisco, CA" },
-        { "name": "Jelly Belly Factory", "category": "Family", "blurb": "A popular candy-factory tour right in Fairfield.", "maps_query": "Jelly Belly Visitor Center, Fairfield CA" },
-        { "name": "Lake Tahoe", "category": "Outdoors", "blurb": "Alpine lake and ski country, a couple of hours northeast.", "maps_query": "Lake Tahoe, CA" }
-      ]
+        {
+          "name": "Napa Valley",
+          "blurb": "World-famous wine country, just to the west.",
+          "category": "Food & drink",
+          "maps_query": "Napa Valley, CA"
+        },
+        {
+          "name": "San Francisco",
+          "blurb": "The city by the bay, about an hour southwest.",
+          "category": "Day trip",
+          "maps_query": "San Francisco, CA"
+        },
+        {
+          "name": "Jelly Belly Factory",
+          "blurb": "A popular candy-factory tour right in Fairfield.",
+          "category": "Family",
+          "maps_query": "Jelly Belly Visitor Center, Fairfield CA"
+        },
+        {
+          "name": "Lake Tahoe",
+          "blurb": "Alpine lake and ski country, a couple of hours northeast.",
+          "category": "Outdoors",
+          "maps_query": "Lake Tahoe, CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

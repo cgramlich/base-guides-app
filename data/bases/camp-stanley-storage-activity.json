@@ -1,0 +1,101 @@
+{
+  "slug": "camp-stanley-storage-activity",
+  "schema_version": "0.1",
+  "name": "Camp Stanley Storage Activity",
+  "short_name": "Camp Stanley",
+  "branch": "U.S. Army",
+  "states": [
+    "TX"
+  ],
+  "tagline": "A restricted Army ordnance storage site northwest of San Antonio, next to Camp Bullis.",
+  "coords": {
+    "lat": 29.7043,
+    "lng": -98.6136,
+    "label": "San Antonio, TX"
+  },
+  "last_full_review": "2026-11-22",
+  "_note": "Written on 2026-11-22 by scripts/guides/write_gap_guides_a.py from the official pages named in each section (gap guides, Chris, decision card 2026-11-22 \"Add all 104\").",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Branch": "U.S. Army; under Red River Army Depot (Texarkana) since 1947",
+        "Mission": "Receipt, storage, issue and maintenance of ordnance materiel; a restricted access facility",
+        "Location": "Northwestern Bexar County, Texas, about 19 miles northwest of downtown San Antonio; 4,004 acres next to Camp Bullis",
+        "TRICARE region": "West Region (tricare.mil lists Texas in the West Region)",
+        "Housing allowance area": "TX285 (San Antonio, TX)"
+      },
+      "source": {
+        "url": "https://www.stanley.army.mil/volume1-1/Background-Information-Report/Description-and-History.htm",
+        "label": "Camp Stanley Storage Activity, Background Information Report, Installation Description and History (read directly)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in?, read through search results"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "about_this_guide",
+      "title": "About this guide",
+      "type": "prose",
+      "data": [
+        "Camp Stanley is a restricted ordnance storage site, not a post with family services. Families of anyone assigned here would live in the San Antonio area; see our Joint Base San Antonio guide for the nearest military services. Its parent, Red River Army Depot, is far away in Texarkana."
+      ],
+      "source": {
+        "url": "https://www.stanley.army.mil/volume1-1/Background-Information-Report/Description-and-History.htm",
+        "label": "Camp Stanley Storage Activity, Background Information Report, Installation Description and History (read directly)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "bah",
+      "title": "BAH Calculator",
+      "type": "bah",
+      "data": {
+        "mha": "TX285",
+        "year": 2026,
+        "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+      },
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX285 (San Antonio, TX), looked up for ZIP 78257 (a San Antonio ZIP in northwestern Bexar County, where the official page places the camp)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "housing_costs",
+      "title": "Housing Costs",
+      "type": "realestate",
+      "data": {
+        "zip": "78257",
+        "label": "San Antonio, TX"
+      }
+    },
+    {
+      "id": "schools_live",
+      "title": "Schools Near Base",
+      "type": "schools_live",
+      "data": {
+        "city": "San Antonio",
+        "state": "TX"
+      }
+    }
+  ],
+  "_left_out": {
+    "pets": "No pet rules were found.",
+    "bah/zip": "No official street address was read; the ZIP is chosen from the county the official page names. Some sources give a Boerne (78015) address, which is in county cost group ZZ840; check before relying on the MHA.",
+    "shopping": "No exchange page was found.",
+    "child_care": "No child development center page was found.",
+    "healthcare": "No clinic page was found.",
+    "gates_access": "A restricted access facility; no visitor access page was found.",
+    "special_needs": "No EFMP page was found.",
+    "on_base_housing": "No housing page was found."
+  },
+  "guide_kind": "sourced",
+  "coords_source": "approximate point in the middle of the camp, northwestern Bexar County, from public maps (OpenStreetMap); not a survey point"
+}

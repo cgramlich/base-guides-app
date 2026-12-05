@@ -13,7 +13,6 @@
     "lng": -86.6626,
     "label": "Nashville, TN"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "TN269"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-nashville-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-nashville-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Nashville Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,68 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Leased Government Housing": "The directory's housing card for the battalion is the Leased Government Housing office, 1307 Third Ave., Fort Knox, KY"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-nashville-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "East (tricare.mil lists Tennessee in the East Region)",
+        "TRICARE Prime Remote": "Unless you live within 50 miles of Fort Campbell or Fort Knox, you enroll in TRICARE Prime Remote and use civilian doctors and dentists; in-processing includes a briefing on updating enrollment",
+        "Nearest military treatment facilities": "Fort Campbell and Fort Knox"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-nashville-battalion",
+        "label": "Military OneSource installation directory, Nashville Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Nearest exchanges": "Fort Campbell and Fort Knox (the directory says so)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-nashville-battalion",
+        "label": "Military OneSource installation directory, Nashville Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Leased Government Housing: 502-626-0997"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-nashville-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +109,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA TN269",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TN269"
       }
     },
     {
@@ -67,16 +127,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TN",
-        "city": "Nashville"
+        "city": "Nashville",
+        "state": "TN"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

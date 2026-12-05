@@ -4,9 +4,15 @@
   "name": "MCAS Yuma",
   "short_name": "MCAS Yuma",
   "branch": "U.S. Marine Corps",
-  "states": ["AZ"],
+  "states": [
+    "AZ"
+  ],
   "tagline": "A Marine Corps F-35 air station and the home of Marine aviation weapons and tactics training, in the Arizona desert.",
-  "coords": { "lat": 32.66, "lng": -114.61, "label": "Yuma, AZ" },
+  "coords": {
+    "lat": 32.66,
+    "lng": -114.61,
+    "label": "Yuma, AZ"
+  },
   "tz": "America/Phoenix",
   "last_full_review": "2026-06-25",
   "_note": "Marine Corps Air Station Yuma (Yuma, AZ; Sonoran Desert; Arizona does not observe DST -> America/Phoenix). CONUS full template (BAH MHA AZ016 Yuma; RentCast/SchoolDigger work). F-35B operations + MAWTS-1 (Marine Aviation Weapons and Tactics Squadron, runs the WTI course). Distinct from Army's Yuma Proving Ground (already in app), same city. Medical: branch clinic. Facts verified from official sources (yuma.marines.mil, TRICARE, DeCA/MCX, Wikipedia for corroborated headline facts). Arizona is TRICARE West. Affordable; very hot summers. Medium-confidence flags: base coords (approx), off-base ZIP 85365 (Yuma).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Marine Corps",
-        "Location": "Yuma, AZ (southwestern Arizona, Sonoran Desert)",
-        "Aircraft": "F-35B Lightning II",
-        "Home of": "MAWTS-1, which runs the Weapons and Tactics Instructor (WTI) course",
-        "Climate": "Hot, dry desert with abundant flying weather",
-        "Note": "Arizona does not observe daylight saving time"
+        "Major units": "Combat Logistics Company 16, Headquarters & Headquarters Squadron, Marine Air Control Squadron 1, Marine Aircraft Group 13, Marine Aviation Logistics Squadron 13, Marine Aviation Weapons and Tactics Squadron One",
+        "Directory address": "Ave 3E Main Gate, Yuma AZ 85365"
       },
-      "source": { "label": "MCAS Yuma (official)", "url": "https://www.yuma.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma",
+        "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Marine Corps Air Station Yuma is a key Marine aviation base, operating the F-35B and home to MAWTS-1, which runs the elite Weapons and Tactics Instructor (WTI) course. Its clear desert skies make it ideal for flight operations year-round.",
         "It's in Yuma in southwestern Arizona's Sonoran Desert, an affordable area known for sunshine and heat, with the Colorado River and California's coast within driving distance."
       ],
-      "source": { "label": "MCAS Yuma (official)", "url": "https://www.yuma.marines.mil/" },
+      "source": {
+        "url": "https://www.mcasyuma.marines.mil/",
+        "label": "MCAS Yuma (official site at its new address, read 2026-11-23)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,42 +57,80 @@
       "title": "Affordable Desert Living in Yuma",
       "type": "killer",
       "data": {
-        "subtitle": "Yuma is affordable and sunny, with extreme summer heat. The main choice is which part of town fits your commute and schools, with on-base housing also available.",
         "intro": [
           "Yuma's cost of living is low, so BAH stretches well. On-base housing is available; many also live off base around the city.",
           "Where you live mostly comes down to commute and schools across Yuma and the Foothills, with the desert heat the main lifestyle factor."
         ],
+        "subtitle": "Yuma is affordable and sunny, with extreme summer heat. The main choice is which part of town fits your commute and schools, with on-base housing also available.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Central and south Yuma keep the commute short." },
-          { "who": "Family areas", "advice": "The Foothills and newer east-side neighborhoods are popular with families." },
-          { "who": "On-base option", "advice": "On-base housing is available and convenient; weigh it against the affordable local market." },
-          { "who": "Plan for the heat", "advice": "Summers are extreme; budget for cooling and enjoy the great fall, winter, and spring." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Central and south Yuma keep the commute short."
+          },
+          {
+            "who": "Family areas",
+            "advice": "The Foothills and newer east-side neighborhoods are popular with families."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing is available and convenient; weigh it against the affordable local market."
+          },
+          {
+            "who": "Plan for the heat",
+            "advice": "Summers are extreme; budget for cooling and enjoy the great fall, winter, and spring."
+          }
         ]
       },
-      "source": { "label": "MCAS Yuma (official)", "url": "https://www.yuma.marines.mil/" },
+      "source": {
+        "url": "https://www.mcasyuma.marines.mil/",
+        "label": "MCAS Yuma (official site at its new address, read 2026-11-23)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official MCAS Yuma site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "MCAS Yuma (official)", "url": "https://www.yuma.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.mcasyuma.marines.mil/Base-Access/",
+        "label": "MCAS Yuma, Base Access (official site at its new address, read 2026-11-23)"
+      }
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "MCAS Yuma has privatized on-base family housing across several neighborhoods.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "There are 693 homes located on the air station and 128 apartment-style unites located seven miles from the base at the 16th Street Family Housing complex.",
+        "The housing office updates a list of all apartment rentals available in the area about every six months.",
+        "Marine Corps Air Station Yuma housing became privatized on Oct. 10, 2004.",
+        "Housing office: Housing Office, Thomas Avenue, BLDG 1093, Yuma, AZ 85365 (928-269-2826).",
+        "Housing referral or privatized housing office: Liberty Military Housing, Thomas Ave, BLDG 1093, Yuma, AZ 85365 (928-483-1987)."
       ],
-      "source": { "label": "MCAS Yuma (official)", "url": "https://www.yuma.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: government housing (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-yuma/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-yuma/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +141,106 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA AZ016 (Yuma)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AZ016 (Yuma)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "85365", "label": "Yuma, AZ" }
+      "data": {
+        "zip": "85365",
+        "label": "Yuma, AZ"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Yuma's elementary districts and the Yuma Union High School District serve the area; confirm the right district for your address.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "There are several public school districts located in Yuma.",
+        "Dependent children living on the installation will attend one of the schools located out in town.",
+        "There are also free public charter schools as well as private schools that families may choose from."
       ],
-      "source": { "label": "Yuma Union High School District (official)", "url": "https://www.yumaunion.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "AZ", "city": "Yuma" }
+      "data": {
+        "city": "Yuma",
+        "state": "AZ"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Branch Health Clinic MCAS Yuma",
-        "Care": "Outpatient primary and some specialty care on base; inpatient, emergency, and complex care via the Yuma network (and, for some needs, San Diego or Phoenix)",
-        "TRICARE region": "West (TriWest)"
+        "Clinic": "Branch Health Clinic, Hart Street, BLDG 1175, Yuma, AZ 85365 (928-269-2700)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "Branch Health Clinic MCAS Yuma (TRICARE)", "url": "https://www.tricare.mil/mtf/Yuma" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcas-yuma/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "MCAS Yuma Commissary (DeCA)",
-        "Exchange": "Marine Corps Exchange (MCX) Yuma"
+        "Exchange": "Marine Corps Exchange (MCX) Yuma",
+        "Commissary": "MCAS Yuma Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/housing/temporary-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Yuma: temporary housing (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and Yuma's affordable market makes buying a real option for many families."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable Yuma market fits your budget for a home you like.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable Yuma market fits your budget for a home you like.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and Yuma's affordable market makes buying a real option for many families."
         ],
         "bottom_line": "There is no universal right answer, but Yuma's affordability makes buying worth a look for longer tours. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +249,187 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the office's read on Yuma and the Foothills before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Arizona vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (your Yuma elementary district and Yuma Union HSD) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the Yuma clinic or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the office's read on Yuma and the Foothills before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Arizona vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (your Yuma elementary district and Yuma Union HSD) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the Yuma clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care, Martini Avenue, BLDG 1050, Yuma, AZ 85365",
+        "About the programs": "The CDC is in Buildings 1085 (infants and preschool) and 1071 (pretoddlers and toddlers) and is NAEYC accredited; School Age Care is for kindergarten through age 12 and is accredited by the Council on Accreditation. Resource and Referral handles registration and keeps the waiting list",
+        "Child Development Center 1": "Child Development Center (CDC), Martini Avenue, BLDG 1085, Yuma, AZ 85365",
+        "Child Development Center 2": "Child Development Center (CDC) Annex, Martini Avenue, BLDG 1071, Yuma, AZ 85365"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcas-yuma/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, MCAS Yuma child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 2654 Hart BLDG 693, Yuma, AZ 85365",
+        "EFMP enrollment": "Exceptional Family Member Program, 2654 Hart Street, BLDG 693, Yuma, AZ 85365"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcas-yuma/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-yuma/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Register your pets at the Provost Marshal's Office within 5 days of arriving on base; each dog or cat gets an air station tag to wear at all times. Base housing allows two registered pets (two dogs, two cats, or one of each), not counting small birds, fish or rodents; reptiles are not allowed. Marine Corps Order P11000.22 sets which dogs are allowed in installation housing. Off base, local laws apply and the station tag does not count.",
+        "MCAS Yuma has no veterinary clinic and no boarding kennels; the nearest military veterinary services are at Yuma Proving Ground. Pet-friendly rooms are available at the Inns of the Corps."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/moving/shipping-pets",
+        "label": "Military OneSource installation directory, MCAS Yuma shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/housing/government-housing",
+          "label": "Military OneSource installation directory, MCAS Yuma government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-yuma/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MCAS Yuma temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 928-269-2826",
+        "School liaison": "School Liaison: 928-269-5373",
+        "Clinic or hospital": "Branch Health Clinic: 928-269-2700",
+        "Family support center": "Marine Corps Family Team Building: 928-269-6550"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcas-yuma/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is MCAS Yuma known for?", "a": "It's a Marine F-35B air station and the home of MAWTS-1, which runs the Marine Corps' elite Weapons and Tactics Instructor (WTI) course." },
-        { "q": "Is this the same as Yuma Proving Ground?", "a": "No. Yuma Proving Ground is a separate Army test installation in the same area. MCAS Yuma is the Marine Corps air station in the city of Yuma." },
-        { "q": "Where do families live?", "a": "On-base housing is available; many live off base around Yuma and the Foothills." },
-        { "q": "What's the weather like?", "a": "Hot, dry Sonoran Desert with extreme summers and excellent flying weather. Note Arizona doesn't observe daylight saving time." }
+        {
+          "a": "It's a Marine F-35B air station and the home of MAWTS-1, which runs the Marine Corps' elite Weapons and Tactics Instructor (WTI) course.",
+          "q": "What is MCAS Yuma known for?"
+        },
+        {
+          "a": "No. Yuma Proving Ground is a separate Army test installation in the same area. MCAS Yuma is the Marine Corps air station in the city of Yuma.",
+          "q": "Is this the same as Yuma Proving Ground?"
+        },
+        {
+          "a": "On-base housing is available; many live off base around Yuma and the Foothills.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Hot, dry Sonoran Desert with extreme summers and excellent flying weather. Note Arizona doesn't observe daylight saving time.",
+          "q": "What's the weather like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Historic Yuma (Colorado River State Historic Park)", "category": "History", "blurb": "The old territorial prison and riverfront history downtown.", "maps_query": "Yuma Territorial Prison State Historic Park, AZ" },
-        { "name": "Colorado River", "category": "Outdoors", "blurb": "Boating, fishing, and river recreation right by the city.", "maps_query": "Colorado River, Yuma AZ" },
-        { "name": "Imperial Sand Dunes", "category": "Outdoors", "blurb": "Vast dunes for off-roading just across the California line.", "maps_query": "Imperial Sand Dunes Recreation Area, CA" },
-        { "name": "San Diego / California coast", "category": "Day trip", "blurb": "The Pacific coast is roughly a few hours west.", "maps_query": "San Diego, CA" }
-      ]
+        {
+          "name": "Historic Yuma (Colorado River State Historic Park)",
+          "blurb": "The old territorial prison and riverfront history downtown.",
+          "category": "History",
+          "maps_query": "Yuma Territorial Prison State Historic Park, AZ"
+        },
+        {
+          "name": "Colorado River",
+          "blurb": "Boating, fishing, and river recreation right by the city.",
+          "category": "Outdoors",
+          "maps_query": "Colorado River, Yuma AZ"
+        },
+        {
+          "name": "Imperial Sand Dunes",
+          "blurb": "Vast dunes for off-roading just across the California line.",
+          "category": "Outdoors",
+          "maps_query": "Imperial Sand Dunes Recreation Area, CA"
+        },
+        {
+          "name": "San Diego / California coast",
+          "blurb": "The Pacific coast is roughly a few hours west.",
+          "category": "Day trip",
+          "maps_query": "San Diego, CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

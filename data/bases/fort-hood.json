@@ -4,11 +4,17 @@
   "name": "Fort Hood",
   "short_name": "Hood",
   "branch": "U.S. Army",
-  "states": ["TX"],
+  "states": [
+    "TX"
+  ],
   "tagline": "The largest active-duty armored post in the U.S., home of III Armored Corps and the 1st Cavalry Division, in Central Texas.",
-  "coords": { "lat": 31.138, "lng": -97.78, "label": "Killeen, TX" },
+  "coords": {
+    "lat": 31.138,
+    "lng": -97.78,
+    "label": "Killeen, TX"
+  },
   "tz": "America/Chicago",
-  "last_full_review": "2026-06-25",
+  "last_full_review": "2026-11-23",
   "_note": "Large Army post (Central Texas, Killeen). Name history: Fort Hood -> Fort Cavazos (May 2023) -> Fort Hood (July 2025, now honoring WWI Col. Robert B. Hood). A June 2026 House Armed Services amendment to restore the 2023 names was not law as of Sept 1, 2026 (CRS); verify the current name on future updates. Facts verified from official sources (home.army.mil/hood, Army.mil, Lendlease/Cavalry Family Housing, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA TX286 (Fort Hood) via the bah_rates single source of truth. Corrected 2026-11-09 from the website-page research (Base Guides/page-builder/research/hood-facts.md): housing is Cavalry Family Housing in partnership with Centinel, managed by WinnCompanies (no longer Lendlease), plus Liberty Village (~300 homes); Killeen ISD runs ALL on-post schools; official identity 'largest active-duty armored post in the U.S.'; 2026 Bell/Coryell CAD tax rates; TEA 2026 preliminary ratings. Removed unsourced claims (one of the largest installations in the world, longer tours common, being modernized, largest Exchange). Medium-confidence flags: base coords (approx), representative off-base ZIP 76542 (Killeen).",
   "sections": [
     {
@@ -17,13 +23,16 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
+        "Identity": "Heavy armored and cavalry forces",
         "Location": "Killeen, TX (Central Texas)",
-        "Major commands": "III Armored Corps and the 1st Cavalry Division",
-        "Also hosts": "3rd Cavalry Regiment and supporting units",
         "Footprint": "Largest active-duty armored post in the U.S.; about 340 square miles",
-        "Identity": "Heavy armored and cavalry forces"
+        "Also hosts": "3rd Cavalry Regiment and supporting units",
+        "Major commands": "III Armored Corps and the 1st Cavalry Division"
       },
-      "source": { "label": "U.S. Army Fort Hood (official)", "url": "https://home.army.mil/hood/about" },
+      "source": {
+        "url": "https://home.army.mil/hood/about",
+        "label": "U.S. Army Fort Hood (official)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -34,7 +43,10 @@
         "Fort Hood is the largest active-duty armored post in the U.S. and the only post able to station and train two armored divisions. It is home to III Armored Corps, the 1st Cavalry Division and the 3d Cavalry Regiment, with many supporting units, including 1st Army Division West and the 13th Sustainment Command.",
         "The post carried the name Fort Cavazos from 2023 to 2025. It was renamed Fort Hood on July 28, 2025, this time honoring Col. Robert B. Hood, who received the Distinguished Service Cross in World War I."
       ],
-      "source": { "label": "U.S. Army Fort Hood; army.mil (July 29, 2025)", "url": "https://www.army.mil/article/287396" },
+      "source": {
+        "url": "https://www.army.mil/article/287396",
+        "label": "U.S. Army Fort Hood; army.mil (July 29, 2025)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -42,19 +54,34 @@
       "title": "Which Town? The Fort Hood Tax and Schools Decision",
       "type": "killer",
       "data": {
-        "subtitle": "Texas has no state income tax, so property tax and the school district do most of the work in your budget. Combined rates around Fort Hood run about 1.8% to 2.4% of taxable value before exemptions (our estimate from the 2026 appraisal district tables), and they change from town to town.",
         "intro": [
           "Killeen ISD runs every school on post and was rated C (79) for 2026, preliminary; Harker Heights High, rated A, serves part of the district. Nearby districts were rated B: Copperas Cove (85), Salado (82), Temple (81) and Belton (80).",
           "Copperas Cove ISD's tax rate rose from 0.7575 to 1.0549 per $100 after a 2025 bond, and US 190 through Copperas Cove is being widened until early 2029. On a home you live in, a $140,000 homestead exemption trims the school portion of the tax."
         ],
+        "subtitle": "Texas has no state income tax, so property tax and the school district do most of the work in your budget. Combined rates around Fort Hood run about 1.8% to 2.4% of taxable value before exemptions (our estimate from the 2026 appraisal district tables), and they change from town to town.",
         "recommendations": [
-          { "who": "Shortest drive", "advice": "Killeen is about 11 minutes from Carl R. Darnall Army Medical Center with no traffic, Copperas Cove 15, Harker Heights 16. Typical home in Killeen: about $216,000 (Zillow, October 2026)." },
-          { "who": "Graduation rates", "advice": "Belton and Salado, about 30 to 37 minutes away, had Class of 2025 graduation rates of 94.4% and 97.8%, at higher prices." },
-          { "who": "Check the tax rate", "advice": "Before exemptions, combined rates run from about 1.84 per $100 in Harker Heights to about 2.41 in Temple with the Temple College rate (our estimates). Local homestead exemptions change the order. Look up the exact address on the appraisal district record." },
-          { "who": "On-post option", "advice": "Cavalry Family Housing (more than 5,540 homes) and Liberty Village (about 300). Military OneSource says waits run from two weeks to 12 months depending on occupancy." }
+          {
+            "who": "Shortest drive",
+            "advice": "Killeen is about 11 minutes from Carl R. Darnall Army Medical Center with no traffic, Copperas Cove 15, Harker Heights 16. Typical home in Killeen: about $216,000 (Zillow, October 2026)."
+          },
+          {
+            "who": "Graduation rates",
+            "advice": "Belton and Salado, about 30 to 37 minutes away, had Class of 2025 graduation rates of 94.4% and 97.8%, at higher prices."
+          },
+          {
+            "who": "Check the tax rate",
+            "advice": "Before exemptions, combined rates run from about 1.84 per $100 in Harker Heights to about 2.41 in Temple with the Temple College rate (our estimates). Local homestead exemptions change the order. Look up the exact address on the appraisal district record."
+          },
+          {
+            "who": "On-post option",
+            "advice": "Cavalry Family Housing (more than 5,540 homes) and Liberty Village (about 300). Military OneSource says waits run from two weeks to 12 months depending on occupancy."
+          }
         ]
       },
-      "source": { "label": "Bell CAD and Coryell CAD 2026 rates; TEA 2026 ratings; Zillow", "url": "https://bellcad.org/wp-content/uploads/2026/10/2026_TAX_RATE_CHART-1.pdf" },
+      "source": {
+        "url": "https://bellcad.org/wp-content/uploads/2026/10/2026_TAX_RATE_CHART-1.pdf",
+        "label": "Bell CAD and Coryell CAD 2026 rates; TEA 2026 ratings; Zillow"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -66,7 +93,10 @@
         "All gates use the Army's automated entry system. Visitors 18 and over need a REAL ID or an accepted alternative such as a U.S. passport or military ID, and can apply for a pass online.",
         "Gate hours change, so call the Visitors Welcome Center before you rely on a gate."
       ],
-      "source": { "label": "Fort Hood visitor information (official)", "url": "https://home.army.mil/hood/my-fort/visitor-information" },
+      "source": {
+        "url": "https://home.army.mil/hood/my-fort/visitor-information",
+        "label": "Fort Hood visitor information (official)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -77,7 +107,10 @@
         "On-post family housing is privatized. Cavalry Family Housing, in partnership with Centinel and managed by WinnCompanies, oversees more than 5,540 homes, and Liberty Village has about 300. The Army said in September 2025 that more than 5,000 families live on post in 12 housing areas.",
         "Call (254) 285-2313, listed for both Cavalry Family Housing and the Army Housing Services Office; Liberty Village is 254-526-3788. Military OneSource says waits run from two weeks to 12 months depending on occupancy."
       ],
-      "source": { "label": "army.mil (September 2025); Military OneSource Fort Hood housing", "url": "https://www.army.mil/article/288576" },
+      "source": {
+        "url": "https://www.army.mil/article/288576",
+        "label": "army.mil (September 2025); Military OneSource Fort Hood housing"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -89,14 +122,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA TX286 (Fort Hood)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX286 (Fort Hood)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "76542", "label": "Killeen, TX" }
+      "data": {
+        "zip": "76542",
+        "label": "Killeen, TX"
+      }
     },
     {
       "id": "schools",
@@ -107,55 +146,77 @@
         "For 2026 (preliminary), Killeen ISD was rated C (79); Copperas Cove ISD B (85), Salado B (82), Temple B (81), Belton B (80) and Lampasas B (84). Class of 2025 graduation rates ranged from 88.4% (Killeen) to 97.8% (Salado).",
         "Your assigned schools depend on your address, so confirm the district and high school with the School Liaison Office at (254) 288-7946."
       ],
-      "source": { "label": "Military OneSource Fort Hood education; TEA 2026 ratings", "url": "https://installations.militaryonesource.mil/military-installation/fort-hood/education/education" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hood/education/education",
+        "label": "Military OneSource Fort Hood education; TEA 2026 ratings"
+      },
       "verified": "2026-11-09"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "TX", "city": "Killeen" }
+      "data": {
+        "city": "Killeen",
+        "state": "TX"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Carl R. Darnall Army Medical Center (CRDAMC)",
         "Care": "Full hospital with inpatient, emergency, and specialty care",
+        "Hospital": "Carl R. Darnall Army Medical Center (CRDAMC)",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Carl R. Darnall Army Medical Center (official)", "url": "https://crdamc.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hood/health/health-care",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Hood: health care (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Hood commissaries (DeCA), including Clear Creek",
-        "Exchange": "Fort Hood Exchange (AAFES / PX)"
+        "Exchange": "Fort Hood Exchange (AAFES / PX)",
+        "Commissary": "Fort Hood commissaries (DeCA), including Clear Creek"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
       "verified": "2026-11-09"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. Around Fort Hood, property tax and insurance are a big part of the monthly cost of owning, so compare them by address."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "You have budgeted property tax and insurance for that exact address.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "You have budgeted property tax and insurance for that exact address.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. Around Fort Hood, property tax and insurance are a big part of the monthly cost of owning, so compare them by address."
         ],
         "bottom_line": "There is no universal right answer. Home values around Fort Hood were flat to slightly down over the past year. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -164,40 +225,194 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact Killeen ISD (on post) or your district early and bring records and immunizations. The School Liaison Office, (254) 288-7946, can tell you which high school serves your housing area." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Carl R. Darnall Army Medical Center or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact Killeen ISD (on post) or your district early and bring records and immunizations. The School Liaison Office, (254) 288-7946, can tell you which high school serves your housing area.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Carl R. Darnall Army Medical Center or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Programs": "The directory says six Child Development Centers serve children 6 weeks to 5 years with full-day care, hourly care and before and after school care for pre-kindergarten; Army-certified Family Child Care homes offer full-day, part-day, hourly, evening and weekend care",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Venable School Age Care, Venable Road BLDG 60616, Fort Hood, TX 76544; Walker School Age Care (SAC), Warrior Way BLDG 85018, Walker Village SAS, Fort Hood, TX 76544",
+        "Child Development Centers": "McNair Child Development Center, T.J. Mills Boulevard, BLDG 113, Fort Hood, TX 76544; McNair Child Development Center Annex, Shoemaker Lane, Building 36084, Fort Hood, TX 76544; Montague Child Development Center, Clements Drive, Building 70004, Fort Hood, TX 76544; Clear Creek Child Development Center, Clear Creek Road, Building 41015, Fort Hood, TX 76544; Meadows Child Development Center, Tank Destroyer Boulevard, Building 333, Fort Hood, TX 76544"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hood/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hood/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hood/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "EFMP families can request housing that supports their EFMP needs by giving the housing services office the EFMP clinical memo with the housing requirement form",
+        "School liaison": "School Liaison Office (SLO) - School Support Services, 1st Floor, Bldg. 36000, Shoemaker Lane, Fort Hood, TX 76544",
+        "EFMP enrollment": "Carl R. Darnall Army Medical Center - Exceptional Family Member Program (EFMP), 590 Medical Center Road Building 36065, Fort Hood, TX 76544-4752",
+        "EFMP family support": "EFMP Family Support, Bldg. 36000, Shoemaker Lane, 2nd Floor, Fort Hood, TX 76544"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-hood/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hood/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hood/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Enroll dogs and cats at the Fort Hood Veterinary Center (VETCEN) within 14 days of signing into on-post housing or of getting a new pet; each household may have up to 2 animals on post. Under the installation policy, no one may bring onto Fort Hood a dog of a breed (or mix) deemed aggressive or dangerous: Pit Bulls (American and English Staffordshire Bull Terriers), Rottweilers, Doberman Pinschers, Chows and wolf hybrids, or any dog showing dominant or aggressive behavior. Service animals are exempt.",
+        "The Holiday Inn Express on post is pet-friendly. Veterinary Services is in Building 4909 on Engineer Drive, just west of 80th Street; it offers medical care and limited surgical and dental services."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hood/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-hood/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Hood temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hood/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office: 254-285-2313",
+        "School liaison": "School Liaison Office (SLO) - School Support Services: 254-288-7946",
+        "Visitor center": "MARVIN LEATH VISITORS CENTER: 254-287-9909",
+        "Clinic or hospital": "Carl R. Darnall Army Medical Center: 254-288-8000",
+        "Family support center": "Army Community Service (ACS): 254-287-4227",
+        "ID card office (DEERS / RAPIDS)": "ID CARDS & DEERS: 254-287-5670"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-hood/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is it Fort Hood or Fort Cavazos?", "a": "Fort Hood, since July 28, 2025, honoring Col. Robert B. Hood (World War I). It was Fort Cavazos from 2023 to 2025. A June 2026 House committee amendment to restore the 2023 names had not become law as of September 1, 2026." },
-        { "q": "What's based here?", "a": "III Armored Corps, the 1st Cavalry Division and the 3d Cavalry Regiment, on the largest active-duty armored post in the U.S." },
-        { "q": "Where do families live?", "a": "Killeen, Copperas Cove and Harker Heights are closest, about 11 to 16 minutes with no traffic; Belton, Salado and Temple are 30 to 38 minutes away. Each town has its own tax rate and school district." },
-        { "q": "What is the BAH area?", "a": "Fort Hood is MHA TX286. Use the calculator above for your grade." }
+        {
+          "a": "Fort Hood, since July 28, 2025, honoring Col. Robert B. Hood (World War I). It was Fort Cavazos from 2023 to 2025. A June 2026 House committee amendment to restore the 2023 names had not become law as of September 1, 2026.",
+          "q": "Is it Fort Hood or Fort Cavazos?"
+        },
+        {
+          "a": "III Armored Corps, the 1st Cavalry Division and the 3d Cavalry Regiment, on the largest active-duty armored post in the U.S.",
+          "q": "What's based here?"
+        },
+        {
+          "a": "Killeen, Copperas Cove and Harker Heights are closest, about 11 to 16 minutes with no traffic; Belton, Salado and Temple are 30 to 38 minutes away. Each town has its own tax rate and school district.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Fort Hood is MHA TX286. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "1st Cavalry Division Museum", "category": "History", "blurb": "The division's museum on post, tracing its history from horse cavalry to today.", "maps_query": "1st Cavalry Division Museum, Fort Hood TX" },
-        { "name": "Belton Lake (BLORA)", "category": "Outdoors", "blurb": "The Belton Lake Outdoor Recreation Area, a popular lake escape near post.", "maps_query": "Belton Lake Outdoor Recreation Area, TX" },
-        { "name": "Stillhouse Hollow Lake", "category": "Outdoors", "blurb": "A clear Central Texas reservoir for boating, fishing, and swimming near Belton.", "maps_query": "Stillhouse Hollow Lake, TX" },
-        { "name": "Downtown Austin (day trip)", "category": "Day trip", "blurb": "Live music, food, and city life about an hour south.", "maps_query": "Downtown Austin, TX" }
-      ]
+        {
+          "name": "1st Cavalry Division Museum",
+          "blurb": "The division's museum on post, tracing its history from horse cavalry to today.",
+          "category": "History",
+          "maps_query": "1st Cavalry Division Museum, Fort Hood TX"
+        },
+        {
+          "name": "Belton Lake (BLORA)",
+          "blurb": "The Belton Lake Outdoor Recreation Area, a popular lake escape near post.",
+          "category": "Outdoors",
+          "maps_query": "Belton Lake Outdoor Recreation Area, TX"
+        },
+        {
+          "name": "Stillhouse Hollow Lake",
+          "blurb": "A clear Central Texas reservoir for boating, fishing, and swimming near Belton.",
+          "category": "Outdoors",
+          "maps_query": "Stillhouse Hollow Lake, TX"
+        },
+        {
+          "name": "Downtown Austin (day trip)",
+          "blurb": "Live music, food, and city life about an hour south.",
+          "category": "Day trip",
+          "maps_query": "Downtown Austin, TX"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

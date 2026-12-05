@@ -13,7 +13,6 @@
     "lng": -76.3041,
     "label": "Portsmouth, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,165 @@
         "Housing allowance area": "VA298"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-medical-center-portsmouth"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-medical-center-portsmouth",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Medical Center Portsmouth: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory's driving directions end at the front gate of Naval Medical Center Portsmouth on Effingham Street. There is no base transportation. Newcomers report to the MILPERS office, Building 3, 4th floor, during business hours, or to the Quarterdeck in Building 2, 2nd floor (near the pharmacy) after hours.",
+        "The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-medical-center-portsmouth/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, Naval Medical Center Portsmouth check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-medical-center-portsmouth",
+          "label": "Military OneSource installation directory, Naval Medical Center Portsmouth in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory lists no family housing office at the medical center itself: families use the Navy Housing Service Center for Hampton Roads, Building SDA 337, 7924 14th Street, Norfolk.",
+        "Single members: unaccompanied housing at the Portsmouth Annex, Building 288, 1000 Holcomb Road, and the Navy Inn / Combined Bachelor Housing at the Scott Center Annex, Andrews Street."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Hospital": "Naval Medical Center Portsmouth, 620 John Paul Jones Circle, on Hospital Point: the U.S. Navy's oldest continuously operating hospital (since 1830), serving past and present military members and their families",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)",
+        "Wounded warriors": "Navy Wounded Warrior office, Building 3, 7th floor"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-medical-center-portsmouth",
+        "label": "Military OneSource installation directory, Naval Medical Center Portsmouth in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange Norfolk Naval Shipyard, Scott Center Annex, Building 1560, 1560 Cluverius Street",
+        "Commissary": "Portsmouth Norfolk Naval Shipyard Commissary, Scott Center Annex, Building 350, 1717 Deldonna Street",
+        "On the medical center": "Mini Exchange, Building 3, 2nd floor; Mini Mart, Building 256, 860 Sterling Cook Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Portsmouth CDC": "Building 249, 620 John Paul Jones Circle",
+        "New Gosport CDC": "235 Greenpoint Lane, Portsmouth",
+        "Portsmouth 24/7 CDC": "Building 247, 620 John Paul Jones Circle: round-the-clock care",
+        "Scott Center Annex CDC": "Building 1510, 1510 Andrew Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Exceptional Family Member Liaison, Fleet and Family Support Center, Building 272, 1099 Holcomb Road",
+        "School liaison": "School Liaison, New Gosport Youth Center, Building 1497, 309 Green Point Lane",
+        "EFMP regional enrollment": "EFMP Regional Enrollment Coordinator, Naval Medical Center Portsmouth, Building 3"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Housing Service Center: 757-445-2832",
+        "School liaison": "School Liaison: 757-651-2534",
+        "Clinic or hospital": "Navy Wounded Warrior: 1-855-628-9997",
+        "Family support center": "Portsmouth Fleet and Family Support Center: 757-953-7801",
+        "ID card office (DEERS / RAPIDS)": "PSD Portsmouth: 757-953-7874"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-medical-center-portsmouth/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +195,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA298",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298"
       }
     },
     {
@@ -67,16 +213,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Portsmouth"
+        "city": "Portsmouth",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

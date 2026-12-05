@@ -13,7 +13,6 @@
     "lng": -76.1717,
     "label": "Virginia Beach, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,203 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 14,170 military personnel, 2,428 civilians.",
         "Branch": "U.S. Navy",
         "Location": "Virginia Beach, VA",
-        "Housing allowance area": "VA298",
-        "Size": "The official directory says it 14,170 military personnel, 2,428 civilians."
+        "Housing allowance area": "VA298"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/joint-expeditionary-base-little-creek-fort-story"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-expeditionary-base-little-creek-fort-story",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Expeditionary Base Little Creek-Fort Story: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-expeditionary-base-little-creek-fort-story",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Expeditionary Base Little Creek-Fort Story: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "JEB Little Creek-Fort Story is one command on two properties. At Fort Story, on the oceanfront, the Main Gate is off Shore Drive where it becomes Atlantic Avenue, and the directory says it is open 24 hours; a back gate off Shore Drive has shorter hours. Everyone arriving must show proper military ID to enter.",
+        "The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-expeditionary-base-little-creek-fort-story",
+        "label": "Military OneSource installation directory, JEB Little Creek-Fort Story in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Navy family housing in Hampton Roads is privatized (Public-Private Venture): since August 2005 Lincoln Military Housing manages it. Military families, eligible single members with dependents and single pregnant members may live in it. Fort Story has 200 new and 50 renovated homes, privatized and managed by Balfour Beatty Communities.",
+        "Apply on arrival or in advance through the Navy Housing Service Center, 1815 Seabee Dr, Building CB310. To keep your detachment date as your control date on the wait list, contact the Navy housing office within 30 days of reporting to your new command. Wait lists vary by area and home size, and you may need to live in civilian housing first.",
+        "Unaccompanied housing: E-1 to E-4 with under 4 years of service are eligible for barracks; the enlisted bachelor housing office is in Building 3606A, E Street, Little Creek. There are no temporary quarters at Fort Story."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-expeditionary-base-little-creek-fort-story/housing/government-housing",
+        "label": "Military OneSource installation directory, JEB Little Creek-Fort Story government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-expeditionary-base-little-creek-fort-story/housing/temporary-housing",
+          "label": "Military OneSource installation directory, JEB Little Creek-Fort Story temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Boone Clinic (Naval Branch Health Clinic), 1035 Nider Blvd., Suite 100, JEB Little Creek",
+        "Dental": "Military dental clinics serve active duty only; families use the TRICARE Dental Program",
+        "Emergency": "The branch clinics cannot handle life-threatening emergencies. The only military emergency room in Southside Hampton Roads is at Naval Medical Center Portsmouth (Charette Health Care Center); otherwise go to the nearest civilian ER",
+        "Fort Story": "Active-duty members get medical and dental care on post; family members and retirees use civilian care through TRICARE",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-expeditionary-base-little-creek-fort-story/health/health-care",
+        "label": "Military OneSource installation directory, JEB Little Creek-Fort Story health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange JEB Little Creek, Building 3443, 1170 Amphibious Drive",
+        "Commissary": "Commissary - JEB Little Creek, Building 3445, 1180 Amphibious Drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "24/7 care": "Child development group homes in Norfolk and at Little Creek give round-the-clock care for watch standers and shift workers",
+        "School age": "Youth Centers with before and after school and camps: Little Creek, Building 3085, 1332 Seascape Court; Fort Story, Building 457, Vera Cruz Road",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Certified child development homes in military housing",
+        "Child Development Centers": "JEB Little Creek CDC, Building 3432, 1017 A Street; JEB Fort Story CDC, Building 531, Solomon Road: full-time care for children 6 weeks to 5 years, preschool rooms for ages 3 to 5, drop-in care when space allows"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-expeditionary-base-little-creek-fort-story/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, JEB Little Creek-Fort Story child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 3364, 3364 A Street",
+        "EFMP enrollment": "Naval Branch Health Clinic (Boone Clinic), 1035 Nider Blvd., JEB Little Creek",
+        "EFMP family support": "Fleet and Family Support Center, Building 3129, 1450 D Street, JEB Little Creek"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Government housing allows at most two pets (dogs or cats). Some streets and units at Midway Manor allow no pets, homes without a fenced back yard need the housing office's permission first, and barnyard or exotic pets (reptiles, ducks, rabbits, chickens, ferrets) are not allowed.",
+        "An Army Veterinary Corps treatment facility serves active duty, retirees, their families and reservists on active duty, by appointment. Virginia has no quarantine for cats and dogs."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-expeditionary-base-little-creek-fort-story/moving/shipping-pets",
+        "label": "Military OneSource installation directory, JEB Little Creek-Fort Story shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office Joint Expeditionary Base Little Creek Fort Story: 757-462-8939",
+        "School liaison": "School Liaison: 757-462-7951",
+        "Clinic or hospital": "Boone Clinic JEB Little Creek: 757-953-8351",
+        "Family support center": "Fleet and Family Support Center JEB Fort Story: 757-422-7311",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing JEB Little Creek: 757-462-5319"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-expeditionary-base-little-creek-fort-story/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +228,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA298",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298"
       }
     },
     {
@@ -68,16 +246,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Virginia Beach"
+        "city": "Virginia Beach",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

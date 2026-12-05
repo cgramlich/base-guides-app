@@ -4,9 +4,15 @@
   "name": "Marine Corps Base Quantico",
   "short_name": "Quantico",
   "branch": "U.S. Marine Corps",
-  "states": ["VA"],
+  "states": [
+    "VA"
+  ],
   "tagline": "The 'Crossroads of the Marine Corps': officer training, Marine Corps University, and the FBI Academy, south of Washington, D.C.",
-  "coords": { "lat": 38.52, "lng": -77.3, "label": "Stafford, VA" },
+  "coords": {
+    "lat": 38.52,
+    "lng": -77.3,
+    "label": "Stafford, VA"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-25",
   "_note": "Marine Corps base (Northern Virginia, I-95 / Potomac, ~35 mi S of DC). Facts verified from official sources (quantico.marines.mil, MilitaryINSTALLATIONS, Lincoln Military Housing, DeCA/MCX, Wikipedia for corroborated headline facts). BAH MHA VA296 (Quantico/Woodbridge) via the bah_rates single source of truth. Housing operated by Lincoln Military Housing. DoDEA schools on base. Medium-confidence flags: base coords (approx), representative off-base ZIP 22554 (Stafford).",
@@ -17,14 +23,25 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Marine Corps",
-        "Location": "Triangle/Stafford, VA (~35 mi south of D.C.)",
-        "Known as": "Crossroads of the Marine Corps",
-        "Trains": "Officer Candidate School (OCS) and The Basic School (TBS)",
-        "Also hosts": "Marine Corps University, the FBI Academy, DEA training",
-        "Setting": "Potomac River, along the I-95 corridor"
+        "Location": "Marine Corps Base Quantico is located 36 miles south of Washington, D.C., in Prince William County, Virginia",
+        "Major units": "Marine Corps Combat Development & Integration, Marine Corps University, Training and Education Command, Marine Corps Installations National Capitol Region, Marine Corps Embassy Security Group (MCESG), Marine Corps Intelligence Activity",
+        "Directory address": "3250 Catlin Ave, Marine Corps Base, Quantico VA 22134-5001"
       },
-      "source": { "label": "MCB Quantico (official)", "url": "https://www.quantico.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/marine-corps-base-quantico",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: in-depth overview (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +51,10 @@
         "Marine Corps Base Quantico is the 'Crossroads of the Marine Corps,' where nearly every Marine officer is trained through Officer Candidate School and The Basic School. It is also home to Marine Corps University and the development command that shapes Marine doctrine and equipment.",
         "Quantico shares the area with the FBI Academy and DEA training facilities, on the Potomac about 35 miles south of Washington, D.C., along the I-95 corridor."
       ],
-      "source": { "label": "MCB Quantico (official)", "url": "https://www.quantico.marines.mil/" },
+      "source": {
+        "url": "https://www.quantico.marines.mil/",
+        "label": "MCB Quantico (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +62,34 @@
       "title": "The I-95 Question: Living Near Quantico and D.C.",
       "type": "killer",
       "data": {
-        "subtitle": "Quantico sits in the high-cost, high-traffic D.C. orbit. The defining trade-off is commute and price along I-95: cheaper and roomier to the south, closer to D.C. (and pricier) to the north.",
         "intro": [
           "Many people at Quantico are here for training or staff tours, and a lot of the community commutes on I-95, one of the most congested corridors in the country. Where you live is largely a calculation of drive time versus cost.",
           "South of the base, Stafford and Fredericksburg offer more house for the money and a manageable commute. North toward Woodbridge and Prince William County, you're closer to D.C. and the wider job market, but prices and traffic climb."
         ],
+        "subtitle": "Quantico sits in the high-cost, high-traffic D.C. orbit. The defining trade-off is commute and price along I-95: cheaper and roomier to the south, closer to D.C. (and pricier) to the north.",
         "recommendations": [
-          { "who": "Value and space", "advice": "Stafford and Fredericksburg, to the south, stretch your BAH furthest with a reasonable commute to the base." },
-          { "who": "Closer to D.C.", "advice": "Woodbridge and Prince William County put you nearer the capital and its opportunities, at higher prices and heavier traffic." },
-          { "who": "On-base option", "advice": "On-base housing (Lincoln Military Housing) and DoDEA schools keep you out of the I-95 commute entirely; get on the list early." },
-          { "who": "Use the rails", "advice": "The VRE commuter train and a Quantico station give some families a way around I-95; factor transit into where you settle." }
+          {
+            "who": "Value and space",
+            "advice": "Stafford and Fredericksburg, to the south, stretch your BAH furthest with a reasonable commute to the base."
+          },
+          {
+            "who": "Closer to D.C.",
+            "advice": "Woodbridge and Prince William County put you nearer the capital and its opportunities, at higher prices and heavier traffic."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing (Lincoln Military Housing) and DoDEA schools keep you out of the I-95 commute entirely; get on the list early."
+          },
+          {
+            "who": "Use the rails",
+            "advice": "The VRE commuter train and a Quantico station give some families a way around I-95; factor transit into where you settle."
+          }
         ]
       },
-      "source": { "label": "MCB Quantico (official)", "url": "https://www.quantico.marines.mil/" },
+      "source": {
+        "url": "https://www.quantico.marines.mil/",
+        "label": "MCB Quantico (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +97,51 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official MCB Quantico site before you go."
+        "All other approved ID's require registering that ID credential into DBIDS at the visitor control center, or other approved site aboard the installation.",
+        "The welcome and visitors center contact is Military Personnel Reception Center, Installation Personnel Administration Center (IPAC), Headquarters & Service Battalion, 2006 Hawkins Avenue, Quantico, VA 22134 (703-432-1243)."
       ],
-      "source": { "label": "MCB Quantico (official)", "url": "https://www.quantico.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: contacts, welcome center (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/marine-corps-base-quantico",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: in depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "On-base family housing is privatized, operated by Lincoln Military Housing, with more than 1,000 homes across nine communities aboard Quantico.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office and the partner for current options and waitlists."
+        "The service member then can provide endorsement and orders to the housing office to place their name on the waiting list or to accept housing.",
+        "The DD 1746 can be obtained from any housing office.",
+        "EFMP Manager works in close coordination with Family Housing and Lincoln Military Housing to meet the needs for EFM families.",
+        "Housing office: Liberty Military Housing Office (PPV), 13201 Perkins Street, Quantico, VA 22134 (703-432-8500).",
+        "Housing referral or privatized housing office: Family Military Housing Office (PPV), 13201 Perkins Street, Quantico, VA 22134 (703-784-8500)."
       ],
-      "source": { "label": "MCB Quantico housing (official)", "url": "https://www.quantico.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: government housing (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +152,106 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA VA296 (Quantico/Woodbridge)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA296 (Quantico/Woodbridge)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "22554", "label": "Stafford, VA" }
+      "data": {
+        "zip": "22554",
+        "label": "Stafford, VA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "Families on base are served by DoDEA schools at Quantico (Crossroads Elementary and Quantico Middle/High School). Off base, Stafford County, Prince William County, and Fredericksburg-area schools serve the surrounding communities.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Children who reside on the installation may attend one of two Department of Defense Elementary and Secondary Schools (DDESS) located on MCB Quantico.",
+        "Children who are in grades pre-kindergarten through 5 may attend Crossroads Elementary School.",
+        "Children in grades 6 through 12 may attend Quantico Middle/High School."
       ],
-      "source": { "label": "Stafford County Public Schools (official)", "url": "https://www.staffordschools.net/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "VA", "city": "Stafford" }
+      "data": {
+        "city": "Stafford",
+        "state": "VA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Naval Health Clinic Quantico",
-        "Care": "Outpatient primary and specialty care on base; inpatient and major specialty care via the region's military and network hospitals",
-        "TRICARE region": "East (Humana Military)"
+        "Clinic": "Naval Health Clinic, 3259 Catlin Ave, Quantico, VA 22134 (703-784-1725)",
+        "TRICARE region": "East"
       },
-      "source": { "label": "Naval Health Clinic Quantico (official)", "url": "https://quantico.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Quantico Commissary (DeCA)",
-        "Exchange": "Marine Corps Exchange (MCX) Quantico"
+        "Exchange": "Marine Corps Exchange (MCX) Quantico",
+        "Commissary": "Quantico Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/housing/temporary-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Base Quantico: temporary housing (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. In the pricey D.C. orbit it leans toward renting for shorter or training tours, though buying south of the base can pay off for longer stays."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity in a strong market.",
+          "You're open to Stafford/Fredericksburg for an attainable price.",
+          "You've found a home and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short or you're here for a course (OCS/TBS/school).",
           "You want time to learn the I-95 corridor before committing.",
           "You'd rather not gamble on resale timing in a fast market.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity in a strong market.",
-          "You're open to Stafford/Fredericksburg for an attainable price.",
-          "You've found a home and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. In the pricey D.C. orbit it leans toward renting for shorter or training tours, though buying south of the base can pay off for longer stays."
         ],
         "bottom_line": "There is no universal right answer. Prices climb as you near D.C., and I-95 traffic is a real cost of its own. Run your BAH against the rent and home prices above, weigh your tour length and commute, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +260,194 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on the I-95 corridor before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Virginia vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact DoDEA (on base) or Stafford/Prince William County schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Naval Health Clinic Quantico or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on the I-95 corridor before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Virginia vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact DoDEA (on base) or Stafford/Prince William County schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Naval Health Clinic Quantico or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School-Age Care (SAC), 3312 Purvis Road, Quantico, VA 22134",
+        "About the programs": "Two Child Development Centers (CDC North and CDC South), both DoD certified and NAEYC accredited: full-day and hourly care for 6 weeks to five years. School Age Care at the Quantico Youth Center is for kindergarten through middle school. Family Child Care providers are certified military spouses caring for children in their base housing",
+        "Child Development Center": "Child Development Center, 3311 Purvis Road (CDC North), 3314 Purvis Road (CDC South), Quantico, VA 22134"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, MCB Quantico child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 2034 Barnett Ave., Quantico, VA 22134",
+        "EFMP enrollment": "EFMP Enrollment, Little Hall, 2034 Barnett Avenue, Suite 104, Quantico, VA 22134",
+        "EFMP family support": "EFMP / Family Support, Little Hall, 2034 Barnett Avenue, Suite 104, Quantico, VA 22134"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Register every pet with the base Vehicle, Pet and Weapon Registration Section within 10 days of arrival, or when it reaches four months of age; bring current vaccination records, proof of rabies vaccination and proof of a working ISO-compatible microchip. Registered pets wear the issued tag. Wild and exotic pets are not allowed.",
+        "Marine Corps and base policies restrict certain dogs in installation housing: check with the Family Housing Branch before you move with a pet. Virginia requires a current rabies vaccination for dogs and cats four months and older, and dogs must be licensed.",
+        "The Veterinary Treatment Facility, Building 3310 Purvis Road, sees pets of active-duty members, reservists on active-duty orders and retirees by appointment: vaccinations, heartworm and feline leukemia prevention, lab work and limited sick call. Inns of the Corps takes dogs and cats; Liversedge Hall does not allow pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/moving/shipping-pets",
+        "label": "Military OneSource installation directory, MCB Quantico shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-base-quantico/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MCB Quantico temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Liberty Military Housing Office (PPV): 703-432-8500",
+        "School liaison": "School Liaison: 703-784-4729",
+        "Visitor center": "Military Personnel Reception Center: 703-432-1243",
+        "Clinic or hospital": "Naval Health Clinic: 703-784-1725",
+        "Family support center": "Personal & Professional Development Programs: 703-784-2659",
+        "ID card office (DEERS / RAPIDS)": "DEERS ID/CAC CARD CENTER: 703-784-2750"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-base-quantico/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Why is it called the Crossroads of the Marine Corps?", "a": "Because nearly every Marine officer trains here (OCS and The Basic School), and it's home to Marine Corps University and the Corps' combat development command. The FBI Academy and DEA training are here too." },
-        { "q": "Where do families live?", "a": "Stafford and Fredericksburg to the south offer the best value and a reasonable commute; Woodbridge and Prince William County are closer to D.C. but pricier. On-base housing (Lincoln) avoids the I-95 commute." },
-        { "q": "How bad is the commute?", "a": "I-95 here is among the most congested corridors in the country. Many families weigh the VRE commuter train and where they live carefully to manage it." },
-        { "q": "What is the BAH area?", "a": "Quantico is MHA VA296 (Quantico/Woodbridge). Use the calculator above for your grade." }
+        {
+          "a": "Because nearly every Marine officer trains here (OCS and The Basic School), and it's home to Marine Corps University and the Corps' combat development command. The FBI Academy and DEA training are here too.",
+          "q": "Why is it called the Crossroads of the Marine Corps?"
+        },
+        {
+          "a": "Stafford and Fredericksburg to the south offer the best value and a reasonable commute; Woodbridge and Prince William County are closer to D.C. but pricier. On-base housing (Lincoln) avoids the I-95 commute.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "I-95 here is among the most congested corridors in the country. Many families weigh the VRE commuter train and where they live carefully to manage it.",
+          "q": "How bad is the commute?"
+        },
+        {
+          "a": "Quantico is MHA VA296 (Quantico/Woodbridge). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "National Museum of the Marine Corps", "category": "Museum", "blurb": "A striking, free museum honoring Marine Corps history, just outside Quantico's gate.", "maps_query": "National Museum of the Marine Corps, Triangle VA" },
-        { "name": "Prince William Forest Park", "category": "Outdoors", "blurb": "A large wooded national park with trails, next to the base.", "maps_query": "Prince William Forest Park, VA" },
-        { "name": "Historic Fredericksburg", "category": "History", "blurb": "A walkable Colonial and Civil War town south along I-95.", "maps_query": "Downtown Fredericksburg, VA" },
-        { "name": "Washington, D.C.", "category": "Day trip", "blurb": "The nation's capital and its monuments and museums, about 35 miles north.", "maps_query": "National Mall, Washington DC" }
-      ]
+        {
+          "name": "National Museum of the Marine Corps",
+          "blurb": "A striking, free museum honoring Marine Corps history, just outside Quantico's gate.",
+          "category": "Museum",
+          "maps_query": "National Museum of the Marine Corps, Triangle VA"
+        },
+        {
+          "name": "Prince William Forest Park",
+          "blurb": "A large wooded national park with trails, next to the base.",
+          "category": "Outdoors",
+          "maps_query": "Prince William Forest Park, VA"
+        },
+        {
+          "name": "Historic Fredericksburg",
+          "blurb": "A walkable Colonial and Civil War town south along I-95.",
+          "category": "History",
+          "maps_query": "Downtown Fredericksburg, VA"
+        },
+        {
+          "name": "Washington, D.C.",
+          "blurb": "The nation's capital and its monuments and museums, about 35 miles north.",
+          "category": "Day trip",
+          "maps_query": "National Mall, Washington DC"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

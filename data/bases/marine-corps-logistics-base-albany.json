@@ -13,7 +13,6 @@
     "lng": -84.0555,
     "label": "Albany, GA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,210 @@
         "Housing allowance area": "GA072"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Logistics Base - Albany: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Enter through the Main Gate off Fleming Road or the Johnson Road entrance. Large trucks must use the truck gate on Fleming Road.",
+        "The Visitor Control Center (vehicle registration, DEERS updates and ID cards) is in Building 3010, Room 33, 814 Radford Blvd. Newcomers arriving after duty hours or on a weekend report to the officer of the day in Building 3500 (Coffman Hall), visible from the main gate.",
+        "Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/marine-corps-logistics-base-albany",
+        "label": "Military OneSource installation directory, MCLB Albany in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, MCLB Albany check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing on MCLB Albany is privatized and managed by Liberty Military Housing, but you apply through the base Housing Referral Office, not through Liberty. Email the office a copy of your orders and ask for an application packet; once the completed packet is received you are placed on the waiting list. The office is at 12036 Putnam Blvd. Eight homes are accessible for people with disabilities.",
+        "Single Marines and sailors in grades E-1 to E-5 live in the base's one barracks building, near the commissary and exchange. Since February 2024 the Marine Corps no longer provides no-cost or low-cost quarters to geographic bachelors.",
+        "There is no temporary lodging on the base, so book lodging off base until your housing is ready. An MCCS RV park on base is an option while you wait for family housing."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/housing/housing",
+        "label": "Military OneSource installation directory, MCLB Albany housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/housing/government-housing",
+          "label": "Military OneSource installation directory, MCLB Albany government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MCLB Albany temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Health Clinic Albany, Building 7000, 814 Radford Blvd, a branch clinic of Naval Hospital Jacksonville",
+        "Dental": "On base for active-duty members only; families use dentists in town",
+        "Services": "Outpatient family medicine, with limited appointments; pharmacy",
+        "Emergency": "No emergency room on base: call 911 or go to the nearest emergency room",
+        "TRICARE region": "East (tricare.mil lists Georgia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/health/health-care",
+        "label": "Military OneSource installation directory, health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Marine Corps Exchange - MCX, 814 Radford Blvd, Building 7500, Albany, GA 31704",
+        "Commissary": "Commissary, 814 Radford Blvd #20327, Building 7501, Albany, GA 31704-1128"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Pre-K": "A free Georgia Pre-K program at the CDC for children who turn 4 by September 1",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Before and after school at the CDC for kindergarten to age 12, plus school breaks and summer camp",
+        "Family child care": "Not offered on MCLB Albany (the directory says so)",
+        "Child Development Center": "Building 7600, 814 Radford Blvd: nationally accredited care for children 6 weeks to 12 years, full time and part time"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, MCLB Albany child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP office": "Exceptional Family Member Program (enrollment and family support), Building 7600, 814 Radford Blvd",
+        "Respite care": "Available for families caring for a family member with a severe disability; ask the EFMP coordinator",
+        "School liaison": "School Liaison Officer, Building 7600 (Child Development Center), 814 Radford Blvd",
+        "Accessible housing": "Eight family homes are accessible; EFMP families should have their command contact the MCLB Albany EFMP manager"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/housing/housing",
+          "label": "Military OneSource installation directory, MCLB Albany housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All animals brought aboard must be registered with the Provost Marshal's Office (Pass and ID). Full or mixed breeds of Pit Bulls, Rottweilers and wolf hybrids are not allowed on Marine Corps installations.",
+        "Before you move into family housing, dogs and cats need proof of vaccinations and an ISO-compatible microchip from a veterinarian, given to the housing office. Pets wear the Dougherty County rabies tag and the MCLB registration tag.",
+        "There is no veterinary clinic and no pet boarding on the base; use vets and kennels in Albany."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/moving/shipping-pets",
+        "label": "Military OneSource installation directory, MCLB Albany shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-logistics-base-albany/housing/government-housing",
+          "label": "Military OneSource installation directory, MCLB Albany government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 229-639-5962",
+        "School liaison": "School Liaison Officer: 229-639-7497",
+        "Clinic or hospital": "MCLB Albany Branch Health Clinic: 229-639-7886",
+        "Family support center": "MCCS Marine & Family Programs: 229-639-6440",
+        "ID card office (DEERS / RAPIDS)": "Visitor Control Center (vehicle registration, DEERS updates, ID cards, etc): 229-639-5118"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-logistics-base-albany/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +240,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA GA072",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA GA072"
       }
     },
     {
@@ -67,16 +258,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "GA",
-        "city": "Albany"
+        "city": "Albany",
+        "state": "GA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

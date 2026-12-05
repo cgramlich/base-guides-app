@@ -13,7 +13,6 @@
     "lng": -76.5729,
     "label": "Yorktown, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,184 @@
         "Housing allowance area": "VA297"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Weapons Station Yorktown: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The main access gate to Naval Weapons Station Yorktown, Gate 3, is off Jefferson Avenue, and the directory says it is open 24/7. Gate 1, off Yorktown Road, is fully automated, open only at set commuting times, and requires a valid CAC.",
+        "If you are reporting to a tenant command, go to Gate 3 and ask security for directions. On a weekend, report to the Combined Bachelor Quarters Nelson House, Building 704, inside Gate 3, then to your command the next working day. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-weapons-station-yorktown",
+        "label": "Military OneSource installation directory, NWS Yorktown in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Navy family housing for Yorktown is privatized (Public Private Venture) and managed day to day by Lincoln Military Housing; the Yorktown Navy housing site is at 1970 Von Steuben Drive, Newport News. Check in with the Housing Welcome Center before starting your own housing search.",
+        "To apply you need current orders and your Page 2 (Navy), NAVMC 10922 (Marines), DD Form 93 (Army and Air Force) or CG-4170 (Coast Guard). Some communities have homes open now and others have a wait, depending on area and bedrooms; you can apply in advance.",
+        "Bachelor enlisted and officer quarters are at Yorktown and Cheatham Annex. Expect two to four weeks in a motel or Navy Lodge while you look for housing, the directory says."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown/housing/housing",
+        "label": "Military OneSource installation directory, NWS Yorktown housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown/housing/government-housing",
+          "label": "Military OneSource installation directory, NWS Yorktown government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NWS Yorktown temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Yorktown Branch Medical Clinic, Building 1806, Spring Road, with a dental clinic on the station; Joint Base Langley-Eustis also has military medical care nearby",
+        "Dental": "Families use the TRICARE Dental Program",
+        "Emergency": "Branch clinics cannot handle life-threatening emergencies; Naval Medical Center Portsmouth (Charette Health Care Center) has the only military ER on the Southside, otherwise use the nearest civilian hospital",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown/health/health-care",
+        "label": "Military OneSource installation directory, NWS Yorktown health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange and gas station, 2072 Lebanon Church Rd, Newport News",
+        "Commissary": "The directory lists no commissary at NWS Yorktown"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Priority": "Level 1 is active duty (single parents, dual military, and active duty with a spouse working or studying full time); level 2 is DoD employees and contractors on base",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system; the overview warns of a lengthy waitlist in Hampton Roads.",
+        "School Age Care": "2101 Von Steuben Drive: before and after school, and summer, spring and winter camps",
+        "Child Development Center": "2094 Von Steuben Drive, Newport News: full-time care for children 6 weeks to 5 years, two preschool classrooms, drop-in care when space allows"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NWS Yorktown child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 2101 Von Steuben Drive",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building 1806, Spring Road",
+        "EFMP family support": "Fleet and Family Support Center, 1949 Von Steuben Drive, Newport News"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Government housing allows at most two pets (dogs or cats); barnyard and exotic pets such as reptiles, ducks, rabbits, chickens and ferrets are not allowed. Hampton Roads cities require a yearly dog license with a current rabies certificate. The directory lists no veterinary clinic at Yorktown."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-yorktown/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NWS Yorktown shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Yorktown Navy Housing Site: 757-369-5016",
+        "School liaison": "School Liaison: 757-887-7311",
+        "Clinic or hospital": "Branch Medical Clinic, Yorktown NWS: 757-953-8454",
+        "Family support center": "Fleet and Family Support Center: 757-887-4606",
+        "ID card office (DEERS / RAPIDS)": "Military Common Access Card (CAC) ID Office: 757-887-7702"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-yorktown/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +214,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA297",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA297"
       }
     },
     {
@@ -67,16 +232,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Yorktown"
+        "city": "Yorktown",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

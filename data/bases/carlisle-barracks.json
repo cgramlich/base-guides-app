@@ -13,7 +13,6 @@
     "lng": -77.1838,
     "label": "Carlisle, PA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,218 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it community ~71,000 incl. families and retirees.",
         "Branch": "U.S. Army",
         "Location": "Carlisle, PA",
-        "Housing allowance area": "PA247",
-        "Size": "The official directory says it community ~71,000 incl. families and retirees."
+        "Housing allowance area": "PA247"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Carlisle Barracks: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/carlisle-barracks",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Carlisle Barracks: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The main gate is the Claremont Gate, at Jim Thorpe and Claremont roads (875 Jim Thorpe Rd.); the check-in page says to use 870 Jim Thorpe Rd., Carlisle, PA 17013 in a navigation system. ID card holders go straight to the gate guard. Unescorted visitors use the left lane to the Visitors Center, 870 Jim Thorpe Road.",
+        "The Ashburn Gate on Route 11 has limited hours and is for ID card holders coming in. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/carlisle-barracks",
+        "label": "Military OneSource installation directory, Carlisle Barracks in-depth overview (directions)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Carlisle Barracks check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Carlisle Barracks has privatized housing for 277 families, run by Balfour Beatty Communities (451 Fletcher Road, carlislebarrackshomes.com). Homes range from apartments in multi-unit buildings to single homes.",
+        "All newly assigned personnel must report to the Army Housing Office, 22 Ashburn Drive, Building 32. Quarters go to permanent party once the sponsor is physically present and has signed in for duty. Army War College students receive designated quarters before they arrive, under their class's student-billeting plan. The housing office also helps with off-post rentals and landlord problems.",
+        "The directory says housing on and off post is scarce from May through July and usually easier from September through April. Temporary lodging is the IHG Army Hotel in Ashburn Hall, Building 36, 36 Flower Road."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks/housing/housing",
+        "label": "Military OneSource installation directory, Carlisle Barracks housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Carlisle Barracks temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Dunham U.S. Army Health Clinic, 450 Gibner Road (Bldg 450), Carlisle Barracks: an outpatient clinic",
+        "Enroll": "Enroll at Dunham or change your primary care manager on milConnect",
+        "Services": "Family medicine, pediatrics, optometry, audiology, social work and mental health, occupational health, occupational and physical therapy, military physical exams, immunizations, laboratory, pharmacy and radiology",
+        "Health system": "Dunham U.S. Army Health System is part of the Fort George G. Meade MEDDAC; it also runs the Fillmore U.S. Army Health Clinic at the Defense Logistics Agency, 400 G Avenue, New Cumberland, PA",
+        "TRICARE region": "East (tricare.mil lists Pennsylvania in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks/health/health-care",
+        "label": "Military OneSource installation directory, Carlisle Barracks health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES, 844 Sumner Road, Carlisle, PA 17013",
+        "Commissary": "Carlisle Barracks Commissary (DeCA), 851 Sumner Road, Carlisle Barracks, PA 17013"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/carlisle-barracks",
+          "label": "DeCA, Carlisle Barracks commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Children must be registered with Parent Central Services before care starts; fees follow total family income on a sliding scale",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Before and After School Care (September to May), Youth Services, 459 Bouquet Road",
+        "Family Child Care": "Care in licensed providers' government quarters",
+        "Child Development Center": "Moore Child Development Center, 455 Fletcher Drive (Building 455): care for children 6 weeks to 5 years, with full-day preschool; accredited by NAEYC"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Carlisle Barracks child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Youth Services, 459 Bouquet Road",
+        "EFMP enrollment": "Medical EFMP Enrollment, Dunham Health Clinic, Building 450, 450 Gibner Road",
+        "EFMP family support": "EFMP Family Support at Army Community Service, 46 Ashburn Drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "In Pennsylvania all cats and dogs must have a microchip and a current rabies vaccination. There is no quarantine unless a pet bites a person; then a 10-day quarantine at home applies.",
+        "There is no veterinary treatment facility on Carlisle Barracks. The closest military veterinary office is at Fort Meade, Maryland, which the directory suggests contacting as soon as you know you are moving overseas with a pet."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/carlisle-barracks/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Carlisle Barracks shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Army Housing Office: 571-821-7538",
+        "School liaison": "School Liaison: 520-674-3108",
+        "Visitor center": "Visitors Center: 571-821-7517",
+        "Clinic or hospital": "Medical Clinic: 571-821-7700",
+        "Family support center": "Army Community Service: 571-821-7509",
+        "ID card office (DEERS / RAPIDS)": "Newcomers-ID/CAC Card Processing: 571-821-7926"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=carlisle-barracks/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +243,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA PA247",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA PA247"
       }
     },
     {
@@ -68,16 +261,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "PA",
-        "city": "Carlisle"
+        "city": "Carlisle",
+        "state": "PA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,9 +4,15 @@
   "name": "McConnell AFB",
   "short_name": "McConnell",
   "branch": "U.S. Air Force",
-  "states": ["KS"],
+  "states": [
+    "KS"
+  ],
   "tagline": "A KC-46 tanker hub in Wichita, the 'Air Capital of the World.'",
-  "coords": { "lat": 37.62, "lng": -97.27, "label": "Wichita, KS" },
+  "coords": {
+    "lat": 37.62,
+    "lng": -97.27,
+    "label": "Wichita, KS"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-06-25",
   "_note": "Air Force tanker base (Wichita, KS; Central time). CONUS full template (BAH MHA KS101 Wichita/McConnell AFB; RentCast/SchoolDigger work). 22nd Air Refueling Wing (KC-46A Pegasus); a primary KC-46 base. Medical: 22nd Medical Group clinic. Facts verified from official sources (mcconnell.af.mil, 22 MDG/TRICARE, DeCA/AAFES, Wikipedia for corroborated headline facts). Kansas is TRICARE West. Affordable. Medium-confidence flags: base coords (approx), off-base ZIP 67037 (Derby).",
@@ -17,14 +23,14 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Wichita, KS (south-central Kansas)",
-        "Major unit": "22nd Air Refueling Wing",
-        "Aircraft": "KC-46A Pegasus tankers",
-        "Setting": "Affordable mid-size city, the 'Air Capital of the World'",
-        "Nearby": "Derby and the Wichita suburbs"
+        "Host unit": "22nd Air Refueling Wing",
+        "Directory address": "52802 Kansas Street, McConnell AFB KS 67221-3606"
       },
-      "source": { "label": "McConnell AFB (official)", "url": "https://www.mcconnell.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +40,10 @@
         "McConnell Air Force Base is a primary home of the KC-46A Pegasus tanker, flown by the 22nd Air Refueling Wing, keeping aircraft fueled around the globe.",
         "It's in Wichita, the 'Air Capital of the World' and a center of the aviation industry, an affordable mid-size Kansas city with a family-friendly feel."
       ],
-      "source": { "label": "McConnell AFB (official)", "url": "https://www.mcconnell.af.mil/" },
+      "source": {
+        "url": "https://www.mcconnell.af.mil/",
+        "label": "McConnell AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +51,34 @@
       "title": "Affordable Wichita Living",
       "type": "killer",
       "data": {
-        "subtitle": "Wichita is an affordable mid-size city. The main choice is which suburb fits your commute and schools, with on-base housing also available.",
         "intro": [
           "Wichita's cost of living is low, so BAH stretches well, and the metro offers a range of suburbs and good schools. On-base housing is available; many also live off base nearby.",
           "Where you live mostly comes down to commute and schools across Derby (closest to the base), Andover, Rose Hill, and the Wichita suburbs."
         ],
+        "subtitle": "Wichita is an affordable mid-size city. The main choice is which suburb fits your commute and schools, with on-base housing also available.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Derby and southeast Wichita sit near the base for a short commute." },
-          { "who": "Family suburbs", "advice": "Derby, Andover, and Rose Hill are popular with families for their schools." },
-          { "who": "On-base option", "advice": "On-base housing is available and convenient; weigh it against the affordable local market." },
-          { "who": "Stretch your budget", "advice": "Wichita is affordable, so BAH tends to go far and many families buy." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Derby and southeast Wichita sit near the base for a short commute."
+          },
+          {
+            "who": "Family suburbs",
+            "advice": "Derby, Andover, and Rose Hill are popular with families for their schools."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing is available and convenient; weigh it against the affordable local market."
+          },
+          {
+            "who": "Stretch your budget",
+            "advice": "Wichita is affordable, so BAH tends to go far and many families buy."
+          }
         ]
       },
-      "source": { "label": "McConnell AFB (official)", "url": "https://www.mcconnell.af.mil/" },
+      "source": {
+        "url": "https://www.mcconnell.af.mil/",
+        "label": "McConnell AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,11 +86,20 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official McConnell AFB site before you go."
+        "The main gate is located on Kansas Street and can be accessed from Rock Road.",
+        "The welcome and visitors center contact is Welcome/Visitors Center, 52802 Kansas Street, Bldg. 169, McConnell AFB, KS 67221-3606 (316-759-4713)."
       ],
-      "source": { "label": "McConnell AFB (official)", "url": "https://www.mcconnell.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: contacts, welcome center (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/mcconnell-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: in depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
@@ -76,8 +109,17 @@
         "McConnell AFB has privatized on-base family housing across several neighborhoods.",
         "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
       ],
-      "source": { "label": "McConnell AFB (official)", "url": "https://www.mcconnell.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +130,105 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA KS101 (Wichita/McConnell AFB)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA KS101 (Wichita/McConnell AFB)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "67037", "label": "Derby, KS" }
+      "data": {
+        "zip": "67037",
+        "label": "Derby, KS"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Derby, Andover, Rose Hill, and Wichita districts serve military families depending on where you live; Derby and Andover are well regarded.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Wineteer elementary school is located adjacent to base housing and is within the Derby School District boundaries.",
+        "There are several public school districts in the McConnell area."
       ],
-      "source": { "label": "Derby Public Schools (official)", "url": "https://www.derbyschools.com/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "KS", "city": "Wichita" }
+      "data": {
+        "city": "Wichita",
+        "state": "KS"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "22nd Medical Group (McConnell AFB Clinic)",
-        "Care": "Outpatient primary and some specialty care on base; inpatient, emergency, and complex care via the Wichita network",
-        "TRICARE region": "West (TriWest)"
+        "Clinic": "Medical Group, 57950 Leavenworth Street, Building 250, McConnell AFB, KS 67221-3606 (316-759-6300)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "McConnell AFB / 22nd Medical Group (TRICARE)", "url": "https://www.tricare.mil/mtf/McConnell" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "McConnell AFB Commissary (DeCA)",
-        "Exchange": "McConnell AFB Exchange (AAFES / BX)"
+        "Exchange": "McConnell AFB Exchange (AAFES / BX)",
+        "Commissary": "McConnell AFB Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), McConnell AFB: contacts, exchange (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and Wichita's affordable market makes buying a real option for many families."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable Wichita market fits your budget for a home you like.",
+          "You've found a suburb and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the metro before committing.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable Wichita market fits your budget for a home you like.",
-          "You've found a suburb and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and Wichita's affordable market makes buying a real option for many families."
         ],
         "bottom_line": "There is no universal right answer, but Wichita's affordability makes buying worth a look for longer tours. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +237,197 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the office's read on Derby, Andover, and the Wichita suburbs before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Kansas vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Derby, Andover, Rose Hill, or Wichita) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the 22nd Medical Group clinic or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the office's read on Derby, Andover, and the Wichita suburbs before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Kansas vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Derby, Andover, Rose Hill, or Wichita) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the 22nd Medical Group clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Program, 3025 Arnold Drive, Bldg 2804, McConnell AFB, KS 67221-3606",
+        "Family Child Care": "Licensed Family Child Care providers care for children 2 weeks to 12 years under contracts with parents",
+        "Child Development Center": "Child Development Center, 53204 Parsons Street, Building 337, McConnell AFB, KS 67221-3606"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, McConnell AFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 53476 Wichita Street, Bldg. 412, McConnell AFB, KS 67221-3606",
+        "EFMP enrollment": "EFMP Medical-Special Needs Coordinator (SNC), 57950 Leavenworth Street, Building 250, McConnell AFB, KS 67221-3606",
+        "EFMP family support": "Military & Family Readiness Center - EFMP Family Support, 53147 Kansas Street, Building 732, Suite 105, 22 FSS/FSH, McConnell AFB, KS 67221-3606"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets living on base must be registered and microchipped within five working days of moving into base housing: email the Vet Clinic proof of a current rabies vaccine and the microchip number. Base housing allows at most two pets (dogs or cats), and banned or aggressive breeds under Air Force policy are not allowed. Dog owners inside Wichita city limits need a dog license every year.",
+        "The McConnell AFB Veterinary Clinic (Building 951, 53001 Hutchinson Street) offers vaccinations, state-to-state health certificates, microchips, heartworm testing and minor acute care. Pets are allowed in temporary lodging with shot records."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, McConnell AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/mcconnell-afb",
+          "label": "Military OneSource installation directory, McConnell AFB in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcconnell-afb/housing/housing",
+          "label": "Military OneSource installation directory, McConnell AFB housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Housing Office: 316-759-3169",
+        "School liaison": "School Liaison: 316-759-3326",
+        "Visitor center": "Welcome/Visitors Center: 316-759-4713",
+        "Clinic or hospital": "Medical Group: 316-759-6300",
+        "Family support center": "Military & Family Readiness Center: 316-759-6020",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 316-759-3773"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcconnell-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is McConnell known for?", "a": "It's a primary KC-46A Pegasus tanker base, home to the 22nd Air Refueling Wing, in Wichita, the 'Air Capital of the World.'" },
-        { "q": "Where do families live?", "a": "On-base housing is available; many live off base. Derby is closest; Derby, Andover, and Rose Hill are popular for schools; Wichita offers big-city amenities." },
-        { "q": "Is it affordable?", "a": "Yes. Wichita is an affordable mid-size city, so BAH stretches well." },
-        { "q": "What is the BAH area?", "a": "McConnell is MHA KS101 (Wichita/McConnell AFB). Use the calculator above for your grade." }
+        {
+          "a": "It's a primary KC-46A Pegasus tanker base, home to the 22nd Air Refueling Wing, in Wichita, the 'Air Capital of the World.'",
+          "q": "What is McConnell known for?"
+        },
+        {
+          "a": "On-base housing is available; many live off base. Derby is closest; Derby, Andover, and Rose Hill are popular for schools; Wichita offers big-city amenities.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Yes. Wichita is an affordable mid-size city, so BAH stretches well.",
+          "q": "Is it affordable?"
+        },
+        {
+          "a": "McConnell is MHA KS101 (Wichita/McConnell AFB). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Old Town Wichita", "category": "Food & shopping", "blurb": "A revitalized brick district with dining, nightlife, and museums.", "maps_query": "Old Town Wichita, KS" },
-        { "name": "Sedgwick County Zoo", "category": "Family", "blurb": "One of the country's top zoos, in Wichita.", "maps_query": "Sedgwick County Zoo, Wichita KS" },
-        { "name": "Botanica / Riverwalk", "category": "Outdoors", "blurb": "Gardens and the Arkansas River path through the city.", "maps_query": "Botanica Wichita, KS" },
-        { "name": "Kansas Aviation Museum", "category": "Museum", "blurb": "Aviation history fitting the 'Air Capital.'", "maps_query": "Kansas Aviation Museum, Wichita KS" }
-      ]
+        {
+          "name": "Old Town Wichita",
+          "blurb": "A revitalized brick district with dining, nightlife, and museums.",
+          "category": "Food & shopping",
+          "maps_query": "Old Town Wichita, KS"
+        },
+        {
+          "name": "Sedgwick County Zoo",
+          "blurb": "One of the country's top zoos, in Wichita.",
+          "category": "Family",
+          "maps_query": "Sedgwick County Zoo, Wichita KS"
+        },
+        {
+          "name": "Botanica / Riverwalk",
+          "blurb": "Gardens and the Arkansas River path through the city.",
+          "category": "Outdoors",
+          "maps_query": "Botanica Wichita, KS"
+        },
+        {
+          "name": "Kansas Aviation Museum",
+          "blurb": "Aviation history fitting the 'Air Capital.'",
+          "category": "Museum",
+          "maps_query": "Kansas Aviation Museum, Wichita KS"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

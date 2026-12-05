@@ -13,7 +13,6 @@
     "lng": -117.2771,
     "label": "March ARB, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,164 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it assigned personnel incl. tenants well over 8,000 (largely reserve/guard).",
         "Branch": "U.S. Air Force",
         "Location": "March ARB, CA",
-        "Housing allowance area": "CA041",
-        "Size": "The official directory says it assigned personnel incl. tenants well over 8,000 (largely reserve/guard)."
+        "Housing allowance area": "CA041"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/march-arb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/march-arb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), March ARB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/march-arb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), March ARB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The main gate is on Graeber Street: from I-215, take the Cactus Avenue West exit toward Arnold Heights, turn left onto Cactus and right onto Graeber Street. The directory lists the Visitors Center at Bldg. 2370, 363 Graeber St.",
+        "The directory gives no visitor pass rules for March ARB. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/march-arb",
+        "label": "Military OneSource installation directory, March ARB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=march-arb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no government or military housing on March Air Reserve Base. Many March personnel and families live in Moreno Valley and nearby Riverside County communities, including Riverside, Perris, Menifee and Temecula.",
+        "There are no temporary lodging facilities (TLFs) at March ARB. The March Inn has guest rooms and houses for temporary lodging, but drilling reservists have priority on Unit Training Assembly weekends, so rooms are often unavailable then; if the inn is full it gives a non-availability statement. The March Inn does not accept pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/march-arb/housing/housing",
+        "label": "Military OneSource installation directory, March ARB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/march-arb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, March ARB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/march-arb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, March ARB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On base": "The directory says March ARB is a reserve installation with no military medical treatment facility",
+        "Where to go": "Active-duty and retired members and their families should contact the nearest active-duty military facility or TRICARE for medical or dental care",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/march-arb/health/health-care",
+        "label": "Military OneSource installation directory, March ARB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "March ARB Commissary, Bldg 1000, 15150 6th St, March ARB, CA 92518"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=march-arb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "On base": "The directory says there are no child care programs on March Air Reserve Base; the Military & Family Readiness Office can help you find child care nearby",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Home Community Care": "Free care in state-licensed family child care homes for Reserve and Guard members on UTA weekends (dual-military, single military parents, and military parents with a working civilian spouse); reserve in advance"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/march-arb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, March ARB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The March Inn does not accept pets, so arrange boarding before you arrive. In Moreno Valley, every dog four months and older must be licensed, and a license needs a current rabies vaccination certificate.",
+        "California has no pet quarantine, though a bite incident brings a 10-day quarantine. Expect a longer search, and higher cleaning deposits, for off-base rentals that accept pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/march-arb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, March ARB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/march-arb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, March ARB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Visitor center": "Visitors Center: 951-655-3790",
+        "Family support center": "Military and Family Readiness Office: 951-655-5350",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 951-655-3028"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=march-arb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +189,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA041",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA041"
       }
     },
     {
@@ -68,16 +207,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "March ARB"
+        "city": "March ARB",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

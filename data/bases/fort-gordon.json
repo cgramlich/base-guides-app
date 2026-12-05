@@ -4,9 +4,15 @@
   "name": "Fort Gordon",
   "short_name": "Gordon",
   "branch": "U.S. Army",
-  "states": ["GA"],
+  "states": [
+    "GA"
+  ],
   "tagline": "The Army's cyber and signal headquarters near Augusta, Georgia, home of Army Cyber Command.",
-  "coords": { "lat": 33.42, "lng": -82.14, "label": "Augusta, GA" },
+  "coords": {
+    "lat": 33.42,
+    "lng": -82.14,
+    "label": "Augusta, GA"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-11-10",
   "_note": "Army cyber/signal hub (Augusta GA; Eastern time). CONUS full template (BAH MHA GA073 Fort Gordon; RentCast/SchoolDigger work). NAME HISTORY: Fort Gordon -> Fort Eisenhower (Oct 2023) -> Fort Gordon (2025; effective June 11, 2025, formally Sept 26, 2025). Now honors MSG Gary I. Gordon (Medal of Honor, Battle of Mogadishu/Black Hawk Down), NOT the Confederate general (verified via Army.mil + WRDW + Wikipedia, June 2026). Home of Army Cyber Center of Excellence, ARCYBER HQ, NSA Georgia, Signal Corps. Medical: Dwight D. Eisenhower Army Medical Center (DDEAMC; hospital named for Eisenhower since 1974, predates base rename). Georgia is TRICARE East. Medium-confidence flags: base coords (approx), off-base ZIP 30809 (Evans). Rechecked 2026-11-10 (research/gordon-facts.md): Balfour Beatty / Providence Family Homes, about 1,000 homes; gate hours September 2026; EAMC downgrade plan (May 2026, no timeline); on-post children zoned to Richmond County; SC 4% vs 6% reading; Georgia 4.99% for 2026.",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Augusta, GA (Central Savannah River Area)",
-        "Role": "The Army's cyber and signal headquarters",
-        "Major commands": "Cyber Center of Excellence, Army Cyber Command (ARCYBER), and NSA Georgia",
-        "Current name": "Fort Gordon (now honoring MSG Gary I. Gordon, Medal of Honor)",
-        "Name note": "Was Fort Eisenhower from 2023 to 2025 before reverting"
+        "Name history": "Redesignated as Fort Eisenhower 2023. Renamed Fort Gordon 2025.",
+        "Directory address": "Darling Hall, 307 Chamberlain Avenue, Building 33720, Fort Gordon GA 30905"
       },
-      "source": { "label": "Fort Gordon (official)", "url": "https://home.army.mil/gordon/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Gordon: installation page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-gordon",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Gordon: in-depth overview (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Fort Gordon is the Army's center for cyber and signal operations, home to the Cyber Center of Excellence, the headquarters of Army Cyber Command (since 2020) and NSA Georgia, a National Security Agency mission partner.",
         "Near Augusta, Georgia, in the Central Savannah River Area, the post carried the name Fort Eisenhower from 2023 to 2025 and became Fort Gordon again on June 11, 2025, now honoring Master Sgt. Gary I. Gordon, a Medal of Honor recipient, rather than the Confederate general."
       ],
-      "source": { "label": "Army.mil (September 3, 2020 and September 30, 2025); WRDW (June 11, 2025)", "url": "https://www.army.mil/article/238784/headquarters_dedication_heralds_arrival_of_army_cyber_operations_at_fort_gordon" },
+      "source": {
+        "url": "https://www.army.mil/article/238784/headquarters_dedication_heralds_arrival_of_army_cyber_operations_at_fort_gordon",
+        "label": "Army.mil (September 3, 2020 and September 30, 2025); WRDW (June 11, 2025)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -42,20 +57,35 @@
       "title": "Augusta Living: Affordable, With Strong School Options",
       "type": "killer",
       "data": {
-        "subtitle": "The choice is Columbia County, Richmond County (Augusta) or South Carolina across the river: schools, property and vehicle tax rules, prices and the drive.",
         "intro": [
           "A service member's state income tax follows legal residence, not address: neither Georgia nor South Carolina taxes the military pay of a member domiciled elsewhere. Georgia residents pay 4.99% for 2026; South Carolina residents pay 1.99% if taxable income is under $30,000, and at $30,000 or more 5.21% of taxable income minus $966. A working spouse should check how both states treat their pay.",
           "Children on post attend Richmond County schools (Freedom Park School for PK to 8, then the Academy of Richmond County); many military families live in Columbia County or in Aiken County, South Carolina. Graduation rates: Columbia County 93.4% (class of 2024, the latest found), Richmond County 84.2% and Georgia 88.5% (class of 2026).",
           "Property tax rules differ. Georgia's homestead exemption requires the home to be your legal residence (Columbia County's takes $10,000 off the assessed value for county tax in 2026), so ask the county tax office if you keep another state's residency. In South Carolina a legal residence is taxed on 4% of value and other homes on 6%; for a Georgia duty station our reading is 6% unless you make South Carolina your legal residence, so confirm with the Aiken County Assessor."
         ],
+        "subtitle": "The choice is Columbia County, Richmond County (Augusta) or South Carolina across the river: schools, property and vehicle tax rules, prices and the drive.",
         "recommendations": [
-          { "who": "Columbia County", "advice": "Grovetown is about 11 minutes from Eisenhower Army Medical Center and Evans about 24 with no traffic; typical home values are $305,052 in Grovetown and $408,435 in Evans (Zillow, September 2026)." },
-          { "who": "Augusta and Richmond County", "advice": "Augusta is about 20 minutes from the hospital with no traffic, with the lowest typical home value nearby ($187,663); children on post are zoned to Richmond County schools." },
-          { "who": "On-post option", "advice": "Balfour Beatty Communities runs about 1,000 homes (Providence Family Homes); 76 new homes opened at Pine Tree Terrace in May 2026. No wait times are posted." },
-          { "who": "South Carolina", "advice": "North Augusta (about 23 minutes) and Aiken (about 45) have typical home values of $282,277 and $274,289; check the 4% vs 6% property tax rule with the Aiken County Assessor before buying." }
+          {
+            "who": "Columbia County",
+            "advice": "Grovetown is about 11 minutes from Eisenhower Army Medical Center and Evans about 24 with no traffic; typical home values are $305,052 in Grovetown and $408,435 in Evans (Zillow, September 2026)."
+          },
+          {
+            "who": "Augusta and Richmond County",
+            "advice": "Augusta is about 20 minutes from the hospital with no traffic, with the lowest typical home value nearby ($187,663); children on post are zoned to Richmond County schools."
+          },
+          {
+            "who": "On-post option",
+            "advice": "Balfour Beatty Communities runs about 1,000 homes (Providence Family Homes); 76 new homes opened at Pine Tree Terrace in May 2026. No wait times are posted."
+          },
+          {
+            "who": "South Carolina",
+            "advice": "North Augusta (about 23 minutes) and Aiken (about 45) have typical home values of $282,277 and $274,289; check the 4% vs 6% property tax rule with the Aiken County Assessor before buying."
+          }
         ]
       },
-      "source": { "label": "Georgia DOR (homestead, income tax); SC DOR (H. 4216); SC Code 12-43-220; Military OneSource; Zillow (September 2026)", "url": "https://dor.georgia.gov/property-tax-homestead-exemptions" },
+      "source": {
+        "url": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+        "label": "Georgia DOR (homestead, income tax); SC DOR (H. 4216); SC Code 12-43-220; Military OneSource; Zillow (September 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -66,7 +96,10 @@
         "Gate 1 (McKenna Gate), at Gordon Highway and Jimmie Dyess Parkway, is open 24 hours; on weekdays from 5 to 9 a.m. it takes DoD ID holders only. Gate 6, the main gate on Gordon Highway, and Gate 5 on Tobacco Road are open 4:45 a.m. to 7 p.m. every day (Fort Gordon gate information, September 2026).",
         "The Visitor Control Center at Gate 6 is open weekdays 6 a.m. to 5 p.m. ((706) 791-3071). Adults need a REAL ID, or two other IDs such as a passport, Social Security card or birth certificate, and passes need a favorable background check. Hours change, so confirm on the official site before you go."
       ],
-      "source": { "label": "Fort Gordon gate information (official, September 2026)", "url": "https://home.army.mil/gordon/index.php/about/gate-information" },
+      "source": {
+        "url": "https://home.army.mil/gordon/index.php/about/gate-information",
+        "label": "Fort Gordon gate information (official, September 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -77,7 +110,10 @@
         "All family housing on post is privatized and run by Balfour Beatty Communities under the name Providence Family Homes, about 1,000 homes; 76 new homes opened at Pine Tree Terrace in May 2026.",
         "The Army Housing Services Office is in Darling Hall, 307 Chamberlain Avenue, Room 129 (706-791-5116), open Monday to Wednesday and Friday 7:30 a.m. to 4 p.m. and Thursday 7:30 a.m. to 2 p.m. No wait times are posted, so ask Balfour Beatty when you have orders."
       ],
-      "source": { "label": "Military OneSource, Fort Gordon housing; AugustaCEO (May 26, 2026)", "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon/housing/housing" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon/housing/housing",
+        "label": "Military OneSource, Fort Gordon housing; AugustaCEO (May 26, 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -89,14 +125,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA GA073 (Fort Gordon)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA GA073 (Fort Gordon)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "30809", "label": "Evans, GA" }
+      "data": {
+        "zip": "30809",
+        "label": "Evans, GA"
+      }
     },
     {
       "id": "schools",
@@ -106,25 +148,34 @@
         "We found no DoD schools at Fort Gordon. Richmond County runs Freedom Park School on post for grades PK to 8, and high school students who live on post are zoned to the Academy of Richmond County, off post. Many military children attend Columbia County schools or Aiken County schools in South Carolina.",
         "Graduation rates: Columbia County 93.4% (class of 2024, the latest found), Richmond County 84.2% and Georgia 88.5% (class of 2026). Your address sets the school, so confirm it. School Liaison Office: Building 44401, 44th Street, 706-791-7270."
       ],
-      "source": { "label": "Military OneSource, Fort Gordon education; WRDW (September 28, 2026)", "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon/education/education" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon/education/education",
+        "label": "Military OneSource, Fort Gordon education; WRDW (September 28, 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "GA", "city": "Evans" }
+      "data": {
+        "city": "Evans",
+        "state": "GA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Dwight D. Eisenhower Army Medical Center (DDEAMC)",
         "Care": "The medical center's own page lists a 24-hour Emergency Department. In May 2026 the Defense Health Agency said it plans to close the 60 inpatient beds and turn the emergency room into urgent care, with no timeline set; check before you rely on it.",
+        "Hospital": "Dwight D. Eisenhower Army Medical Center (DDEAMC)",
         "TRICARE region": "East (Humana Military)"
       },
-      "source": { "label": "Eisenhower Army Medical Center, emergency medicine (official); GPB (May 7, 2026)", "url": "https://eisenhower.tricare.mil/Health-Services/Urgent-Emergency-Care/Emergency-Medicine" },
+      "source": {
+        "url": "https://eisenhower.tricare.mil/Health-Services/Urgent-Emergency-Care/Emergency-Medicine",
+        "label": "Eisenhower Army Medical Center, emergency medicine (official); GPB (May 7, 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -132,29 +183,42 @@
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Gordon Commissary (DeCA)",
-        "Exchange": "Fort Gordon Exchange (AAFES / PX)"
+        "Exchange": "Fort Gordon Exchange (AAFES / PX)",
+        "Commissary": "Fort Gordon Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-gordon",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Gordon: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and Augusta's affordable, growing market makes buying a real option for many families."],
+        "buy": [
+          "You expect to be here three or more years, common with the cyber mission.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable, growing Augusta market fits your budget for a home you like.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area and pick the right county for schools.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years, common with the cyber mission.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable, growing Augusta market fits your budget for a home you like.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and Augusta's affordable, growing market makes buying a real option for many families."
         ],
         "bottom_line": "There is no universal right answer, but Augusta's affordability and growth make buying worth a look for longer tours. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -163,42 +227,202 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-post lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Get the housing office's read on Columbia County, Richmond County and South Carolina before you sign anything." },
-          { "title": "Check vehicle taxes and base access", "text": "If your legal residence is another state, ask the county tag office about Georgia's nonresident military exemptions from the title tax (form PT-472NS) and the yearly vehicle tax (form PT-471). Georgia's title tax is 7%, or 3% for new residents." },
-          { "title": "Enroll the kids in school", "text": "Contact the district for your address early (on post: Richmond County; off post: Columbia County, Richmond County or Aiken County, South Carolina) and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Eisenhower Army Medical Center or network providers." }
+          {
+            "text": "Book on-post lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Get the housing office's read on Columbia County, Richmond County and South Carolina before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "If your legal residence is another state, ask the county tag office about Georgia's nonresident military exemptions from the title tax (form PT-472NS) and the yearly vehicle tax (form PT-471). Georgia's title tax is 7%, or 3% for new residents.",
+            "title": "Check vehicle taxes and base access"
+          },
+          {
+            "text": "Contact the district for your address early (on post: Richmond County; off post: Columbia County, Richmond County or Aiken County, South Carolina) and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Eisenhower Army Medical Center or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Care offered": "Full-day programs for infants, pre-toddlers, toddlers and preschoolers, 6 weeks to 5 years; Family Child Care is also offered",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Services, Building 45410, 46th Street, Fort Gordon, GA 30905",
+        "Child Development Center 1": "Child Development Center - East, Building 290, Hospital Road, Fort Gordon, GA 30905",
+        "Child Development Center 2": "Child Development Center - Main, Building 45300, 45th Street, Fort Gordon, GA 30905"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-gordon/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-gordon/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 44401, 44th Street, Fort Gordon, GA 30905",
+        "EFMP enrollment": "Eisenhower Army Medical Center - EFMP, 300 Hospital Road, Building 300, Fort Gordon, GA 30905",
+        "EFMP family support": "Exceptional Family Member Program, Army Community Service / Command Support Center, 271 Heritage Park Lane, Building 35200, Fort Gordon, GA 30905"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-gordon/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-gordon/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-gordon/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Local law requires dogs and cats to be vaccinated against rabies, and dogs must wear a collar with the rabies tag. Microchipping is mandatory for all pets living in Richmond County, including on the installation; update the chip with your new contact details when you arrive. There is no quarantine for animals coming into Georgia or onto post.",
+        "There are no kennels on post. Stinson Hall is the pet-friendly lodging (at most two pets per room, breed and weight limits apply); Griffith Hall is not pet-friendly. The Fort Gordon Veterinary Clinic, 884 North Range Road, Building 500, gives vaccinations and well and sick care by appointment only; there are no emergency services on post."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-gordon/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Gordon temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-gordon/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office: 706-791-5116",
+        "School liaison": "School Liaison: 706-791-7270",
+        "Visitor center": "Visitor Control Center (VCC) at Gate 6: 706-791-3071",
+        "Clinic or hospital": "Eisenhower Army Medical Center: 706-787-5811",
+        "Family support center": "Army Community Service (Information, Referral and Followup): 706-791-3579",
+        "ID card office (DEERS / RAPIDS)": "ID Cards/DEERS/CAC Cards: 706-791-1930"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-gordon/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is it Fort Gordon or Fort Eisenhower?", "a": "Fort Gordon, again since June 11, 2025. It was Fort Eisenhower from 2023 to 2025; the name now honors Master Sergeant Gary I. Gordon, a Medal of Honor recipient from the 1993 Battle of Mogadishu, rather than the Confederate general." },
-        { "q": "What does the Army do at Fort Gordon?", "a": "It's the Army's cyber and signal headquarters, home to the Cyber Center of Excellence, Army Cyber Command, and a major NSA presence." },
-        { "q": "Where do families live?", "a": "On post with Balfour Beatty (about 1,000 homes), or off post in Columbia County (Grovetown about 11 minutes, Evans about 24), Augusta (about 20) or South Carolina (North Augusta about 23). Children on post attend Richmond County schools." },
-        { "q": "What is the BAH area?", "a": "Fort Gordon is MHA GA073. Use the calculator above for your grade." },
-        { "q": "Is the hospital changing?", "a": "Possibly. In May 2026 the Defense Health Agency said it plans to close Eisenhower Army Medical Center's 60 inpatient beds and turn its emergency room into urgent care, with no timeline set. Its own page still lists a 24-hour Emergency Department. In an emergency, call 911." },
-        { "q": "Does Georgia or South Carolina tax my military pay?", "a": "Only your state of legal residence taxes your active-duty pay; neither state taxes the military pay of a member who is there on orders and domiciled elsewhere. Georgia residents pay 4.99% for 2026; South Carolina residents pay 1.99% if taxable income is under $30,000, and at $30,000 or more 5.21% of taxable income minus $966." }
+        {
+          "a": "Fort Gordon, again since June 11, 2025. It was Fort Eisenhower from 2023 to 2025; the name now honors Master Sergeant Gary I. Gordon, a Medal of Honor recipient from the 1993 Battle of Mogadishu, rather than the Confederate general.",
+          "q": "Is it Fort Gordon or Fort Eisenhower?"
+        },
+        {
+          "a": "It's the Army's cyber and signal headquarters, home to the Cyber Center of Excellence, Army Cyber Command, and a major NSA presence.",
+          "q": "What does the Army do at Fort Gordon?"
+        },
+        {
+          "a": "On post with Balfour Beatty (about 1,000 homes), or off post in Columbia County (Grovetown about 11 minutes, Evans about 24), Augusta (about 20) or South Carolina (North Augusta about 23). Children on post attend Richmond County schools.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Fort Gordon is MHA GA073. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        },
+        {
+          "a": "Possibly. In May 2026 the Defense Health Agency said it plans to close Eisenhower Army Medical Center's 60 inpatient beds and turn its emergency room into urgent care, with no timeline set. Its own page still lists a 24-hour Emergency Department. In an emergency, call 911.",
+          "q": "Is the hospital changing?"
+        },
+        {
+          "a": "Only your state of legal residence taxes your active-duty pay; neither state taxes the military pay of a member who is there on orders and domiciled elsewhere. Georgia residents pay 4.99% for 2026; South Carolina residents pay 1.99% if taxable income is under $30,000, and at $30,000 or more 5.21% of taxable income minus $966.",
+          "q": "Does Georgia or South Carolina tax my military pay?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Augusta Riverwalk", "category": "In town", "blurb": "A scenic walk and event space along the Savannah River downtown.", "maps_query": "Augusta Riverwalk, GA" },
-        { "name": "Augusta National (Masters)", "category": "Landmark", "blurb": "Home of the Masters Tournament each spring (private club; the area buzzes in April).", "maps_query": "Augusta National Golf Club, GA" },
-        { "name": "Clarks Hill / Thurmond Lake", "category": "Outdoors", "blurb": "A huge lake for boating and fishing northwest of Augusta.", "maps_query": "J. Strom Thurmond Lake, GA" },
-        { "name": "Columbia County (Evans) Town Center", "category": "Food & shopping", "blurb": "Family-friendly dining, shops, and an amphitheater in Evans.", "maps_query": "Evans Towne Center Park, Evans GA" }
-      ]
+        {
+          "name": "Augusta Riverwalk",
+          "blurb": "A scenic walk and event space along the Savannah River downtown.",
+          "category": "In town",
+          "maps_query": "Augusta Riverwalk, GA"
+        },
+        {
+          "name": "Augusta National (Masters)",
+          "blurb": "Home of the Masters Tournament each spring (private club; the area buzzes in April).",
+          "category": "Landmark",
+          "maps_query": "Augusta National Golf Club, GA"
+        },
+        {
+          "name": "Clarks Hill / Thurmond Lake",
+          "blurb": "A huge lake for boating and fishing northwest of Augusta.",
+          "category": "Outdoors",
+          "maps_query": "J. Strom Thurmond Lake, GA"
+        },
+        {
+          "name": "Columbia County (Evans) Town Center",
+          "blurb": "Family-friendly dining, shops, and an amphitheater in Evans.",
+          "category": "Food & shopping",
+          "maps_query": "Evans Towne Center Park, Evans GA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

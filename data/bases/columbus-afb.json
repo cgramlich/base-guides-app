@@ -13,7 +13,6 @@
     "lng": -88.4461,
     "label": "Columbus AFB, MS"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,232 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 1,524 service members; total force 2,700.",
         "Branch": "U.S. Air Force",
         "Location": "Columbus AFB, MS",
-        "Housing allowance area": "MS169",
-        "Size": "The official directory says it 1,524 service members; total force 2,700."
+        "Housing allowance area": "MS169"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Columbus AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/columbus-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Columbus AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The base is just off Highway 45 North, about seven and a half miles north of where Highway 82 meets Highway 45 near downtown Columbus; the main gate turnoff is marked by a T-37 static display and welcome sign. The directory also lists an entrance on the south side of the base at the end of Highway 373.",
+        "The Visitor & Welcome Center (Pass and Registration) is at the Main (East) Gate, Building 99, Hwy 786. Sponsors must escort their guests at all times and answer for them, and every guest needs a REAL ID compliant U.S. identification card or a U.S. passport. The base uses a Trusted Traveler program for entry that the directory says is subject to change, so call ahead; it cannot be used by contractors, DBIDS card holders or foreign nationals.",
+        "After duty hours, report to the Magnolia Inn, Building 956, 179 Webb St., the 24-hour arrival point. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/columbus-afb",
+        "label": "Military OneSource installation directory, Columbus AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Columbus AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing is privatized: Hunt Military Communities runs it from the Columbus Family Housing Office, 256 State Loop (www.columbusfamilyhousing.com). The Air Force Housing Element is at 555 Simler Blvd, Suite 142.",
+        "Unaccompanied housing: the Unaccompanied Officer Quarters (234 rooms), Building 972, 1990 Ward Street, and the Unaccompanied Enlisted Quarters (94 rooms), Building 547, 341 Imes Street, Montgomery Village.",
+        "Because of the many pilot training students, the directory says housing priorities change constantly: reserve up to 30 days at the Magnolia Inn before you arrive, and call the housing office ahead for an update, or you may wait in an off-base hotel for permanent housing or a UOQ room."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=7",
+        "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Columbus AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "14th Medical Group clinic, Building 1100, 201 Independence Drive: an outpatient clinic with no emergency room; life-threatening conditions are stabilized for transport to local hospitals",
+        "Dental": "The Dental Clinic serves active duty only; family members are referred to dentists off base",
+        "Services": "Primary care, family practice, minor procedures, counseling and mental health, physical therapy, optometry and flight medicine, with radiology, laboratory, pharmacy, immunizations, nutritional medicine, health promotions and public health",
+        "Obstetrics": "Apart from limited prenatal evaluations, obstetrics patients are referred to local hospitals",
+        "Who is seen": "Active-duty members first, then TRICARE Prime enrollees; all other beneficiaries on a space-available basis",
+        "TRICARE region": "East (tricare.mil lists Mississippi in the East Region)",
+        "After-hours emergencies": "Baptist Memorial Hospital-Golden Triangle in Columbus, where TRICARE referrals generally go"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb/health/health-care",
+        "label": "Military OneSource installation directory, Columbus AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES, 325 Simler Boulevard, Building 160 A, Base Exchange Complex",
+        "Commissary": "Columbus AFB Commissary, 323 Simler Boulevard, Building 160 B, Base Exchange Complex"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "To enroll": "Bring a current immunization record including a flu vaccine, and your latest Leave and Earnings Statement or pay stub",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Who may use it": "Children of active-duty members, DoD and NAF civilians, contract personnel and retirees with 20+ years; waitlist priority goes first to single military parents and dual-military couples, then to other active-duty and civilian employees with working spouses, then to other active duty",
+        "School Age Care": "Youth Center, Building 348, 386 Imes Street: grades K-6, after school, full days when school is out, and weekly summer camp; Columbus city schools and Caledonia schools bus children to it",
+        "Child Development Center": "Building 940, 225 State Loop (in front of the housing area): ages 6 weeks to 5 years, NAEYC accredited, full-day care, and hourly care when space allows (booked through the CYPBMS system, up to two weeks ahead)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Columbus AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 730, 495 Harpe Blvd, Suite 115A",
+        "EFMP enrollment": "14th Med Group EFMP Enrollment, 201 Independence Drive, Suite 226",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, Building 1114, 166 C Circle",
+        "Give Parents a Break": "Held at the Child Development Center for eligible families; ask the Military and Family Readiness Center"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Columbus AFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All pets living on and off base must have current rabies vaccinations. There is no requirement to register pets with the city or county. There is no veterinary clinic and no pet boarding on Columbus AFB, so book a kennel as soon as you know your arrival date.",
+        "Pets are not allowed in visiting quarters, officer quarters or dorms. The Magnolia Inn sets aside four pet-friendly temporary lodging units; show each pet's vaccination record at check-in."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Columbus AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/columbus-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Columbus AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Element: 662-434-3446",
+        "School liaison": "School Liaison: 662-434-2792",
+        "Visitor center": "Visitor & Welcome Center (Pass and Registration): 662-434-7133",
+        "Clinic or hospital": "Medical Clinic, Central Appointment: 662-434-2273",
+        "Family support center": "Military and Family Readiness Center: 662-434-2790",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing (Military): 662-434-2626"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=columbus-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +257,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MS169",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MS169"
       }
     },
     {
@@ -68,16 +275,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MS",
-        "city": "Columbus AFB"
+        "city": "Columbus AFB",
+        "state": "MS"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

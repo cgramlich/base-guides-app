@@ -13,7 +13,6 @@
     "lng": -77.0166,
     "label": "Washington, DC"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,209 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 17,000+ military and civilian employees and families, NCR-wide.",
         "Branch": "U.S. Air Force",
         "Location": "Washington, DC",
-        "Housing allowance area": "DC053",
-        "Size": "The official directory says it 17,000+ military and civilian employees and families, NCR-wide."
+        "Housing allowance area": "DC053"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Anacostia-Bolling: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-anacostia-bolling",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Anacostia-Bolling: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "JBAB is in Southeast Washington, D.C., next to I-295 (exit 2, Malcolm X Blvd.; the Main Gate is straight ahead). It has three entrances: the Main Gate (Arnold Gate), the South Gate (also called the Visitor Gate) and the Firth Sterling Gate.",
+        "Visitors without a military ID card must use the South Gate, the only entrance for them. The directory lists the Visitors Center at Building 256, 256 McGuire Ave. It warns that gate hours and access procedures change and that rush-hour traffic in the region is heavy, so allow extra time. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-anacostia-bolling",
+        "label": "Military OneSource installation directory, Joint Base Anacostia-Bolling in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The Housing Management Office (Building 520, 229 Brookley Avenue) handles on-base housing assignments and off-base rental and sales listings across the National Capital Region; the Housing Referral Office helps with landlord disputes and discrimination complaints.",
+        "Single permanent-party members in grades E-4 and below must live in the dormitory and report to their First Sergeant or the dormitory superintendent on arrival. There are limited single NCO quarters on base; geographic bachelor housing is possible when space is available.",
+        "The directory says the Gateway Inn is permanently closed; temporary lodging on base is the Navy Lodge (50 family units). Off-base housing is fairly easy to find but costly, and many rentals ask a substantial pet deposit."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling/housing/housing",
+        "label": "Military OneSource installation directory, Joint Base Anacostia-Bolling housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Joint Base Anacostia-Bolling temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "316th Medical Squadron, 238 Brookley Avenue",
+        "Services": "Family health and primary care, dental, physical therapy, pediatrics, laboratory, radiology, pharmacy and aerospace medicine; the squadron also works at Malcolm Grow Medical Center, Fort Meade and the Pentagon",
+        "TRICARE region": "East (tricare.mil lists the District of Columbia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling/health/health-care",
+        "label": "Military OneSource installation directory, Joint Base Anacostia-Bolling health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES exchange, 195 Chappie James Boulevard, Washington, DC 20032",
+        "Commissary": "Defense Commissary Agency (DeCA), Building 4570, 185 Chappie James Boulevard, Washington, DC 20032"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Priority": "Dual-military and single military parents",
+        "To enroll": "Proof of current immunizations; hand-carry shot records rather than packing them",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Licensed providers living in base housing offer drop-in, part-time and full-time care for ages 6 weeks to school age",
+        "Child Development Centers": "Full-time weekly care for ages 6 weeks to 5 years at the base's Child Development Centers (the page names both two and three centers), with a part-day enrichment program for 3- and 4-year-olds and a kindergarten class; DoD certified"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Joint Base Anacostia-Bolling child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg 4472, 152 Arnold Ave SW",
+        "EFMP family support": "Military and Family Readiness Center, Bldg 13, 118 Brookley Avenue SW"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There is no veterinary clinic on JBAB; the Joint Base Andrews Veterinary Treatment Facility (Building 1781, 1781 Arnold Avenue), about eight miles away, serves military members and families. In the National Capital Region all dogs and cats must be vaccinated against rabies and registered every year.",
+        "The Navy Lodge takes domesticated dogs and cats up to 50 pounds each in pet-friendly rooms (two per family, housebroken), first come, first served, and bans some breeds, including Chows, Doberman Pinschers, Presa Canarios and pit bull types. No certificate of non-availability is given when no pet room is free, so line up a kennel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Joint Base Anacostia-Bolling shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-anacostia-bolling/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Joint Base Anacostia-Bolling temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Management Office: 202-284-3060",
+        "School liaison": "School Liaison: 202-284-4064",
+        "Visitor center": "Visitors Center: 202-767-5505",
+        "Clinic or hospital": "316th Medical Squadron: 888-999-1212",
+        "Family support center": "Military and Family Readiness Center: 202-284-4473",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Support: 202-284-3123"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-anacostia-bolling/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +234,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA DC053",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA DC053"
       }
     },
     {
@@ -68,16 +252,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "DC",
-        "city": "Washington"
+        "city": "Washington",
+        "state": "DC"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

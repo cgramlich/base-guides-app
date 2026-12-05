@@ -13,10 +13,8 @@
     "lng": 16.8962,
     "label": "Poznan, Poland"
   },
-  "coords_source": "approximate point on the installation, from public maps",
-  "guide_kind": "sourced",
-  "_note": "Written on 2026-11-21 by scripts/guides/write_pass2_guides.py from the official pages named in each section (second missed-bases check).",
   "last_full_review": "2026-11-21",
+  "_note": "Written on 2026-11-21 by scripts/guides/write_pass2_guides.py from the official pages named in each section (second missed-bases check).",
   "sections": [
     {
       "id": "quick_facts",
@@ -25,12 +23,12 @@
       "data": {
         "Branch": "U.S. Army",
         "Location": "Camp Kosciuszko, Poznan, Poland",
-        "Supported population": "About 5,600 (the garrison says it is constantly in flux)",
-        "Housing allowance": "OHA"
+        "Housing allowance": "OHA",
+        "Supported population": "About 5,600 (the garrison says it is constantly in flux)"
       },
       "source": {
-        "label": "Military OneSource, USAG Poland in-depth overview",
-        "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-poland"
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-poland",
+        "label": "Military OneSource, USAG Poland in-depth overview"
       },
       "verified": "2026-11-21"
     },
@@ -42,8 +40,8 @@
         "U.S. Army Garrison Poland runs base operations at 11 Army sites in Poland that support rotational units of U.S. Army Europe and Africa and V Corps. Camp Kosciuszko in Poznan is the permanent home of V Corps (Forward) headquarters and of the garrison, on a base shared with the Polish military."
       ],
       "source": {
-        "label": "Military OneSource, USAG Poland in-depth overview",
-        "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-poland"
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-poland",
+        "label": "Military OneSource, USAG Poland in-depth overview"
       },
       "verified": "2026-11-21"
     },
@@ -56,8 +54,8 @@
         "The garrison has no child care, child and youth programs or Exceptional Family Member Program enrollment."
       ],
       "source": {
-        "label": "Military OneSource, USAG Poland in-depth overview",
-        "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-poland"
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-poland",
+        "label": "Military OneSource, USAG Poland in-depth overview"
       },
       "verified": "2026-11-21"
     },
@@ -70,8 +68,8 @@
         "Check your own figures with the official OHA calculator before you sign a lease."
       ],
       "source": {
-        "label": "Defense Travel Management Office, Overseas Housing Allowance",
-        "url": "https://www.travel.dod.mil/Allowances/Overseas-Housing-Allowance/"
+        "url": "https://www.travel.dod.mil/Allowances/Overseas-Housing-Allowance/",
+        "label": "Defense Travel Management Office, Overseas Housing Allowance"
       },
       "verified": "2026-11-21"
     },
@@ -84,8 +82,8 @@
         "Admission to an international school is not guaranteed and can be competitive, and special education services range from none to very limited. Register with the NDSP as soon as you have orders."
       ],
       "source": {
-        "label": "Military OneSource, USAG Poland education",
-        "url": "https://installations.militaryonesource.mil/military-installation/usag-poland/education/education"
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-poland/education/education",
+        "label": "Military OneSource, USAG Poland education"
       },
       "verified": "2026-11-21"
     },
@@ -93,25 +91,105 @@
       "id": "pcs_first_30",
       "title": "Your first steps",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "Poland is an overseas move. These steps come from the installation directory."
         ],
         "steps": [
           {
-            "title": "Register with the NDSP",
-            "text": "If you have school-age children, register with the Non-DoD Schools Program as soon as you receive orders, and read its orientation on eligibility and school options."
+            "text": "If you have school-age children, register with the Non-DoD Schools Program as soon as you receive orders, and read its orientation on eligibility and school options.",
+            "title": "Register with the NDSP"
           },
           {
-            "title": "Let your sponsor arrange gate access",
-            "text": "The directory says your sponsor arranges gate access before you arrive."
+            "text": "The directory says your sponsor arranges gate access before you arrive.",
+            "title": "Let your sponsor arrange gate access"
           },
           {
-            "title": "Plan for upfront rent",
-            "text": "Use the Housing Office and the military lease contract, or plan for about three months' rent at signing."
+            "text": "Use the Housing Office and the military lease contract, or plan for about three months' rent at signing.",
+            "title": "Plan for upfront rent"
           }
         ]
       }
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Aid station": "Aid Station, Building 1, Room 111, Poznan",
+        "Behavioral health": "Behavioral Health, Building 1, Room 111, Poznan",
+        "TRICARE Overseas Program": "International SOS runs the TRICARE Overseas Program; the directory lists it at the same address as the aid station"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-poland/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Army and Air Force Exchange Service, AAFES Rodeo, Building 5, Ground Floor, Poznan",
+        "Commissary": "The directory lists no commissary card for USAG Poland"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-poland/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-poland/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Family support": "Army Community Service, Building 28, Room 240, Poznan (filed under EFMP family support)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-poland/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Poland is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+        "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office: +49-6111-43-538-8822",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Processing Center: +49-6111-43-538-8624",
+        "TRICARE Overseas (International SOS)": "TRICARE Overseas Program - International SOS: +44-2087-62-8384"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-poland/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     }
-  ]
+  ],
+  "guide_kind": "sourced",
+  "coords_source": "approximate point on the installation, from public maps"
 }

@@ -13,7 +13,6 @@
     "lng": -77.0285,
     "label": "Dahlgren, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,206 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it workforce approaching 10,000 across Dahlgren and Indian Head combined.",
         "Branch": "U.S. Navy",
         "Location": "Dahlgren, VA",
-        "Housing allowance area": "VA368",
-        "Size": "The official directory says it workforce approaching 10,000 across Dahlgren and Indian Head combined."
+        "Housing allowance area": "VA368"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity South Potomac (NSF Dahlgren): installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-south-potomac-nsf-dahlgren",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity South Potomac (NSF Dahlgren): in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Welcome Visitor Center and the Pass and ID office in Building 195, 17320 Dahlgren Road. NSF Dahlgren is rural and public transportation is very limited; trains and buses stop in Fredericksburg, about 25 miles away.",
+        "Report to your command during duty hours; after hours, on weekends or holidays, check in at the Navy Gateway Inns & Suites desk, Building 960. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-south-potomac-nsf-dahlgren",
+          "label": "Military OneSource installation directory, NSF Dahlgren in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren/housing/housing",
+          "label": "Military OneSource installation directory, NSF Dahlgren housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Liberty Military Housing is the privatized (Public-Private Venture) partner for housing on NSF Dahlgren: 78 single-family homes and 125 townhomes, close to the base school (pre-kindergarten to eighth grade). The Navy housing office, Building 142, Suite 205, 6136 Jenkins Road, accepts advance applications; if there is a waiting list, you become eligible once you detach from your last duty station.",
+        "Off-base housing near the base is limited, expensive and hard to find, the directory warns. Single or unaccompanied members are assigned to unaccompanied housing at check-in. Temporary quarters are very limited: the Navy Gateway Inns & Suites (four buildings, 94 transient rooms; front desk in Building 960) takes PCS arrivals for up to 30 days."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren/housing/housing",
+        "label": "Military OneSource installation directory, NSF Dahlgren housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSF Dahlgren temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Health Clinic, Suite 204, 17457 Caffee Road",
+        "Services": "Primary care, well-baby checks, school and sports physicals, health maintenance, routine gynecology (obstetrics referred elsewhere), occupational medicine, and dental care for active duty",
+        "Urgent care": "Use a TRICARE network urgent care center only when the clinic is closed",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren/health/health-care",
+        "label": "Military OneSource installation directory, NSF Dahlgren health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building 109, 6210 Jenkins Road",
+        "Commissary": "DeCA Commissary Dahlgren, Suite 211, 6196 Jenkins Road"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "Youth Activities Center, Building 470, 6118 Jenkins Road",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Homes": "Certified caregivers in the local community for children 6 weeks to 12 years",
+        "Child Development Centers": "CDC I, Building 437, Sampson Road; CDC II, Building 212, Jenkins Road: full-time care for children 6 weeks to 5 years; children of active duty, DoD civilians and Dahlgren base contractors are eligible"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NSF Dahlgren child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 214, 6027 School House Lane",
+        "EFMP enrollment": "Naval Branch Health Clinic, 17457 Caffee Road",
+        "EFMP family support": "Fleet and Family Support Center, Building 214, 6027 School House Lane"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "King George County licenses pets in the community; the only requirement is proof of a current rabies vaccine. There is no quarantine for pets arriving from overseas with a vet's certificate of good health and current rabies shots. Ask Liberty Military Housing about pet rules for base homes; the directory lists no veterinary clinic on the base."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-dahlgren/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSF Dahlgren shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Government Housing: 540-653-8505",
+        "School liaison": "School Liaison: 540-653-2070",
+        "Visitor center": "Welcome Visitor Center: 540-653-6890",
+        "Clinic or hospital": "Branch Medical Clinic: 540-653-0282",
+        "Family support center": "Fleet and Family Support Center: 540-653-1839",
+        "ID card office (DEERS / RAPIDS)": "Pass & ID/CAC Office: 540-653-6891"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-dahlgren/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +231,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA368",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA368"
       }
     },
     {
@@ -68,16 +249,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Dahlgren"
+        "city": "Dahlgren",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

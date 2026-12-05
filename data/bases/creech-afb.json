@@ -13,7 +13,6 @@
     "lng": -115.668,
     "label": "Creech AFB, NV"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,208 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it approximately 4,000 military who work at Creech.",
         "Branch": "U.S. Air Force",
         "Location": "Creech AFB, NV",
-        "Housing allowance area": "NV212",
-        "Size": "The official directory says it approximately 4,000 military who work at Creech."
+        "Housing allowance area": "NV212"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/creech-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/creech-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Creech AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/creech-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Creech AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Creech AFB is about 60 miles northwest of Harry Reid International Airport: take I-215 West, I-15 North and US-95 North; the main gate is on the right as you approach Indian Springs. The directory lists the Creech AFB Main Gate visitor contact at Building 3, 1st Street.",
+        "The directory gives no visitor pass rules for Creech AFB. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/creech-afb",
+        "label": "Military OneSource installation directory, Creech AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says Creech AFB has no government housing for families and no dormitories for Airmen. Families can apply for housing at Nellis AFB, about 50 miles away, through Nellis Family Housing and the Nellis Housing Management Office, 4601 Richard Kisling Drive (www.nellisfamilyhousing.com), which handle the waiting list and eligibility; dorm management is also at Nellis (Building 704, 4555 Carswell Ave).",
+        "Many people assigned to Creech live in northwest Las Vegas (ZIP codes 89143, 89166, 89131, 89085 and 89084) and use the Mass Transportation Benefit Program van pools, run by the 432nd Mission Support Group. The Housing Referral Office gives lists of rentals and helps with landlord problems.",
+        "Creech has no temporary lodging: use the Nellis AFB Lodging Office, where married newcomers are authorized up to 30 days in the temporary lodging facility with a confirmed reservation. Book well ahead, because large exercises at Nellis fill most lodging, and get a letter of non-availability before you stay in a hotel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/creech-afb/housing/housing",
+        "label": "Military OneSource installation directory, Creech AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/creech-afb/housing/government-housing",
+          "label": "Military OneSource installation directory, Creech AFB government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/creech-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Creech AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On base": "Creech Medical Aid Station, Building 1033, Viper Road: medical, dental and pharmacy services for active-duty members assigned to Creech only; sick call there is for flight medicine",
+        "Family members": "Family member care and more acute needs are the mission of the Mike O'Callaghan Federal Medical Center at Nellis AFB (99th Medical Group), a 104-bed facility with an intensive care unit and emergency services",
+        "TRICARE region": "West (tricare.mil lists Nevada in the West Region)",
+        "Nellis services": "Includes family practice, pediatrics, obstetrics and gynecology, internal medicine, general surgery, orthopedics, psychiatry, dental specialties, optometry, laboratory, MRI and pharmacy"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/creech-afb/health/health-care",
+        "label": "Military OneSource installation directory, Creech AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "On base": "Shoppette & Gas Station, Building 1205, Firebee Road, Creech AFB (the directory lists no commissary or exchange at Creech)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "On base": "The directory says there is no Child Development Center and no Youth Center at Creech AFB",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Off-base care": "Creech personnel may be eligible for an off-base child care fee subsidy through Child Care Aware of America; the Family Child Care office for Creech and Nellis, Bldg. 24 at Creech, has details and lists of providers",
+        "School Age Care": "The School Age Program at the Nellis AFB Youth Center: ages 5 to 12, before and after school, summer camp and full days over winter and spring breaks",
+        "Nellis AFB centers": "CDC 1, Bldg 2966, 5085 John Chapman Pkwy; CDC 2, Bldg 2967, 5089 John Chapman Pkwy; CDC 3, Bldg 600, 4207 Duffer Drive. Creech personnel living in Nellis housing may use Nellis child care"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/creech-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Creech AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Family support": "Military and Family Readiness Center (M&FRC), Bldg. 24, 2nd floor, 2nd Street, Creech AFB",
+        "School liaison": "School Liaison, Bldg 602, 4211 Duffer Drive, Nellis AFB"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=26",
+        "label": "Military OneSource installation directory, contacts: Military and Family Support Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Nellis Family Housing limits a home to two pets, may not permit some breeds it terms aggressive (ask it for the complete list), and requires every pet to be registered with the Nellis AFB Veterinary Treatment Facility on arrival.",
+        "The Nellis AFB Veterinary Treatment Facility, 3411 Carswell Ave, offers vaccinations, health certificates and help with overseas travel for pets of active duty, retirees and their dependents, by appointment; it does no surgery, boarding or grooming. There are no boarding kennels on base.",
+        "Only a few temporary lodging units at Nellis take pets (dogs and cats only); if none is free you must use a local kennel or a pet-friendly hotel. Have your pets vaccinated and microchipped, and update the microchip address when you arrive, since local kennels may refuse pets without it. Summer heat in the desert is dangerous for pets: never leave one in a car."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/creech-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Creech AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/creech-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Creech AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Nellis Housing Management Office: 702-652-1840",
+        "School liaison": "School Liaison: 702-652-2894",
+        "Visitor center": "Creech AFB Main Gate: 702-404-3694",
+        "Clinic or hospital": "Creech Medical Aid Station: 702-404-1142",
+        "Family support center": "Military and Family Readiness Center (M&FRC): 702-404-0864",
+        "ID card office (DEERS / RAPIDS)": "Creech ID/CAC: 702-404-1739"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=creech-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +233,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NV212",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NV212"
       }
     },
     {
@@ -68,16 +251,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NV",
-        "city": "Creech AFB"
+        "city": "Creech AFB",
+        "state": "NV"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

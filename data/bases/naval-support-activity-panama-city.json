@@ -13,7 +13,6 @@
     "lng": -85.7907,
     "label": "Panama City, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,211 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it more than 4,000 military, DoD civilian and contractor personnel.",
         "Branch": "U.S. Navy",
         "Location": "Panama City, FL",
-        "Housing allowance area": "FL063",
-        "Size": "The official directory says it more than 4,000 military, DoD civilian and contractor personnel."
+        "Housing allowance area": "FL063"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Panama City: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-panama-city",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Panama City: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The Visitor Reception Center (Building 552, 101 Vernon Avenue) is on the right just before the main gate; it also handles ID cards. Have a current copy of your vehicle registration, proof of insurance and a valid driver's license.",
+        "Newcomers report to the Admin Office in Building 308; NDSTC students report to Building 350. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-panama-city",
+        "label": "Military OneSource installation directory, NSA Panama City in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NSA Panama City check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base housing at NSA Panama City is entirely public-private venture housing with Balfour Beatty Communities. The Housing Welcome Center and Balfour Beatty share Building 386, 101 Vernon Avenue. If you have an Exceptional Family Member, tell the family housing office in advance, with the member's category.",
+        "Single members and students: bachelor and student housing, Building 484. Geographic bachelor housing depends on command permission and space at the Navy Gateway Inns & Suites. The directory advises against living in a mobile home on the Gulf Coast because of hurricanes."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/housing/government-housing",
+        "label": "Military OneSource installation directory, NSA Panama City government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/housing/housing",
+          "label": "Military OneSource installation directory, NSA Panama City housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Health Clinic Panama City, Building 645, 2500 Veterans Way, a detachment of Naval Hospital Pensacola (about 100 miles away), with a pharmacy for all TRICARE-eligible patients",
+        "Dental": "For active duty; families and retirees only on a stand-by basis",
+        "Veterans": "An outpatient VA clinic on the installation sees retired members",
+        "Emergency": "Go to a local civilian emergency room; the area's two hospitals are Gulf Coast Medical Center and Bay Medical Center",
+        "TRICARE region": "East (tricare.mil lists Florida in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/health/health-care",
+        "label": "Military OneSource installation directory, NSA Panama City health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange and Mini Mart, Building 395, 101 Vernon Avenue",
+        "Commissary": "The directory lists no commissary on NSA Panama City"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "Before and after school care and day camps for ages 5 to 12 (kindergarten and up)",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Coordinated through Tyndall AFB",
+        "Child Development Center card": "The directory's CDC card is at Building 1500M, 510 Mississippi Rd, Panama City (Tyndall area)",
+        "Child Development Multi-Age Program": "On NSA Panama City, for children 6 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NSA Panama City child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Tell the family housing office about an Exceptional Family Member in advance",
+        "Family support": "Fleet and Family Support Center, Building 387, 101 Vernon Avenue",
+        "School liaison": "School Liaison Officer, Building 126, 101 Vernon Avenue",
+        "EFMP enrollment": "EFMP Coordinator, Naval Branch Health Clinic, 2500 Veterans Way"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/housing/housing",
+          "label": "Military OneSource installation directory, NSA Panama City housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Florida law requires all cats and dogs 4 months or older to have a rabies shot from a licensed veterinarian. Bay County needs no license or tags, but there are leash laws throughout the Panama City area. No pets are allowed in bachelor housing; the Navy Gateway Inns & Suites has one pet-friendly room. The directory warns that rentals that accept pets are hard to find."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSA Panama City shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-panama-city/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSA Panama City temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Welcome Center - NSA Panama City: 850-234-4248",
+        "School liaison": "School Liaison Officer: 850-238-9830",
+        "Visitor center": "Visitor Reception Center: 850-235-5525",
+        "Clinic or hospital": "Branch Medical Clinic - NSA Panama City: 850-636-9400",
+        "Family support center": "Fleet and Family Support Center: 850-230-7300",
+        "ID card office (DEERS / RAPIDS)": "Customer Support Desk-ID CARD/CAC PROCESSING: 850-235-5525"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-panama-city/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +236,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL063",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL063"
       }
     },
     {
@@ -68,16 +254,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Panama City"
+        "city": "Panama City",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

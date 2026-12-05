@@ -13,7 +13,6 @@
     "lng": -85.8841,
     "label": "Anniston, AL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,180 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 3,232 depot employees.",
         "Branch": "U.S. Army",
         "Location": "Anniston, AL",
-        "Housing allowance area": "AL001",
-        "Size": "The official directory says it 3,232 depot employees."
+        "Housing allowance area": "AL001"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Anniston Army Depot: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/anniston-army-depot",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Anniston Army Depot: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory's driving directions, from the Birmingham and Atlanta airports, end at the depot's Main Gate on Victory Drive, reached from Bynum Cutoff Road off Highway 78.",
+        "The directory's check-in page says in-processing is with the Civilian Personnel Office in Building 7. It gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/anniston-army-depot",
+        "label": "Military OneSource installation directory, Anniston Army Depot in-depth overview (directions)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Anniston Army Depot check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no base housing at Anniston Army Depot: all military personnel live off post. There is no housing referral office either; most supervisors pair incoming staff who do not know the area with a sponsor.",
+        "There is no temporary lodging on the depot. The directory points to hotels and motels in the local community."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot/housing/housing",
+        "label": "Military OneSource installation directory, Anniston Army Depot housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot/housing/government-housing",
+          "label": "Military OneSource installation directory, Anniston Army Depot government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Anniston Army Depot temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On the depot": "No hospital. The directory says the depot has a health clinic for employees who need a health clearance for employment.",
+        "TRICARE region": "East (tricare.mil lists Alabama in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot/health/health-care",
+        "label": "Military OneSource installation directory, Anniston Army Depot health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange, Anniston Army Depot, Anniston, AL 36201-4199 (the directory lists no commissary)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=anniston-army-depot/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Who may use it": "Active-duty military families and Defense Department civilians",
+        "School Age Services": "Before and after school care, holiday care, summer programs and homework support for kindergarten to 6th grade",
+        "Child Development Center": "Anniston Army Depot Child Development Center, 7 Frankford Avenue, Building 1500, Anniston, AL 36201: full-day, part-day and hourly care for children 6 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Anniston Army Depot child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=anniston-army-depot/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Child Youth & School Services, 7 Frankford Avenue, BLDG 1500, Anniston, AL 36201-4199",
+        "EFMP family support": "EFMP Family Support, 7 Frankford Ave., Building 220, Anniston, AL 36201"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=anniston-army-depot/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=anniston-army-depot/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The directory says there are no veterinary services at Anniston Army Depot. Pets in Calhoun County do not have to be tagged but must be kept on the owner's property, and the cities have leash laws."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/anniston-army-depot/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Anniston Army Depot shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison: 256-235-6273",
+        "Family support center": "Army Community Service: 256-235-7971"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=anniston-army-depot/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +205,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA AL001",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AL001"
       }
     },
     {
@@ -68,16 +223,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "AL",
-        "city": "Anniston"
+        "city": "Anniston",
+        "state": "AL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

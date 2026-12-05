@@ -4,10 +4,15 @@
   "name": "Naval Station Guantanamo Bay",
   "short_name": "GTMO",
   "branch": "U.S. Navy",
-  "states": ["Cuba"],
-  "region": "OCONUS",
+  "states": [
+    "Cuba"
+  ],
   "tagline": "The Navy's oldest overseas base, a self-contained island community on the southeastern tip of Cuba.",
-  "coords": { "lat": 19.91, "lng": -75.15, "label": "Guantanamo Bay, Cuba" },
+  "coords": {
+    "lat": 19.91,
+    "lng": -75.15,
+    "label": "Guantanamo Bay, Cuba"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-26",
   "_note": "True OCONUS (Cuba). Self-contained isolated overseas tour: you CANNOT live on the local economy (no access to Cuba), so ALL housing is on-base government housing -> OHA-economy choice does not apply here. No BAH/RentCast/SchoolDigger/rent-buy. DoDEA on base (W.T. Sampson Elementary/High School). Medical: U.S. Naval Hospital Guantanamo Bay; complex care via medevac (e.g., to Florida). Accompanied tour for many billets. Note: GTMO observes Eastern-equivalent time (no DST historically) - using America/New_York as approx. Facts verified from official sources (cnic.navy.mil NS Guantanamo Bay, Navy Medicine, DoDEA, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx); exact time-zone handling.",
@@ -18,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Navy",
-        "Location": "Guantanamo Bay, southeastern Cuba (Caribbean)",
-        "Distinction": "The Navy's oldest overseas base",
-        "Living": "A fully self-contained community; everyone lives in on-base government housing",
-        "Tour type": "Accompanied for many billets (a unique, isolated tour)",
-        "Note": "You cannot travel off base into Cuba; the base is reached by military flight"
+        "Major units": "Naval Station Guantanamo Bay",
+        "Directory address": "Building 2144 Naval Station Guantanamo Bay Cuba 09593-0001"
       },
-      "source": { "label": "NS Guantanamo Bay (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Guantanamo Bay: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Guantanamo Bay: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Naval Station Guantanamo Bay is the Navy's oldest overseas base, a strategically located, fully self-contained installation on the southeastern tip of Cuba. It supports Caribbean operations and a range of joint missions.",
         "It's unlike any other tour: the base is isolated, reached by military flight, and you cannot travel off base into Cuba. Everything you need, housing, schools, medical, shopping, and recreation, is on the installation, which creates a famously tight-knit community."
       ],
-      "source": { "label": "NS Guantanamo Bay (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html",
+        "label": "NS Guantanamo Bay (official, CNIC)"
+      },
       "verified": "2026-06-26"
     },
     {
@@ -43,115 +57,315 @@
       "title": "A Self-Contained Island Tour: Everything Is On Base",
       "type": "killer",
       "data": {
-        "subtitle": "GTMO is one of a kind: there's no 'on base vs. off base' choice, because you live entirely on the installation. The adjustment is the isolation, which the community offsets.",
         "intro": [
           "Because you can't live on the local economy in Cuba, all families live in on-base government housing, and daily life happens entirely on the installation. There's no OHA-rental decision like other overseas tours.",
           "The base has its own schools, hospital, commissary, exchange, and strong morale and recreation programs (beaches, boating, diving). The trade is real isolation: travel on and off is by military flight, and shopping is limited to what's on base."
         ],
+        "subtitle": "GTMO is one of a kind: there's no 'on base vs. off base' choice, because you live entirely on the installation. The adjustment is the isolation, which the community offsets.",
         "recommendations": [
-          { "who": "Everyone: on-base housing", "advice": "All families live in government housing on the installation; the housing office assigns it on arrival." },
-          { "who": "Embrace the community", "advice": "The isolation makes GTMO tight-knit; lean into the schools, clubs, and recreation that anchor family life." },
-          { "who": "Plan for isolation", "advice": "Travel on/off base is by military flight; plan shipping, banking, and big purchases in advance." },
-          { "who": "Enjoy the Caribbean outdoors", "advice": "Beaches, boating, fishing, and diving are a highlight of the tour." }
+          {
+            "who": "Everyone: on-base housing",
+            "advice": "All families live in government housing on the installation; the housing office assigns it on arrival."
+          },
+          {
+            "who": "Embrace the community",
+            "advice": "The isolation makes GTMO tight-knit; lean into the schools, clubs, and recreation that anchor family life."
+          },
+          {
+            "who": "Plan for isolation",
+            "advice": "Travel on/off base is by military flight; plan shipping, banking, and big purchases in advance."
+          },
+          {
+            "who": "Enjoy the Caribbean outdoors",
+            "advice": "Beaches, boating, fishing, and diving are a highlight of the tour."
+          }
         ]
       },
-      "source": { "label": "NS Guantanamo Bay (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html",
+        "label": "NS Guantanamo Bay (official, CNIC)"
+      },
       "verified": "2026-06-26"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "GTMO is a secure, isolated installation reached by military flight; there is no public road access and no travel off base into Cuba. Visitors must be sponsored and cleared well in advance.",
-        "Access rules are strict and specific to GTMO, so coordinate everything through your command and confirm current requirements before you travel."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "NS Guantanamo Bay (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html",
+        "label": "NS Guantanamo Bay (official, CNIC)"
+      }
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "All families live in on-base government family housing, since living on the local economy is not possible at GTMO. Housing is assigned by the housing office based on rank and family size.",
-        "Because there is no economy-rental option, the usual OHA-versus-on-base decision doesn't apply here. Coordinate housing through your command and the housing office before you arrive."
+        "The local HSC processes applications and assigns personnel to government-owned family housing.",
+        "The Housing Early Assistance Tool (HEAT) enables Service Members and their families to apply for government-owned family housing prior to departure from their current command, before or after receiving permanent change of station orders.",
+        "There are 14 family housing neighborhoods located aboard NAVSTA Guantanamo Bay.",
+        "Housing office: NAVY HOUSING SERVICE CENTER (HSC), Naval Station Guantanamo Bay, Building 2295, Cuba (757-458-4172)."
       ],
-      "source": { "label": "NS Guantanamo Bay (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnic_hq/installations/ns_guantanamo_bay.html" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/housing/government-housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Guantanamo Bay: government housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Guantanamo Bay: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
       "title": "Schools (DoDEA)",
       "type": "prose",
       "data": [
-        "Children attend the on-base Department of Defense Education Activity (DoDEA) school (W.T. Sampson Elementary and High School), serving the GTMO community from elementary through high school.",
-        "Confirm current details and registration through DoDEA and the command, and bring records and immunizations when you register."
+        "To attend the kindergarten program, students must be five years old by September 1st of the school year they will enroll.",
+        "There is also a Sure Start Preschool Program at W. T. Sampson Elementary School."
       ],
-      "source": { "label": "DoDEA (official)", "url": "https://www.dodea.edu/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Guantanamo Bay: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "U.S. Naval Hospital Guantanamo Bay",
-        "Care": "An on-base hospital with primary, specialty, and emergency care; complex cases are stabilized and medically evacuated off-island (typically to the U.S.)",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Hospital": "US Naval Hospital Quarterdeck/Information, Naval Station Guantanamo Bay, Hospital Point Rd, Main Building, Cuba (757-458-2998)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "U.S. Naval Hospital Guantanamo Bay (official)", "url": "https://www.tricare.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Guantanamo Bay: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "NS Guantanamo Bay Commissary (DeCA)",
-        "Exchange": "Navy Exchange (NEX) Guantanamo Bay"
+        "Exchange": "Navy Exchange (NEX) Guantanamo Bay",
+        "Commissary": "NS Guantanamo Bay Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Station Guantanamo Bay: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["A GTMO PCS is unlike any other: it's an isolated, fly-in-only tour where everything is on base. Coordinate closely with your command and plan ahead."],
+        "intro": [
+          "A GTMO PCS is unlike any other: it's an isolated, fly-in-only tour where everything is on base. Coordinate closely with your command and plan ahead."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship and travel", "text": "GTMO travel is by military flight and tightly coordinated; confirm command sponsorship, your flight, and entitlements well in advance." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, update DEERS, and get the required ID and logistics cards." },
-          { "title": "Get your housing assignment", "text": "All housing is on-base government housing; the housing office assigns it. There is no economy-rental option here." },
-          { "title": "Plan shipping and what to bring", "text": "Shopping is limited to what's on base; plan vehicle shipping and bring/order what your family needs early." },
-          { "title": "Enroll the kids in school", "text": "Register with the on-base DoDEA school (W.T. Sampson) and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program; the on-base Naval Hospital provides care, with medevac off-island for complex needs." }
+          {
+            "text": "GTMO travel is by military flight and tightly coordinated; confirm command sponsorship, your flight, and entitlements well in advance.",
+            "title": "Confirm command sponsorship and travel"
+          },
+          {
+            "text": "Report to your command and finance, update DEERS, and get the required ID and logistics cards.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "All housing is on-base government housing; the housing office assigns it. There is no economy-rental option here.",
+            "title": "Get your housing assignment"
+          },
+          {
+            "text": "Shopping is limited to what's on base; plan vehicle shipping and bring/order what your family needs early.",
+            "title": "Plan shipping and what to bring"
+          },
+          {
+            "text": "Register with the on-base DoDEA school (W.T. Sampson) and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program; the on-base Naval Hospital provides care, with medevac off-island for complex needs.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care Program, Naval Station Guantanamo Bay, Paola Point Road, Building 2148, Cuba",
+        "About the programs": "The Villamar CDC, DoD certified and NAEYC accredited, offers full-time and hourly care for children six weeks to five years; Child and Youth Programs serve ages six weeks to eighteen. The directory says most programs have a waiting list",
+        "Child Development Center": "Child Development Center- Villamar, Naval Station Guantanamo Bay, 4th Street, Building 2148, Cuba"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NS Guantanamo Bay child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Naval Station Guantanamo Bay, FFSC Building, Building 2135, Cuba",
+        "EFMP enrollment": "US Naval Hospital Guantanamo Bay - EFMP Suitability Screening Coordinator, Naval Station Guantanamo Bay, Hospital Point Rd, Main Building, Cuba",
+        "EFMP family support": "Exceptional Family Member Liaison FFSC, Naval Station Guantanamo Bay, Soule Road, Building 2135, Cuba"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Family housing allows two pets (two cats, two dogs, or one of each); no pets are allowed in unaccompanied housing. Every pet traveling to NSGB needs a microchip a U.S. scanner can read, and dogs and cats over two years old must be spayed or neutered before arrival unless the NSGB veterinarian accepts a medical reason.",
+        "Pets need a health certificate (DD 2209) and an airline letter of acclimation, and dogs need a CDC form within five days of travel. Air Mobility Command flights carry only four pets each way, booked first come, first served.",
+        "The military veterinarian is the only veterinarian at NSGB (Veterinarian Treatment Facility, Building GC-87): wellness, sick call, emergency and limited surgery. The Navy Lodge has pet-friendly rooms, reserved in advance."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NS Guantanamo Bay shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/housing/housing",
+          "label": "Military OneSource installation directory, NS Guantanamo Bay housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-station-guantanamo-bay/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NS Guantanamo Bay temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "NAVY HOUSING SERVICE CENTER (HSC): 757-458-4172",
+        "School liaison": "School Liaison: 757-458-4092",
+        "Clinic or hospital": "US Naval Hospital Quarterdeck/Information: 757-458-2998",
+        "Family support center": "Fleet and Family Support Center: 757-458-4141"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-station-guantanamo-bay/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at GTMO?", "a": "No. GTMO is an overseas tour and everyone lives in on-base government housing, so the stateside BAH doesn't apply. Because you can't rent on the local economy in Cuba, the usual OHA-rental option doesn't apply here either; coordinate housing and allowances with finance and your command." },
-        { "q": "Can I leave the base into Cuba?", "a": "No. The base is self-contained and isolated; you cannot travel off base into Cuba, and travel on and off is by military flight." },
-        { "q": "Where do families live?", "a": "All families live in on-base government housing assigned by the housing office. Everything, schools, hospital, commissary, recreation, is on the installation." },
-        { "q": "What's the tour like?", "a": "Isolated but famously tight-knit, with Caribbean beaches, boating, and diving. The base provides everything; the adjustment is the isolation and limited shopping." }
+        {
+          "a": "No. GTMO is an overseas tour and everyone lives in on-base government housing, so the stateside BAH doesn't apply. Because you can't rent on the local economy in Cuba, the usual OHA-rental option doesn't apply here either; coordinate housing and allowances with finance and your command.",
+          "q": "Do I get BAH at GTMO?"
+        },
+        {
+          "a": "No. The base is self-contained and isolated; you cannot travel off base into Cuba, and travel on and off is by military flight.",
+          "q": "Can I leave the base into Cuba?"
+        },
+        {
+          "a": "All families live in on-base government housing assigned by the housing office. Everything, schools, hospital, commissary, recreation, is on the installation.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Isolated but famously tight-knit, with Caribbean beaches, boating, and diving. The base provides everything; the adjustment is the isolation and limited shopping.",
+          "q": "What's the tour like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "On-Base & Around",
       "type": "places_live",
-      "note": "GTMO is self-contained; these are on-base and area highlights. Live places via Google Places may be limited here.",
       "picks": [
-        { "name": "GTMO beaches", "category": "Beach", "blurb": "On-base Caribbean beaches for swimming and snorkeling.", "maps_query": "Guantanamo Bay beaches" },
-        { "name": "Boating & diving", "category": "Outdoors", "blurb": "Marina, boating, and diving are popular morale activities on base.", "maps_query": "Guantanamo Bay marina" },
-        { "name": "Base recreation (MWR)", "category": "Family", "blurb": "Pools, clubs, a bowling alley, and family programs anchor community life.", "maps_query": "Guantanamo Bay MWR" },
-        { "name": "Caribbean scenery", "category": "Outdoors", "blurb": "Dry, cactus-dotted hills and turquoise water around the bay.", "maps_query": "Guantanamo Bay Cuba" }
-      ]
+        {
+          "name": "GTMO beaches",
+          "blurb": "On-base Caribbean beaches for swimming and snorkeling.",
+          "category": "Beach",
+          "maps_query": "Guantanamo Bay beaches"
+        },
+        {
+          "name": "Boating & diving",
+          "blurb": "Marina, boating, and diving are popular morale activities on base.",
+          "category": "Outdoors",
+          "maps_query": "Guantanamo Bay marina"
+        },
+        {
+          "name": "Base recreation (MWR)",
+          "blurb": "Pools, clubs, a bowling alley, and family programs anchor community life.",
+          "category": "Family",
+          "maps_query": "Guantanamo Bay MWR"
+        },
+        {
+          "name": "Caribbean scenery",
+          "blurb": "Dry, cactus-dotted hills and turquoise water around the bay.",
+          "category": "Outdoors",
+          "maps_query": "Guantanamo Bay Cuba"
+        }
+      ],
+      "note": "GTMO is self-contained; these are on-base and area highlights. Live places via Google Places may be limited here."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

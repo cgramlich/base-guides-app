@@ -13,7 +13,6 @@
     "lng": -76.2925,
     "label": "Norfolk, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says the base is \"home to over 6,000 personnel\".",
         "Branch": "U.S. Navy",
         "Location": "Norfolk, VA",
-        "Housing allowance area": "VA298",
-        "Size": "The official directory says it home to over 6,000 personnel."
+        "Housing allowance area": "VA298"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Hampton Roads: installation page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-hampton-roads",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Hampton Roads: in-depth overview (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,132 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory gives no housing page for NSA Hampton Roads; its housing contact is the Navy Housing Service Center for Hampton Roads, Building SDA 337, 7924 14th Street, Norfolk. Start there for family housing, unaccompanied housing and off-base rentals."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Hospital": "Naval Medical Center Portsmouth, 620 John Paul Jones Circle, Portsmouth (the directory's medical listing for NSA Hampton Roads)",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)",
+        "Wounded warriors": "Navy Wounded Warrior office, Naval Medical Center Portsmouth, Building 3, 7th floor"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Mini marts": "NSA Hampton Roads Mini Mart, Building NH-18, 1467 Ingram Street; NSA HQ Iowa Estates Mini Mart, 8100 Diven Arch",
+        "Commissary and exchange": "The directory lists no full commissary or exchange for NSA Hampton Roads itself"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "24/7 care": "Sewells Point 24/7 Childcare Center, Building SDA 330, 1788 Leutze Blvd",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Sewells Point CDC, Building SDA 332, 1790 Leutze Blvd, Norfolk"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Exceptional Family Member Liaison, Fleet and Family Support Center, Building 272, 1099 Holcomb Road, Portsmouth",
+        "School liaison": "School Liaison, Building 272, 1099 Holcomb Road, Portsmouth",
+        "EFMP regional enrollment": "EFMP Regional Enrollment Coordinator, Naval Medical Center Portsmouth, Building 3"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "facts",
+      "data": {
+        "Veterinary clinic": "Norfolk Branch Veterinary Services, Building U-239, 1100 Tower Street, Norfolk"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=59",
+        "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Housing Service Center: 757-445-2832",
+        "School liaison": "School Liaison: 757-421-8770",
+        "Clinic or hospital": "Navy Wounded Warrior: 757-444-6989",
+        "Family support center": "Portsmouth Fleet and Family Support Center: 757-953-7801",
+        "ID card office (DEERS / RAPIDS)": "Navy Exchange ID / CAC Card Processing: 757-444-8263"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +180,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA298",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298"
       }
     },
     {
@@ -68,16 +198,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Norfolk"
+        "city": "Norfolk",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

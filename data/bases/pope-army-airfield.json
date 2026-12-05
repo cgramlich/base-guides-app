@@ -13,7 +13,6 @@
     "lng": -79.015,
     "label": "Pope Army Airfield, NC"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,192 @@
         "Housing allowance area": "NC182"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Pope Army Airfield: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From I-95 northbound, take the business loop onto Owen Drive (the All American Freeway), then the Reilly Rd/Pope Army Airfield exit, and follow Reilly Road to The Carolina Inn on the right; the directory says the gate on this route is no longer manned. From Highway 24 at Spring Lake, Manchester Road leads to the Manchester gate, which the directory says is closed on weekends.",
+        "On arrival, report to your squadron Commander Support Staff. The directory lists no visitor center for Pope Army Airfield and gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/pope-army-airfield",
+        "label": "Military OneSource installation directory, Pope Army Airfield in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Pope Army Airfield check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Corvias manages privatized housing on Fort Bragg and Pope Field: 627 two-, three- and four-bedroom homes on Pope Army Airfield for officers and enlisted members, plus nine neighborhoods on Fort Bragg. Contact the Corvias Leasing and Relocation Center, 426 Souter Place. Military retirees, DoD civilians and Gold Star families may also apply.",
+        "For single or unaccompanied members E-6 and above, Fort Bragg has the Randolph Pointe apartments, 2850 Compass Court.",
+        "Lodging is in great demand, so reserve as soon as you have orders through the Lodging Office in Moon Hall, Building D-3601, Darby Loop off Bastogne Drive, Fort Bragg; when it is full, it points you to contract quarters."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield/housing/housing",
+        "label": "Military OneSource installation directory, Pope Army Airfield housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Pope Army Airfield temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Byars Health Clinic (formerly the Pope Clinic), Building 2-1959, 2864 Woodruff Street, Fort Bragg: managed by Womack Army Medical Center; Air Force members are still seen there",
+        "Hospital": "Womack Army Medical Center, Rockmerrit Road, Fort Bragg: serves active duty, retirees and their families, with a Level I full-service emergency department",
+        "TRICARE region": "East (tricare.mil lists North Carolina in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield/health/health-care",
+        "label": "Military OneSource installation directory, Pope Army Airfield health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "On Pope": "Pope Shoppette, Class Six and gas station, Stiner Street (the directory lists no commissary or exchange card for Pope; Fort Bragg's main stores serve the area)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Pope members register with Fort Bragg Child and Youth Services, building 1-4157 on Knox Street",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Fort Bragg School Age Program (administrative office in the Soldier Support Center): before and after school, school holidays and spring and summer breaks",
+        "Family Child Care": "Homes on Fort Bragg for ages 4 weeks to 12 years",
+        "Child Development Center": "Bldg. 30, 897 Stiner Street: ages 6 weeks to 5 years, full-day and hourly care, infant, toddler and pre-school programs, special needs care with medical approval"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Pope Army Airfield child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 829 Stiner Road",
+        "EFMP enrollment": "SNAIC - EFMP Enrollment - Medical, 43rd Medical Squadron, Byars Clinic, 2864 Woodruff Street",
+        "EFMP family support": "Military and Family Readiness Center, 829 Stiner Road"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All dogs and cats over 4 months old living on Pope Army Airfield must be registered with the Veterinary Treatment Facility (Bldg. 2-7606, Rock Merritt Road, Fort Bragg), with proof of rabies vaccination. Wild animals such as ferrets, skunks, raccoons, monkeys, wolves and wolf crosses may not be kept as pets. Pets must be kept indoors or secured on your premises, and animals kept outdoors need shelter, water and food.",
+        "The VTF offers vaccinations, heartworm, feline leukemia and fecal checks. There are no quarantine restrictions. The Carolina Inn has a limited number of pet-friendly temporary lodging units."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Pope Army Airfield shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/pope-army-airfield/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Pope Army Airfield temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Corvias Leasing and Relocation Center: 910-495-0878",
+        "Family support center": "Military and Family Readiness Center: 910-394-2538",
+        "ID card office (DEERS / RAPIDS)": "Base Inprocessing: 910-394-1934"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pope-army-airfield/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +222,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NC182",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NC182"
       }
     },
     {
@@ -67,16 +240,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NC",
-        "city": "Pope Army Airfield"
+        "city": "Pope Army Airfield",
+        "state": "NC"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

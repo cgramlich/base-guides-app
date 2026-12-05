@@ -13,7 +13,6 @@
     "lng": -71.3488,
     "label": "Natick, MA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 150 active duty, 1,500 civil servants, 200 contractors.",
         "Branch": "U.S. Army",
         "Location": "Natick, MA",
-        "Housing allowance area": "MA120",
-        "Size": "The official directory says it 150 active duty, 1,500 civil servants, 200 contractors."
+        "Housing allowance area": "MA120"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/natick-soldier-systems-center-nssc"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/natick-soldier-systems-center-nssc",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Natick Soldier Systems Center (NSSC): installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/natick-soldier-systems-center-nssc",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Natick Soldier Systems Center (NSSC): in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,109 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or healthcare. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Natick Soldier Systems Center has a limited number of military family housing units and single-soldier barracks (Building 15); the Housing Referral Office is at 10 General Greene Avenue, Building 45. There is no temporary lodging on the installation; hotels are in the Natick, Framingham and Route 9 area.",
+        "Government family housing may be available at Hanscom Air Force Base, Bedford, about a 40-minute drive; the Hanscom Housing Management Office also helps with off-base housing."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/natick-soldier-systems-center-nssc/housing/temporary-housing",
+        "label": "Military OneSource installation directory, Natick temporary housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=natick-soldier-systems-center-nssc/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=natick-soldier-systems-center-nssc/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES Base Exchange, 100 Elgin Street, Hanscom AFB, MA",
+        "Commissary": "None at Natick. The nearest is the Hanscom AFB Commissary, Griffiss Street, 1709 Building A, Hanscom AFB, MA, about 20 miles away",
+        "Fort Devens": "About 28 miles away: an ID card office and an AAFES Clothing and Sales store for Army uniforms"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=natick-soldier-systems-center-nssc/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/natick-soldier-systems-center-nssc",
+          "label": "Military OneSource installation directory, Natick in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "On the installation": "The directory says Natick has no child development center and no school"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/natick-soldier-systems-center-nssc",
+        "label": "Military OneSource installation directory, Natick in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP": "Enrollment/EFMP, Army Community Service, 10 General Greene Avenue, Building 1, A-121",
+        "School liaison": "School Liaison, Army Community Service, Building 1, A-124"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=natick-soldier-systems-center-nssc/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=natick-soldier-systems-center-nssc/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Referral Office/Privatized Housing: 508-206-4140",
+        "School liaison": "School Liaison: 508-206-4026",
+        "Family support center": "Army Community Service: 508-206-4035",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 508-206-4030"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=natick-soldier-systems-center-nssc/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +157,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MA120",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MA120"
       }
     },
     {
@@ -68,16 +175,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MA",
-        "city": "Natick"
+        "city": "Natick",
+        "state": "MA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,9 +4,15 @@
   "name": "Naval Base Coronado",
   "short_name": "Coronado",
   "branch": "U.S. Navy",
-  "states": ["CA"],
+  "states": [
+    "CA"
+  ],
   "tagline": "The West Coast hub for naval aviation and Navy SEALs, with installations across the San Diego area.",
-  "coords": { "lat": 32.70, "lng": -117.20, "label": "Coronado / San Diego, CA" },
+  "coords": {
+    "lat": 32.7,
+    "lng": -117.2,
+    "label": "Coronado / San Diego, CA"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "Navy base made up of nine installations across San Diego per Navy Region Southwest (Military OneSource still says eight): NAS North Island, NAB Coronado (home of the Navy SEALs), Naval Outlying Landing Field Imperial Beach and others. Facts verified from official sources (cnrsw.cnic.navy.mil Naval Base Coronado, Naval Medical Center San Diego, DeCA/NEX). BAH MHA CA038 (San Diego) via the bah_rates single source of truth. California is TRICARE West. Corrected 2026-11-10 from the website-page research (Base Guides/page-builder/research/coronado-facts.md): installation count (nine, not eight), three carriers, Liberty Military Housing with November 2026 waits, gates and SWIFT lanes, island vs mainland prices (Zillow Sept 2026), school districts including South Bay Union and the School Liaison, exchange and commissary locations, vehicle license fee exemption. Removed unsupported claims (few junior families on the island, newer homes and more space in Chula Vista/Eastlake, North County schools, repeat assignments common, REAL ID line). Old CNIC URL replaced. Medium-confidence flags: base coords (approx, North Island), off-base ZIP 92118 (Coronado).",
@@ -17,13 +23,16 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Navy",
-        "Location": "Coronado and around San Diego, CA",
-        "Made up of": "Nine installations per Navy Region Southwest, including NAS North Island and Naval Amphibious Base Coronado",
-        "Known for": "Naval aviation at North Island and the home of the Navy SEALs at the Amphibious Base",
+        "Setting": "Coastal Southern California (high cost of living)",
         "Carriers": "Home port to three aircraft carriers at North Island",
-        "Setting": "Coastal Southern California (high cost of living)"
+        "Location": "Coronado and around San Diego, CA",
+        "Known for": "Naval aviation at North Island and the home of the Navy SEALs at the Amphibious Base",
+        "Made up of": "Nine installations per Navy Region Southwest, including NAS North Island and Naval Amphibious Base Coronado"
       },
-      "source": { "label": "Naval Base Coronado (official, Navy Region Southwest)", "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/" },
+      "source": {
+        "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/",
+        "label": "Naval Base Coronado (official, Navy Region Southwest)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -34,7 +43,10 @@
         "Naval Base Coronado is a group of nine Navy installations across the San Diego area, according to Navy Region Southwest. Its anchors are Naval Air Station North Island, home port to three aircraft carriers, and Naval Amphibious Base Coronado, home of the Navy SEALs, with over 30 tenant commands and about 5,000 personnel.",
         "Navy Region Southwest says the base supports 17 squadrons, three aircraft carriers, four SEAL Teams and Navy Expeditionary Combat Command squadrons. Military OneSource counts more than 36,000 military and civilian personnel, making it the largest command in the Southwest Region."
       ],
-      "source": { "label": "Naval Base Coronado (official, Navy Region Southwest); Military OneSource", "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/" },
+      "source": {
+        "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/",
+        "label": "Naval Base Coronado (official, Navy Region Southwest); Military OneSource"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -42,19 +54,34 @@
       "title": "Island or Mainland? The Coronado Commute Decision",
       "type": "killer",
       "data": {
-        "subtitle": "Coronado's island prices are far above BAH: Zillow's typical home value there is about $2.57 million and typical rent $5,122. The mainland trades a lower price for a longer drive over the bridge or up the Silver Strand; island or mainland, everyone waits at the same gate.",
         "intro": [
           "Typical home values (Zillow, September 2026): Coronado $2,566,591, Imperial Beach $830,276, Chula Vista $845,328, National City $685,179 and San Diego citywide $980,490. Typical rents, including apartments: Coronado $5,122, Imperial Beach $2,822, Chula Vista $2,935 and El Cajon $2,259. E-5 BAH with dependents is $3,975 (2026).",
           "The San Diego-Coronado Bay Bridge is the primary route onto the island, at about 70,000 vehicles a day (Caltrans), and about 24,000 vehicles pass the North Island main gate on a typical day, with backups on Third Street and Alameda Boulevard. From the south, the Silver Strand (State Route 75) runs from Imperial Beach to the Amphibious Base without the bridge."
         ],
+        "subtitle": "Coronado's island prices are far above BAH: Zillow's typical home value there is about $2.57 million and typical rent $5,122. The mainland trades a lower price for a longer drive over the bridge or up the Silver Strand; island or mainland, everyone waits at the same gate.",
         "recommendations": [
-          { "who": "Shortest commute", "advice": "Coronado is about 10 minutes to North Island and 6 to the Amphibious Base with no traffic, but its typical home value is about $2.57 million. Imperial Beach is about 12 minutes to the Amphibious Base up the Strand; check its beach closures and helicopter traffic first." },
-          { "who": "Value in the South Bay", "advice": "National City ($685,179) has the lowest typical home value we found, and Chula Vista ($845,328) costs about the same as Imperial Beach. Both are about 19 to 23 minutes from North Island with no traffic; some subdivisions add Mello-Roos taxes, shown on the bill as a CFD." },
-          { "who": "Schools first", "advice": "Coronado Unified posted a 99.6% Dashboard graduation rate in 2026; San Diego Unified 94.1%, Sweetwater Union High 91% and Grossmont Union High (East County) 87.4%." },
-          { "who": "On-base option", "advice": "Navy family housing is run by Liberty Military Housing. Estimated waits in November 2026 ran from 1 to 2 months (Silver Strand II, two bedrooms) to 30 to 36 months (Silver Strand I, four bedrooms) and 44 to 46 months (Amphibious Base, four-bedroom officer homes)." }
+          {
+            "who": "Shortest commute",
+            "advice": "Coronado is about 10 minutes to North Island and 6 to the Amphibious Base with no traffic, but its typical home value is about $2.57 million. Imperial Beach is about 12 minutes to the Amphibious Base up the Strand; check its beach closures and helicopter traffic first."
+          },
+          {
+            "who": "Value in the South Bay",
+            "advice": "National City ($685,179) has the lowest typical home value we found, and Chula Vista ($845,328) costs about the same as Imperial Beach. Both are about 19 to 23 minutes from North Island with no traffic; some subdivisions add Mello-Roos taxes, shown on the bill as a CFD."
+          },
+          {
+            "who": "Schools first",
+            "advice": "Coronado Unified posted a 99.6% Dashboard graduation rate in 2026; San Diego Unified 94.1%, Sweetwater Union High 91% and Grossmont Union High (East County) 87.4%."
+          },
+          {
+            "who": "On-base option",
+            "advice": "Navy family housing is run by Liberty Military Housing. Estimated waits in November 2026 ran from 1 to 2 months (Silver Strand II, two bedrooms) to 30 to 36 months (Silver Strand I, four bedrooms) and 44 to 46 months (Amphibious Base, four-bedroom officer homes)."
+          }
         ]
       },
-      "source": { "label": "Zillow (Sept 2026); Caltrans (Dec 2024); Coronado Times (Sept 2026); Liberty Military Housing wait times (Nov 2026)", "url": "https://www.zillow.com/research/data/" },
+      "source": {
+        "url": "https://www.zillow.com/research/data/",
+        "label": "Zillow (Sept 2026); Caltrans (Dec 2024); Coronado Times (Sept 2026); Liberty Military Housing wait times (Nov 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -65,7 +92,10 @@
         "The North Island main gate is at Third Street and Alameda Boulevard. Four of its five lanes are SWIFT biometric lanes, and everyone in the car must be enrolled to use one (children in rear-facing car seats excepted). The Navy says unenrolled drivers in the older lanes are the top cause of gate delays.",
         "Visitors to North Island must enter by the main gate. Visitor Control Center: Gate 1, 4th Avenue, Building 680, weekdays 7 a.m. to 3:30 p.m., and 11 a.m. to 4 p.m. on the first and third weekends. No official gate hours are published, so confirm before you go."
       ],
-      "source": { "label": "Naval Base Coronado visitor control (official)", "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/Operations-and-Management/Force-Protection/Visitor-Control/" },
+      "source": {
+        "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/Operations-and-Management/Force-Protection/Visitor-Control/",
+        "label": "Naval Base Coronado visitor control (official)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -76,7 +106,10 @@
         "Navy family housing is privatized and run by Liberty Military Housing (619-556-7667). On the island: NAS North Island, the Amphibious Base (O-4 and O-5), Silver Strand I (E-6 to E-9) and Silver Strand II (E-1 to E-6). Off the island, for E-1 to E-6: Holly Square (Imperial Beach), Lofgren Terrace (Chula Vista) and Bonita Bluffs (Spring Valley).",
         "Start with the Navy Housing Service Center at Naval Base San Diego, Building 3544, 2625 LeHardy St., 619-556-8443 (weekdays 8 a.m. to 5 p.m.). Estimated November 2026 waits ran from 1 to 2 months (Silver Strand II, two bedrooms) to 44 to 46 months (Amphibious Base, four-bedroom officer homes); NAS North Island two-bedroom homes ran 6 to 8 months."
       ],
-      "source": { "label": "Navy Housing, Naval Base Coronado (official)", "url": "https://ffr.cnic.navy.mil/Navy-Housing/Housing-By-Region/Southwest/NAVBASE-Coronado/" },
+      "source": {
+        "url": "https://ffr.cnic.navy.mil/Navy-Housing/Housing-By-Region/Southwest/NAVBASE-Coronado/",
+        "label": "Navy Housing, Naval Base Coronado (official)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -88,14 +121,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CA038 (San Diego)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA038 (San Diego)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "92118", "label": "Coronado, CA" }
+      "data": {
+        "zip": "92118",
+        "label": "Coronado, CA"
+      }
     },
     {
       "id": "schools",
@@ -105,55 +144,76 @@
         "DoWEA (formerly DoDEA) runs no schools in California; children attend local public schools. Coronado Unified serves Coronado and posted a 99.6% Dashboard graduation rate in 2026. Off the island, South Bay Union (based in Imperial Beach), Chula Vista Elementary, National Elementary, Sweetwater Union High and San Diego Unified serve much of the area, depending on your address.",
         "2026 Dashboard graduation rates: San Diego Unified 94.1%, Sweetwater Union High 91%, Grossmont Union High 87.4% (state 88.1%). School Liaison: 619-991-2509, Silver Strand Youth Center, 1302 Leyte Road. Confirm the district and campus for any address."
       ],
-      "source": { "label": "Navy Life Southwest School Liaison; California School Dashboard 2026", "url": "https://coronado.navylifesw.com/child-youth/school-liaison" },
+      "source": {
+        "url": "https://coronado.navylifesw.com/child-youth/school-liaison",
+        "label": "Navy Life Southwest School Liaison; California School Dashboard 2026"
+      },
       "verified": "2026-11-10"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CA", "city": "Coronado" }
+      "data": {
+        "city": "Coronado",
+        "state": "CA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Naval Medical Center San Diego (Balboa)",
-        "Care": "Major military medical center for the San Diego region, with branch clinics including at North Island; full inpatient, specialty, and emergency care",
-        "TRICARE region": "West (TriWest)"
+        "Clinic": "Primary Care Clinic - Naval Base Coronado, Bldg. 601 McCain Blvd, Coronado, CA 92135 (619-545-6210)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "Naval Medical Center San Diego (official)", "url": "https://sandiego.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-coronado/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Base Coronado: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Commissaries at NAS North Island and OLF Imperial Beach (DeCA)",
-        "Exchange": "Navy Exchange at NAS North Island, the Amphibious Base and OLF Imperial Beach"
+        "Exchange": "Navy Exchange at NAS North Island, the Amphibious Base and OLF Imperial Beach",
+        "Commissary": "Commissaries at NAS North Island and OLF Imperial Beach (DeCA)"
       },
-      "source": { "label": "Naval Base Coronado facilities (official, Navy Region Southwest)", "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/Operations-and-Management/Facilities-and-Resources/Commissary/" },
+      "source": {
+        "url": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/Operations-and-Management/Facilities-and-Resources/Commissary/",
+        "label": "Naval Base Coronado facilities (official, Navy Region Southwest)"
+      },
       "verified": "2026-11-10"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and in pricey San Diego the math is tougher than at most duty stations."],
+        "buy": [
+          "You expect a long tour or more San Diego assignments.",
+          "You can afford the entry price and want to build equity with your VA loan.",
+          "You've found a neighborhood and commute that work and plan to hold the home.",
+          "You're comfortable being a long-distance landlord if you PCS before selling."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "Home prices put a purchase out of comfortable reach for your budget.",
           "You want flexibility in an expensive, fast-moving market.",
           "On-base housing or renting keeps you closer to your site without overextending."
         ],
-        "buy": [
-          "You expect a long tour or more San Diego assignments.",
-          "You can afford the entry price and want to build equity with your VA loan.",
-          "You've found a neighborhood and commute that work and plan to hold the home.",
-          "You're comfortable being a long-distance landlord if you PCS before selling."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and in pricey San Diego the math is tougher than at most duty stations."
         ],
         "bottom_line": "There is no universal right answer, and San Diego's high prices make buying a bigger commitment than usual. On the island the typical rent is above even O-3 BAH, while Zillow's rent index for Imperial Beach, Chula Vista and National City, which includes apartments, is well under E-5 BAH. Run your BAH against the rent and home prices above, weigh your tour length and commute, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,42 +222,201 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. In a big, expensive metro, starting early pays off."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. In a big, expensive metro, starting early pays off."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book Navy Gateway Inns & Suites or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Contact the Navy Housing Service Center at Naval Base San Diego (619-556-8443) for current wait times (estimated at 1 month to almost 4 years in November 2026), and get its read on the metro before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access, and ask about enrolling your household in SWIFT for the North Island gate. If you register a vehicle in California, nonresident service members (and a spouse who lives with them) can claim the vehicle license fee exemption with DMV form REG 5045." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Coronado Unified, South Bay Union, Chula Vista Elementary, Sweetwater Union High or San Diego Unified) early and bring records and immunizations. School Liaison: 619-991-2509." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Naval Medical Center San Diego (Balboa) or network providers." }
+          {
+            "text": "Book Navy Gateway Inns & Suites or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Contact the Navy Housing Service Center at Naval Base San Diego (619-556-8443) for current wait times (estimated at 1 month to almost 4 years in November 2026), and get its read on the metro before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access, and ask about enrolling your household in SWIFT for the North Island gate. If you register a vehicle in California, nonresident service members (and a spouse who lives with them) can claim the vehicle license fee exemption with DMV form REG 5045.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Coronado Unified, South Bay Union, Chula Vista Elementary, Sweetwater Union High or San Diego Unified) early and bring records and immunizations. School Liaison: 619-991-2509.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Naval Medical Center San Diego (Balboa) or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Silver Strand Youth & Teen Center, 1302 Leyte Rd, Coronado, CA 92118",
+        "About the programs": "Child Development Centers, Child Development Homes, School-Age Care and Youth and Teen Programs serve families across metro San Diego, on the installations and in the community. Hourly or drop-in care at the CDCs is offered but limited",
+        "Child Development Center 1": "Child Development Center Naval Base Coronado-North Island, Naval Air Station North Island, Building 605, Coronado, CA 92135",
+        "Child Development Center 2": "24 Hour Child Development Center Naval Base Coronado, Naval Air Station North Island, Building 607, Coronado, CA 92135"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-coronado/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-coronado/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-coronado/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Naval Base Coronado child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Silver Strand Youth Center, 1302 Leyte Road, Coronado, CA 92118",
+        "EFMP enrollment": "Naval Branch Health Clinic-EFMP MTF Coordinator (Enrollment), 34800 Bob Wilson Drive Bldg. 2, ATTN: EFMP Coordinator, 1st Floor, San Diego, CA 92134",
+        "EFMP family support": "Fleet and Family Support Center - EFMP Liaison, Building 318, Saufley Road, San Diego, CA 92135"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-coronado/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-coronado/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-coronado/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets are allowed in some military housing communities in metro San Diego: register your pet with the housing office and follow the community's rules on number, weight and breed. Many San Diego landlords prohibit pets. San Diego law requires every dog to be licensed within 30 days of moving into the county.",
+        "The nearest military veterinary clinic is at MCAS Miramar (6360 Bauer Road), which offers pet care on a space-available basis, with priority for military working dogs."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-coronado/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Naval Base Coronado shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-coronado/housing/housing",
+          "label": "Military OneSource installation directory, Naval Base Coronado housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-coronado/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Service Center: 619-556-8443",
+        "School liaison": "School Liaison: 619-991-2509",
+        "Clinic or hospital": "Primary Care Clinic - Naval Base Coronado: 619-545-6210",
+        "Family support center": "CNRSW Fleet & Family Support Center, NB Coronado: 619-545-6071",
+        "ID card office (DEERS / RAPIDS)": "Personnel Support Activity - NB Coronado ID LAB: 619-545-5046"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-coronado/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Naval Base Coronado?", "a": "A group of nine San Diego-area Navy installations (Navy Region Southwest), anchored by NAS North Island, home port to three aircraft carriers, and Naval Amphibious Base Coronado, home of the Navy SEALs." },
-        { "q": "Where do families live?", "a": "Across the San Diego metro. Coronado is closest but its typical home value is about $2.57 million; Imperial Beach ($830,276) is about 12 minutes up the Strand to the Amphibious Base; National City ($685,179) and Chula Vista ($845,328) are 19 to 23 minutes to North Island with no traffic. Estimated Navy housing waits ran from 1 month to almost 4 years in November 2026." },
-        { "q": "Is it expensive?", "a": "Yes. The San Diego metro's typical home value was $926,961 in September 2026 (Zillow). California doesn't tax the military pay of nonresidents here on PCS orders, but sales tax runs 7.75% to 8.75% depending on the city." },
-        { "q": "How long is the gate line at North Island?", "a": "The Navy doesn't publish a wait time. The Coronado Times reported in September 2026 that about 24,000 vehicles pass through the main gate on a typical day and that traffic still backs up on Third Street and Alameda Boulevard. Four of the five lanes are SWIFT biometric lanes; enroll everyone who rides with you." },
-        { "q": "What should I know about Imperial Beach?", "a": "It is the closest mainland town to the Amphibious Base and far cheaper than the island. On November 9, 2026 the county listed 6 beach closures, all around Imperial Beach, and the federal boundary-water commissioner says work on the plant that treats Tijuana sewage may not be finished until the end of 2027 or a few months into 2028 (Coronado Times, November 9, 2026). An undated Navy page also says North Island's helicopter squadrons fly 95 percent of their operations at the Imperial Beach landing field." },
-        { "q": "What is the BAH area?", "a": "Naval Base Coronado is MHA CA038 (San Diego). Use the calculator above for your grade." }
+        {
+          "a": "A group of nine San Diego-area Navy installations (Navy Region Southwest), anchored by NAS North Island, home port to three aircraft carriers, and Naval Amphibious Base Coronado, home of the Navy SEALs.",
+          "q": "What is Naval Base Coronado?"
+        },
+        {
+          "a": "Across the San Diego metro. Coronado is closest but its typical home value is about $2.57 million; Imperial Beach ($830,276) is about 12 minutes up the Strand to the Amphibious Base; National City ($685,179) and Chula Vista ($845,328) are 19 to 23 minutes to North Island with no traffic. Estimated Navy housing waits ran from 1 month to almost 4 years in November 2026.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Yes. The San Diego metro's typical home value was $926,961 in September 2026 (Zillow). California doesn't tax the military pay of nonresidents here on PCS orders, but sales tax runs 7.75% to 8.75% depending on the city.",
+          "q": "Is it expensive?"
+        },
+        {
+          "a": "The Navy doesn't publish a wait time. The Coronado Times reported in September 2026 that about 24,000 vehicles pass through the main gate on a typical day and that traffic still backs up on Third Street and Alameda Boulevard. Four of the five lanes are SWIFT biometric lanes; enroll everyone who rides with you.",
+          "q": "How long is the gate line at North Island?"
+        },
+        {
+          "a": "It is the closest mainland town to the Amphibious Base and far cheaper than the island. On November 9, 2026 the county listed 6 beach closures, all around Imperial Beach, and the federal boundary-water commissioner says work on the plant that treats Tijuana sewage may not be finished until the end of 2027 or a few months into 2028 (Coronado Times, November 9, 2026). An undated Navy page also says North Island's helicopter squadrons fly 95 percent of their operations at the Imperial Beach landing field.",
+          "q": "What should I know about Imperial Beach?"
+        },
+        {
+          "a": "Naval Base Coronado is MHA CA038 (San Diego). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Coronado Beach & Hotel del Coronado", "category": "Beach", "blurb": "Coronado's wide beach and the historic Hotel del Coronado.", "maps_query": "Hotel del Coronado, CA" },
-        { "name": "Balboa Park", "category": "Family", "blurb": "Museums, gardens, and the San Diego Zoo in one huge urban park.", "maps_query": "Balboa Park, San Diego CA" },
-        { "name": "USS Midway Museum", "category": "Museum", "blurb": "A retired aircraft carrier turned museum on the San Diego waterfront.", "maps_query": "USS Midway Museum, San Diego CA" },
-        { "name": "Gaslamp Quarter", "category": "Food & nightlife", "blurb": "Downtown San Diego's dining and entertainment district.", "maps_query": "Gaslamp Quarter, San Diego CA" }
-      ]
+        {
+          "name": "Coronado Beach & Hotel del Coronado",
+          "blurb": "Coronado's wide beach and the historic Hotel del Coronado.",
+          "category": "Beach",
+          "maps_query": "Hotel del Coronado, CA"
+        },
+        {
+          "name": "Balboa Park",
+          "blurb": "Museums, gardens, and the San Diego Zoo in one huge urban park.",
+          "category": "Family",
+          "maps_query": "Balboa Park, San Diego CA"
+        },
+        {
+          "name": "USS Midway Museum",
+          "blurb": "A retired aircraft carrier turned museum on the San Diego waterfront.",
+          "category": "Museum",
+          "maps_query": "USS Midway Museum, San Diego CA"
+        },
+        {
+          "name": "Gaslamp Quarter",
+          "blurb": "Downtown San Diego's dining and entertainment district.",
+          "category": "Food & nightlife",
+          "maps_query": "Gaslamp Quarter, San Diego CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

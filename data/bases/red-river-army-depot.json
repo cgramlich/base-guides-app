@@ -13,7 +13,6 @@
     "lng": -94.249,
     "label": "Texarkana, TX"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,161 @@
         "Housing allowance area": "ZZ740"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Red River Army Depot: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory says Red River is a closed post. Visitors report to the Visitor Control Center, Building 455A, on the right just after the railroad tracks past the Main Gate (from I-30 exit 207, south to Highway 82), for a visitor's badge. CAC holders must also register their CAC there. Employees registering a vehicle need a current driver's license, proof of insurance and the vehicle registration. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/red-river-army-depot",
+        "label": "Military OneSource installation directory, Red River Army Depot in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=red-river-army-depot/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-post housing is not available at Red River Army Depot; the former military housing is now owned by Oak Grove Land Co. MWR rents a number of double-wide manufactured homes and a few four-bedroom trailers on the depot for short stays, and furnished cabins and campsites at Elliott Lake, about 15 minutes from the main post.",
+        "Army Community Service, Bldg. 469, keeps a list of apartment complexes in the surrounding communities and of local real estate agents. Red River has no military personnel office: soldiers moving here report through Military Personnel at Fort Sill, Oklahoma."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot/housing/housing",
+        "label": "Military OneSource installation directory, Red River Army Depot housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Red River Army Depot temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Red River Army Depot check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Families": "The nearest military care for families is at Barksdale AFB, Bossier City, Louisiana (about 90 miles) or Little Rock AFB (about 150 miles). Families are eligible for TRICARE Prime Remote, but few local doctors accept it, and many choose another TRICARE option",
+        "On the depot": "U.S. Army Occupational Health Clinic, Building 468, 468 Avenue L: treatment for active-duty military and for civilian employees' work injuries",
+        "TRICARE region": "West (tricare.mil lists Texas in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot/health/health-care",
+        "label": "Military OneSource installation directory, Red River Army Depot health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=red-river-army-depot/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "The directory says a small branch of the Barksdale AFB exchange is on the depot; it lists no commissary or exchange card"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/red-river-army-depot",
+        "label": "Military OneSource installation directory, Red River Army Depot in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "On the depot": "The directory says there is no child care program at Red River Army Depot; families use private and public day care centers in the surrounding towns, and Army Community Service has information",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Red River Army Depot child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP enrollment": "Health Clinic - EFMP Enrollment, Bldg 468, 468 Avenue L"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=red-river-army-depot/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There is no pet boarding or kennel on the depot. Inside Texarkana city limits, dogs need proof of rabies vaccination and a license; Texas and Arkansas both charge license fees and limit the number of pets per household. All dogs and cats must be immunized; there is no quarantine."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/red-river-army-depot/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Red River Army Depot shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Visitor center": "Welcome/Visitors Center, Building 455: 903-334-2497",
+        "Clinic or hospital": "Health Clinic: 903-334-1330",
+        "Family support center": "Army Community Service: 903-334-4137",
+        "ID card office (DEERS / RAPIDS)": "Security: 903-334-2608"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=red-river-army-depot/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +191,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA ZZ740",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ZZ740"
       }
     },
     {
@@ -67,16 +209,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TX",
-        "city": "Texarkana"
+        "city": "Texarkana",
+        "state": "TX"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

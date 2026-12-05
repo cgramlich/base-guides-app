@@ -13,7 +13,6 @@
     "lng": -80.1516,
     "label": "Miami Beach, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,136 @@
         "Housing allowance area": "FL061"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/uscg-miami-beach"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/uscg-miami-beach",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USCG Miami Beach: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The Base Miami Beach Housing Division is the area housing office for the Coast Guard's Southeast District. Its page lists local housing offices for Base San Juan, Base Detachment Borinquen, Sector Key West, Base Miami Beach (which also covers Homestead, Fort Lauderdale, Lake Worth and Fort Pierce), Sector Jacksonville, Sector Charleston and Sector St. Petersburg.",
+        "Send your housing application to the Base Miami Beach housing office with a copy of your PCS orders and your BAH/Dependency Data form. For unaccompanied housing, the Rental Partnership Program and government leases, the page says to contact the local housing office of your location.",
+        "The base's 2021 Welcome Aboard Handbook said government-owned family housing was not available in South Florida, and that BAH cannot start without a DD-1747 releasing you from mandatory assignment to government quarters."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Director-of-Operational-Logistics-DOL/Bases/Base-Miami-Beach/Area-Housing/",
+        "label": "Coast Guard Base Miami Beach, Area Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://www.dcms.uscg.mil/Portals/10/DOL/BaseMiamiBeach/doc/Welcome%20Aboard%20Handbook%20Miami%20AOR%20April%202021.pdf",
+          "label": "Coast Guard Base Miami Beach, Welcome Aboard Handbook (April 2021)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Base Miami Beach Clinic",
+        "TRICARE region": "East (tricare.mil lists Florida in the East Region)",
+        "Also in the area": "Air Station Miami Clinic, Opa-locka"
+      },
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Miami-Beach/HSWL/D7Clinics/",
+        "label": "Coast Guard Base Miami Beach, Health, Safety and Work Life Department: Southeast District clinics"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in? (last updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "prose",
+      "data": [
+        "MilitaryChildCare.com (https://militarychildcare.com) lists nine Coast Guard child development centers: the Coast Guard Academy, Base Borinquen, Base Cape Cod, Base National Capital Region, Base San Juan, Base Alameda, Base Kodiak, Training Center Cape May and Training Center Petaluma. None of them is at Base Miami Beach.",
+        "For care off base, Coast Guard members on active duty, and reservists on active-duty orders of 180 days or more, can request Military Child Care in Your Neighborhood (MCCYN) fee assistance, which pays part of the cost of an approved community provider. Request it through MilitaryChildCare.com (https://militarychildcare.com)."
+      ],
+      "source": {
+        "url": "https://public.militarychildcare.csd.disa.mil/mcc-central/mcchome/coast-guard-child-care",
+        "label": "MilitaryChildCare.com (Department of Defense), Coast Guard Child Care"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "prose",
+      "data": [
+        "The Coast Guard Special Needs Program contact list (February 9, 2026) assigns South Florida to the Family Resource Specialist of the Health, Safety and Work-Life Regional Practice Miami, 100 MacArthur Causeway, Building 3, Miami Beach, Florida.",
+        "On that list the Family Resource Specialist post for this area is vacant. Ask your command or the regional practice who covers it now.",
+        "Ask that office about enrolling a family member with special needs before your move."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Portals/10/CG-1/cg111/docs/pdf/Special%20Needs%20Contact%209%20Feb%202026.pdf",
+        "label": "Coast Guard Workforce and Family Services (CG-WFS), Special Needs Program points of contact (list dated February 9, 2026)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Base Miami Beach Housing Division": "(206) 815-7322",
+        "Base Miami Beach Clinic appointments": "305-535-4535, option 2",
+        "Base Miami Beach local housing office": "(571) 608-9966"
+      },
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Director-of-Operational-Logistics-DOL/Bases/Base-Miami-Beach/Area-Housing/",
+        "label": "Coast Guard Base Miami Beach, Area Housing and Southeast District clinics pages (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "more_sources": [
+        {
+          "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Miami-Beach/HSWL/D7Clinics/",
+          "label": "Coast Guard Base Miami Beach, Health, Safety and Work Life Department: Southeast District clinics"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory gives no gate or visitor pass rules for Coast Guard Miami Beach. It says newcomers check in at Building 4 during duty hours, and with the Officer of the Day after hours; the Officer of the Day is the check-in contact. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/uscg-miami-beach/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, USCG Miami Beach check-in procedures"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "CGX Miami Beach (Coast Guard Exchange), 100 MacArthur Causeway, Miami Beach, FL 33139"
+      },
+      "source": {
+        "url": "https://www.shopcgx.com/pages/locations",
+        "label": "Coast Guard Exchange (CGX), store locations"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +166,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL061",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL061"
       }
     },
     {
@@ -67,16 +184,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Miami Beach"
+        "city": "Miami Beach",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

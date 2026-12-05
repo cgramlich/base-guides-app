@@ -4,9 +4,15 @@
   "name": "Fort Knox",
   "short_name": "Knox",
   "branch": "U.S. Army",
-  "states": ["KY"],
+  "states": [
+    "KY"
+  ],
   "tagline": "The Army's human-resources and ROTC headquarters in Kentucky, next to the legendary gold vault.",
-  "coords": { "lat": 37.89, "lng": -85.96, "label": "Fort Knox, KY" },
+  "coords": {
+    "lat": 37.89,
+    "lng": -85.96,
+    "label": "Fort Knox, KY"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-25",
   "_note": "Army post south of Louisville KY (Eastern time). CONUS full template (BAH MHA KY110 Fort Knox; RentCast/SchoolDigger work). Home of U.S. Army Human Resources Command (HRC), Cadet Command (ROTC), and Recruiting Command; adjacent to the U.S. Bullion Depository (the gold vault, run by Treasury, not the Army). On-post DoDEA Americas schools (Fort Knox Community Schools). Medical: Ireland Army Health Clinic. Facts verified from official sources (home.army.mil/knox, Ireland AHC, DeCA/AAFES, DoDEA Americas, Wikipedia for corroborated headline facts). Kentucky is TRICARE East. Medium-confidence flags: base coords (approx), off-base ZIP 40160 (Radcliff).",
@@ -16,15 +22,25 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "109,000 acres",
         "Branch": "U.S. Army",
-        "Location": "Fort Knox, KY (~35 mi south of Louisville)",
-        "Major commands": "Army Human Resources Command (HRC), Cadet Command (ROTC), Recruiting Command",
-        "Famous neighbor": "The U.S. Bullion Depository (the gold vault, run by the Treasury)",
-        "History": "Longtime 'Home of Armor' (the Armor School has since moved to Fort Benning)",
-        "Setting": "North-central Kentucky near Louisville and Elizabethtown"
+        "Location": "Bullitt, Hardin and Meade counties, Kentucky; next to Radcliff, about 15 miles north of Elizabethtown and about 35 miles south of Louisville",
+        "Next door": "The Treasury's Kentucky Bullion Depository, which is closed to visitors",
+        "Other units": "1st Sustainment Command (Theater), First Army Division East and the 19th Engineer Battalion",
+        "Major commands": "U.S. Army Cadet Command (its commander is also the installation commanding general), U.S. Army Recruiting Command and U.S. Army Human Resources Command",
+        "Daytime population": "More than 26,260 soldiers, family members, civilians and contractors"
       },
-      "source": { "label": "Fort Knox (official)", "url": "https://home.army.mil/knox/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-knox",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: in-depth overview (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +50,10 @@
         "Fort Knox is best known to the public for the gold vault next door, but the post itself is a major Army headquarters hub: it's home to Army Human Resources Command, Cadet Command (which runs Army ROTC), and Recruiting Command.",
         "Historically the 'Home of Armor,' the post now centers on personnel, training, and administrative missions in north-central Kentucky, a comfortable drive from Louisville and Elizabethtown."
       ],
-      "source": { "label": "Fort Knox (official)", "url": "https://home.army.mil/knox/" },
+      "source": {
+        "url": "https://home.army.mil/knox/",
+        "label": "Fort Knox (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +61,34 @@
       "title": "Affordable Kentucky Living Near Louisville",
       "type": "killer",
       "data": {
-        "subtitle": "The Fort Knox area is affordable, with a mix of on-post housing and nearby towns. The main choice is which community fits your commute and schools, with Louisville's big-city amenities close.",
         "intro": [
           "Central Kentucky's cost of living is low, so BAH stretches well, and many families do well here. On-post housing (with DoDEA schools) is popular; many also live off post in the nearby towns.",
           "Where you live mostly comes down to commute and schools across Radcliff, Elizabethtown, and the surrounding area, with Louisville within reach for big-city extras."
         ],
+        "subtitle": "The Fort Knox area is affordable, with a mix of on-post housing and nearby towns. The main choice is which community fits your commute and schools, with Louisville's big-city amenities close.",
         "recommendations": [
-          { "who": "On-post convenience", "advice": "On-post housing keeps you close to work and the on-post DoDEA schools; it's a popular, easy choice." },
-          { "who": "Closest towns", "advice": "Radcliff borders the post and Vine Grove is nearby for a short commute and low costs." },
-          { "who": "More amenities", "advice": "Elizabethtown ('E-town') is a larger town with shopping and schools a bit south; Louisville is the big-city option north." },
-          { "who": "Stretch your budget", "advice": "The area is affordable, so BAH tends to go a long way and many families buy." }
+          {
+            "who": "On-post convenience",
+            "advice": "On-post housing keeps you close to work and the on-post DoDEA schools; it's a popular, easy choice."
+          },
+          {
+            "who": "Closest towns",
+            "advice": "Radcliff borders the post and Vine Grove is nearby for a short commute and low costs."
+          },
+          {
+            "who": "More amenities",
+            "advice": "Elizabethtown ('E-town') is a larger town with shopping and schools a bit south; Louisville is the big-city option north."
+          },
+          {
+            "who": "Stretch your budget",
+            "advice": "The area is affordable, so BAH tends to go a long way and many families buy."
+          }
         ]
       },
-      "source": { "label": "Fort Knox (official)", "url": "https://home.army.mil/knox/" },
+      "source": {
+        "url": "https://home.army.mil/knox/",
+        "label": "Fort Knox (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +96,47 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Fort Knox site before you go."
+        "From Louisville International Airport, take I-65 South and the Gene Snyder Freeway West (KY 841) to the US 31W Fort Knox exit; US 31W leads to the entrance gates.",
+        "From the south, US 31W runs north through Radcliff to the Bullion entrance, the first Fort Knox entrance. The Brandenburg entrance is the second.",
+        "Soldiers who arrive after duty hours sign in with Staff Duty or the Directorate of Emergency Services, Building 298 on Gold Vault Road (502-624-6016).",
+        "Kentucky law and Fort Knox require seat belts for every passenger and child restraint seats for children 40 inches and under."
       ],
-      "source": { "label": "Fort Knox (official)", "url": "https://home.army.mil/knox/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-knox",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: in-depth overview (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: check-in procedures (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "Fort Knox has privatized on-post family housing across several neighborhoods, popular for the short commute and the on-post schools.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "Family housing on post is privatized. Knox Hills LLC, formed with Actus Lend Lease, owns, operates and maintains all on-post family housing.",
+        "All incoming soldiers first in-process with the Housing Services Office, Building 1110A, Suite 101, 125 6th Avenue (502-624-8084), as Army Regulation 420-1 requires. Contact the office before you rent, lease or buy a home off post.",
+        "Single soldiers in grades E-1 through E-5 live in single soldier housing and get their barracks room through their unit."
       ],
-      "source": { "label": "Fort Knox (official)", "url": "https://home.army.mil/knox/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: government housing (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +147,113 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA KY110 (Fort Knox)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA KY110 (Fort Knox)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "40160", "label": "Radcliff, KY" }
+      "data": {
+        "zip": "40160",
+        "label": "Radcliff, KY"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "Fort Knox has on-post schools operated by DoDEA Americas (Fort Knox Community Schools), serving children who live on post. Off post, Hardin County Schools (including Radcliff and Vine Grove) and the Elizabethtown area serve families who live there.",
-        "Your assigned schools depend on your address, so confirm the campus for any neighborhood you are considering."
+        "Fort Knox schools are part of the Kentucky Community in the DoDEA Americas Southeast District.",
+        "Public school districts in the area include Hardin County Schools, Jefferson County Schools, Breckinridge County Schools, Nelson County Schools and Grayson County Schools.",
+        "The Fort Knox School Liaison Officer can be reached at 502-624-2305."
       ],
-      "source": { "label": "DoDEA Americas (official)", "url": "https://www.dodea.edu/americas" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "KY", "city": "Radcliff" }
+      "data": {
+        "city": "Radcliff",
+        "state": "KY"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Ireland Army Health Clinic",
-        "Care": "Outpatient primary and specialty care on post; inpatient, emergency, and complex care via Louisville-area network hospitals",
-        "TRICARE region": "East (Humana Military)"
+        "Clinic": "Ireland Army Health Clinic, 200 Brule Street, Building 871 (502-624-9333)",
+        "Emergency": "Call 911",
+        "Questions": "Ireland Army Health Clinic, 1-800-493-9602",
+        "Urgent care": "Active-duty soldiers, AGR soldiers and Guard or Reserve soldiers on active-duty orders need a referral before going to an urgent care facility; family members enrolled in TRICARE need no prior authorization at a network urgent care facility",
+        "TRICARE region": "East"
       },
-      "source": { "label": "Ireland Army Health Clinic (official)", "url": "https://ireland.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/health/health-care",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: health care (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=49",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: contacts, hospitals and clinics (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Knox Commissary (DeCA)",
-        "Exchange": "Fort Knox Exchange (AAFES / PX)"
+        "Exchange": "Fort Knox Exchange (AAFES / PX)",
+        "Commissary": "Fort Knox Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Knox: government housing (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and Fort Knox's affordable Kentucky market makes buying a real option for many families."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable central Kentucky market fits your budget for a home you like.",
+          "You've found a town and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You prefer on-post housing for the short commute and DoDEA schools.",
           "You want time to learn the area before committing.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable central Kentucky market fits your budget for a home you like.",
-          "You've found a town and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and Fort Knox's affordable Kentucky market makes buying a real option for many families."
         ],
         "bottom_line": "There is no universal right answer, but Fort Knox's affordability makes buying worth a look for longer tours. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +262,191 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-post lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-post housing is popular for the DoDEA schools; get on the list early and get the office's read on Radcliff and Elizabethtown before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Kentucky vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact DoDEA Americas (on-post) or Hardin County Schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Ireland Army Health Clinic or network providers." }
+          {
+            "text": "Book on-post lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-post housing is popular for the DoDEA schools; get on the list early and get the office's read on Radcliff and Elizabethtown before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Kentucky vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact DoDEA Americas (on-post) or Hardin County Schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Ireland Army Health Clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Child & Youth Services (CYS) Child Development Center, 4249 Bullion Blvd., Fort Knox, KY 40121-2266"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "For a special housing request for an exceptional family member, apply through your chain of command to the housing office with medical documentation",
+        "School liaison": "School Support Services, 1053 Spearhead Division Ave,, Fort Knox, KY 40121-6202",
+        "EFMP enrollment": "Exceptional Family Member Program - MEDDAC, 132 Clairborne St., Margetis Clinic, Fort Knox, KY",
+        "EFMP family support": "Exceptional Family Member Program - Family, 411 Eisenhower Avenue, Building 1477, Fort Knox, KY 40121"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There is no quarantine period for pets arriving in the Fort Knox area. The IHG Army Hotel on post accepts pets on leash, with owners responsible for cleanup; Camp Carlson's cottages allow no pets.",
+        "The Fort Knox Veterinary Facility (Veterinary Readiness Activity, Building 1006, 192nd Tank BN Road) offers vaccinations, minor sick call, surgery, dental care, lab work and free health certificates for travel, by appointment; it has no emergency service and no kennel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-knox/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Knox temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office: 502-624-8084",
+        "School liaison": "School Support Services: 502-624-2305",
+        "Clinic or hospital": "Ireland Army Health Clinic: 502-624-9333",
+        "Family support center": "Army Community Service: 502-624-8391",
+        "ID card office (DEERS / RAPIDS)": "ID CARD/ DEERS Branch: 502-624-1526"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-knox/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is the gold actually at Fort Knox?", "a": "The U.S. Bullion Depository, the famous gold vault, sits next to the post, but it's run by the Treasury Department, not the Army, and isn't open to the public." },
-        { "q": "What does the Army do at Fort Knox?", "a": "It's a major headquarters hub: Army Human Resources Command, Cadet Command (ROTC), and Recruiting Command. It was historically the 'Home of Armor.'" },
-        { "q": "Where do families live?", "a": "On-post housing (with DoDEA schools) is popular. Off post, Radcliff and Vine Grove are closest; Elizabethtown is larger; Louisville is the big city to the north." },
-        { "q": "What is the BAH area?", "a": "Fort Knox is MHA KY110. Use the calculator above for your grade." }
+        {
+          "a": "The U.S. Bullion Depository, the famous gold vault, sits next to the post, but it's run by the Treasury Department, not the Army, and isn't open to the public.",
+          "q": "Is the gold actually at Fort Knox?"
+        },
+        {
+          "a": "It's a major headquarters hub: Army Human Resources Command, Cadet Command (ROTC), and Recruiting Command. It was historically the 'Home of Armor.'",
+          "q": "What does the Army do at Fort Knox?"
+        },
+        {
+          "a": "On-post housing (with DoDEA schools) is popular. Off post, Radcliff and Vine Grove are closest; Elizabethtown is larger; Louisville is the big city to the north.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Fort Knox is MHA KY110. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "General George Patton Museum", "category": "Museum", "blurb": "Armor and cavalry history on Fort Knox.", "maps_query": "General George Patton Museum of Leadership, Fort Knox KY" },
-        { "name": "Louisville", "category": "Day trip", "blurb": "Bourbon, the Louisville Slugger Museum, and Churchill Downs about 35 miles north.", "maps_query": "Louisville, KY" },
-        { "name": "Bourbon Trail (Bardstown)", "category": "Day trip", "blurb": "Historic distilleries in nearby Bardstown, the 'Bourbon Capital.'", "maps_query": "Bardstown, KY" },
-        { "name": "Bernheim Forest", "category": "Outdoors", "blurb": "A large arboretum and research forest with trails between Knox and Louisville.", "maps_query": "Bernheim Arboretum and Research Forest, KY" }
-      ]
+        {
+          "name": "General George Patton Museum",
+          "blurb": "Armor and cavalry history on Fort Knox.",
+          "category": "Museum",
+          "maps_query": "General George Patton Museum of Leadership, Fort Knox KY"
+        },
+        {
+          "name": "Louisville",
+          "blurb": "Bourbon, the Louisville Slugger Museum, and Churchill Downs about 35 miles north.",
+          "category": "Day trip",
+          "maps_query": "Louisville, KY"
+        },
+        {
+          "name": "Bourbon Trail (Bardstown)",
+          "blurb": "Historic distilleries in nearby Bardstown, the 'Bourbon Capital.'",
+          "category": "Day trip",
+          "maps_query": "Bardstown, KY"
+        },
+        {
+          "name": "Bernheim Forest",
+          "blurb": "A large arboretum and research forest with trails between Knox and Louisville.",
+          "category": "Outdoors",
+          "maps_query": "Bernheim Arboretum and Research Forest, KY"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

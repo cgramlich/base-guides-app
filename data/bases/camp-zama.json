@@ -4,10 +4,15 @@
   "name": "Camp Zama",
   "short_name": "Zama",
   "branch": "U.S. Army",
-  "states": ["Japan"],
-  "region": "OCONUS",
+  "states": [
+    "Japan"
+  ],
   "tagline": "Headquarters of U.S. Army Japan, in the Tokyo metropolitan area.",
-  "coords": { "lat": 35.51, "lng": 139.40, "label": "Zama, Japan" },
+  "coords": {
+    "lat": 35.51,
+    "lng": 139.4,
+    "label": "Zama, Japan"
+  },
   "tz": "Asia/Tokyo",
   "last_full_review": "2026-06-25",
   "_note": "True OCONUS (Japan). OHA housing, DoDEA Pacific schools, command-sponsorship/SOFA notes, no BAH/RentCast/SchoolDigger/rent-buy sections (US-only feeds). Camp Zama = HQ U.S. Army Japan (and I Corps Forward), Kanagawa Prefecture in greater Tokyo; nearby Sagami General Depot. Medical: BG Crawford F. Sams U.S. Army Health Clinic Japan (Camp Zama). DoDEA Pacific schools (Arnn Elementary, Zama Middle/High). Facts verified from official sources (home.army.mil/zama, TRICARE, DeCA/AAFES, DoDEA Pacific, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,13 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Zama, Kanagawa Prefecture, Japan (greater Tokyo)",
-        "Role": "Headquarters of U.S. Army Japan",
-        "Also hosts": "I Corps (Forward) and the nearby Sagami General Depot",
-        "Setting": "Suburban Tokyo metro area",
-        "Tour type": "Accompanied (command-sponsored) for most"
+        "Directory address": "U.S Army Garrison, Japan Zama City, Kanagawa Prefecture Japan 252-8511"
       },
-      "source": { "label": "Camp Zama (official)", "url": "https://home.army.mil/zama/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-zama",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Japan, Zama: installation page (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -35,7 +39,10 @@
         "Camp Zama is the headquarters of U.S. Army Japan, coordinating Army forces and the alliance with Japan, and it hosts I Corps (Forward). The nearby Sagami General Depot supports logistics in the region.",
         "In Kanagawa Prefecture within the greater Tokyo metropolitan area, it offers a rare combination: an overseas Army tour with one of the world's great cities at your doorstep, served by Japan's superb rail network."
       ],
-      "source": { "label": "Camp Zama (official)", "url": "https://home.army.mil/zama/" },
+      "source": {
+        "url": "https://home.army.mil/zama/",
+        "label": "Camp Zama (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,115 +50,337 @@
       "title": "A Tokyo-Area Tour: On-Post vs. Living on the Economy",
       "type": "killer",
       "data": {
-        "subtitle": "Camp Zama puts you in the Tokyo metro. The main choice is on-post housing versus renting 'on the economy' in the surrounding Japanese communities with the Overseas Housing Allowance (OHA).",
         "intro": [
           "Most families come command-sponsored and choose between on-post housing and renting on the Japanese economy with OHA. On-post (and nearby housing areas like Sagamihara) is convenient and community-focused.",
           "Living on the economy means deeper immersion in Japanese life and the Tokyo metro, balanced against a Japanese lease, the language, and navigating a dense urban area (where many rely on trains rather than a car)."
         ],
+        "subtitle": "Camp Zama puts you in the Tokyo metro. The main choice is on-post housing versus renting 'on the economy' in the surrounding Japanese communities with the Overseas Housing Allowance (OHA).",
         "recommendations": [
-          { "who": "Easiest transition", "advice": "On-post housing (and the nearby Sagamihara housing area) keeps you close to work, DoDEA schools, and services, ideal for a first overseas tour." },
-          { "who": "Full immersion", "advice": "Renting on the economy in the surrounding communities offers a deeper Japanese and Tokyo-metro experience, with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns on-post housing and must approve economy rentals, and helps with leases and OHA, so start there." },
-          { "who": "Embrace the trains", "advice": "Japan's rail network makes Tokyo and the whole country accessible; many families rely on transit over driving." }
+          {
+            "who": "Easiest transition",
+            "advice": "On-post housing (and the nearby Sagamihara housing area) keeps you close to work, DoDEA schools, and services, ideal for a first overseas tour."
+          },
+          {
+            "who": "Full immersion",
+            "advice": "Renting on the economy in the surrounding communities offers a deeper Japanese and Tokyo-metro experience, with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns on-post housing and must approve economy rentals, and helps with leases and OHA, so start there."
+          },
+          {
+            "who": "Embrace the trains",
+            "advice": "Japan's rail network makes Tokyo and the whole country accessible; many families rely on transit over driving."
+          }
         ]
       },
-      "source": { "label": "Camp Zama (official)", "url": "https://home.army.mil/zama/" },
+      "source": {
+        "url": "https://home.army.mil/zama/",
+        "label": "Camp Zama (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access follows U.S. and host-nation (SOFA) rules. Visitors without a DoD ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements for overseas installations can be stricter and change with force-protection levels, so confirm the current details on the official Camp Zama site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Camp Zama (official)", "url": "https://home.army.mil/zama/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/zama/",
+        "label": "Camp Zama (official)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing (On-Post & OHA)",
       "type": "prose",
       "data": [
-        "Camp Zama has on-post family housing, with additional housing in nearby areas (such as Sagamihara). Many families instead rent on the Japanese economy and receive the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns on-post housing and must approve economy rentals; it also helps with leases, utilities, and OHA. Start there as soon as you have orders."
+        "Service members are required to report to the Unaccompanied housing office and obtain Certificate of Non-Availability for off post housing NLT 48 hours (2 business days) after arrival.",
+        "Military Family Housing and Unaccompanied Personnel Housing are built by the Government of Japan under the Status of Forces Agreement and managed by U.S. Army Garrison-Japan.",
+        "Therefore, all service members assigned in Camp Zama will be mandatorily assigned to either family housing or unaccompanied housing (E1-E6).",
+        "Housing office: Housing Office, U.S Army Garrison, Japan, Bldg. 671, Zama City, Kanagawa Prefecture Japan 252-8511 (011-81-46-407-4687).",
+        "Housing referral or privatized housing office: Housing - Off Post Referral Office, U.S Army Garrison, Japan, Bldg. 671, Zama City, Kanagawa Prefecture Japan 252-8511 (011-81-46-407-4687)."
       ],
-      "source": { "label": "Camp Zama (official)", "url": "https://home.army.mil/zama/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-zama/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Japan, Zama: housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Japan, Zama: contacts, housing office (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Japan, Zama: contacts, housing referral and privatization (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "schools",
       "title": "Schools (DoDEA)",
       "type": "prose",
       "data": [
-        "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools in the Camp Zama community (such as Arnn Elementary and Zama Middle/High School), serving students from elementary through high school.",
-        "Confirm current schools, boundaries, and registration through DoDEA Pacific and the garrison, and bring records and immunizations when you register."
+        "Youth assigned to Camp Zama attend two schools in the area.",
+        "Elementary School Children grades preK-5 attend John O. Arnn Elementary School, located in the Sagamihara Family Housing Area, about 3 miles from the main base.",
+        "Middle (Jr.) and High School Students in grades 6 through 12 attend Zama American High School."
       ],
-      "source": { "label": "DoDEA Pacific (official)", "url": "https://www.dodea.edu/pacific" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-zama/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Japan, Zama: education (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "BG Crawford F. Sams U.S. Army Health Clinic Japan (Camp Zama)",
-        "Care": "Outpatient primary and specialty care on post; inpatient and complex care via larger military hospitals in Japan and host-nation facilities",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "Health Clinic - U.S. Army MEDDAC, Japan, U.S Army Garrison, Japan, Bldg. 704, Zama-shi, Kanagawa Ken Japan 252-8511 (011-81-46-407-4127)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "BG Crawford F. Sams Army Health Clinic (TRICARE)", "url": "https://www.tricare.mil/mtf/CampZama" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Japan, Zama: contacts, hospitals and clinics (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Camp Zama Commissary (DeCA)",
-        "Exchange": "Camp Zama Exchange (AAFES / PX)"
+        "Exchange": "Camp Zama Exchange (AAFES / PX)",
+        "Commissary": "Camp Zama Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/camp-zama",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Japan, Zama: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS to Japan has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."],
+        "intro": [
+          "An overseas PCS to Japan has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose on-post housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Handle SOFA, license, and transport", "text": "Get your SOFA driver's license and complete SOFA documentation. In the Tokyo metro many families rely on excellent trains; decide whether you need a car." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA Camp Zama schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at the Camp Zama clinic, with larger Japan military hospitals and host-nation providers for specialty care." }
+          {
+            "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose on-post housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Get your SOFA driver's license and complete SOFA documentation. In the Tokyo metro many families rely on excellent trains; decide whether you need a car.",
+            "title": "Handle SOFA, license, and transport"
+          },
+          {
+            "text": "Register with the DoDEA Camp Zama schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at the Camp Zama clinic, with larger Japan military hospitals and host-nation providers for specialty care.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Register": "Parent Central Services is the first stop to register for Child and Youth Services (CDC, School Age Center, Youth Center and Youth Sports)",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Services (SAS), U.S Army Garrison, Japan, Bldg. S-121-1 (SHA), Sagamihara City, Kanagawa Prefecture Japan",
+        "Child Development Center 1": "Child Development Services - Camp Zama, USAG Japan, Camp Zama, Bldg. 691, Zama City, Kanagawa Prefecture Japan",
+        "Child Development Center 2": "Child Development Services - Sagamihara, Sagamihara Housing Area, Bldg. S-107, Sagamihara City, Kanagawa Prefecture Japan (Camp Zama MWR: https://zama.armymwr.com/programs/child-development-center-cdc/enrollment-and-eligibility)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-zama/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://zama.armymwr.com/programs/child-development-center-cdc/enrollment-and-eligibility",
+          "label": "Camp Zama MWR (U.S. Army, runs the centers), Child Development Center: enrollment and eligibility, with both centers' buildings (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://myarmybenefits.us.army.mil/Benefit-Library/Resource-Locator/Japan",
+          "label": "My Army Benefits (U.S. Army), Japan resource locator: Camp Zama child and youth services (read 2026-11-29)"
+        }
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, U.S. Army Garrison, Japan, Unit 45006, Bldg. 680, ATTN: AMIM-JNW-CL (SLO), BLDG 102 M-212, Zama City, Kanagawa Prefecture Japan 96343-5006",
+        "EFMP enrollment": "Health Clinic - U.S. Army MEDDAC, Japan - EFMP Enrollment, U.S Army Garrison, Japan, Bldg. 704, Zama City, Kanagawa Prefecture Japan",
+        "EFMP family support": "EFMP Family Support, USAG Japan, Camp Zama ACS, Bldg. 402, Zama City, Kanagawa Prefecture"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Japan's Animal Quarantine Service sets the rules. Its designated regions are Iceland, Australia, New Zealand, Fiji, Hawaii and Guam; a dog or cat from anywhere else, the US mainland included, needs an ISO microchip, at least two rabies vaccinations after the microchip, a rabies antibody test at a designated laboratory with a result of at least 0.5 IU/ml, and then a wait of at least 180 days after the blood sample before it arrives in Japan.",
+        "Notify the Animal Quarantine Service at your port of entry at least 40 days before arrival. A veterinarian must examine the animal within 10 days before departure, and the certificates must be issued by the government authorities of the exporting country. A dog or cat that does not meet the rules is held in quarantine for up to 180 days, at the owner's expense, or sent back. Dogs may enter only through designated airports and seaports.",
+        "In Army Family Housing at USAG Japan, a household may keep at most two pets (two cats, two dogs, or one of each), and all pets must be registered with the Veterinary Treatment Facility. In towers 743 and 1050 only first-floor residents may keep a pet, one cat per household. Exotic and farm animals are not allowed, pets are prohibited in unaccompanied housing, and a non-pet housing offer is not a valid reason to refuse housing. Ask the Housing Office before you ship or buy any pet other than a dog or cat.",
+        "The Camp Zama Kennel boards pets of arriving and departing personnel on a space-available basis. List every pet on USFJ Form 380EJ at customs. The directory lists Veterinary Services in Bldg. 1042."
+      ],
+      "source": {
+        "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+        "label": "Japan Animal Quarantine Service (Ministry of Agriculture, Forestry and Fisheries), import of dogs and cats from non-designated regions (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+          "label": "Japan Animal Quarantine Service, designated regions (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-zama/housing/government-housing",
+          "label": "Military OneSource installation directory, Camp Zama government housing (pets) (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 011-81-46-407-4687",
+        "School liaison": "School Liaison: 011-81-46-407-5441",
+        "Clinic or hospital": "Health Clinic - U.S. Army MEDDAC, Japan: 011-81-46-407-4127",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Cards: 011-81-46-407-4449"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-zama/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Camp Zama?", "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-post housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables." },
-        { "q": "What is Camp Zama?", "a": "It's the headquarters of U.S. Army Japan (and hosts I Corps Forward), in the greater Tokyo metropolitan area in Kanagawa Prefecture." },
-        { "q": "Where do families live?", "a": "Either in on-post housing (and nearby areas like Sagamihara) or on the Japanese economy using OHA." },
-        { "q": "What's it like being near Tokyo?", "a": "Excellent for families: Japan's rail network puts Tokyo and the whole country within reach, and many rely on trains rather than driving." }
+        {
+          "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-post housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables.",
+          "q": "Do I get BAH at Camp Zama?"
+        },
+        {
+          "a": "It's the headquarters of U.S. Army Japan (and hosts I Corps Forward), in the greater Tokyo metropolitan area in Kanagawa Prefecture.",
+          "q": "What is Camp Zama?"
+        },
+        {
+          "a": "Either in on-post housing (and nearby areas like Sagamihara) or on the Japanese economy using OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Excellent for families: Japan's rail network puts Tokyo and the whole country within reach, and many rely on trains rather than driving.",
+          "q": "What's it like being near Tokyo?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Tokyo", "category": "Day trip", "blurb": "One of the world's great cities, reachable by train for food, culture, and shopping.", "maps_query": "Tokyo, Japan" },
-        { "name": "Yokohama", "category": "Day trip", "blurb": "A big waterfront city with Chinatown and a famous harbor nearby.", "maps_query": "Yokohama, Japan" },
-        { "name": "Hakone & Mount Fuji", "category": "Outdoors", "blurb": "Hot springs, lake views, and Mount Fuji to the west.", "maps_query": "Hakone, Japan" },
-        { "name": "Kamakura", "category": "History", "blurb": "Temples, shrines, and the Great Buddha on the nearby coast.", "maps_query": "Kamakura, Japan" }
-      ]
+        {
+          "name": "Tokyo",
+          "blurb": "One of the world's great cities, reachable by train for food, culture, and shopping.",
+          "category": "Day trip",
+          "maps_query": "Tokyo, Japan"
+        },
+        {
+          "name": "Yokohama",
+          "blurb": "A big waterfront city with Chinatown and a famous harbor nearby.",
+          "category": "Day trip",
+          "maps_query": "Yokohama, Japan"
+        },
+        {
+          "name": "Hakone & Mount Fuji",
+          "blurb": "Hot springs, lake views, and Mount Fuji to the west.",
+          "category": "Outdoors",
+          "maps_query": "Hakone, Japan"
+        },
+        {
+          "name": "Kamakura",
+          "blurb": "Temples, shrines, and the Great Buddha on the nearby coast.",
+          "category": "History",
+          "maps_query": "Kamakura, Japan"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

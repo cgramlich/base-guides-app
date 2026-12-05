@@ -13,7 +13,6 @@
     "lng": -115.5986,
     "label": "El Centro, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it up to 1,600 transient personnel train here each month.",
         "Branch": "U.S. Navy",
         "Location": "El Centro, CA",
-        "Housing allowance area": "CA420",
-        "Size": "The official directory says it up to 1,600 transient personnel train here each month."
+        "Housing allowance area": "CA420"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-el-centro"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-el-centro",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility El Centro: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-facility-el-centro",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility El Centro: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,148 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "NAF El Centro has family housing for married officers and enlisted members with dependents: two- to four-bedroom duplexes and houses. The Housing Service Center is in Building 401; contact the housing referral office there before you sign for off-base housing.",
+        "Single members: the base has bachelor quarters for officer and enlisted permanent party and transient personnel, with maid service; the unaccompanied housing office is also in Building 401, 1605 3rd St. Temporary lodging is the Navy Gateway Inns & Suites (Building 401) and the Navy Lodge's two-bedroom family units."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-facility-el-centro",
+        "label": "Military OneSource installation directory, NAF El Centro in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-el-centro/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NAF El Centro temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Medical Clinic - NAF El Centro, Building 523, 8th Street",
+        "Services": "The overview lists medical and dental clinics on the base",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-facility-el-centro",
+          "label": "Military OneSource installation directory, NAF El Centro in-depth overview"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building 201, 2nd St",
+        "Commissary": "Commissary, Building 210 (DeCA: Bldg 210, 2nd St)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/el-centro-naf",
+          "label": "DeCA, El Centro NAF commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School-Age Care": "Before and after school and day camps for ages 6 to 12",
+        "Child Development Homes": "Full and part day, night and weekend care for ages 4 weeks to 12 years",
+        "Child Development Center": "3400 B Street: full and part day care for ages 6 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-facility-el-centro",
+        "label": "Military OneSource installation directory, NAF El Centro in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Family support": "NAF El Centro Fleet and Family Support Office, Building 401, Room 120, 3rd Street",
+        "School liaison": "School Liaison, 750 Pacific Highway, San Diego (the directory lists the San Diego office)",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building 523, NAF El Centro"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=26",
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Service Center: 760-339-2920",
+        "School liaison": "School Liaison: 619-705-5912",
+        "Clinic or hospital": "Branch Medical Clinic - NAF El Centro: 760-339-2674",
+        "Family support center": "NAF El Centro Fleet and Family Support Office: 760-310-2737"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-el-centro/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +196,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA420",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA420"
       }
     },
     {
@@ -68,16 +214,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "El Centro"
+        "city": "El Centro",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

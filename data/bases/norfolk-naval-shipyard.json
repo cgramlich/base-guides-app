@@ -13,7 +13,6 @@
     "lng": -76.2989,
     "label": "Portsmouth, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it approximately 12,000 military and civilian personnel (NSA Portsmouth).",
         "Branch": "U.S. Navy",
         "Location": "Portsmouth, VA",
-        "Housing allowance area": "VA298",
-        "Size": "The official directory says it approximately 12,000 military and civilian personnel (NSA Portsmouth)."
+        "Housing allowance area": "VA298"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/norfolk-naval-shipyard"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/norfolk-naval-shipyard",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Portsmouth: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/norfolk-naval-shipyard",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Portsmouth: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,157 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory's housing contact for Norfolk Naval Shipyard is the Navy Housing Service Center for Hampton Roads, Building SDA 337, 7924 14th Street, Norfolk; start there for family housing and rentals.",
+        "Single members and temporary stays: the Navy Inn / Combined Bachelor Housing at the shipyard (1504 A Lee St., Portsmouth) and at the Scott Center Annex (Andrews Street). Members on PCS orders may be reimbursed for up to 21 days in temporary lodging."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/norfolk-naval-shipyard/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Norfolk Naval Shipyard temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Clinic, Norfolk Naval Shipyard, Building 277, 2nd floor, with dental",
+        "Hospital": "Naval Medical Center Portsmouth, 620 John Paul Jones Circle",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Scott Center Annex, Building 1560, 1560 Cluverius Street",
+        "Commissary": "Commissary, Scott Center Annex, 1717 Deldonna St., Portsmouth"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "New Gosport CDC": "235 Greenpoint Lane, Portsmouth",
+        "Scott Center Annex CDC": "Building 1510, 1510 Andrew Street, Portsmouth",
+        "Portsmouth CDC and Child Wait Center": "Building 249, 620 John Paul Jones Circle (Naval Medical Center Portsmouth)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Exceptional Family Member Liaison, Fleet and Family Support Center, Building 272, 1099 Holcomb Road, Portsmouth",
+        "School liaison": "School Liaison, New Gosport Youth Center, Building 1497, 309 Green Point Lane",
+        "EFMP regional enrollment": "EFMP Regional Enrollment Coordinator, Naval Medical Center Portsmouth, Building 3, 2nd floor"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "facts",
+      "data": {
+        "Rentals": "The overview warns that rentals that allow pets are limited in Hampton Roads",
+        "Veterinary clinic": "Norfolk Branch Veterinary Services, Building U-239, 1100 Tower Street, Norfolk (the directory's listing for the shipyard)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=59",
+        "label": "Military OneSource installation directory, contacts: Veterinary Services"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/norfolk-naval-shipyard",
+          "label": "Military OneSource installation directory, Norfolk Naval Shipyard in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Housing Service Center: 757-445-2832",
+        "School liaison": "School Liaison: 757-651-2534",
+        "Clinic or hospital": "Branch Clinic: 757-953-6500",
+        "Family support center": "Portsmouth Fleet and Family Support Center: 757-953-7801",
+        "ID card office (DEERS / RAPIDS)": "Navy ID / CAC Card Processing: 757-396-2393"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=norfolk-naval-shipyard/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +205,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA298",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298"
       }
     },
     {
@@ -68,16 +223,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Portsmouth"
+        "city": "Portsmouth",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,9 +4,15 @@
   "name": "Beale AFB",
   "short_name": "Beale",
   "branch": "U.S. Air Force",
-  "states": ["CA"],
+  "states": [
+    "CA"
+  ],
   "tagline": "The Air Force's high-altitude reconnaissance hub, flying the U-2 and Global Hawk in California's Sacramento Valley.",
-  "coords": { "lat": 39.12, "lng": -121.44, "label": "Marysville, CA" },
+  "coords": {
+    "lat": 39.12,
+    "lng": -121.44,
+    "label": "Marysville, CA"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "Air Force reconnaissance/ISR base (Yuba County, Sacramento Valley CA). CONUS full template (BAH MHA CA033 Beale AFB; RentCast/SchoolDigger work). 9th Reconnaissance Wing flies the U-2 Dragon Lady and RQ-4 Global Hawk. Medical: 9th Medical Group clinic. Facts verified from official sources (beale.af.mil, 9 MDG/TRICARE, DeCA/AAFES, Wikipedia for corroborated headline facts). California is TRICARE West. More affordable than coastal CA. Medium-confidence flags: base coords (approx), off-base ZIP 95901 (Marysville).",
@@ -17,14 +23,25 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Yuba County, CA (Sacramento Valley, near Marysville/Yuba City)",
-        "Major unit": "9th Reconnaissance Wing",
-        "Aircraft": "U-2 Dragon Lady and RQ-4 Global Hawk",
-        "Mission": "High-altitude intelligence, surveillance, and reconnaissance (ISR)",
-        "Setting": "Inland northern California (more affordable than the coast)"
+        "Location": "Beale AFB is located near Marysville, CA in Yuba County, but is surrounded by Sutter, Placer, Sacramento and Nevada counties",
+        "Major units": "Air Combat Command, CA Air National Guard, Air Education & Training Command",
+        "Directory address": "17800 B Street, Beale AFB CA 95903"
       },
-      "source": { "label": "Beale AFB (official)", "url": "https://www.beale.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/beale-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Beale AFB: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/beale-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Beale AFB: in-depth overview (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/beale-afb/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Beale AFB: major units (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -34,7 +51,10 @@
         "Beale Air Force Base is a key Air Force reconnaissance hub, home to the 9th Reconnaissance Wing, which flies the high-altitude U-2 Dragon Lady and the RQ-4 Global Hawk to collect intelligence, surveillance, and reconnaissance.",
         "In California's Sacramento Valley near Marysville and Yuba City, it offers a more affordable inland-California lifestyle, with Sacramento, Lake Tahoe, and the Sierra foothills all within reach."
       ],
-      "source": { "label": "Beale AFB (official)", "url": "https://www.beale.af.mil/" },
+      "source": {
+        "url": "https://www.beale.af.mil/",
+        "label": "Beale AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,31 +62,49 @@
       "title": "Affordable Inland California Living",
       "type": "killer",
       "data": {
-        "subtitle": "Beale is in the more affordable Sacramento Valley, not pricey coastal California. The main choice is which valley town fits your commute and schools, with on-base housing also available.",
         "intro": [
           "Compared with coastal California, the Yuba-Sutter area is much more affordable, so BAH stretches further. On-base housing is available; many also live off base in the nearby towns.",
           "Where you live mostly comes down to commute and schools across Marysville, Yuba City, Wheatland, and toward the Sacramento suburbs."
         ],
+        "subtitle": "Beale is in the more affordable Sacramento Valley, not pricey coastal California. The main choice is which valley town fits your commute and schools, with on-base housing also available.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Wheatland and Marysville sit near the base for a short commute." },
-          { "who": "More amenities", "advice": "Yuba City and the Yuba-Sutter area offer more shopping, dining, and schools nearby." },
-          { "who": "Toward Sacramento", "advice": "Lincoln, Roseville, and the north Sacramento suburbs have more options and good schools, a longer commute south." },
-          { "who": "On-base option", "advice": "On-base housing is available and convenient; weigh it against the affordable local market." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Wheatland and Marysville sit near the base for a short commute."
+          },
+          {
+            "who": "More amenities",
+            "advice": "Yuba City and the Yuba-Sutter area offer more shopping, dining, and schools nearby."
+          },
+          {
+            "who": "Toward Sacramento",
+            "advice": "Lincoln, Roseville, and the north Sacramento suburbs have more options and good schools, a longer commute south."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing is available and convenient; weigh it against the affordable local market."
+          }
         ]
       },
-      "source": { "label": "Beale AFB (official)", "url": "https://www.beale.af.mil/" },
+      "source": {
+        "url": "https://www.beale.af.mil/",
+        "label": "Beale AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Beale AFB site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Beale AFB (official)", "url": "https://www.beale.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.beale.af.mil/",
+        "label": "Beale AFB (official)"
+      }
     },
     {
       "id": "housing",
@@ -76,8 +114,11 @@
         "Beale AFB has privatized on-base family housing across several neighborhoods.",
         "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
       ],
-      "source": { "label": "Beale AFB (official)", "url": "https://www.beale.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/beale-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Beale AFB: installation page (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "bah",
@@ -88,72 +129,106 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CA033 (Beale AFB)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA033 (Beale AFB)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "95901", "label": "Marysville, CA" }
+      "data": {
+        "zip": "95901",
+        "label": "Marysville, CA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Wheatland, Marysville Joint Unified, and Yuba City area districts serve military families depending on where you live.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Older children residing on base, grades 6-12, will attend Bear River Middle School (Grades 6-8) or Wheatland High School (Grades 9-12).",
+        "Both Bear River and Wheatland are located off base in the community of Wheatland and are part of the Wheatland Independent School District.",
+        "Lone Tree Elementary, Wheatland Charter Academy (on-base schools), Bear River and Wheatland Union High School are all Purple Star Schools."
       ],
-      "source": { "label": "Marysville Joint Unified School District (official)", "url": "https://www.mjusd.com/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/beale-afb/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Beale AFB: education (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CA", "city": "Marysville" }
+      "data": {
+        "city": "Marysville",
+        "state": "CA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "9th Medical Group (Beale AFB Clinic)",
-        "Care": "Outpatient primary and some specialty care on base; inpatient, emergency, and complex care via the Yuba-Sutter and Sacramento-area network",
-        "TRICARE region": "West (TriWest)"
+        "Clinic": "9 Medical Group, 15301 Warren Shingle, Beale AFB, CA 95903 (530-634-2941)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "Beale AFB / 9th Medical Group (TRICARE)", "url": "https://www.tricare.mil/mtf/Beale" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Beale AFB: contacts, hospitals and clinics (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Beale AFB Commissary (DeCA)",
-        "Exchange": "Beale AFB Exchange (AAFES / BX)"
+        "Exchange": "Beale AFB Exchange (AAFES / BX)",
+        "Commissary": "Beale AFB Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/beale-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Beale AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the affordable-for-California Yuba-Sutter market makes buying a real option for many families."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The relatively affordable valley market fits your budget for a home you like.",
+          "You've found a town and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the valley before committing.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The relatively affordable valley market fits your budget for a home you like.",
-          "You've found a town and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the affordable-for-California Yuba-Sutter market makes buying a real option for many families."
         ],
         "bottom_line": "There is no universal right answer, but the Yuba-Sutter area is affordable by California standards, so buying is worth a look for longer tours. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +237,198 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on the Yuba-Sutter area before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Wheatland, Marysville, or Yuba City area) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the 9th Medical Group clinic or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on the Yuba-Sutter area before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and California vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Wheatland, Marysville, or Yuba City area) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the 9th Medical Group clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Ages": "The directory says the CDC, in the main base area, cares for children 6 weeks to 5 years",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth and Teen Center, 15160 Gavin Mandery, Building 3340, Beale AFB, CA 95903",
+        "Family Child Care": "Air Force certified Family Child Care providers care for children 6 weeks through 12 years, on and off base",
+        "Child Development Center": "Child Development Center (CDC), 18000 Robert Nicoletti Way, Beale AFB, CA 95903"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/beale-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program, 5190 Camp Beale Hwy, Bldg 3308, Beale AFB, CA 95903",
+        "EFMP enrollment": "SNAIC - EFMP Enrollment, 15301 Warren Shingle, 9 MDSS/SGST, Beale AFB, CA 95903",
+        "EFMP family support": "Military and Family Readiness Center, 17800 B Street, 9 FSS/FSH, Beale AFB, CA 95903"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The directory says Beale's privatized family housing (Balfour Beatty Communities) is pet-friendly. Owners must register pets at the base veterinary treatment facility within five working days of moving into on-base quarters, or when a puppy or kitten reaches four months, whichever comes first.",
+        "California requires a license for a dog or cat within 30 days of arriving in the state, and rabies vaccination. The directory says California accepts only the three-year rabies vaccine, except for dogs and cats under one year old, for which the one-year vaccine is accepted.",
+        "There are no boarding kennels on Beale AFB, and pets are allowed only in a few pet-friendly temporary lodging units, first come, first served; book them well before you arrive. The directory lists Veterinary Services at 17751 Robert Nicoletti Way."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/beale-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/beale-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Beale temporary housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/beale-afb",
+          "label": "Military OneSource installation directory, Beale in-depth overview (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Dormitory Housing Office: 530-218-4612",
+        "School liaison": "School Liaison Program: 530-634-3539",
+        "Clinic or hospital": "9 Medical Group: 530-634-2941",
+        "Family support center": "Military and Family Readiness Center: 530-634-2863",
+        "ID card office (DEERS / RAPIDS)": "9th Force Support Squadron - ID/DEERS Customer Service: 530-634-3187"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=beale-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Beale known for?", "a": "It's the Air Force's high-altitude reconnaissance hub, home to the 9th Reconnaissance Wing flying the U-2 Dragon Lady and the RQ-4 Global Hawk." },
-        { "q": "Is it expensive like the rest of California?", "a": "No. The Yuba-Sutter area in the Sacramento Valley is much more affordable than coastal California, so BAH stretches further." },
-        { "q": "Where do families live?", "a": "On-base housing is available; many live off base. Wheatland and Marysville are closest; Yuba City has more amenities; the north Sacramento suburbs are an option farther south." },
-        { "q": "What is the BAH area?", "a": "Beale is MHA CA033. Use the calculator above for your grade." }
+        {
+          "a": "It's the Air Force's high-altitude reconnaissance hub, home to the 9th Reconnaissance Wing flying the U-2 Dragon Lady and the RQ-4 Global Hawk.",
+          "q": "What is Beale known for?"
+        },
+        {
+          "a": "No. The Yuba-Sutter area in the Sacramento Valley is much more affordable than coastal California, so BAH stretches further.",
+          "q": "Is it expensive like the rest of California?"
+        },
+        {
+          "a": "On-base housing is available; many live off base. Wheatland and Marysville are closest; Yuba City has more amenities; the north Sacramento suburbs are an option farther south.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Beale is MHA CA033. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Sacramento", "category": "Day trip", "blurb": "The state capital's dining, museums, and Old Sacramento, about an hour south.", "maps_query": "Sacramento, CA" },
-        { "name": "Lake Tahoe & the Sierra", "category": "Day trip", "blurb": "World-class lake and skiing in the mountains to the east.", "maps_query": "Lake Tahoe, CA" },
-        { "name": "Sutter Buttes", "category": "Outdoors", "blurb": "The 'world's smallest mountain range' rising from the valley near Yuba City.", "maps_query": "Sutter Buttes, CA" },
-        { "name": "Yuba River", "category": "Outdoors", "blurb": "Swimming holes and gold-country scenery in the foothills nearby.", "maps_query": "South Yuba River State Park, CA" }
-      ]
+        {
+          "name": "Sacramento",
+          "blurb": "The state capital's dining, museums, and Old Sacramento, about an hour south.",
+          "category": "Day trip",
+          "maps_query": "Sacramento, CA"
+        },
+        {
+          "name": "Lake Tahoe & the Sierra",
+          "blurb": "World-class lake and skiing in the mountains to the east.",
+          "category": "Day trip",
+          "maps_query": "Lake Tahoe, CA"
+        },
+        {
+          "name": "Sutter Buttes",
+          "blurb": "The 'world's smallest mountain range' rising from the valley near Yuba City.",
+          "category": "Outdoors",
+          "maps_query": "Sutter Buttes, CA"
+        },
+        {
+          "name": "Yuba River",
+          "blurb": "Swimming holes and gold-country scenery in the foothills nearby.",
+          "category": "Outdoors",
+          "maps_query": "South Yuba River State Park, CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

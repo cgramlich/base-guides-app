@@ -13,7 +13,6 @@
     "lng": -77.017,
     "label": "Washington, DC"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it ~24,000 military and civilian employees in the Pentagon.",
         "Branch": "U.S. Air Force",
         "Location": "Washington, DC",
-        "Housing allowance area": "DC053",
-        "Size": "The official directory says it ~24,000 military and civilian employees in the Pentagon."
+        "Housing allowance area": "DC053"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/pentagon-air-force"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/pentagon-air-force",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Pentagon - Air Force: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/pentagon-air-force",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Pentagon - Air Force: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,98 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no housing office at the Pentagon. If you want to live on a military installation, the closest Air Force bases are Joint Base Anacostia-Bolling and Joint Base Andrews, and the closest Army bases are Fort Myer and Fort Belvoir; use the Air Force or Army housing websites for those.",
+        "There is no temporary lodging facility affiliated with the Pentagon, so no non-availability statement is needed for a hotel. The directory notes that some hotels charge parking fees, which are not reimbursable."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pentagon-air-force/housing/housing",
+        "label": "Military OneSource installation directory, Pentagon - Air Force housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/pentagon-air-force/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Pentagon - Air Force temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "DiLorenzo Health Clinic, Pentagon 1st Floor, Corridor 8",
+        "TRICARE region": "East (tricare.mil lists Virginia and the District of Columbia in the East Region)",
+        "Flight medicine": "Air Force Flight Medicine, AF Pentagon Room 4A870"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pentagon-air-force/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Off base": "Child Care Aware can help you find community care in the National Capital Region, and families may qualify for fee assistance",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "At the Pentagon": "The directory says the Pentagon offers no child care on site",
+        "Nearby installations": "Fort Myer/Henderson Hall is the closest; Joint Base Anacostia-Bolling, Fort Belvoir and Andrews AFB are within commuting distance, and you may enroll at any of them regardless of branch"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pentagon-air-force/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Pentagon - Air Force child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP family support": "Military and Family Readiness Center, 1565 AF Pentagon, Room 5C1049"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pentagon-air-force/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Clinic or hospital": "DiLorenzo Health Clinic: 703-692-8810",
+        "Family support center": "Military & Family Readiness Center: 703-693-9460"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pentagon-air-force/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +146,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA DC053",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA DC053"
       }
     },
     {
@@ -68,16 +164,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "DC",
-        "city": "Washington"
+        "city": "Washington",
+        "state": "DC"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

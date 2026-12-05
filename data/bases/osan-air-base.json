@@ -4,10 +4,15 @@
   "name": "Osan Air Base",
   "short_name": "Osan",
   "branch": "U.S. Air Force",
-  "states": ["South Korea"],
-  "region": "OCONUS",
+  "states": [
+    "South Korea"
+  ],
   "tagline": "The most forward-deployed permanently based wing in the Air Force: 7th Air Force and the 51st Fighter Wing, near Pyeongtaek.",
-  "coords": { "lat": 37.09, "lng": 127.03, "label": "Pyeongtaek (Songtan), South Korea" },
+  "coords": {
+    "lat": 37.09,
+    "lng": 127.03,
+    "label": "Pyeongtaek (Songtan), South Korea"
+  },
   "tz": "Asia/Seoul",
   "last_full_review": "2026-06-25",
   "_note": "OCONUS (South Korea). US-only feeds omitted (overseas uses OHA, not BAH; no RentCast or SchoolDigger). Weather via Open-Meteo fallback. Facts verified from official sources (osan.af.mil, dodea.edu/pacific, TRICARE Overseas, Wikipedia for corroborated headline facts). Command sponsorship is central to a Korea tour. Near Camp Humphreys (Army). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,25 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Songtan, Pyeongtaek, South Korea (40 mi south of Seoul)",
-        "Command": "Headquarters Seventh Air Force",
-        "Host wing": "51st Fighter Wing (A-10 and F-16)",
-        "Distinction": "The most forward-deployed permanently based wing in the Air Force",
-        "Region": "OCONUS (overseas tour; OHA, not BAH)"
+        "Location": "Osan Air Base, located 48 miles south of the Korean Demilitarized Zone, is home to the \"Mustangs\" 51st Fighter Wing and 24 tenant units including the Seventh Air Force",
+        "Major units": "51st FW, 35th Air Defense Artillery (US Army), 35th Air Defense Artillery",
+        "Directory address": "Osan AB Pyeongtaek South Korea 96266"
       },
-      "source": { "label": "Osan Air Base (official)", "url": "https://www.osan.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/osan-air-base",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Osan Air Base: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/osan-air-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Osan Air Base: in-depth overview (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/osan-air-base/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Osan Air Base: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +51,10 @@
         "Osan Air Base is home to Headquarters Seventh Air Force and the 51st Fighter Wing, which flies the A-10 Thunderbolt II and F-16 Fighting Falcon. It is the most forward-deployed permanently based wing in the Air Force.",
         "It sits in Songtan, part of Pyeongtaek, about 40 miles south of Seoul and not far from the Army's Camp Humphreys, anchoring U.S. airpower on the Korean Peninsula."
       ],
-      "source": { "label": "Osan Air Base (official)", "url": "https://www.osan.af.mil/" },
+      "source": {
+        "url": "https://www.osan.af.mil/",
+        "label": "Osan Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,50 +62,70 @@
       "title": "Command Sponsorship and a Korea Tour",
       "type": "killer",
       "data": {
-        "subtitle": "As at any Korea base, the first question is whether your tour is accompanied (command-sponsored). It decides whether your family comes and whether you get housing, schools, and full benefits, and OHA covers off-base rent.",
         "intro": [
           "Korea assignments come in accompanied and unaccompanied versions. Command sponsorship brings your family at government expense and unlocks on-base housing, DoDEA schools, and the commissary. Confirm it early through your gaining unit before you make plans.",
           "If you're command-sponsored, you'll choose between on-base housing and renting off base in Songtan and the wider Pyeongtaek area, where OHA covers rent up to a ceiling. The area is well used to the American community."
         ],
+        "subtitle": "As at any Korea base, the first question is whether your tour is accompanied (command-sponsored). It decides whether your family comes and whether you get housing, schools, and full benefits, and OHA covers off-base rent.",
         "recommendations": [
-          { "who": "Confirm sponsorship first", "advice": "Nothing else matters until command sponsorship is approved; work it through your unit early." },
-          { "who": "On-base living", "advice": "On-base housing keeps you close to work, schools, and amenities; demand is high, so get on the list early." },
-          { "who": "Off-base in Songtan", "advice": "Songtan and the Pyeongtaek area offer apartments on the local economy; OHA offsets rent and utilities up to a ceiling." },
-          { "who": "Make the most of it", "advice": "Seoul, fast trains, and budget flights make Korea a launchpad for travel across Asia, and Camp Humphreys' amenities are close by." }
+          {
+            "who": "Confirm sponsorship first",
+            "advice": "Nothing else matters until command sponsorship is approved; work it through your unit early."
+          },
+          {
+            "who": "On-base living",
+            "advice": "On-base housing keeps you close to work, schools, and amenities; demand is high, so get on the list early."
+          },
+          {
+            "who": "Off-base in Songtan",
+            "advice": "Songtan and the Pyeongtaek area offer apartments on the local economy; OHA offsets rent and utilities up to a ceiling."
+          },
+          {
+            "who": "Make the most of it",
+            "advice": "Seoul, fast trains, and budget flights make Korea a launchpad for travel across Asia, and Camp Humphreys' amenities are close by."
+          }
         ]
       },
-      "source": { "label": "Osan Air Base (official)", "url": "https://www.osan.af.mil/" },
+      "source": {
+        "url": "https://www.osan.af.mil/",
+        "label": "Osan Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access and in-processing are handled through the installation, and overseas access rules differ from stateside bases. You will need status documents under the U.S.-Korea SOFA.",
-        "Confirm the current visitor and access requirements on the official Osan AB site before you arrive."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Osan Air Base (official)", "url": "https://www.osan.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.osan.af.mil/",
+        "label": "Osan Air Base (official)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing & OHA",
       "type": "prose",
       "data": [
-        "Command-sponsored families choose between on-base government housing and renting off base in Songtan and the surrounding Pyeongtaek area. On-base housing is convenient and in demand.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH for those living off base, individualized by rank, dependents, and actual rent up to a ceiling. The Housing Office assigns on-base housing and helps with off-base rentals."
+        "Housing office: Housing Management Office, Building 600, Room 101 (first floor), Osan AB, Pyeongtaek South Korea 459-122 (011-82-505-784-1840)."
       ],
-      "source": { "label": "Osan Air Base (official)", "url": "https://www.osan.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=osan-air-base/program-service=8",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Osan Air Base: contacts, housing office (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
+      "title": "Schools",
+      "type": "prose",
       "data": [
         "Osan American Elementary School (K thru 5th grade and Osan American Middle school (6th-8th grade) and Osan American High School (9th-12th grade) are located on base."
       ],
-      "type": "prose",
-      "title": "Schools",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/osan-air-base/education/education",
         "label": "MilitaryINSTALLATIONS (Defense Department), Osan Air Base: education (read 2026-11-23)"
@@ -98,62 +137,220 @@
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "51st Medical Group (Osan Clinic)",
-        "Care": "Outpatient primary and specialty care; inpatient care referred to Brian D. Allgood Army Community Hospital at Camp Humphreys or host-nation facilities",
-        "Coverage": "TRICARE Overseas"
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "Osan Air Base (official)", "url": "https://www.osan.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+        "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Osan Commissary (DeCA)",
-        "Exchange": "Osan Exchange (AAFES / BX)"
+        "Exchange": "Osan Exchange (AAFES / BX)",
+        "Commissary": "Osan Commissary (DeCA)"
       },
-      "source": { "label": "Osan Air Base (official)", "url": "https://www.osan.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=osan-air-base/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Osan Air Base: contacts, commissary (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/osan-air-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Osan Air Base: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."],
+        "intro": [
+          "An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining unit before you plan anything." },
-          { "title": "Get no-fee passports and SOFA documents", "text": "Apply for no-fee passports for family members and the U.S.-Korea SOFA documents that let you live in-country. Tourist passports are separate." },
-          { "title": "Line up lodging and a sponsor", "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA)." },
-          { "title": "Plan household goods and your vehicle", "text": "Overseas shipments go by sea with weight limits, and there are rules on shipping a vehicle. Confirm what you can bring and the timelines." },
-          { "title": "Register the kids with DoDEA", "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations." },
-          { "title": "Set up TRICARE Overseas", "text": "Enroll in TRICARE Overseas and get a primary care manager at the 51st Medical Group clinic." }
+          {
+            "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining unit before you plan anything.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Apply for no-fee passports for family members and the U.S.-Korea SOFA documents that let you live in-country. Tourist passports are separate.",
+            "title": "Get no-fee passports and SOFA documents"
+          },
+          {
+            "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA).",
+            "title": "Line up lodging and a sponsor"
+          },
+          {
+            "text": "Overseas shipments go by sea with weight limits, and there are rules on shipping a vehicle. Confirm what you can bring and the timelines.",
+            "title": "Plan household goods and your vehicle"
+          },
+          {
+            "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations.",
+            "title": "Register the kids with DoDEA"
+          },
+          {
+            "text": "Enroll in TRICARE Overseas and get a primary care manager at the 51st Medical Group clinic.",
+            "title": "Set up TRICARE Overseas"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "SCHOOL AGE PROGRAM (SAP), Bldg. 213, APO, AP 96278-2065",
+        "About the programs": "The Osan CDC (Building 213) cares for children 6 weeks to 5 years, full time, with hourly care when space allows. Family Child Care providers care for children 2 weeks to 12 years in their homes, no more than 6 at a time",
+        "Child Development Center": "Child Development Center, Osan AB, Bldg 213, Pyeongtaek South Korea 96278"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=osan-air-base/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/osan-air-base/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/osan-air-base/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Osan AB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program Manager, Professional Development Center (Bldg. 788), APO South Korea 96278-2065",
+        "EFMP enrollment": "EFMP Medical, Building 777, Hospital, Pyeongtaek South Korea",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, Osan AB, Pyeongtaek City South Korea 459-122"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=osan-air-base/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=osan-air-base/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=osan-air-base/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All pets must be registered at the installation Veterinary Treatment Facility within 10 days of arriving in Korea. Military VTF care in Korea is limited to routine preventive and surgical care, with no emergency care, and civilian clinics are few in some areas. If you are assigned housing in a pet-restricted area, you may have to send your pets back to the United States.",
+        "Osan lodging has eight pet-friendly rooms, and the Osan Boarding Kennels take dogs and cats with current vaccination records (kennel cough for dogs). The directory strongly advises completing Korea's import paperwork before travel, because a pet placed in quarantine stays there at the owner's expense."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/osan-air-base/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Osan AB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/osan-air-base/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Osan AB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Management Office: 011-82-505-784-1840",
+        "School liaison": "School Liaison Program Manager: 011-82-505-784-0290",
+        "Family support center": "Military and Family Readiness Center: 011-82-505-784-5440",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 011-82-505-784-1666"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=osan-air-base/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's based at Osan?", "a": "Headquarters Seventh Air Force and the 51st Fighter Wing (A-10s and F-16s), the most forward-deployed permanently based wing in the Air Force." },
-        { "q": "Why does command sponsorship matter?", "a": "It's official approval for your family to accompany you at government expense. It unlocks on-base housing, DoDEA schools, the commissary, and benefits. Without it, a Korea tour is typically unaccompanied. Confirm it early." },
-        { "q": "Where do families live?", "a": "On-base housing is convenient and in demand; many also rent off base in Songtan and the Pyeongtaek area with OHA. The Army's Camp Humphreys and its amenities are close by." },
-        { "q": "Do I get BAH here?", "a": "No. Overseas you receive OHA (for off-base rentals) instead of BAH, individualized by rank, dependents, and actual rent up to a ceiling. On-base housing is government-provided." }
+        {
+          "a": "Headquarters Seventh Air Force and the 51st Fighter Wing (A-10s and F-16s), the most forward-deployed permanently based wing in the Air Force.",
+          "q": "What's based at Osan?"
+        },
+        {
+          "a": "It's official approval for your family to accompany you at government expense. It unlocks on-base housing, DoDEA schools, the commissary, and benefits. Without it, a Korea tour is typically unaccompanied. Confirm it early.",
+          "q": "Why does command sponsorship matter?"
+        },
+        {
+          "a": "On-base housing is convenient and in demand; many also rent off base in Songtan and the Pyeongtaek area with OHA. The Army's Camp Humphreys and its amenities are close by.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "No. Overseas you receive OHA (for off-base rentals) instead of BAH, individualized by rank, dependents, and actual rent up to a ceiling. On-base housing is government-provided.",
+          "q": "Do I get BAH here?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Seoul (Gyeongbokgung Palace)", "category": "Day trip", "blurb": "Korea's capital, with palaces, food, and shopping, about an hour north.", "maps_query": "Gyeongbokgung Palace, Seoul South Korea" },
-        { "name": "Songtan Entertainment District", "category": "Food & shopping", "blurb": "The lively district just outside Osan's main gate.", "maps_query": "Songtan, Pyeongtaek South Korea" },
-        { "name": "Everland", "category": "Family", "blurb": "Korea's largest theme park, in nearby Yongin.", "maps_query": "Everland, Yongin South Korea" },
-        { "name": "Korean Folk Village", "category": "History", "blurb": "A living-history village of traditional Korean life, in Yongin.", "maps_query": "Korean Folk Village, Yongin South Korea" }
-      ]
+        {
+          "name": "Seoul (Gyeongbokgung Palace)",
+          "blurb": "Korea's capital, with palaces, food, and shopping, about an hour north.",
+          "category": "Day trip",
+          "maps_query": "Gyeongbokgung Palace, Seoul South Korea"
+        },
+        {
+          "name": "Songtan Entertainment District",
+          "blurb": "The lively district just outside Osan's main gate.",
+          "category": "Food & shopping",
+          "maps_query": "Songtan, Pyeongtaek South Korea"
+        },
+        {
+          "name": "Everland",
+          "blurb": "Korea's largest theme park, in nearby Yongin.",
+          "category": "Family",
+          "maps_query": "Everland, Yongin South Korea"
+        },
+        {
+          "name": "Korean Folk Village",
+          "blurb": "A living-history village of traditional Korean life, in Yongin.",
+          "category": "History",
+          "maps_query": "Korean Folk Village, Yongin South Korea"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

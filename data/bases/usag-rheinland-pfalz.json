@@ -4,10 +4,15 @@
   "name": "USAG Rheinland-Pfalz (Kaiserslautern)",
   "short_name": "Kaiserslautern (KMC)",
   "branch": "U.S. Army",
-  "states": ["Germany"],
-  "region": "OCONUS",
+  "states": [
+    "Germany"
+  ],
   "tagline": "The Army side of the Kaiserslautern Military Community, the largest U.S. military community outside the United States.",
-  "coords": { "lat": 49.44, "lng": 7.77, "label": "Kaiserslautern, Germany" },
+  "coords": {
+    "lat": 49.44,
+    "lng": 7.77,
+    "label": "Kaiserslautern, Germany"
+  },
   "tz": "Europe/Berlin",
   "last_full_review": "2026-06-26",
   "_note": "True OCONUS (Germany). OHA housing, DoDEA Europe schools, command-sponsorship/SOFA notes, no BAH/RentCast/SchoolDigger/rent-buy. USAG Rheinland-Pfalz runs the Army side of the Kaiserslautern Military Community (KMC) — the largest US military community OUTSIDE the US — incl. Kleber, Panzer, Daenner, Pulaski barracks, Sembach, and Landstuhl Regional Medical Center (the biggest US hospital overseas). Pairs with Ramstein AB (AF side; already in app). Medical: Landstuhl Regional Medical Center. DoDEA Europe (Kaiserslautern district: Landstuhl, Ramstein, Kaiserslautern, Sembach, Vogelweh). Facts verified from official sources (home.army.mil/rheinland-pfalz, TRICARE/Landstuhl, DoDEA Europe, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -17,15 +22,14 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Army (Army side of a large joint community)",
-        "Location": "Kaiserslautern, Rhineland-Palatinate, Germany",
-        "Role": "Army garrison anchoring the Kaiserslautern Military Community (KMC)",
-        "Distinction": "The largest U.S. military community outside the United States",
-        "Includes": "Kleber, Panzer, Daenner, Pulaski barracks, Sembach, and Landstuhl Regional Medical Center",
-        "Note": "Pairs with Ramstein Air Base (the Air Force side)"
+        "Branch": "U.S. Army",
+        "Directory address": "Kleber Kaserne Kaiserslautern Germany 67657"
       },
-      "source": { "label": "USAG Rheinland-Pfalz (official)", "url": "https://home.army.mil/rheinland-pfalz/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: installation page (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "mission",
@@ -35,27 +39,45 @@
         "U.S. Army Garrison Rheinland-Pfalz runs the Army side of the Kaiserslautern Military Community (KMC), the largest U.S. military community outside the United States. It spans several kasernes plus Sembach and is home to Landstuhl Regional Medical Center, the biggest American hospital overseas and the key evacuation hub for the region.",
         "Together with neighboring Ramstein Air Base, it forms a massive, well-resourced American community in western Germany, with everything families need and the rest of Europe close by."
       ],
-      "source": { "label": "USAG Rheinland-Pfalz (official)", "url": "https://home.army.mil/rheinland-pfalz/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://home.army.mil/rheinland-pfalz/",
+        "label": "USAG Rheinland-Pfalz (official) (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "kmc_decision",
       "title": "A Big German Community: On-Post vs. the Economy",
       "type": "killer",
       "data": {
-        "subtitle": "KMC is huge and well-resourced, so you have lots of options. The main choice is on-post housing versus renting 'on the economy' in a German town with OHA.",
         "intro": [
           "Because KMC is so large, there's a deep menu of housing, schools, and services. Most families come command-sponsored and choose between on-post housing and renting on the German economy with the Overseas Housing Allowance (OHA).",
           "On post is the simplest, most American option; living on the economy in the surrounding towns and villages offers a richer German experience and often more space, balanced against a German lease and the language."
         ],
+        "subtitle": "KMC is huge and well-resourced, so you have lots of options. The main choice is on-post housing versus renting 'on the economy' in a German town with OHA.",
         "recommendations": [
-          { "who": "Easiest transition", "advice": "On-post housing across the KMC kasernes keeps you near schools and services, ideal for a first overseas tour." },
-          { "who": "Full immersion", "advice": "Renting in the Kaiserslautern-area towns and villages offers the real German experience, with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns on-post housing and must approve economy rentals, and helps with leases and OHA, so start there." },
-          { "who": "Lean on KMC", "advice": "As the largest overseas community, KMC has extensive commissaries, exchanges, schools, and medical (Landstuhl); few overseas tours are this well-resourced." }
+          {
+            "who": "Easiest transition",
+            "advice": "On-post housing across the KMC kasernes keeps you near schools and services, ideal for a first overseas tour."
+          },
+          {
+            "who": "Full immersion",
+            "advice": "Renting in the Kaiserslautern-area towns and villages offers the real German experience, with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns on-post housing and must approve economy rentals, and helps with leases and OHA, so start there."
+          },
+          {
+            "who": "Lean on KMC",
+            "advice": "As the largest overseas community, KMC has extensive commissaries, exchanges, schools, and medical (Landstuhl); few overseas tours are this well-resourced."
+          }
         ]
       },
-      "source": { "label": "USAG Rheinland-Pfalz (official)", "url": "https://home.army.mil/rheinland-pfalz/" },
+      "source": {
+        "url": "https://home.army.mil/rheinland-pfalz/",
+        "label": "USAG Rheinland-Pfalz (official)"
+      },
       "verified": "2026-06-26"
     },
     {
@@ -63,22 +85,35 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Access follows U.S. and host-nation (SOFA) rules. Visitors without a DoD ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements can be stricter and change with force-protection levels, so confirm the current details on the official USAG Rheinland-Pfalz site before you go."
+        "Proper Military identification is required for entrance."
       ],
-      "source": { "label": "USAG Rheinland-Pfalz (official)", "url": "https://home.army.mil/rheinland-pfalz/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-rheinland-pfalz",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: in depth overview (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "housing",
       "title": "Housing (On-Post & OHA)",
       "type": "prose",
       "data": [
-        "KMC has on-post family housing across its kasernes, and many families rent on the German economy in the Kaiserslautern area, receiving the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns on-post housing and must approve economy rentals; it also helps with leases, utilities, and OHA. Start there as soon as you have orders."
+        "Government housing is provided to service members who meet the appropriate criteria.",
+        "The military family housing installations are located on Ramstein, Landstuhl and Vogelweh all within a 15-to-30-minute drive of each other.",
+        "Single soldiers E-7 and above are required to go to the KMC Housing Office for their housing needs.",
+        "Housing office: Housing Office - Vogelweh, Vogelweh, Building 220, Kaiserslautern Germany 67663."
       ],
-      "source": { "label": "USAG Rheinland-Pfalz (official)", "url": "https://home.army.mil/rheinland-pfalz/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: housing (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: contacts, housing office (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "schools",
@@ -88,70 +123,257 @@
         "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools across the Kaiserslautern district (including Landstuhl, Ramstein, Kaiserslautern, Sembach, and Vogelweh), serving students from elementary through high school.",
         "Confirm current schools, boundaries, and registration through DoDEA Europe and the garrison, and bring records and immunizations when you register."
       ],
-      "source": { "label": "DoDEA Europe (official)", "url": "https://www.dodea.edu/europe" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: education (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Landstuhl Regional Medical Center",
-        "Care": "The largest U.S. military hospital overseas, with full inpatient, specialty, and emergency care, plus the region's medical-evacuation hub",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "Kleber Health Clinic, Building 3287, Kleber Kaserne, Kaiserslautern Germany 67657",
+        "Hospital": "Landstuhl Regional Medical Center, Building 3765, Dr. Hitzelberger Strausse, Landstuhl Germany 66849",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "Landstuhl Regional Medical Center (official)", "url": "https://landstuhl.tricare.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: contacts, hospitals and clinics (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Kaiserslautern-area commissaries (DeCA)",
-        "Exchange": "Kaiserslautern Military Community Center (KMCC) Exchange (AAFES) — one of the largest overseas"
+        "Exchange": "Ramstein Main Exchange, Building 3336, Kindsbacher Str 43, Ramstein Germany 66887",
+        "Commissary": "Ramstein Commissary, Building 1200, Ramstein-Miesenbach Germany 66887"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: contacts, commissary (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Rheinland-Pfalz Kaiserslautern Military Community: contacts, exchanges (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS to Germany has extra steps beyond a stateside move. KMC is large and well-resourced, which helps. Get these sorted early."],
+        "intro": [
+          "An overseas PCS to Germany has extra steps beyond a stateside move. KMC is large and well-resourced, which helps. Get these sorted early."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose on-post housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Handle SOFA, license, and vehicle", "text": "Get your USAREUR driver's license, register or ship your vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA Kaiserslautern-district schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program; Landstuhl Regional Medical Center anchors care for the whole region." }
+          {
+            "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose on-post housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Get your USAREUR driver's license, register or ship your vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport.",
+            "title": "Handle SOFA, license, and vehicle"
+          },
+          {
+            "text": "Register with the DoDEA Kaiserslautern-district schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program; Landstuhl Regional Medical Center anchors care for the whole region.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care 1": "Landstuhl School Age Center, Building 3851, Landstuhl Post (Wilson Barracks), Landstuhl Germany 66849",
+        "School Age Care 2": "Sembach School Age Center, Building 66, Sembach Germany 67681",
+        "School Age Care 3": "Child Development Center, School Age Program, Building 1028, Vogelweh Housing, Florida Loop, Kaiserslautern Germany 67661",
+        "About the programs": "Army Child and Youth Services in Kaiserslautern runs five Child Development Centers (Kleber Kaserne, two at Landstuhl, Miesau Army Depot and Sembach Kaserne) and School Age Programs at Landstuhl and Sembach; the Air Force runs its own centers in the KMC. CDCs are NAEYC accredited and School Age Centers COA accredited. Register first with Parent Central Services, Building 162, Rhine Ordnance Barracks",
+        "Child Development Center 1": "Child Development Center - Kapaun Barracks, Building 2785, Kapaun Barracks, Kaiserslautern Germany 67661",
+        "Child Development Center 2": "Landstuhl CDC 1, Building 93802, Landstuhl Post (Wilson Barracks), Landstuhl Germany 66849",
+        "Child Development Center 3": "Child Developmental Center, 2-5 yrs, Building 1029, Vogelweh, Kaiserslautern Germany 67661"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care (read 2026-12-04)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, USAG Rheinland-Pfalz child care (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Office, Building 162, Rhine Ordnance Barracks (ROB), Kaiserslautern Germany 67663",
+        "EFMP enrollment": "Landsthul Clinic- EFMP Enrollment, Building 3724, Kaiserslautern Germany 67657",
+        "EFMP family support": "ACS Exceptional Family Member Program (EFMP), Kleber Kaserne, Building 3210, 2nd Floor, Kaiserslautern Germany 67657"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Once your pet arrives, register it with the Veterinary Medical Center Europe, Building 2928, Pulaski Barracks; registration can be done by email with a CAC, and you must register before you can book an appointment. The clinic gives you a list of host-nation veterinarian specialists: pick one ahead of time for emergencies.",
+        "Military family housing residents may keep no more than two pets of any weight, or three with a combined weight under 150 pounds, registered with the base veterinarian and current on rabies. Pit Bull, American Staffordshire Terrier, Staffordshire Bull Terrier, Rottweiler, Doberman Pinscher, Chow, wolf hybrids, Bandog and Tosa Inu, and their crosses, are prohibited in family housing. Ramstein lodging has pet-friendly rooms (two pets per room); Vogelweh and Landstuhl lodging do not.",
+        "Germany is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz/moving/shipping-pets",
+        "label": "Military OneSource installation directory, USAG Rheinland-Pfalz shipping pets (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz/housing/housing",
+          "label": "Military OneSource installation directory, USAG Rheinland-Pfalz housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-rheinland-pfalz/housing/temporary-housing",
+          "label": "Military OneSource installation directory, USAG Rheinland-Pfalz temporary housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-04)"
+        },
+        {
+          "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+          "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23) (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office - Vogelweh: 06-315-36-6671",
+        "School liaison": "School Liaison Office: 061-11-43-541-9061",
+        "Clinic or hospital": "Landstuhl Regional Medical Center: 06-3719-464-4100",
+        "Family support center": "Army Family Team Building (AFTB) - Kleber Kaserne: 061-11-43-541-9000",
+        "ID card office (DEERS / RAPIDS)": "ID Card Processing - Kleber Kaserne: 061-11-42-541-1019"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-rheinland-pfalz/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Kaiserslautern?", "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-post housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables." },
-        { "q": "What is KMC?", "a": "The Kaiserslautern Military Community, the largest U.S. military community outside the United States. USAG Rheinland-Pfalz runs the Army side; Ramstein Air Base is the Air Force side." },
-        { "q": "Where do families live?", "a": "Either in on-post housing across the KMC kasernes or on the German economy in the Kaiserslautern area using OHA." },
-        { "q": "What about medical?", "a": "Landstuhl Regional Medical Center, the largest U.S. military hospital overseas, anchors care for the region." }
+        {
+          "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-post housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables.",
+          "q": "Do I get BAH at Kaiserslautern?"
+        },
+        {
+          "a": "The Kaiserslautern Military Community, the largest U.S. military community outside the United States. USAG Rheinland-Pfalz runs the Army side; Ramstein Air Base is the Air Force side.",
+          "q": "What is KMC?"
+        },
+        {
+          "a": "Either in on-post housing across the KMC kasernes or on the German economy in the Kaiserslautern area using OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Landstuhl Regional Medical Center, the largest U.S. military hospital overseas, anchors care for the region.",
+          "q": "What about medical?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Kaiserslautern old town", "category": "In town", "blurb": "A lively German city with markets, dining, and football (1. FC Kaiserslautern).", "maps_query": "Kaiserslautern, Germany" },
-        { "name": "Mosel & Rhine wine regions", "category": "Outdoors", "blurb": "Riverside vineyards, castles, and villages within driving distance.", "maps_query": "Mosel Valley, Germany" },
-        { "name": "Trier / Luxembourg / France", "category": "Day trip", "blurb": "Germany's oldest city, plus Luxembourg and France close to the west.", "maps_query": "Trier, Germany" },
-        { "name": "Heidelberg", "category": "Day trip", "blurb": "A famously beautiful castle-and-river city to the east.", "maps_query": "Heidelberg, Germany" }
-      ]
+        {
+          "name": "Kaiserslautern old town",
+          "blurb": "A lively German city with markets, dining, and football (1. FC Kaiserslautern).",
+          "category": "In town",
+          "maps_query": "Kaiserslautern, Germany"
+        },
+        {
+          "name": "Mosel & Rhine wine regions",
+          "blurb": "Riverside vineyards, castles, and villages within driving distance.",
+          "category": "Outdoors",
+          "maps_query": "Mosel Valley, Germany"
+        },
+        {
+          "name": "Trier / Luxembourg / France",
+          "blurb": "Germany's oldest city, plus Luxembourg and France close to the west.",
+          "category": "Day trip",
+          "maps_query": "Trier, Germany"
+        },
+        {
+          "name": "Heidelberg",
+          "blurb": "A famously beautiful castle-and-river city to the east.",
+          "category": "Day trip",
+          "maps_query": "Heidelberg, Germany"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

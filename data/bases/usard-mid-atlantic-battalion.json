@@ -13,7 +13,6 @@
     "lng": -74.3637,
     "label": "Lakehurst, NJ"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "NJ204"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-mid-atlantic-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-mid-atlantic-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Mid-Atlantic Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,55 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates, on-base housing or healthcare. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Nearest exchanges": "Joint Base McGuire-Dix-Lakehurst, Picatinny Arsenal and Naval Weapons Station Earle (the directory says so)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-mid-atlantic-battalion",
+        "label": "Military OneSource installation directory, Mid-Atlantic Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Child Development Center - Fort Dix, 1188 Juliustown Road, Fort Dix, NJ 08640"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-mid-atlantic-battalion/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Family support center": "Soldier & Family Assistance Program Manager: 1-800-790-0963",
+        "ID card office (DEERS / RAPIDS)": "I.D. Card Section - Dix: 609-754-4677"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-mid-atlantic-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +96,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NJ204",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NJ204"
       }
     },
     {
@@ -67,16 +114,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NJ",
-        "city": "Lakehurst"
+        "city": "Lakehurst",
+        "state": "NJ"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -73.7402,
     "label": "Saratoga Springs, NY"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,133 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it active duty population of approximately 3,200.",
         "Branch": "U.S. Navy",
         "Location": "Saratoga Springs, NY",
-        "Housing allowance area": "NY215",
-        "Size": "The official directory says it active duty population of approximately 3,200."
+        "Housing allowance area": "NY215"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Saratoga Springs: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-saratoga-springs",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Saratoga Springs: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Check in with your parent command first. Arriving staff and students of the Nuclear Power Training Unit report to its security office, open 24 hours a day, with PCS orders and in working uniform. Do not report to the Nuclear Power Training Unit site with family members.",
+        "The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, NSA Saratoga Springs check-in procedures"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Housing at Saratoga Springs was privatized in 2004 and is managed by Balfour Beatty Communities: 100 two-bedroom apartments on Quiet Harbor Road (some furnished, each with a detached one-car garage) and 50 two-bedroom and 50 three-bedroom townhouses on Dolphin/Bay Drive with fenced yards. All utilities except phone, cable and internet are included, within an electricity baseline.",
+        "The housing is open to all active-duty members, officer or enlisted, with or without dependents; members with families are assigned first. The Navy Housing Service Center, 26 Quiet Harbor Road, takes the applications; you can apply in advance, with your detachment date as your control date. Contact it before arriving if you need Exceptional Family Member accessible housing.",
+        "There are no barracks, temporary lodging, Navy Lodge or bachelor quarters on the installation. Single members may rent in the community, live in the privatized housing, or join the Single Sailor Program to rent one bedroom of a two-bedroom apartment. Book hotels early, especially mid-June to early September."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs/housing/housing",
+        "label": "Military OneSource installation directory, NSA Saratoga Springs housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs/housing/government-housing",
+          "label": "Military OneSource installation directory, NSA Saratoga Springs government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSA Saratoga Springs temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinics": "Military medical and dental care here is limited: assigned active-duty members are seen at the Navy medical and dental branch clinics off base in Saratoga Springs",
+        "Families": "Enroll in TRICARE Prime or change your primary care manager soon after arrival; urgent care clinics in town are affiliated with Saratoga Hospital",
+        "Pharmacy": "Open to family members and retirees in Saratoga Springs",
+        "TRICARE region": "East (tricare.mil lists New York in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs/health/health-care",
+        "label": "Military OneSource installation directory, NSA Saratoga Springs health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "Saratoga Springs Commissary (DeCA), Building 117, 19 JF King Dr., Saratoga Springs"
+      },
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations/saratoga-springs",
+        "label": "DeCA, Saratoga Springs commissary store page"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Every dog kept in New York State for more than 30 days must be licensed in the town, city or village where it lives. There is no quarantine requirement, and there are no veterinary services on the installation."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-saratoga-springs/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSA Saratoga Springs shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Housing Service Center: 518-886-0200",
+        "Clinic or hospital": "Navy Branch Health Clinic: 518-583-5300",
+        "Family support center": "Fleet and Family Support Center: 518-886-0200",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing / Saratoga Springs: 518-886-0200"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-saratoga-springs/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +158,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NY215",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NY215"
       }
     },
     {
@@ -68,16 +176,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NY",
-        "city": "Saratoga Springs"
+        "city": "Saratoga Springs",
+        "state": "NY"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

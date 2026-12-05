@@ -13,7 +13,6 @@
     "lng": -83.1943,
     "label": "Moody AFB, GA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,229 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 4,499 military members; ~5,500 military and civilian.",
         "Branch": "U.S. Air Force",
         "Location": "Moody AFB, GA",
-        "Housing allowance area": "GA081",
-        "Size": "The official directory says it about 4,499 military members; ~5,500 military and civilian."
+        "Housing allowance area": "GA081"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/moody-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/moody-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Moody AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/moody-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Moody AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Welcome/Visitors Center at Building 16, 9320 Davidson Road. It gives no visitor pass rules for Moody AFB.",
+        "On arrival, sign in at the Military Personnel Section (building 105) during duty hours; after duty hours, contact your unit sponsor. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/moody-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Moody AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Privatized family housing on Moody AFB has homes for officers and enlisted members of all ranks, with two private owners: Hunt Military Communities and Balfour Beatty Communities. The neighborhoods are Magnolia Grove, Quiet Pines and Azalea Commons.",
+        "Start the housing process with the Housing Early Assistance Tool on the Air Force Housing website, and visit the Military Housing Office, Bldg. 320, 3131 Coney St, for help finding housing on or off base (it keeps rental listings on www.Homes.mil). Dormitories: Building 547, 5350 Berger.",
+        "Temporary lodging at the Moody Inn is limited, so reserve in advance; reservations are first come, first served, and if there is no room on base you are referred to a hotel downtown. Members traveling with children should ask about the temporary lodging facilities (family units)."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/moody-afb/housing/housing",
+        "label": "Military OneSource installation directory, Moody AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/moody-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Moody AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "23rd Medical Group, just inside the north gate: a primary care facility with no emergency services; the directory's contact card is the Flight Medicine Clinic, Building 899, 3278 Mitchell Boulevard",
+        "Dental": "For assigned active-duty members: exams, hygiene, operative, endodontic, periodontal, TMJ pain and oral surgery",
+        "Pharmacy": "Main Pharmacy in the main clinic building; Refill Pharmacy at the Main Base Exchange",
+        "Emergencies": "Call 911; base ambulances respond only to emergencies on Moody AFB and take patients to a local hospital",
+        "TRICARE region": "East (tricare.mil lists Georgia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/moody-afb/health/health-care",
+        "label": "Military OneSource installation directory, Moody AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES exchange, Building 904, 4343 George Street, Moody AFB, GA 31699",
+        "Shoppette": "Base Shoppette (AAFES), 7277 Robbins Road",
+        "Commissary": "Commissary, Building 902, 4333 George Street, Moody AFB, GA 31699"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Waiting list": "Some age groups may have a waiting list",
+        "School Age Care": "The directory's School Age Care contact is the Family Member Program Flight, Building 1804, 1804 Prewitte Street",
+        "Family Child Care": "Homes in base housing and affiliated off-base homes offering evening, weekend, swing and midnight shift care, care for infants, school-age children and children with special needs; call it first for immediate needs",
+        "Child Development Center": "Building 210, 3103 Robinson Road: ages 6 weeks to 5 years, full-day care, hourly care and a Pre-Kindergarten program with Georgia's Bright from the Start (for children turning four by September 1); for active duty, DoD civilians, reservists on duty and DoD contractors"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/moody-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Moody AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 400, 5091 Gardner Street",
+        "EFMP enrollment": "Medical - EFMP Enrollment, Building 900, 3278 Mitchell Blvd",
+        "EFMP family support": "EFMP - Family Support, Military and Family Readiness Center, Building 404, 4851 Burrell Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "If you will live on base, tell Moody Family Housing which veterinarian your pet is registered with; pets in privatized housing must be registered with the base veterinary clinic (Veterinary Care Clinic, Building 111, 4997 Burrell Street). Pets need an annual rabies vaccination, and there is a leash law for dogs and cats. On-base housing has other pet restrictions; ask the Housing Office.",
+        "Georgia has no quarantine period. The Moody Inn accepts only cats and dogs, in a limited number of pet-friendly rooms, and prohibits aggressive dog breeds (list on request); house pets may also be accepted at Grassy Pond Recreation Park. Most airlines will not take pets in summer unless they fit in the cabin."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/moody-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Moody AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/moody-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Moody AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 229-257-4417",
+        "School liaison": "School Liaison: 229-257-4380",
+        "Visitor center": "Welcome /Visitors Center: 229-257-4443",
+        "Clinic or hospital": "Flight Medicine Clinic: 229-257-2778",
+        "Family support center": "Military and Family Readiness Center: 229-257-3333",
+        "ID card office (DEERS / RAPIDS)": "MPS Customer Service: 229-257-4660"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=moody-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +254,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA GA081",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA GA081"
       }
     },
     {
@@ -68,16 +272,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "GA",
-        "city": "Moody AFB"
+        "city": "Moody AFB",
+        "state": "GA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -74.541,
     "label": "Picatinny Arsenal, NJ"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,237 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 100 military, 6,000 civilians and contractors.",
         "Branch": "U.S. Army",
         "Location": "Picatinny Arsenal, NJ",
-        "Housing allowance area": "NJ202",
-        "Size": "The official directory says it about 100 military, 6,000 civilians and contractors."
+        "Housing allowance area": "NJ202"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Picatinny Arsenal: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/picatinny-arsenal",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Picatinny Arsenal: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory's directions end at the Picatinny Main Gate entrance. The Welcome/Visitors Center is in Building 1136, Parker Avenue; the directory also lists the Mount Hope Gate and a Truck Gate.",
+        "All active-duty military assigned to Picatinny, or asking to live there, should contact the Military Personnel Directorate before arriving and report there (Building 3225) on arrival, in duty uniform with leave form and orders. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, Picatinny Arsenal check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/picatinny-arsenal",
+          "label": "Military OneSource installation directory, Picatinny Arsenal in-depth overview (directions)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing on Picatinny Arsenal has been privatized since 2006 and is run by Balfour Beatty Communities (office at 117A Farley Avenue). Contact Balfour Beatty as soon as you have orders. All incoming service members in-process at the housing office on arrival; homes are assigned from a waiting list by the date you finished out-processing at your last post. Exceptional family member housing is provided by Balfour Beatty.",
+        "Picatinny has no housing for single service members; the Housing Services Office helps them find housing in the local communities and keeps a list of real estate agents. The directory calls the area around Wharton and Dover a high-cost area with limited military resources.",
+        "Temporary stays are in MWR Recreational Lodging (apartments, a guest house and log cabins, some pet friendly), booked by email, first come, first served, for up to 30 days; service members on PCS orders may request up to 120 days ahead."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/housing/government-housing",
+        "label": "Military OneSource installation directory, Picatinny Arsenal government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/housing/housing",
+          "label": "Military OneSource installation directory, Picatinny Arsenal housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Picatinny Arsenal temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Active duty use civilian dentists under the Tri-Service Remote Dental Program, or Saunders Dental Clinic at West Point; families use the TRICARE Dental Program",
+        "On the arsenal": "No clinic and no medical services, and no active-duty sick call; Picatinny is a TRICARE Prime Remote location, and family members living with the sponsor enroll in Prime Remote",
+        "TRICARE region": "East (the directory and tricare.mil list New Jersey in the East Region)",
+        "Nearest hospital": "St. Clare's Hospital, Dover, NJ (civilian)",
+        "Military hospital": "Keller Army Community Hospital, 900 Washington Road, West Point, NY; its pharmacy, about an hour and a half away, fills prescriptions at no cost"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/health/health-care",
+        "label": "Military OneSource installation directory, Picatinny Arsenal health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Post Exchange, Bldg 3324, Belt Road, Picatinny Arsenal, NJ 07806",
+        "Commissary": "Picatinny Arsenal Commissary (DeCA), Main Road, Picatinny Arsenal, NJ 07806 (the directory card says Bldg 3325; DeCA's store page says Building 3323)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/picatinny-arsenal",
+          "label": "DeCA, Picatinny Arsenal commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Respite care": "Free respite child care each month for each eligible child",
+        "Who may use it": "Children of military and civilian employees at Picatinny Arsenal; a place on the waiting list does not guarantee care",
+        "School Age Care": "Youth Center, Building 3228, Blacksmith Road: before and after school and break care for ages 5 to 12, and a 9-week summer camp",
+        "Family Child Care": "Care in trained providers' homes on post, infants to school age",
+        "Child Development Center": "Picatinny CDC (the child care page says Building 175; the directory card lists Schrader Avenue, Building 3156): full-day, hourly and part-day preschool care for children 6 weeks to 5 years; NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Picatinny Arsenal child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP": "Enrollment/EFMP and EFMP Family Support, Picatinny Arsenal Community Readiness & Support Center, Building 3225, Farley Avenue & Buffington Road",
+        "Housing": "Exceptional family member housing is provided by Balfour Beatty Communities",
+        "School liaison": "School Liaison Officer, Buildings 3156 (Schrader Road) and 3228 (Blacksmith Road)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/housing/government-housing",
+          "label": "Military OneSource installation directory, Picatinny Arsenal government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Family housing allows two pets per household (small caged animals such as birds, fish and hamsters do not count), and management must approve every pet. Exotic pets and these breeds are not allowed: Staffordshire Terrier, Pit Bull (American Pit Bull), Yankee Terrier, Rottweiler, Chow Chow, Presa Canario, Doberman Pinscher and trained guard dogs.",
+        "All pets at Picatinny must be registered with the local animal control agency (Rockaway Township, 65 Mount Hope Road) with proof of a current rabies vaccine; new residents license dogs and cats within 10 days. Bring the license information to the police station on post. There is no veterinary clinic or kennel on the arsenal; the directory's veterinary cards are the treatment facilities at West Point and on Fort Dix."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Picatinny Arsenal shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/picatinny-arsenal/housing/government-housing",
+          "label": "Military OneSource installation directory, Picatinny Arsenal government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Post Housing Office: 973-328-9229",
+        "School liaison": "School Liaison Officer: 973-724-5555",
+        "Visitor center": "Welcome/Visitors Center: 973-724-4951",
+        "Clinic or hospital": "Keller Army Community Hospital (KACH): 315-774-8900",
+        "Family support center": "Army Community Service: 973-724-7247",
+        "ID card office (DEERS / RAPIDS)": "ID Cards/DEERS: 973-724-3145"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=picatinny-arsenal/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +262,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NJ202",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NJ202"
       }
     },
     {
@@ -68,16 +280,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NJ",
-        "city": "Picatinny Arsenal"
+        "city": "Picatinny Arsenal",
+        "state": "NJ"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -106.0966,
     "label": "Holloman AFB, NM"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,230 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it approximately 14,000 people with military affiliation.",
         "Branch": "U.S. Air Force",
         "Location": "Holloman AFB, NM",
-        "Housing allowance area": "NM205",
-        "Size": "The official directory says it approximately 14,000 people with military affiliation."
+        "Housing allowance area": "NM205"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Holloman AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/holloman-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Holloman AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Visitor Reception Center at the Main Gate, Bldg 1. It gives no visitor pass rules for Holloman AFB. In-processing begins at your unit: on arrival, notify your sponsor or report to your Commander Support Staff. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Holloman AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base housing is privatized: Soaring Heights Communities runs it (https://hol.soaringheights.net/), and also rents a limited number of homes to unaccompanied personnel. The Military Housing Office and the Housing Referral Office are at 2300 Alamogordo Blvd; contact the referral office as soon as you know you are moving for help finding housing in the local community.",
+        "Unaccompanied Airmen E-1 to E-3, and E-4 with less than 3 years of service, live in unaccompanied housing with a private furnished room (Dormitory Management, Building 336, 791 Delaware Avenue); E-4s with more than 3 years and above move into the local community.",
+        "The temporary lodging facility has 30 family suites, on a space-available basis; members on PCS can reserve up to 30 days. Book well before you arrive; you do not need a hard copy of your orders to reserve."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb/housing/housing",
+        "label": "Military OneSource installation directory, Holloman AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Holloman AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "49th Medical Group, 280 David L. Goldfein Street: an ambulatory care clinic serving active duty and their dependents, then retirees and their dependents, in that order",
+        "Dental": "Active-duty members only; family members and retirees use local dentists that accept TRICARE Dental",
+        "Emergencies": "CHRISTUS Southern New Mexico (formerly Gerald Champion Regional Medical Center), 2669 N Scenic Dr., Alamogordo",
+        "TRICARE region": "West (the directory and tricare.mil both put Holloman / New Mexico in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb/health/health-care",
+        "label": "Military OneSource installation directory, Holloman AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES Base Exchange, Building 227, 551 4th Street, Holloman AFB, NM 88330",
+        "Shoppette": "Shoppette, Bldg 33, 733 First Street",
+        "Commissary": "Commissary (DeCA), Bldg 787, 751 New Mexico Ave, Holloman AFB, NM 88330"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care Program, Bldg 647, 226 Patterson Drive: before and after school care for Holloman Elementary and Middle School students (escorted to and from school), full-time care in summer and school holidays",
+        "Family Child Care": "DAF-certified providers care for up to six children, ages 2 weeks through 12 years, in their homes",
+        "Child Development Center": "Building 648, 220 Patterson Avenue: full-time care for ages 6 weeks to 5 years, NAEYC accredited; meals included. The directory says Building 650 is closed for renovation"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Holloman AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program, Bldg 224, Ste 251, 596 Fourth St.",
+        "EFMP enrollment": "Special Needs Coordinator - EFMP Enrollment, Building 23, 280 David L. Goldfein Street",
+        "EFMP family support": "Military and Family Readiness Center, Bldg. 788, 749 New Mexico Avenue"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Specific dog breeds are banned from base housing; ask Soaring Heights for its rules. All cats and dogs living on base must have a microchip, at registration or at the next vaccination. Register your pet with the Holloman Veterinary Treatment Facility (Bldg 649, 22 Yucca Avenue).",
+        "There is no animal quarantine in New Mexico and no kennel on Holloman AFB. The temporary lodging facility sets aside some rooms for families with pets (cats and dogs only, two at most, with current vaccination records), first come, first served."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/holloman-afb",
+        "label": "Military OneSource installation directory, Holloman AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Holloman AFB shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/holloman-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Holloman AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Management Office: 575-572-2285",
+        "School liaison": "School Liaison Program: 575-430-5102",
+        "Visitor center": "Visitor Reception Center: 575-572-4283",
+        "Clinic or hospital": "49th Medical Group: 575-572-2778",
+        "Family support center": "Military and Family Readiness Center: 575-572-7754",
+        "ID card office (DEERS / RAPIDS)": "49 Force Support Squadron: 575-572-7277"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=holloman-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +255,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NM205",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NM205"
       }
     },
     {
@@ -68,16 +273,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NM",
-        "city": "Holloman AFB"
+        "city": "Holloman AFB",
+        "state": "NM"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

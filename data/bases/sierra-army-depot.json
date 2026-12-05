@@ -1,0 +1,153 @@
+{
+  "slug": "sierra-army-depot",
+  "schema_version": "0.1",
+  "name": "Sierra Army Depot",
+  "short_name": "Sierra AD",
+  "branch": "U.S. Army",
+  "states": [
+    "CA"
+  ],
+  "tagline": "A remote Army depot in Herlong, northeastern California, about 60 miles north of Reno.",
+  "coords": {
+    "lat": 40.2024,
+    "lng": -120.123,
+    "label": "Herlong, CA"
+  },
+  "last_full_review": "2026-11-22",
+  "_note": "Written on 2026-11-22 by scripts/guides/write_gap_guides_a.py from the official pages named in each section (gap guides, Chris, decision card 2026-11-22 \"Add all 104\").",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Branch": "U.S. Army",
+        "Location": "Herlong, Lassen County, California: about 60 miles north of Reno, Nevada, and 35 miles south of Susanville",
+        "TRICARE region": "West Region (tricare.mil lists California in the West Region)",
+        "Housing allowance area": "ZZ800 (county cost group 800)"
+      },
+      "source": {
+        "url": "https://www.army.mil/article/219353/amid_army_housing_crisis_siad_tenants_report_no_issues",
+        "label": "Army.mil, Amid Army housing crisis, SIAD tenants report no issues (older), read through search results"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in?, read through search results"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "about_this_guide",
+      "title": "About this guide",
+      "type": "prose",
+      "data": [
+        "Sierra is a remote depot with a mostly civilian workforce. Its Army Community Service office works with the Herlong and Doyle school systems."
+      ],
+      "source": {
+        "url": "https://sierra.armymwr.com/directory",
+        "label": "Sierra Army Depot MWR, Directory, read through search results"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "An Army article from a few years ago says the depot has only one set of official military quarters (the commander's) and small barracks used as bachelor quarters.",
+        "The Skedaddle Inn and Lodge, a 12-room lodge just outside the depot gate, welcomes active duty and retired military, Guard and Reserve members, DoD employees with ID cards, family members and depot contract employees. It is pet friendly on special request."
+      ],
+      "source": {
+        "url": "https://www.army.mil/article/219353/amid_army_housing_crisis_siad_tenants_report_no_issues",
+        "label": "Army.mil, Amid Army housing crisis, SIAD tenants report no issues (older), read through search results"
+      },
+      "more_sources": [
+        {
+          "url": "https://sierra.armymwr.com/programs/lodging",
+          "label": "Sierra Army Depot MWR, Skedaddle Inn and Lodge (read directly)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request military child care through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for child development centers and school-age care.",
+        "School Age Center": "Building 145, Nevada Street, ages 6 to 12, before and after school and summer camp",
+        "Child Development Center": "147 Line Street, ages 6 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://sierra.armymwr.com/directory",
+        "label": "Sierra Army Depot MWR, Directory, read through search results"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Parent Central Services (Building 145)": "530-827-4768",
+        "Army Community Service (Building 144, 144 Susanville Road)": "530-827-4662"
+      },
+      "source": {
+        "url": "https://sierra.armymwr.com/directory",
+        "label": "Sierra Army Depot MWR, Directory, read through search results (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "bah",
+      "title": "BAH Calculator",
+      "type": "bah",
+      "data": {
+        "mha": "ZZ800",
+        "year": 2026,
+        "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+      },
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ZZ800 (county cost group 800), looked up for ZIP 96113 (Herlong, OpenStreetMap postcode for the depot)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "housing_costs",
+      "title": "Housing Costs",
+      "type": "realestate",
+      "data": {
+        "zip": "96113",
+        "label": "Herlong, CA"
+      }
+    },
+    {
+      "id": "schools_live",
+      "title": "Schools Near Base",
+      "type": "schools_live",
+      "data": {
+        "city": "Herlong",
+        "state": "CA"
+      }
+    }
+  ],
+  "_left_out": {
+    "pets": "Only the lodge's pet rule was found; it is in On-Base Housing.",
+    "shopping": "No exchange page was found; DeCA's store list (read 2026-11-22) has no commissary here.",
+    "healthcare": "No clinic page was found.",
+    "gates_access": "No visitor access page was found.",
+    "special_needs": "No EFMP office was found beyond Army Community Service.",
+    "on_base_housing/rates": "Lodge room rates are prices; left out."
+  },
+  "guide_kind": "sourced",
+  "coords_source": "approximate point on the depot at Herlong, Lassen County, from public maps (OpenStreetMap); not a survey point"
+}

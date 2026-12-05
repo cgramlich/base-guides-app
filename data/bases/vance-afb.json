@@ -13,7 +13,6 @@
     "lng": -97.9021,
     "label": "Enid, OK"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,220 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 1,200 active duty and Reserve military.",
         "Branch": "U.S. Air Force",
         "Location": "Enid, OK",
-        "Housing allowance area": "OK236",
-        "Size": "The official directory says it about 1,200 active duty and Reserve military."
+        "Housing allowance area": "OK236"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/vance-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/vance-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Vance AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/vance-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Vance AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Gott Road leads straight to the main gate: from US-81 entering Enid, turn onto Southgate Rd, then onto Gott Road. The directory lists the Vance Visitor Control Center at Building 72, 100 Gott Road.",
+        "Student pilots report first to Building 690, Room 34; permanent party members coordinate check-in with their sponsor and unit commander's support staff. The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/vance-afb",
+        "label": "Military OneSource installation directory, Vance AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/vance-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Vance AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Privatized family housing is The Landings (Family Housing Office, 4405 Lehr Street; www.vancefamilyhousing.com).",
+        "Unaccompanied first-duty-station officers and enlisted members must live in a base dorm unless the dorms are full: check with the dorm manager before you reserve privatized housing or sign an off-base lease.",
+        "If you will rent off base, report to the Housing Referral Office (Bldg 714, 426 Goad St) no later than your first duty day, and do not sign a lease until it has reviewed it; it also gives waivers for utility deposits and inspects rentals listed on Homes.mil. The directory says there is no longer on-base lodging at Vance AFB apart from five Vance Recreational Lodging suites; you may book an off-base hotel with no non-availability letter."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/vance-afb/housing/housing",
+        "label": "Military OneSource installation directory, Vance AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/vance-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Vance AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "71st Medical Group, Bldg 810, 527 Gott Road: care by appointment for active duty, their dependents, retirees and retirees' dependents; the base's only pharmacy is in the clinic",
+        "Dental": "Active-duty patients only; the TRICARE Service Center at the clinic has a list of local dentists",
+        "Hospitals": "No inpatient or emergency care at Vance; the two civilian hospitals downtown, Bass Integris Hospital and St Mary's Mercy Hospital, are both network facilities",
+        "TRICARE region": "West (tricare.mil lists Oklahoma in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/vance-afb/health/health-care",
+        "label": "Military OneSource installation directory, Vance AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Base Exchange / Military Clothing Sales / Shoppette, Bldg 415, 242 Field Street, Vance AFB, OK 73705",
+        "Commissary": "Commissary (DeCA), Bldg 410, 242 Field Street, Vance AFB, OK 73705"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "To enroll": "Current immunization record, AF Form 1181, school information for school-age care, diet and allergy statements from a physician, and a local emergency contact",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Center, Building 323, 323 McAffrey Avenue: after-school care for ages 5 to 12, and full days during school holidays and summer",
+        "Child Development Center": "Bldg 336, 334 Phillips St: ages 6 weeks to 5 years, NAEYC accredited; for military families, DoD families and contractors"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/vance-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Vance AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg 200, Room 209A, 400 Young Road",
+        "EFMP enrollment": "EFMP Enrollment, 71st Medical Group, Bldg 810, 527 Gott Road; the directory says registration is mandatory",
+        "EFMP family support": "Military and Family Readiness, Building 314, Suite 15, 446 McAffrey Avenue"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/vance-afb/health/health-care",
+          "label": "Military OneSource installation directory, Vance AFB health care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All dogs and cats over six months old in Enid need a city ID tag: submit a current rabies certificate to the Enid Police Department, 1200 South 10th Street.",
+        "There are no kennels on Vance AFB and the directory lists no veterinary clinic; research pet boarding in Enid before you arrive, and ask off-base hotels whether they accept pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/vance-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Vance AFB shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Referral Office: 580-213-7438",
+        "School liaison": "School Liaison: 580-213-6285",
+        "Visitor center": "Vance Visitor Control Center: 580-213-7410",
+        "Clinic or hospital": "71st Medical Group appointment desk: 580-213-7416",
+        "Family support center": "Military and Family Readiness: 580-213-6330",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 580-213-7500"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=vance-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +245,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OK236",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OK236"
       }
     },
     {
@@ -68,16 +263,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OK",
-        "city": "Enid"
+        "city": "Enid",
+        "state": "OK"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

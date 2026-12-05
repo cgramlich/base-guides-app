@@ -13,7 +13,6 @@
     "lng": -76.2377,
     "label": "Norfolk, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "VA298"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/mccs-hampton-roads"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/mccs-hampton-roads",
+        "label": "MilitaryINSTALLATIONS (Defense Department), MCCS Hampton Roads: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,66 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates, on-base housing or healthcare. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Nearby": "The directory notes a commissary and the Navy's largest Navy Exchange near Naval Station Norfolk, next to Camp Elmore",
+        "Exchange": "Elmore Marine Corps Exchange and Marine Mart, 1251 Yalu Street, Norfolk, VA (Camp Elmore)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mccs-hampton-roads/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mccs-hampton-roads/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MCCS Hampton Roads temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP office": "MCCS Hampton Roads Administration Building, 1100 Torgerson Road, Norfolk, VA; it also supports EFMP Marines stationed at Fort Lee",
+        "Help offered": "Case management, resources and referrals, review of IEPs, advocacy, help with TRICARE and other benefits, a lending library, a twice-yearly Special Needs Forum and monthly training",
+        "Who must enroll": "Enrollment is mandatory for active-duty Marines with a family member who has physical, emotional, developmental or intellectual needs (MCO P1754.4C)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mccs-hampton-roads/exceptional-family-member-program/exceptional-family-member-program",
+        "label": "Military OneSource installation directory, MCCS Hampton Roads EFMP"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mccs-hampton-roads/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/mccs-hampton-roads",
+          "label": "Military OneSource installation directory, MCCS Hampton Roads in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Family support center": "Marine Corps Family Team Building: 757-981-7812"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mccs-hampton-roads/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +107,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA298",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298"
       }
     },
     {
@@ -67,16 +125,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Norfolk"
+        "city": "Norfolk",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

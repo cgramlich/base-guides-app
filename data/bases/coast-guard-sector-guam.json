@@ -4,10 +4,15 @@
   "name": "Coast Guard Sector Guam",
   "short_name": "Guam (CG)",
   "branch": "U.S. Coast Guard",
-  "states": ["Guam"],
-  "region": "OCONUS",
+  "states": [
+    "Guam"
+  ],
   "tagline": "The Coast Guard's hub in the western Pacific, guarding Guam and the Mariana Islands.",
-  "coords": { "lat": 13.44, "lng": 144.66, "label": "Santa Rita, Guam" },
+  "coords": {
+    "lat": 13.44,
+    "lng": 144.66,
+    "label": "Santa Rita, Guam"
+  },
   "tz": "Pacific/Guam",
   "last_full_review": "2026-06-25",
   "_note": "Coast Guard Sector Guam (Guam, western Pacific). Region flagged OCONUS. Guam is a non-foreign OCONUS U.S. TERRITORY: NOT in the BAH file -> uses OHA (like NB Guam/Andersen already in app). So OHA/territory template (OHA housing, DoDEA Pacific Guam schools, no BAH/RentCast/SchoolDigger/rent-buy). Caribbean-equivalent in the Pacific: SAR + law enforcement across the Marianas. Medical: CG clinic + US Naval Hospital Guam + TRICARE. Facts verified from official sources (uscg.mil, TRICARE, DoDEA Pacific, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,15 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Coast Guard",
-        "Location": "Guam (western Pacific / Mariana Islands)",
-        "Role": "Coast Guard hub for the western Pacific",
-        "Mission": "Search and rescue, law enforcement, and port security across Guam and the Marianas",
-        "Status": "Guam is a U.S. territory; treated as an overseas tour (OHA, not BAH)",
-        "Setting": "Tropical Pacific island"
+        "Address": "1 Victor Pier, Santa Rita, GU 96915",
+        "Unit name": "U.S. Coast Guard Forces Micronesia / Sector Guam",
+        "Coast Guard district": "Oceania District (Pacific Area)"
       },
-      "source": { "label": "Coast Guard Sector Guam (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.pacificarea.uscg.mil/Our-Organization/Oceania-District/Oceania-District-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/",
+        "label": "U.S. Coast Guard Pacific Area: Coast Guard Forces Micronesia / Sector Guam unit page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +41,10 @@
         "Coast Guard Sector Guam is the service's hub in the western Pacific, running search and rescue, law enforcement, and port security across Guam and the Mariana Islands, a vast and strategically important area.",
         "Guam is a U.S. territory, so it's American soil, but a tour here is treated as a non-foreign overseas assignment for pay and logistics: you use the Overseas Housing Allowance (OHA) rather than BAH, in a tropical island setting with a distinct CHamoru culture."
       ],
-      "source": { "label": "Coast Guard Sector Guam (official)", "url": "https://www.uscg.mil/" },
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Guam (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,115 +52,215 @@
       "title": "An Island Territory Tour: Tropical, Strategic, and Remote",
       "type": "killer",
       "data": {
-        "subtitle": "Guam is a beautiful tropical island, but remote, and everything ships in. The main choice is government/military housing versus renting on the island with OHA.",
         "intro": [
           "Because Guam is a U.S. territory treated as an overseas tour, you'll use the Overseas Housing Allowance (OHA), not the stateside BAH, or take government housing. Guam has a large military community (Navy and Air Force), so military services are well established.",
           "Off base, families rent around the island; island realities like shipping a vehicle, higher prices, and typhoon season are part of the deal."
         ],
+        "subtitle": "Guam is a beautiful tropical island, but remote, and everything ships in. The main choice is government/military housing versus renting on the island with OHA.",
         "recommendations": [
-          { "who": "Easiest logistics", "advice": "Government/military housing keeps you close to services on a remote island; coordinate early." },
-          { "who": "Island living", "advice": "Renting around the island with OHA offers more local immersion." },
-          { "who": "Use the housing office", "advice": "The housing office assigns government housing, approves economy rentals, and helps with OHA, so start there." },
-          { "who": "Plan island realities", "advice": "Higher prices, shipping times, and typhoon season are part of a Guam tour; budget and prepare." }
+          {
+            "who": "Easiest logistics",
+            "advice": "Government/military housing keeps you close to services on a remote island; coordinate early."
+          },
+          {
+            "who": "Island living",
+            "advice": "Renting around the island with OHA offers more local immersion."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns government housing, approves economy rentals, and helps with OHA, so start there."
+          },
+          {
+            "who": "Plan island realities",
+            "advice": "Higher prices, shipping times, and typhoon season are part of a Guam tour; budget and prepare."
+          }
         ]
       },
-      "source": { "label": "Coast Guard Sector Guam (official)", "url": "https://www.uscg.mil/" },
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Guam (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the sector",
       "data": [
-        "Access follows standard installation rules. Visitors without a DoD/CG ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements can change with the security environment, so confirm the current details on the official Coast Guard site before you go."
+        "If family or guests don't have a military ID, ask the sector how visitors get on base before they come."
       ],
-      "source": { "label": "Coast Guard Sector Guam (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Guam (official)"
+      }
     },
     {
       "id": "housing",
-      "title": "Housing (Government & OHA)",
+      "title": "Housing",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the Coast Guard housing office",
       "data": [
-        "Guam has government/military family housing (the island hosts a large Navy and Air Force community), and many families rent on the economy with the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns government housing, approves economy rentals, and helps with OHA. Start there as soon as you have orders."
+        "Ask your sponsor and the Coast Guard housing office what housing is open to your family, and whether there is a wait, before you sign a lease."
       ],
-      "source": { "label": "Coast Guard Sector Guam (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Guam (official)"
+      }
     },
     {
       "id": "schools",
-      "title": "Schools (DoDEA)",
+      "title": "Schools",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
-        "Children of eligible personnel attend Department of Defense Education Activity (DoDEA) schools on Guam, serving the island's large military community from elementary through high school.",
-        "Confirm current schools, boundaries, and registration through DoDEA Pacific and the command, and bring records and immunizations when you register."
+        "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
-      "source": { "label": "DoDEA Pacific (official)", "url": "https://www.dodea.edu/pacific" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.dodea.edu/pacific",
+        "label": "DoDEA Pacific (official)"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
-        "Clinic": "Coast Guard clinic, Sector Guam",
-        "Care": "On-base clinic care plus access to U.S. Naval Hospital Guam; complex care may require off-island referral",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "What to do": "Ask your sponsor or the sector where your family will get care, and check your TRICARE plan before you move."
       },
-      "source": { "label": "U.S. Naval Hospital Guam (official)", "url": "https://guam.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://guam.tricare.mil/",
+        "label": "U.S. Naval Hospital Guam (official)"
+      }
     },
     {
       "id": "shopping",
-      "title": "On-Base Shopping",
+      "title": "Shopping",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
-        "Commissary": "Access to the commissary at Naval Base Guam (DeCA)",
-        "Exchange": "Coast Guard Exchange (CGX) / access to the Navy and Air Force exchanges on Guam"
+        "What to do": "Ask your sponsor or the sector where the nearest commissary and exchange are."
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      }
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["A Guam PCS is treated as an overseas move, with island-specific steps like vehicle shipping. Start early."],
+        "intro": [
+          "A Guam PCS is treated as an overseas move, with island-specific steps like vehicle shipping. Start early."
+        ],
         "steps": [
-          { "title": "Confirm your entitlements", "text": "Verify OHA, COLA, DoDEA eligibility, and travel entitlements for a non-foreign OCONUS tour with finance early." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose government housing or get approval and help to rent on the economy with OHA; claim temporary lodging allowances while you look." },
-          { "title": "Plan your vehicle and getting around", "text": "Arrange vehicle shipping early (it takes time to the island) and handle Guam registration on arrival." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA Guam schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at the CG clinic and U.S. Naval Hospital Guam; some complex care requires off-island referral." }
+          {
+            "text": "Verify OHA, COLA, DoDEA eligibility, and travel entitlements for a non-foreign OCONUS tour with finance early.",
+            "title": "Confirm your entitlements"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose government housing or get approval and help to rent on the economy with OHA; claim temporary lodging allowances while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Arrange vehicle shipping early (it takes time to the island) and handle Guam registration on arrival.",
+            "title": "Plan your vehicle and getting around"
+          },
+          {
+            "text": "Register with the DoDEA Guam schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at the CG clinic and U.S. Naval Hospital Guam; some complex care requires off-island referral.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Guam is rabies-free, and the Guam Department of Agriculture (Animal Health) requires an entry permit for every dog and cat, service animals included. The United States mainland is a non-exempt area. The brochure's document list for a pet from the mainland: the entry permit application, current and prior rabies certificates, vaccination records (dogs: DHLPP and Bordetella; cats: FVRCP), the flight itinerary, a quarantine facility reservation, FAVN rabies antibody results from a CDC-approved laboratory and a 10-day health certificate. The department recommends sending the documents 2 to 3 months before arrival.",
+        "Every incoming dog and cat must stay in a certified quarantine facility on Guam; the Guam Department of Agriculture's brochure lists Harper Valley Kennels, Animal Medical Clinic and the Andersen AFB Pet Lodge (open to military personnel only). Make the quarantine reservation before you travel: it is one of the required entry documents."
+      ],
+      "source": {
+        "url": "https://doag.guam.gov/wp-doag-content/uploads/2025/08/AH-PET-IMPORT-BROCHURE-FINAL-REV08092024.pdf",
+        "label": "Guam Department of Agriculture, Animal Health, pet entry permit brochure (2024 revision)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH on Guam?", "a": "No. Guam is non-foreign OCONUS, so you receive the Overseas Housing Allowance (OHA) for economy rentals (plus COLA), not the stateside BAH. That's why this guide shows OHA instead of a BAH calculator." },
-        { "q": "Is it overseas or stateside?", "a": "Guam is a U.S. territory, so it's American soil, but a tour here is treated as overseas for pay and logistics, which is why we group it under OCONUS." },
-        { "q": "Where do families live?", "a": "In government/military housing or on the economy around the island with OHA. Guam has a large military community, so services are well established." },
-        { "q": "What's island life like?", "a": "Tropical and beautiful, with great diving and beaches, but remote: higher prices, shipping times, and typhoon season to plan for." }
+        {
+          "a": "No. Guam is non-foreign OCONUS, so you receive the Overseas Housing Allowance (OHA) for economy rentals (plus COLA), not the stateside BAH. That's why this guide shows OHA instead of a BAH calculator.",
+          "q": "Do I get BAH on Guam?"
+        },
+        {
+          "a": "Guam is a U.S. territory, so it's American soil, but a tour here is treated as overseas for pay and logistics, which is why we group it under OCONUS.",
+          "q": "Is it overseas or stateside?"
+        },
+        {
+          "a": "In government/military housing or on the economy around the island with OHA. Guam has a large military community, so services are well established.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Tropical and beautiful, with great diving and beaches, but remote: higher prices, shipping times, and typhoon season to plan for.",
+          "q": "What's island life like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Tumon Bay", "category": "Beach", "blurb": "Guam's resort beach strip with snorkeling and dining.", "maps_query": "Tumon Bay, Guam" },
-        { "name": "Two Lovers Point", "category": "Outdoors", "blurb": "A famous clifftop overlook with sweeping ocean views.", "maps_query": "Two Lovers Point, Guam" },
-        { "name": "War in the Pacific National Historical Park", "category": "History", "blurb": "WWII sites and beaches preserved across the island.", "maps_query": "War in the Pacific National Historical Park, Guam" },
-        { "name": "Ritidian Point", "category": "Outdoors", "blurb": "A pristine beach and wildlife refuge at the island's north end.", "maps_query": "Ritidian Point, Guam" }
-      ]
+        {
+          "name": "Tumon Bay",
+          "blurb": "Guam's resort beach strip with snorkeling and dining.",
+          "category": "Beach",
+          "maps_query": "Tumon Bay, Guam"
+        },
+        {
+          "name": "Two Lovers Point",
+          "blurb": "A famous clifftop overlook with sweeping ocean views.",
+          "category": "Outdoors",
+          "maps_query": "Two Lovers Point, Guam"
+        },
+        {
+          "name": "War in the Pacific National Historical Park",
+          "blurb": "WWII sites and beaches preserved across the island.",
+          "category": "History",
+          "maps_query": "War in the Pacific National Historical Park, Guam"
+        },
+        {
+          "name": "Ritidian Point",
+          "blurb": "A pristine beach and wildlife refuge at the island's north end.",
+          "category": "Outdoors",
+          "maps_query": "Ritidian Point, Guam"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

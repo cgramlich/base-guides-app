@@ -7,7 +7,6 @@
   "states": [
     "AK"
   ],
-  "region": "OCONUS",
   "tagline": "The Coast Guard's Alaska district hub in the capital, guarding the rugged Southeast Alaska coast.",
   "coords": {
     "lat": 58.3,
@@ -23,15 +22,15 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Formerly": "Coast Guard Sector Juneau; the Coast Guard's unit page now names it Sector Southeast Alaska, based in Juneau",
         "Branch": "U.S. Coast Guard",
-        "Current name": "Sector Southeast Alaska",
+        "Formerly": "Coast Guard Sector Juneau; the Coast Guard's unit page now names it Sector Southeast Alaska, based in Juneau",
         "Location": "Juneau, Alaska",
+        "Current name": "Sector Southeast Alaska",
         "Coast Guard district": "Arctic District (Pacific Area)"
       },
       "source": {
-        "label": "U.S. Coast Guard Pacific Area: Sector Southeast Alaska (read 2026-11-23)",
-        "url": "https://www.pacificarea.uscg.mil/Our-Organization/Arctic-District/Arctic-District-Units/Sector-Southeast-Alaska/"
+        "url": "https://www.pacificarea.uscg.mil/Our-Organization/Arctic-District/Arctic-District-Units/Sector-Southeast-Alaska/",
+        "label": "U.S. Coast Guard Pacific Area: Sector Southeast Alaska (read 2026-11-23)"
       },
       "verified": "2026-11-23"
     },
@@ -40,13 +39,23 @@
       "title": "Mission & Identity",
       "type": "prose",
       "data": [
-        "Coast Guard Sector Juneau anchors District 17, which oversees Coast Guard operations across all of Alaska, from search and rescue to fisheries enforcement along one of the longest, harshest coastlines in the country.",
+        "Coast Guard Sector Southeast Alaska, formerly Sector Juneau, has its office in Juneau, as does the Coast Guard's Arctic District, which covers the State of Alaska; the work runs from search and rescue to fisheries enforcement along one of the longest, harshest coastlines in the country.",
         "It's in Juneau, Alaska's capital, a stunning Southeast Alaska city wedged between mountains and the sea, and notably reachable only by air or ferry, with no roads connecting it to the rest of the state."
       ],
       "source": {
-        "label": "Coast Guard Sector Juneau / D17 (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "U.S. Coast Guard (official site)"
       },
+      "more_sources": [
+        {
+          "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-33?part=3&subpart=3.85",
+          "label": "Electronic Code of Federal Regulations, 33 CFR part 3, subpart 3.85, USCG Arctic District: the offices in Juneau and what the district covers (read 2026-11-24)"
+        },
+        {
+          "url": "https://www.pacificarea.uscg.mil/Our-Organization/Arctic-District/Arctic-District-Units/Sector-Southeast-Alaska/",
+          "label": "U.S. Coast Guard Pacific Area: Sector Southeast Alaska unit page, the name (read 2026-11-23)"
+        }
+      ],
       "verified": "2026-06-25"
     },
     {
@@ -54,11 +63,11 @@
       "title": "A Remote Capital Tour: Embrace Southeast Alaska",
       "type": "killer",
       "data": {
-        "subtitle": "Juneau is beautiful and isolated (no road out). Housing is a small local market, so planning for island-style logistics and the climate matters most.",
         "intro": [
           "Juneau is a small, scenic city with a limited housing market and a wet, mild-but-cool maritime climate. Coast Guard housing is limited, so most families rent in town.",
           "The big adjustments are the isolation (fly or ferry to leave), higher prices for goods shipped in, and lots of rain, balanced against incredible outdoors at your doorstep."
         ],
+        "subtitle": "Juneau is beautiful and isolated (no road out). Housing is a small local market, so planning for island-style logistics and the climate matters most.",
         "recommendations": [
           {
             "who": "Live in Juneau",
@@ -79,38 +88,38 @@
         ]
       },
       "source": {
-        "label": "Coast Guard Sector Juneau / D17 (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Juneau / D17 (official)"
       },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "type": "prose",
       "title": "Access",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the sector",
       "data": [
         "If family or guests don't have a military ID, ask the sector how visitors get on base before they come."
       ],
       "source": {
-        "label": "Coast Guard Sector Juneau / D17 (official)",
-        "url": "https://www.uscg.mil/"
-      },
-      "advice": true,
-      "confirm_with": "the sector"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Juneau / D17 (official)"
+      }
     },
     {
       "id": "housing",
-      "type": "prose",
       "title": "Housing",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the Coast Guard housing office",
       "data": [
         "Ask your sponsor and the Coast Guard housing office what housing is open to your family, and whether there is a wait, before you sign a lease."
       ],
       "source": {
-        "label": "Coast Guard Sector Juneau / D17 (official)",
-        "url": "https://www.uscg.mil/"
-      },
-      "advice": true,
-      "confirm_with": "the Coast Guard housing office"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Juneau / D17 (official)"
+      }
     },
     {
       "id": "petersburg_housing_sites",
@@ -121,8 +130,8 @@
         "In the Coast Guard, assignment to Coast Guard housing is generally mandatory when a home is available, and BAH starts only after the housing office releases you to rent in town. Petersburg is reached by air or ferry; ask the housing office before you plan a move there."
       ],
       "source": {
-        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)",
-        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/"
+        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/",
+        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)"
       },
       "verified": "2026-11-24"
     },
@@ -136,8 +145,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA AK402 (Juneau) — Coast Guard uses the same BAH tables",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AK402 (Juneau) — Coast Guard uses the same BAH tables"
       },
       "verified": "2026-11-23"
     },
@@ -152,59 +161,61 @@
     },
     {
       "id": "schools",
-      "type": "prose",
       "title": "Schools",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
         "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
       "source": {
-        "label": "Juneau School District (official)",
-        "url": "https://www.juneauschools.org/"
-      },
-      "advice": true,
-      "confirm_with": "the school district"
+        "url": "https://www.juneauschools.org/",
+        "label": "Juneau School District (official)"
+      }
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "AK",
-        "city": "Juneau"
+        "city": "Juneau",
+        "state": "AK"
       }
     },
     {
       "id": "healthcare",
-      "type": "facts",
       "title": "Healthcare",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
         "What to do": "Ask your sponsor or the sector where your family will get care, and check your TRICARE plan before you move."
       },
       "source": {
-        "label": "TRICARE",
-        "url": "https://www.tricare.mil/"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor and TRICARE"
+        "url": "https://www.tricare.mil/",
+        "label": "TRICARE"
+      }
     },
     {
       "id": "shopping",
-      "type": "facts",
       "title": "Shopping",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
         "What to do": "Ask your sponsor or the sector where the nearest commissary and exchange are."
       },
       "source": {
-        "label": "Coast Guard Exchange",
-        "url": "https://www.shopcgx.com/"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor"
+        "url": "https://www.shopcgx.com/",
+        "label": "Coast Guard Exchange"
+      }
     },
     {
       "id": "rent_buy",
-      "type": "rentbuy",
       "title": "Rent or Buy?",
+      "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
         "buy": [
           "You expect a longer tour and want to settle in Juneau.",
@@ -222,14 +233,14 @@
           "Whether to rent or buy is the biggest money decision of most PCS moves. In small, isolated Juneau most families rent, but here's the framework if you're weighing the local market."
         ],
         "bottom_line": "There is no universal right answer, and Juneau's small, isolated market leads most families to rent. If you buy, weigh resale, maintenance, and shipping costs. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
-      },
-      "advice": true,
-      "confirm_with": "the housing office and a lender"
+      }
     },
     {
       "id": "pcs_first_30",
-      "type": "pcs_first30",
       "title": "Your First 30 Days",
+      "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "The first month at a new duty station is mostly logistics, and a remote Alaska capital adds shipping and travel planning. Start early."
@@ -260,14 +271,14 @@
             "title": "Set up healthcare"
           }
         ]
-      },
-      "advice": true,
-      "confirm_with": "your command and your sponsor"
+      }
     },
     {
       "id": "faq",
-      "type": "faq",
       "title": "FAQ",
+      "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
           "a": "It's in Alaska, a U.S. state, so it uses stateside pay tools like BAH (not OHA). But it's a remote, fly-or-ferry-only capital, so we group it under the OCONUS/Alaska section for browsing.",
@@ -285,41 +296,40 @@
           "a": "Mostly renting in and around Juneau, since the local market is small and CG housing is limited.",
           "q": "Where do families live?"
         }
-      ],
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office"
+      ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
         {
           "name": "Mendenhall Glacier",
-          "category": "Outdoors",
           "blurb": "A famous, accessible glacier with trails just outside Juneau.",
+          "category": "Outdoors",
           "maps_query": "Mendenhall Glacier, Juneau AK"
         },
         {
           "name": "Mount Roberts Tramway",
-          "category": "Outdoors",
           "blurb": "A tram to alpine views and trails above downtown.",
+          "category": "Outdoors",
           "maps_query": "Goldbelt Tram, Juneau AK"
         },
         {
           "name": "Downtown Juneau / waterfront",
-          "category": "In town",
           "blurb": "The capital's historic downtown and harbor.",
+          "category": "In town",
           "maps_query": "Downtown Juneau, AK"
         },
         {
           "name": "Whale watching & fishing",
-          "category": "Outdoors",
           "blurb": "World-class whale watching and salmon/halibut fishing in the Inside Passage.",
+          "category": "Outdoors",
           "maps_query": "Juneau whale watching, AK"
         }
-      ]
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

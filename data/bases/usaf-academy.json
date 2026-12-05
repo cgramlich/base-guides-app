@@ -13,7 +13,6 @@
     "lng": -104.8645,
     "label": "USAF Academy, CO"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,236 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 2,700 active duty plus 4,095 cadets.",
         "Branch": "U.S. Air Force",
         "Location": "USAF Academy, CO",
-        "Housing allowance area": "CO046",
-        "Size": "The official directory says it 2,700 active duty plus 4,095 cadets."
+        "Housing allowance area": "CO046"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAF Academy: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usaf-academy",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAF Academy: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The Academy has two entrance gates off I-25. The South Gate, at North Academy Blvd (Exit 150), is the 24-hour entry point; the North Gate, at North Gate Blvd (Exit 156), is open only part of the day. The Academy is about 15 miles northwest of the Colorado Springs Airport.",
+        "If you arrive after Military Personnel Flight hours with no lodging arranged, report to the Rampart Lodge, 3130 Academy Drive. The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usaf-academy",
+        "label": "Military OneSource installation directory, USAF Academy in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, USAF Academy check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Military family housing at the Academy is privatized: Hunt Military Communities maintains and manages it (https://www.airforceacademyhousing.com); contact Hunt before you leave your current base. The housing office is in the Community Center building, Douglass Valley housing area, 4609 W. Bighorn Drive, and gives newcomer information, housing listings and liaison with privatized housing.",
+        "The Military Housing Office helps with housing in the local community; the directory warns of a shortage of affordable homes and rentals in Colorado Springs, with mortgages likely above BAH. Enlisted dorms: Unaccompanied Housing Manager, 5223 Cedar Drive.",
+        "Temporary lodging is the Rampart Lodge (20 family units with kitchens). Reserve as soon as you have orders: rooms are scarce in early summer (cadet graduation) and in ski season."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usaf-academy",
+        "label": "Military OneSource installation directory, USAF Academy in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/housing/housing",
+          "label": "Military OneSource installation directory, USAF Academy housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/housing/government-housing",
+          "label": "Military OneSource installation directory, USAF Academy government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/housing/temporary-housing",
+          "label": "Military OneSource installation directory, USAF Academy temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, USAF Academy check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "10th Medical Group, 4102 Pinion Drive: an outpatient facility with care in major specialties, CT, MRI and ultrasound, and a satellite clinic in Fairchild Hall for the cadet area; no emergency room or urgent care on base",
+        "Dental": "The Academy Dental Clinic (Fairchild Hall Annex) serves active duty, cadets and prep school students; retirees and family members only on a very limited space-available basis",
+        "Pharmacy": "Main pharmacy in building 4102 and a community center pharmacy in Building 5136",
+        "Emergencies": "Call 911 (a civilian ambulance service covers the Academy); the only military treatment facility in the area with emergency services is Evans Army Hospital at Fort Carson",
+        "TRICARE region": "West (tricare.mil lists Colorado in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/health/health-care",
+        "label": "Military OneSource installation directory, USAF Academy health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Main Exchange, 5124 Community Center Drive, USAF Academy, CO 80840",
+        "Commissary": "Commissary, 5126 Community Center Drive, USAF Academy, CO 80840",
+        "Cadet exchange": "Exchange-Cadet (Vandenberg), 2360 Vandenburg Hall Drive, Suite 100"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Availability": "The directory says child care may not be readily available on arrival, depending on your category, and some age groups have decreased capacity; there is a priority waiting list",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Center, Falcon Trails, 5132 Cathedral Drive: before and after school, holiday camps and summer camp, space available",
+        "Family Child Care": "A limited number of FCC homes; ask the Military & Family Readiness Center about Child Care for PCS",
+        "Child Development Centers": "The Donna Head Child Development Center, Bldg. 6250, 6250 Sunflower Drive, Upper Pine Valley: full-day and hourly care for 6 weeks through 5 years; the Part-day Enrichment pre-school, Bldg. 5150, across from the Community Center. NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, USAF Academy child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usaf-academy",
+          "label": "Military OneSource installation directory, USAF Academy in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 5136 Eagle Drive",
+        "EFMP enrollment": "EFMP-M Enrollment, 10th Medical Group, 4102 Pinion Dr., Suite 1680",
+        "EFMP family support": "Military and Family Readiness Center, 6248 West Pine Loop"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All pets living on base must be registered with the Air Force Academy Veterinarian Office (9037 Husted Drive) on arrival; it offers limited pet services. Pets are licensed through the Humane Society of the Pikes Peak Region, with proof of rabies vaccination. There are no local pet quarantines.",
+        "The Rampart Lodge has six pet-friendly rooms; if they are taken you must kennel your pets, and there are no kennels on base. If you stay off base to avoid kenneling, you get no TLE reimbursement without a non-availability statement from the lodge. Many local rentals limit or refuse pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/moving/shipping-pets",
+        "label": "Military OneSource installation directory, USAF Academy shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usaf-academy/housing/temporary-housing",
+          "label": "Military OneSource installation directory, USAF Academy temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Government Housing Management Office: 719-982-4800",
+        "School liaison": "School Liaison: 719-337-6790",
+        "Clinic or hospital": "10th Medical Group (TRICARE appointment line): 719-333-5111",
+        "Family support center": "Military & Family Readiness Center: 719-333-3444",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 719-333-8766"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usaf-academy/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +261,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CO046",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CO046"
       }
     },
     {
@@ -68,16 +279,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CO",
-        "city": "USAF Academy"
+        "city": "USAF Academy",
+        "state": "CO"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

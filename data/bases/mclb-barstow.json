@@ -13,7 +13,6 @@
     "lng": -117.0015,
     "label": "Barstow, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,214 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 1,700 civilian employees plus Marines and sailors.",
         "Branch": "U.S. Marine Corps",
         "Location": "Barstow, CA",
-        "Housing allowance area": "CA028",
-        "Size": "The official directory says it about 1,700 civilian employees plus Marines and sailors."
+        "Housing allowance area": "CA028"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow",
+        "label": "MilitaryINSTALLATIONS (Defense Department), MCLB Barstow: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/mclb-barstow",
+          "label": "MilitaryINSTALLATIONS (Defense Department), MCLB Barstow: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From Interstate 40, take Exit 2 (Marine Corps Logistics Base) and go east on Route 66 to the Main Gate. With a valid DoD ID card, drive on to your unit.",
+        "Without a valid access card or a REAL ID registered before, go first to the Pass and ID building just before the gate entrance, on the right. Bring your government-issued ID, proof of insurance and your vehicle registration for a temporary vehicle pass.",
+        "Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/mclb-barstow",
+        "label": "Military OneSource installation directory, MCLB Barstow in-depth overview (arriving at the front gate)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "MCLB Barstow has 74 government family quarters in two areas: Desert View (66 homes with two to four bedrooms for junior enlisted, senior NCOs and company-grade officers) and Quarters Street (8 field-grade homes). All officers and enlisted members with family members are eligible.",
+        "Apply with DD Form 1746 and a copy of your orders showing your detachment date; you can email or fax it before you move. Submit a housing request in the Housing Early Assistance Tool (HEAT) on homes.mil as soon as you know about your move. The family housing office is in the community center, Building 363. EFMP families wanting priority housing should contact it 60 to 90 days before arrival.",
+        "Base housing is not mandatory, but Marines must contact the command before signing for off-base housing. Single members and geographic bachelors are assigned bachelor housing by their command at check-in; single E-5 and below get a barracks room."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/housing/housing",
+        "label": "Military OneSource installation directory, MCLB Barstow housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/housing/government-housing",
+          "label": "Military OneSource installation directory, MCLB Barstow government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, MCLB Barstow check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On base": "No medical services on MCLB Barstow except Occupational Health (Building 149)",
+        "Hospital": "Weed Army Community Hospital, 390 North Loop Road, Fort Irwin, about 40 miles north: 27 inpatient beds, no intensive care unit, elective outpatient and minor emergency surgery, pharmacy, laboratory and x-ray",
+        "Emergency": "Call 911; the closest emergency room is Barstow Community Hospital, 7.8 miles away",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)",
+        "Care for families": "Family members and retirees are referred to Fort Irwin or to local civilian providers under TRICARE"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/health/health-care",
+        "label": "Military OneSource installation directory, MCLB Barstow health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mclb-barstow/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Marine Corps Exchange (MCX), Building 319, S. Iwo Jima Street",
+        "Commissary": "Commissary, Building 364 (DeCA lists it at 364 Iwo Jima Street)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mclb-barstow/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mclb-barstow/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/barstow-mclb",
+          "label": "DeCA, Barstow MCLB commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Building 64, Cape Gloucester St.: kindergarten to sixth grade, before and after school, non-school days and summer; DoD certified and nationally accredited",
+        "Family Child Care": "Child development homes, run from Building 372",
+        "Child Development Center": "Building 372, Wake Ave and Joseph L. Boll Ave"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, MCLB Barstow child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mclb-barstow/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "EFMP families wanting priority housing should contact the Barstow housing office 60 to 90 days before arrival",
+        "EFMP office": "Exceptional Family Member Program (enrollment and family support), Building 13150, Camp Pendleton, CA: the directory lists the Camp Pendleton office for Barstow",
+        "School liaison": "School Liaison, Building 15, MCLB Barstow"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mclb-barstow/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mclb-barstow/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/housing/housing",
+          "label": "Military OneSource installation directory, MCLB Barstow housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Families in base housing may keep two common pets. Potentially dangerous dogs, such as Pit Bulls and Rottweilers, are not allowed aboard; the housing office has the official list, and Marine Corps Order 11000.22 and base order P11101.20C set the rules.",
+        "All pets living aboard must be registered with Pass and ID, and dogs must be microchipped. Pets must meet San Bernardino County shot and licensing rules, with no quarantine. There is no pet boarding on base, and pets are not allowed in the Oasis temporary lodging rooms."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/moving/shipping-pets",
+        "label": "Military OneSource installation directory, MCLB Barstow shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, MCLB Barstow check-in procedures (housing note)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mclb-barstow/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MCLB Barstow temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office: 760-577-6872",
+        "School liaison": "School Liaison: 760-577-6733",
+        "Visitor center": "Welcome/ Visitors Center: 760-577-6582",
+        "Clinic or hospital": "Weed Army Community Hospital: 760-380-3114",
+        "Family support center": "Marine Corps Family Team Building: 760-577-6675",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 760-577-6371"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mclb-barstow/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +239,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA028",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA028"
       }
     },
     {
@@ -68,16 +257,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Barstow"
+        "city": "Barstow",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

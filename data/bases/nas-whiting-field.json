@@ -4,9 +4,15 @@
   "name": "NAS Whiting Field",
   "short_name": "Whiting Field",
   "branch": "U.S. Navy",
-  "states": ["FL"],
+  "states": [
+    "FL"
+  ],
   "tagline": "One of the Navy's busiest air fields, where naval aviators earn their wings in primary and helicopter training.",
-  "coords": { "lat": 30.72, "lng": -87.02, "label": "Milton, FL" },
+  "coords": {
+    "lat": 30.72,
+    "lng": -87.02,
+    "label": "Milton, FL"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-06-25",
   "_note": "Navy flight-training air station (Milton, Santa Rosa County, FL panhandle; Central time). CONUS full template (BAH MHA FL064 Pensacola, which covers Santa Rosa County/Milton; RentCast/SchoolDigger work). Primary fixed-wing (T-6) and helicopter (TH-73) training; one of the Navy's busiest airfields. Medical: branch clinic under Naval Hospital Pensacola. Facts verified from official sources (cnic.navy.mil NAS Whiting Field, NH Pensacola, DeCA/NEX, Wikipedia for corroborated headline facts). Florida is TRICARE East. Medium-confidence flags: base coords (approx), off-base ZIP 32570 (Milton).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Navy",
-        "Location": "Milton, FL (Santa Rosa County, near Pensacola)",
-        "Role": "Naval flight training (primary fixed-wing and helicopter)",
-        "Aircraft": "T-6 Texan II and TH-73 helicopters",
-        "Distinction": "One of the Navy's busiest airfields",
-        "Setting": "Affordable western Florida panhandle"
+        "Major units": "NAS Whiting Field, Center for Naval Aviation Technical Training (CNATT) Detachment, Helicopter Training Squadron Eight, Helicopter Training Squadron Eighteen, Helicopter Training Squadron Twenty Eight, Marine Aviation Training Support Group",
+        "Directory address": "7550 USS Essex St., Milton FL 32570-6013"
       },
-      "source": { "label": "NAS Whiting Field (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Whiting Field: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Whiting Field: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Naval Air Station Whiting Field is where many naval aviators earn their wings, running primary fixed-wing training in the T-6 and helicopter training in the TH-73. It's one of the busiest airfields in the Navy, with a constant rhythm of training flights.",
         "It's near Milton in Florida's western panhandle, a short drive from Pensacola, in an affordable area with Gulf beaches close by."
       ],
-      "source": { "label": "NAS Whiting Field (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html",
+        "label": "NAS Whiting Field (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,31 +57,49 @@
       "title": "Affordable Panhandle Living Near Pensacola",
       "type": "killer",
       "data": {
-        "subtitle": "Santa Rosa County is affordable and family-friendly, with the Gulf nearby. The main choice is which community fits your commute and schools.",
         "intro": [
           "The Milton and greater Pensacola area is one of the more affordable Gulf-Coast markets, so BAH stretches. On-base housing is limited at Whiting; most families live off base nearby.",
           "Where you live mostly comes down to commute and schools across Milton, Pace, and the Pensacola area, with the beaches a manageable drive."
         ],
+        "subtitle": "Santa Rosa County is affordable and family-friendly, with the Gulf nearby. The main choice is which community fits your commute and schools.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Milton and Pace sit right by Whiting Field with affordable family housing and well-regarded Santa Rosa County schools." },
-          { "who": "More amenities", "advice": "The greater Pensacola area adds shopping, dining, and Navy services a short drive west." },
-          { "who": "Beach access", "advice": "Pensacola Beach and Navarre are a manageable drive for weekends." },
-          { "who": "Stretch your budget", "advice": "The area is affordable, so BAH tends to go far and many families buy." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Milton and Pace sit right by Whiting Field with affordable family housing and well-regarded Santa Rosa County schools."
+          },
+          {
+            "who": "More amenities",
+            "advice": "The greater Pensacola area adds shopping, dining, and Navy services a short drive west."
+          },
+          {
+            "who": "Beach access",
+            "advice": "Pensacola Beach and Navarre are a manageable drive for weekends."
+          },
+          {
+            "who": "Stretch your budget",
+            "advice": "The area is affordable, so BAH tends to go far and many families buy."
+          }
         ]
       },
-      "source": { "label": "NAS Whiting Field (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html",
+        "label": "NAS Whiting Field (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official NAS Whiting Field site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "NAS Whiting Field (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html",
+        "label": "NAS Whiting Field (official, CNIC)"
+      }
     },
     {
       "id": "housing",
@@ -76,8 +109,17 @@
         "NAS Whiting Field has limited on-base family housing, so most families live off base in Santa Rosa County and the Pensacola area (where additional Navy housing is available).",
         "Eligibility and availability vary, so start with the housing office for current options and waitlists."
       ],
-      "source": { "label": "NAS Whiting Field (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrse/installations/nas_whiting_field.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/health/health-care",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Whiting Field: health care (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Whiting Field: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +130,105 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA FL064 (Pensacola, covers Santa Rosa/Milton)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL064 (Pensacola, covers Santa Rosa/Milton)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "32570", "label": "Milton, FL" }
+      "data": {
+        "zip": "32570",
+        "label": "Milton, FL"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Santa Rosa County District Schools (Milton, Pace) is well regarded and serves most families, with Escambia County (Pensacola) nearby.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "There are no DoDDS schools at NAS Whiting Field or any nearby installation.",
+        "Santa Rosa County District Schools has 19 elementary schools, 10 middle schools, and 7 high schools, there are also several private/parochial schools in the Pace/ Milton area."
       ],
-      "source": { "label": "Santa Rosa County District Schools (official)", "url": "https://www.santarosa.k12.fl.us/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Whiting Field: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "FL", "city": "Milton" }
+      "data": {
+        "city": "Milton",
+        "state": "FL"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Branch Health Clinic NAS Whiting Field",
-        "Care": "Outpatient primary care on base; inpatient and specialty care via Naval Hospital Pensacola and the network",
-        "TRICARE region": "East (Humana Military)"
+        "Clinic": "Branch Health Clinic, 7119 Langley Street, Milton, FL 32570 (850-623-7508)",
+        "TRICARE region": "East"
       },
-      "source": { "label": "Naval Hospital Pensacola (official)", "url": "https://pensacola.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-whiting-field/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Whiting Field: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "NAS Whiting Field Commissary (DeCA)",
-        "Exchange": "Navy Exchange (NEX) Whiting Field"
+        "Exchange": "Navy Exchange (NEX) Whiting Field",
+        "Commissary": "NAS Whiting Field Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Whiting Field: government housing (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and Santa Rosa County's affordability makes buying a real option, though flight-training tours can be short."],
+        "buy": [
+          "You expect to be here three or more years (instructor or follow-on tours).",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable Santa Rosa County market fits your budget for a home you like.",
+          "You've found a community and commute you're confident about."
+        ],
         "rent": [
           "Your tour is a short training pipeline or your orders feel uncertain.",
           "You want time to learn the area before committing.",
           "You'd rather not gamble on resale timing or coastal insurance.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years (instructor or follow-on tours).",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable Santa Rosa County market fits your budget for a home you like.",
-          "You've found a community and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and Santa Rosa County's affordability makes buying a real option, though flight-training tours can be short."
         ],
         "bottom_line": "There is no universal right answer. The area is affordable, so buying can pencil out for longer tours, while short training tours often favor renting. Factor in coastal insurance, run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +237,189 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book Navy Gateway Inns & Suites or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-base housing is limited; get the office's read on Santa Rosa County and Pensacola before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Florida vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact Santa Rosa County District Schools (or Escambia) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the Whiting Field clinic or Naval Hospital Pensacola." }
+          {
+            "text": "Book Navy Gateway Inns & Suites or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-base housing is limited; get the office's read on Santa Rosa County and Pensacola before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Florida vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact Santa Rosa County District Schools (or Escambia) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the Whiting Field clinic or Naval Hospital Pensacola.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "About the programs": "The CDC, just inside the front gate in Building 36 on California Street, is NAEYC accredited. Hourly care can be booked up to 30 days ahead when the age group has space; you join the full-time waiting list through MilitaryChildCare.com for each child",
+        "Child Development Center": "Child Development Center, 7523 California Street, Building 36, NAS Whiting Field, Milton, FL 32570"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-whiting-field/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NAS Whiting Field child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 7180 Langley Street, Bldg. 1417, Milton, FL 32570",
+        "EFMP enrollment": "Naval Branch Health Clinic - EFMP Enrollment, 7119 Langley Street, Milton, FL 32570"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-whiting-field/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-whiting-field/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Whiting Pines family housing allows at most two pets, and Pit Bulls, Rottweilers, Dobermans, Chows, Akitas, American Bulldogs, Presa Canarios, American and English Staffordshire Terriers and wolf hybrids are not permitted. The housing area has a dog park.",
+        "Santa Rosa County requires a license and tag for every cat and dog, and Florida law requires a rabies vaccination for all cats, dogs and ferrets 4 months or older. NAS Whiting Field has no veterinary services and no kennels; the NAS Pensacola Veterinary Office is at Corry Station, 765 6th Street, by appointment."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS Whiting Field shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/housing/housing",
+          "label": "Military OneSource installation directory, NAS Whiting Field housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-whiting-field/housing/government-housing",
+          "label": "Military OneSource installation directory, NAS Whiting Field government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-whiting-field/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office/Whiting Pines: 850-623-9726",
+        "School liaison": "School Liaison: 850-665-6105",
+        "Clinic or hospital": "Branch Health Clinic: 850-623-7508",
+        "Family support center": "Fleet and Family Support Center: 850-623-7177"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-whiting-field/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What happens at NAS Whiting Field?", "a": "It's a primary naval flight-training base, one of the Navy's busiest airfields, training aviators in the T-6 (fixed-wing) and TH-73 (helicopter)." },
-        { "q": "Where do families live?", "a": "Mostly off base in Santa Rosa County (Milton, Pace), which has well-regarded schools, or the greater Pensacola area. On-base housing is limited." },
-        { "q": "Is it affordable?", "a": "Yes. The western panhandle is one of the more affordable Gulf-Coast markets, so BAH stretches well." },
-        { "q": "What is the BAH area?", "a": "Whiting Field is in MHA FL064 (Pensacola). Use the calculator above for your grade." }
+        {
+          "a": "It's a primary naval flight-training base, one of the Navy's busiest airfields, training aviators in the T-6 (fixed-wing) and TH-73 (helicopter).",
+          "q": "What happens at NAS Whiting Field?"
+        },
+        {
+          "a": "Mostly off base in Santa Rosa County (Milton, Pace), which has well-regarded schools, or the greater Pensacola area. On-base housing is limited.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Yes. The western panhandle is one of the more affordable Gulf-Coast markets, so BAH stretches well.",
+          "q": "Is it affordable?"
+        },
+        {
+          "a": "Whiting Field is in MHA FL064 (Pensacola). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Blackwater River State Park", "category": "Outdoors", "blurb": "Paddling on one of the purest sand-bottom rivers, near Milton.", "maps_query": "Blackwater River State Park, FL" },
-        { "name": "Pensacola Beach", "category": "Beach", "blurb": "White-sand Gulf beaches a manageable drive southwest.", "maps_query": "Pensacola Beach, FL" },
-        { "name": "National Naval Aviation Museum", "category": "Museum", "blurb": "A world-class aviation museum at NAS Pensacola (check current access).", "maps_query": "National Naval Aviation Museum, Pensacola FL" },
-        { "name": "Navarre Beach", "category": "Beach", "blurb": "A quieter Gulf beach and the longest fishing pier in Florida.", "maps_query": "Navarre Beach, FL" }
-      ]
+        {
+          "name": "Blackwater River State Park",
+          "blurb": "Paddling on one of the purest sand-bottom rivers, near Milton.",
+          "category": "Outdoors",
+          "maps_query": "Blackwater River State Park, FL"
+        },
+        {
+          "name": "Pensacola Beach",
+          "blurb": "White-sand Gulf beaches a manageable drive southwest.",
+          "category": "Beach",
+          "maps_query": "Pensacola Beach, FL"
+        },
+        {
+          "name": "National Naval Aviation Museum",
+          "blurb": "A world-class aviation museum at NAS Pensacola (check current access).",
+          "category": "Museum",
+          "maps_query": "National Naval Aviation Museum, Pensacola FL"
+        },
+        {
+          "name": "Navarre Beach",
+          "blurb": "A quieter Gulf beach and the longest fishing pier in Florida.",
+          "category": "Beach",
+          "maps_query": "Navarre Beach, FL"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

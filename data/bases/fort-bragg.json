@@ -4,9 +4,15 @@
   "name": "Fort Bragg",
   "short_name": "Bragg",
   "branch": "U.S. Army",
-  "states": ["NC"],
+  "states": [
+    "NC"
+  ],
   "tagline": "Home of the airborne and special operations forces, near Fayetteville in the North Carolina Sandhills.",
-  "coords": { "lat": 35.139, "lng": -79.006, "label": "Fayetteville, NC" },
+  "coords": {
+    "lat": 35.139,
+    "lng": -79.006,
+    "label": "Fayetteville, NC"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-25",
   "_note": "Marquee Army post (Sandhills, NC). Name history: Fort Bragg -> Fort Liberty (June 2023) -> Fort Bragg (Feb 2025, now honoring WWII Pfc. Roland L. Bragg, not the Confederate general). Facts verified from official sources (home.army.mil/bragg, womack.tricare.mil, fortbragghousing.com, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA NC182 (Fort Bragg/Pope) via the bah_rates single source of truth. Housing operated by Corvias. Corrected 2026-11-09 from the website-page research (Base Guides/page-builder/research/bragg-facts.md): FORSCOM became U.S. Army Western Hemisphere Command at Fort Bragg on 2025-12-05; the All American Gate closed 2026-07-27 for up to 24 months; Housing Services Office (910) 396-1022; DoDEA on post is pre-K to grade 8 (high school E.E. Smith, Overhills for Linden Oaks); NC DPI 2025-26 school results; Longleaf Pine REALTORS prices; drive times are OSRM routing estimates with no traffic to Womack. Removed unverified superlatives (\"largest\"/\"most populous\" installation, \"one of the biggest\" housing inventories). Medium-confidence flags: base coords (approx), representative off-base ZIP 28314 (Fayetteville).",
@@ -17,13 +23,16 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Fayetteville, NC (Sandhills)",
         "Known as": "Home of the Airborne and Special Operations Forces",
-        "Major units": "XVIII Airborne Corps, 82nd Airborne Division, USASOC",
+        "Location": "Fayetteville, NC (Sandhills)",
+        "Main gate": "All American Gate closed for road work, July 2026 for up to 2 years",
         "Also hosts": "Army Western Hemisphere Command (formerly FORSCOM), Army Reserve Command",
-        "Main gate": "All American Gate closed for road work, July 2026 for up to 2 years"
+        "Major units": "XVIII Airborne Corps, 82nd Airborne Division, USASOC"
       },
-      "source": { "label": "Fort Bragg (official); army.mil; Garrison PAO via DVIDS", "url": "https://home.army.mil/bragg/" },
+      "source": {
+        "url": "https://home.army.mil/bragg/",
+        "label": "Fort Bragg (official); army.mil; Garrison PAO via DVIDS"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -34,7 +43,10 @@
         "Fort Bragg is the home of the airborne and special operations forces. It hosts the XVIII Airborne Corps, the 82nd Airborne Division, and U.S. Army Special Operations Command (USASOC).",
         "It is also home to U.S. Army Western Hemisphere Command, formed at Fort Bragg in December 2025 from Forces Command (FORSCOM), Army North and Army South, and to the Army Reserve Command. The post carried the name Fort Liberty from 2023 to 2025 before being renamed Fort Bragg, now honoring Pfc. Roland L. Bragg, a World War II paratrooper who received the Silver Star."
       ],
-      "source": { "label": "Fort Bragg (official); army.mil", "url": "https://www.army.mil/article/282972" },
+      "source": {
+        "url": "https://www.army.mil/article/282972",
+        "label": "Fort Bragg (official); army.mil"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -42,20 +54,38 @@
       "title": "A High-Tempo Post: Where to Land Around Fayetteville",
       "type": "killer",
       "data": {
-        "subtitle": "Fort Bragg is huge and deployment-heavy, especially the rapid-response 82nd Airborne. Where you live around Fayetteville is the main decision, and proximity and a strong support network matter more here than at a quiet post.",
         "intro": [
           "This is a fast-paced, deeply military community. The 82nd keeps a brigade on short-notice readiness, so deployments and field time are a way of life, and many families prioritize living close to the unit and to other military families.",
           "The post touches Cumberland, Hoke, Harnett and Moore counties, and the county you live in sets your schools, your property tax and your commute. Since July 2026 the main All American Gate has been closed for road work, so drives from Fayetteville and Hope Mills take longer than they used to."
         ],
+        "subtitle": "Fort Bragg is huge and deployment-heavy, especially the rapid-response 82nd Airborne. Where you live around Fayetteville is the main decision, and proximity and a strong support network matter more here than at a quiet post.",
         "recommendations": [
-          { "who": "Closest to the unit", "advice": "Spring Lake is about 13 minutes from main post with no traffic. Fayetteville and Hope Mills were 22 and 27 minutes through the All American Gate, so allow more while it is closed." },
-          { "who": "Most house for the money", "advice": "Median sale prices, January to October 2026: Fayetteville $246,000, Hope Mills $262,000, Raeford $295,000 (Longleaf Pine REALTORS)." },
-          { "who": "Schools and a quieter feel", "advice": "Moore County (Southern Pines, Pinehurst) had 13 of 23 schools rated A or B in 2025-26, with the highest prices and a 43 to 53 minute drive with no traffic." },
-          { "who": "Check the tax rate", "advice": "Combined property tax in Cumberland County runs from 0.699 per $100 of value outside towns to 1.29 in Spring Lake. Check it for the exact address." },
-          { "who": "On-post option", "advice": "Corvias runs on-post family housing, and living on post opens the DoDEA schools for pre-K through grade 8." }
+          {
+            "who": "Closest to the unit",
+            "advice": "Spring Lake is about 13 minutes from main post with no traffic. Fayetteville and Hope Mills were 22 and 27 minutes through the All American Gate, so allow more while it is closed."
+          },
+          {
+            "who": "Most house for the money",
+            "advice": "Median sale prices, January to October 2026: Fayetteville $246,000, Hope Mills $262,000, Raeford $295,000 (Longleaf Pine REALTORS)."
+          },
+          {
+            "who": "Schools and a quieter feel",
+            "advice": "Moore County (Southern Pines, Pinehurst) had 13 of 23 schools rated A or B in 2025-26, with the highest prices and a 43 to 53 minute drive with no traffic."
+          },
+          {
+            "who": "Check the tax rate",
+            "advice": "Combined property tax in Cumberland County runs from 0.699 per $100 of value outside towns to 1.29 in Spring Lake. Check it for the exact address."
+          },
+          {
+            "who": "On-post option",
+            "advice": "Corvias runs on-post family housing, and living on post opens the DoDEA schools for pre-K through grade 8."
+          }
         ]
       },
-      "source": { "label": "Garrison PAO (DVIDS); Longleaf Pine REALTORS; NC DPI; Cumberland County Tax", "url": "https://www.dvidshub.net/news/570949" },
+      "source": {
+        "url": "https://www.dvidshub.net/news/570949/fort-braggs-main-gate-closed-major-construction-projects",
+        "label": "Garrison PAO (DVIDS); Longleaf Pine REALTORS; NC DPI; Cumberland County Tax (DVIDS page at its new address, read 2026-11-23)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -68,7 +98,10 @@
         "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
         "Gate hours and visitor requirements change, so confirm the current details on the official Fort Bragg site before you go."
       ],
-      "source": { "label": "Fort Bragg Garrison PAO via DVIDS, July 28, 2026", "url": "https://www.dvidshub.net/news/570949" },
+      "source": {
+        "url": "https://www.dvidshub.net/news/570949/fort-braggs-main-gate-closed-major-construction-projects",
+        "label": "Fort Bragg Garrison PAO via DVIDS, July 28, 2026 (new address, read 2026-11-23)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -79,7 +112,10 @@
         "On-post family housing is privatized and run by Corvias, with neighborhood centers at Corregidor, Casablanca, Ste. Mere Eglise, Nijmegen, Hammond Hills, Ardennes/Pope/Bataan, Normandy/Bastogne Gables, Linden Oaks and Randolph Pointe.",
         "Ask Corvias or the Housing Services Office how to apply and what the current wait is: (910) 396-1022, Soldier Support Center, Building 4-2843 (basement), 7:30 a.m. to 4 p.m. on weekdays. Corvias work orders: (866) 206-1365."
       ],
-      "source": { "label": "Fort Bragg Housing Services Office (official)", "url": "https://home.army.mil/bragg/about/garrison/directorate-public-works/dpw-ho/HSO" },
+      "source": {
+        "url": "https://home.army.mil/bragg/about/garrison/directorate-public-works/dpw-ho/HSO",
+        "label": "Fort Bragg Housing Services Office (official)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -91,14 +127,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA NC182 (Fort Bragg/Pope)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NC182 (Fort Bragg/Pope)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "28314", "label": "Fayetteville, NC" }
+      "data": {
+        "zip": "28314",
+        "label": "Fayetteville, NC"
+      }
     },
     {
       "id": "schools",
@@ -109,56 +151,83 @@
         "Off post, the county sets the district. In the 2025-26 state results, Cumberland County had 20 of 79 schools rated low-performing (down from 27), Hoke 5 of 13, Harnett 6 of 25, and Moore 2 of 23, with 13 Moore schools rated A or B.",
         "Your assigned schools depend on your address, so confirm the district and campus with the School Liaison Office at (910) 432-1023."
       ],
-      "source": { "label": "Military OneSource Fort Bragg education; Fort Bragg School Liaison; NC DPI 2025-26 results", "url": "https://installations.militaryonesource.mil/military-installation/fort-bragg/education/education" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-bragg/education/education",
+        "label": "Military OneSource Fort Bragg education; Fort Bragg School Liaison; NC DPI 2025-26 results"
+      },
       "verified": "2026-11-09"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "NC", "city": "Fayetteville" }
+      "data": {
+        "city": "Fayetteville",
+        "state": "NC"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Womack Army Medical Center (WAMC)",
-        "Care": "Full hospital with inpatient, emergency, and specialty care",
-        "Beneficiaries": "Largest Army beneficiary population in the country",
-        "TRICARE region": "East (Humana Military)"
+        "Clinic": "Robinson Health Clinic, Bldg. C-1722 Tagaytay Drive, Corner of Long Street and Gruber Road, Fort Bragg, NC 28310 (910-907-8282)",
+        "Hospital": "Womack Army Medical Center (WAMC), Bldg. 4-2817 Rock Merritt Ave, 1st Floor, Fort Bragg, NC 28310-5000 (910-907-6000)",
+        "TRICARE region": "East"
       },
-      "source": { "label": "Womack Army Medical Center (official)", "url": "https://womack.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Bragg: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Bragg Commissary (DeCA)",
-        "Exchange": "Fort Bragg Exchange (AAFES / PX)"
+        "Exchange": "Fort Bragg Exchange (AAFES / PX)",
+        "Commissary": "Fort Bragg Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-bragg",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Bragg: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. BAH is the same whichever town you live in, so lower prices and property tax leave more of it in your pocket. Run your BAH against the rent and home prices above, weigh your tour length and the deployment tempo, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -167,41 +236,198 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at Womack Army Medical Center or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at Womack Army Medical Center or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Certified Family Child Care providers living in government housing care for children 4 weeks to 12 years in their homes",
+        "School Age Services": "Wonderful World for Kids (School Age Services), Knox Street, Bldg. 1-4157, Fort Bragg, NC 28310-5000",
+        "Central Registration": "Child and Youth Services (CYS) / Central Registration, Soldier Support Center, 6th Floor, Bldg. 4-2843 Normandy Drive, Fort Bragg, NC 28310-5000",
+        "Child Development Centers": "The directory lists (first page of results): Rodgers Child Development Center; Fernandez Child Development Center; Cook Child Development Center; Baugess Child Development Center; Alexander Child Development Center; Stout Child Development Center; Rodriguez Child Development Center"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-bragg/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Officer (SLO), Soldier Support Center, 4th Floor, Bldg. 4-2843 Normandy Drive, Fort Bragg, NC 23810",
+        "EFMP enrollment": "EFMP Enrollment- Womack Army Medical Center (WAMC), Bldg. 4-2843 Normandy Drive, 4th Floor, Fort Bragg, NC 28310-5000",
+        "EFMP family support": "Army Community Service EFMP - Family Support, Soldier Support Center, 4th Floor, Bldg. 4-2843 Normandy Drive, Fort Bragg, NC 28310"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All dogs and cats over 4 months old living on Fort Bragg must be registered with the Veterinary Treatment Facility within 10 days of arrival or acquisition; bring your military ID and proof of rabies vaccination.",
+        "Breeds restricted on post: Pit Bull (American Staffordshire Bull Terrier, English Staffordshire Bull Terrier), Rottweiler, Presa Canario, Doberman Pinscher, Chow Chow, wolf hybrids, and mixes of these breeds. In Cumberland County, dogs and cats over 4 months must be licensed every year and vaccinated against rabies.",
+        "Fort Bragg Lodging accepts pets, at most two per room. The Veterinary Treatment Facility (the directory lists it at Bldg. 2-7606, Rock Merritt Road; its page says Bldg B-7606 Rock Merritt Ave, Pope Field) offers lab tests, health certificates, spay and neuter, and vaccinations."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-bragg/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-bragg/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Bragg temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office (HSO): 910-396-1022",
+        "School liaison": "School Liaison Officer (SLO): 910-432-1023",
+        "Visitor center": "Fort Bragg Visitors Center: 910-907-5165",
+        "Clinic or hospital": "Womack Army Medical Center (WAMC): 910-907-6000",
+        "ID card office (DEERS / RAPIDS)": "Main ID Card Facility - Soldier Support Center: 910-369-9339"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-bragg/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is it Fort Bragg or Fort Liberty?", "a": "Fort Bragg. It was renamed Fort Liberty in 2023, then renamed Fort Bragg in 2025, this time honoring Pfc. Roland L. Bragg, a World War II paratrooper, rather than the Confederate general." },
-        { "q": "Is the main gate closed?", "a": "Yes. The All American Gate closed on July 27, 2026, for up to 24 months. Canopy Lane, Long Street, Chicken Road, Yadkin, Honeycutt and R. Miller gates are open 24 hours." },
-        { "q": "What's the mission here?", "a": "It's the home of the airborne and special operations forces: the XVIII Airborne Corps, the 82nd Airborne Division, and Army Special Operations Command, plus Army Western Hemisphere Command (formerly FORSCOM) and the Army Reserve Command." },
-        { "q": "Where do families live?", "a": "Spring Lake is closest, Fayetteville and Hope Mills have the most homes at the lowest prices, Raeford and Harnett County are in between, and Southern Pines and Pinehurst have strong schools at a longer commute and higher prices. On-post housing is run by Corvias." },
-        { "q": "What is the BAH area?", "a": "Fort Bragg is MHA NC182 (Fort Bragg/Pope). Use the calculator above for your grade." }
+        {
+          "a": "Fort Bragg. It was renamed Fort Liberty in 2023, then renamed Fort Bragg in 2025, this time honoring Pfc. Roland L. Bragg, a World War II paratrooper, rather than the Confederate general.",
+          "q": "Is it Fort Bragg or Fort Liberty?"
+        },
+        {
+          "a": "Yes. The All American Gate closed on July 27, 2026, for up to 24 months. Canopy Lane, Long Street, Chicken Road, Yadkin, Honeycutt and R. Miller gates are open 24 hours.",
+          "q": "Is the main gate closed?"
+        },
+        {
+          "a": "It's the home of the airborne and special operations forces: the XVIII Airborne Corps, the 82nd Airborne Division, and Army Special Operations Command, plus Army Western Hemisphere Command (formerly FORSCOM) and the Army Reserve Command.",
+          "q": "What's the mission here?"
+        },
+        {
+          "a": "Spring Lake is closest, Fayetteville and Hope Mills have the most homes at the lowest prices, Raeford and Harnett County are in between, and Southern Pines and Pinehurst have strong schools at a longer commute and higher prices. On-post housing is run by Corvias.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Fort Bragg is MHA NC182 (Fort Bragg/Pope). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Airborne & Special Operations Museum", "category": "Museum", "blurb": "A free downtown Fayetteville museum honoring airborne and special operations history.", "maps_query": "Airborne and Special Operations Museum, Fayetteville NC" },
-        { "name": "Cape Fear Botanical Garden", "category": "Outdoors", "blurb": "An 80-acre garden along the Cape Fear River in Fayetteville.", "maps_query": "Cape Fear Botanical Garden, Fayetteville NC" },
-        { "name": "Pinehurst Resort", "category": "Golf", "blurb": "The famous golf resort in the Sandhills, about 50 minutes from main post with no traffic.", "maps_query": "Pinehurst Resort, NC" },
-        { "name": "Carvers Creek State Park", "category": "Outdoors", "blurb": "Trails and a historic millpond just north of the base.", "maps_query": "Carvers Creek State Park, NC" }
-      ]
+        {
+          "name": "Airborne & Special Operations Museum",
+          "blurb": "A free downtown Fayetteville museum honoring airborne and special operations history.",
+          "category": "Museum",
+          "maps_query": "Airborne and Special Operations Museum, Fayetteville NC"
+        },
+        {
+          "name": "Cape Fear Botanical Garden",
+          "blurb": "An 80-acre garden along the Cape Fear River in Fayetteville.",
+          "category": "Outdoors",
+          "maps_query": "Cape Fear Botanical Garden, Fayetteville NC"
+        },
+        {
+          "name": "Pinehurst Resort",
+          "blurb": "The famous golf resort in the Sandhills, about 50 minutes from main post with no traffic.",
+          "category": "Golf",
+          "maps_query": "Pinehurst Resort, NC"
+        },
+        {
+          "name": "Carvers Creek State Park",
+          "blurb": "Trails and a historic millpond just north of the base.",
+          "category": "Outdoors",
+          "maps_query": "Carvers Creek State Park, NC"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

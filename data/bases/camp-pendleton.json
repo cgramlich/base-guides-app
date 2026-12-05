@@ -4,9 +4,15 @@
   "name": "Marine Corps Base Camp Pendleton",
   "short_name": "Camp Pendleton",
   "branch": "U.S. Marine Corps",
-  "states": ["CA"],
+  "states": [
+    "CA"
+  ],
   "tagline": "125,000 acres of Southern California coast and the West Coast home of the I Marine Expeditionary Force.",
-  "coords": { "lat": 33.385, "lng": -117.565, "label": "Oceanside, CA" },
+  "coords": {
+    "lat": 33.385,
+    "lng": -117.565,
+    "label": "Oceanside, CA"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "West Coast Marine base (SoCal coast, Oceanside to San Clemente). Facts verified from official sources (pendleton.marines.mil, camp-pendleton.tricare.mil, livelmh.com, DeCA/MCX, Wikipedia for corroborated headline facts). BAH MHA CA024 (Camp Pendleton) via the bah_rates single source of truth, high SoCal rates. Housing operated by Liberty Military Housing (formerly Lincoln). Medium-confidence flags: base coords (approx), representative off-base ZIP 92057 (Oceanside).",
@@ -17,14 +23,25 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Marine Corps",
-        "Location": "Oceanside, CA (Southern California coast)",
-        "Major command": "I Marine Expeditionary Force (I MEF)",
-        "Also hosts": "1st Marine Division, training commands",
-        "Footprint": "About 125,000 acres from Oceanside to San Clemente",
-        "Setting": "17 miles of Pacific coastline"
+        "Location": "Camp Pendleton is located in North San Diego County, in Southern California",
+        "Major units": "11th Marine Expeditionary Unit, 13th Marine Expeditionary Unit, 15th Marine Expeditionary Unit, 1st Marine Division, 1st Marine Logistics Group, Assualt Craft Unit Five",
+        "Directory address": "Unit Event Center Bldg 1795, West Barnett Circle, Camp Pendleton Marine Corps Base CA 92055"
       },
-      "source": { "label": "MCB Camp Pendleton (official)", "url": "https://www.pendleton.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/camp-pendleton",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: in-depth overview (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: major units (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -34,7 +51,10 @@
         "Camp Pendleton is one of the largest and most complex Marine Corps installations in the country, stretching about 125,000 acres along the Southern California coast from Oceanside to San Clemente.",
         "It is the West Coast home of the I Marine Expeditionary Force (I MEF) and the 1st Marine Division, along with major training commands. The terrain, from beaches to inland hills, supports the full range of Marine training."
       ],
-      "source": { "label": "MCB Camp Pendleton (official)", "url": "https://www.pendleton.marines.mil/" },
+      "source": {
+        "url": "https://www.pendleton.marines.mil/",
+        "label": "MCB Camp Pendleton (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +62,34 @@
       "title": "Beautiful and Expensive: The SoCal Cost Question",
       "type": "killer",
       "data": {
-        "subtitle": "Camp Pendleton is a gorgeous, sprawling coastal base, and also one of the priciest places the military will send you. Which gate you work near and how you handle Southern California's cost of living drive where you live.",
         "intro": [
           "The base is enormous, so the practical question is which area you report to and which gate you'll use daily. A short hop on I-5 can mean a very different commute depending on the part of the base.",
           "Southern California is expensive. BAH here is high, but so are rents and home prices, so the allowance does not stretch the way it does inland. Most families rent, and many look just off base in Oceanside or a bit inland for value."
         ],
+        "subtitle": "Camp Pendleton is a gorgeous, sprawling coastal base, and also one of the priciest places the military will send you. Which gate you work near and how you handle Southern California's cost of living drive where you live.",
         "recommendations": [
-          { "who": "Closest and most affordable", "advice": "Oceanside borders the south end of the base and is the most common, most affordable choice for a short commute." },
-          { "who": "More house for the money", "advice": "Inland communities like Fallbrook, Vista, and Temecula (over the county line) trade a longer drive for more space." },
-          { "who": "North-end commuters", "advice": "If you work the north end, San Clemente and south Orange County are close, though pricier." },
-          { "who": "On-base option", "advice": "On-base housing (Liberty Military Housing) is spread across many areas of Pendleton and can be a strong value given local rents." }
+          {
+            "who": "Closest and most affordable",
+            "advice": "Oceanside borders the south end of the base and is the most common, most affordable choice for a short commute."
+          },
+          {
+            "who": "More house for the money",
+            "advice": "Inland communities like Fallbrook, Vista, and Temecula (over the county line) trade a longer drive for more space."
+          },
+          {
+            "who": "North-end commuters",
+            "advice": "If you work the north end, San Clemente and south Orange County are close, though pricier."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing (Liberty Military Housing) is spread across many areas of Pendleton and can be a strong value given local rents."
+          }
         ]
       },
-      "source": { "label": "MCB Camp Pendleton (official)", "url": "https://www.pendleton.marines.mil/" },
+      "source": {
+        "url": "https://www.pendleton.marines.mil/",
+        "label": "MCB Camp Pendleton (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +97,35 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Camp Pendleton site before you go."
+        "Visitors must obtain a DBIDS credential/pass at the Camp Pendleton Visitor Center (Bldg. 20255T)."
       ],
-      "source": { "label": "MCB Camp Pendleton (official)", "url": "https://www.pendleton.marines.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/camp-pendleton",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: in depth overview (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "On-base family housing is privatized, operated by Liberty Military Housing (formerly Lincoln Military Housing), across many neighborhoods spread along the base.",
-        "Given high local rents, on-base can be a strong value. Eligibility and availability vary by rank and family size, so start with the housing office and the partner early; waitlists can be long."
+        "Military personnel reporting to Camp Pendleton for permanent duty are required to report to the Base Housing Office at Building 1138 before making a rental or sales commitment in the civilian community.",
+        "Nearly 6,880 on-base housing units are available for Camp Pendleton personnel.",
+        "For the base housing office at San Onofre, call 760-725-7027.",
+        "Housing office: Family Housing Office (Assignment & Referral), 98 San Jacinto Road, Camp Pendleton, CA 92055-5000 (760-725-5995)."
       ],
-      "source": { "label": "Liberty Military Housing - Camp Pendleton (partner)", "url": "https://livelmh.com/installations/camp-pendleton-mcb/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: contacts, housing office (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "bah",
@@ -88,72 +136,109 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CA024 (Camp Pendleton)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA024 (Camp Pendleton)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "92057", "label": "Oceanside, CA" }
+      "data": {
+        "zip": "92057",
+        "label": "Oceanside, CA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Oceanside Unified and Vista Unified serve the close-in areas, with Fallbrook, Bonsall, and (over the county line) Temecula Valley schools popular farther inland.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "There are no high schools onboard Camp Pendleton."
       ],
-      "source": { "label": "Oceanside Unified School District (official)", "url": "https://www.oside.us/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: education (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CA", "city": "Oceanside" }
+      "data": {
+        "city": "Oceanside",
+        "state": "CA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Naval Hospital Camp Pendleton",
         "Care": "Emergency, inpatient, outpatient, and specialty care, plus area Marine-centered medical homes",
+        "Hospital": "Naval Hospital Camp Pendleton",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Naval Hospital Camp Pendleton (official)", "url": "https://camp-pendleton.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: health care (read 2026-12-03)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Camp Pendleton Commissary (DeCA)",
-        "Exchange": "Marine Corps Exchange (MCX) Camp Pendleton"
+        "Exchange": "Marine Corps Exchange (MCX) Camp Pendleton",
+        "Commissary": "Camp Pendleton Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp Pendleton: contacts, exchange (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. In Southern California it leans toward renting for many families, because home prices are high and a typical tour is short relative to the cost of buying and selling."],
+        "buy": [
+          "You expect to be here several years and can carry SoCal prices.",
+          "You want to use your VA loan and start building equity.",
+          "You're open to inland areas (Fallbrook, Temecula) for a more attainable price.",
+          "You've found a home and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "Local home prices are out of reach for your budget, which is common here.",
           "You'd rather not gamble on resale timing in a pricey market.",
           "On-base or off-base renting keeps your housing costs predictable."
         ],
-        "buy": [
-          "You expect to be here several years and can carry SoCal prices.",
-          "You want to use your VA loan and start building equity.",
-          "You're open to inland areas (Fallbrook, Temecula) for a more attainable price.",
-          "You've found a home and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. In Southern California it leans toward renting for many families, because home prices are high and a typical tour is short relative to the cost of buying and selling."
         ],
         "bottom_line": "There is no universal right answer, but high SoCal prices make renting (on or off base) the common choice. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +247,194 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Given long waitlists and high rents, check on-base availability and get the housing office's read on off-base areas early." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Naval Hospital Camp Pendleton or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Given long waitlists and high rents, check on-base availability and get the housing office's read on off-base areas early.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Naval Hospital Camp Pendleton or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Four locations: San Luis Rey (K to 6th grade) on Mainside; Abby Reinke and Stuart Mesa (1st to 6th grade) by the Main Gate; Santa Margarita (K to 6th grade) at San Onofre",
+        "Family Child Care": "Licensed Family Child Care providers care for children in their homes aboard Camp Pendleton",
+        "Child Development Centers": "Six: Courteau and De Luz (6 weeks to 5 years) and San Luis Rey (part-day preschool) on Mainside; Stuart Mesa and Browne (6 weeks to kindergarten) by the Main Gate; San Onofre (6 weeks to kindergarten)",
+        "School-Age Care Program office": "School-Age Care Program (SAC), Wire Mountain Road & Ash Road, Building 201019, Camp Pendleton, CA 92055"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP": "EFMP, Marine & Family Services, 14th Street & C Street, Building 13150, Camp Pendleton, CA 92055 (enrollment and family support)",
+        "School liaison": "School Liaison, Vandegrift Boulevard & 15th Street, Building 1160, (Base Commanding General's Bldg, Room 212), Camp Pendleton, CA 92055",
+        "Housing priority": "EFMP families requesting priority housing should contact the Base Housing Office 60 to 90 days before checking in"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Base Order P11101.31B, Chapter 4, requires every authorized pet on base to be registered with Domestic Animal Control within 30 days of moving in; the Camp Pendleton Animal Shelter in Building 25132 does the registration. Unaltered cats must stay indoors, dogs must be leashed, and owners must pick up after their pets. If you plan to live in government housing, read MCO 11000.22, Marine Corps Bachelor and Family Housing Management, especially Chapter 3, which sets the policy on the types of dogs allowed.",
+        "California requires every dog over four months to have a certificate of current rabies vaccination (type, manufacturer, lot number and date). Pet ferrets are prohibited in California.",
+        "No pets are allowed in any temporary lodging facility at Camp Pendleton, and there is no pet boarding on base; arrange boarding before you arrive. The directory lists the Base Veterinarian at Bldg 16090, 4th Street."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-pendleton/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Camp Pendleton temporary housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office (Assignment & Referral): 760-725-5995",
+        "School liaison": "School Liaison: 760-763-7385",
+        "Clinic or hospital": "Hospital (NHCP) - Information (Quarterdeck): 760-725-1288",
+        "Family support center": "Marine and Family Programs: 760-725-3400",
+        "ID card office (DEERS / RAPIDS)": "Pass & I.D. (Main side): 760-725-2442"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-pendleton/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's based at Camp Pendleton?", "a": "It's the West Coast home of the I Marine Expeditionary Force and the 1st Marine Division, plus major training commands, across 125,000 acres of coast from Oceanside to San Clemente." },
-        { "q": "Is it expensive?", "a": "Yes. BAH is high, but Southern California rents and home prices are high too, so the allowance doesn't stretch like it does inland. Most families rent." },
-        { "q": "Where do families live?", "a": "Oceanside is closest and most affordable; Fallbrook, Vista, and Temecula offer more space inland; San Clemente suits north-end commuters. On-base (Liberty Military Housing) can be a strong value." },
-        { "q": "What is the BAH area?", "a": "Camp Pendleton is MHA CA024. Use the calculator above for your grade." }
+        {
+          "a": "It's the West Coast home of the I Marine Expeditionary Force and the 1st Marine Division, plus major training commands, across 125,000 acres of coast from Oceanside to San Clemente.",
+          "q": "What's based at Camp Pendleton?"
+        },
+        {
+          "a": "Yes. BAH is high, but Southern California rents and home prices are high too, so the allowance doesn't stretch like it does inland. Most families rent.",
+          "q": "Is it expensive?"
+        },
+        {
+          "a": "Oceanside is closest and most affordable; Fallbrook, Vista, and Temecula offer more space inland; San Clemente suits north-end commuters. On-base (Liberty Military Housing) can be a strong value.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Camp Pendleton is MHA CA024. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Oceanside Pier & Harbor", "category": "Outdoors", "blurb": "A classic Southern California pier, beach, and harbor just south of the base.", "maps_query": "Oceanside Pier, Oceanside CA" },
-        { "name": "LEGOLAND California", "category": "Family", "blurb": "A large family theme park in nearby Carlsbad.", "maps_query": "LEGOLAND California, Carlsbad CA" },
-        { "name": "Mission San Luis Rey", "category": "History", "blurb": "The 'King of the Missions,' a historic Spanish mission in Oceanside.", "maps_query": "Mission San Luis Rey, Oceanside CA" },
-        { "name": "San Diego Zoo", "category": "Family", "blurb": "One of the world's most famous zoos, in Balboa Park about 45 minutes south.", "maps_query": "San Diego Zoo, San Diego CA" }
-      ]
+        {
+          "name": "Oceanside Pier & Harbor",
+          "blurb": "A classic Southern California pier, beach, and harbor just south of the base.",
+          "category": "Outdoors",
+          "maps_query": "Oceanside Pier, Oceanside CA"
+        },
+        {
+          "name": "LEGOLAND California",
+          "blurb": "A large family theme park in nearby Carlsbad.",
+          "category": "Family",
+          "maps_query": "LEGOLAND California, Carlsbad CA"
+        },
+        {
+          "name": "Mission San Luis Rey",
+          "blurb": "The 'King of the Missions,' a historic Spanish mission in Oceanside.",
+          "category": "History",
+          "maps_query": "Mission San Luis Rey, Oceanside CA"
+        },
+        {
+          "name": "San Diego Zoo",
+          "blurb": "One of the world's most famous zoos, in Balboa Park about 45 minutes south.",
+          "category": "Family",
+          "maps_query": "San Diego Zoo, San Diego CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

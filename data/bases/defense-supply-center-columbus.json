@@ -13,7 +13,6 @@
     "lng": -82.864,
     "label": "Columbus, OH"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,174 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 9,200 military, civilians and contractors.",
         "Branch": "Defense Logistics Agency",
         "Location": "Columbus, OH",
-        "Housing allowance area": "OH230",
-        "Size": "The official directory says it about 9,200 military, civilians and contractors."
+        "Housing allowance area": "OH230"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Defense Supply Center Columbus: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-supply-center-columbus",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Defense Supply Center Columbus: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Defense Supply Center Columbus is a closed facility: access requires a DoD ID card (or a service-connected Veterans Health Identification Card); visitors without one are processed at the Visitor Processing Center at the DSCC main entrance, 401 N Yearling Rd, Whitehall. The main gate is on North Yearling Road, about 3/4 mile north of East Broad Street.",
+        "DLA Land and Maritime military personnel check in at the Military Personnel Office, Building 20, Room C-153-N (ask the police officer in the lobby for directions); civilian personnel check in at Building 61, just inside the Yearling Road Gate. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-supply-center-columbus",
+        "label": "Military OneSource installation directory, Defense Supply Center Columbus in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Defense Supply Center Columbus check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-columbus/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no government housing at Defense Supply Center Columbus or in the Columbus area, and no barracks. It warns that the Central Ohio rental market is very competitive and it can take time to find a home.",
+        "The MWR Buckeye Lodge has very limited temporary lodging; there are many hotels, extended-stay suites and short-term apartments within about 10 miles."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/housing/housing",
+        "label": "Military OneSource installation directory, Defense Supply Center Columbus housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/housing/government-housing",
+          "label": "Military OneSource installation directory, Defense Supply Center Columbus government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Defense Supply Center Columbus temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Defense Supply Center Columbus check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "East (tricare.mil lists Ohio in the East Region)",
+        "On the installation": "The directory says DSCC has no medical or dental facilities; military members and dependents use TRICARE Prime Remote in the Central Ohio area",
+        "Nearest emergency room": "Mount Carmel Hospital on East Broad Street",
+        "Nearest military clinic": "Wright-Patterson Medical Clinic at Wright-Patterson AFB, about an hour's drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/health/health-care",
+        "label": "Military OneSource installation directory, Defense Supply Center Columbus health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "The Exchange Express, Building 47, 3990 E. Broad Street, Columbus, OH 43213 (the directory lists no commissary)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-columbus/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Building 22, 3990 E. Broad Street: full-time care for ages 6 weeks to 5 years (no part-time care), NAEYC accredited; for active duty, reservists on duty, DoD civilians and contractors working on DSCC"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Defense Supply Center Columbus child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-columbus/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There are no pet boarding facilities on the installation, and local kennels fill up quickly: reserve as soon as you know your arrival date. Most kennels require a kennel cough vaccination. If pets travel with you, ask hotels about their requirements and deposits ahead of time."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Defense Supply Center Columbus shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-columbus/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Defense Supply Center Columbus check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Visitor center": "Visitor Processing Center: 614-692-3023",
+        "ID card office (DEERS / RAPIDS)": "Pass and ID Office: 614-692-3023"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-columbus/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +199,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OH230",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OH230"
       }
     },
     {
@@ -68,16 +217,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OH",
-        "city": "Columbus"
+        "city": "Columbus",
+        "state": "OH"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

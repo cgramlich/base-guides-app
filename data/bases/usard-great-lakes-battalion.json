@@ -13,7 +13,6 @@
     "lng": -84.5734,
     "label": "Lansing, MI"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "MI153"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-great-lakes-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-great-lakes-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Great Lakes Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,44 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says the Great Lakes Recruiting Battalion has no housing or quarters for anyone. Soldiers choose between drawing BAH and the Government Leased Housing program; the directory advises learning the local housing market before arrival and talking with the battalion's Soldier and Family Assistance Program Manager before you leave your current duty station."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-great-lakes-battalion",
+        "label": "Military OneSource installation directory, Great Lakes Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "EFMP": "Update your EFMP enrollment before moving",
+        "Do this": "Update DEERS and your TRICARE enrollment within 90 days of arrival; nothing changes automatically. Check that every referral carries an authorization from the regional contractor before you see a specialist, or you may pay point-of-service costs",
+        "TRICARE region": "East (tricare.mil lists Michigan in the East Region)",
+        "Military clinics": "The directory says there are no medical services at Michigan's military bases",
+        "TRICARE Prime Remote": "Soldiers in the battalion must enroll in TRICARE Prime Remote, sometimes using the duty station rather than the home address; family members choose Prime Remote for Active Duty Family Members or TRICARE Select"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-great-lakes-battalion",
+        "label": "Military OneSource installation directory, Great Lakes Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +85,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MI153",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MI153"
       }
     },
     {
@@ -67,16 +103,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MI",
-        "city": "Lansing"
+        "city": "Lansing",
+        "state": "MI"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

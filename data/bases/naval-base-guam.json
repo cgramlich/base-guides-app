@@ -4,10 +4,15 @@
   "name": "Naval Base Guam",
   "short_name": "Guam (Navy)",
   "branch": "U.S. Navy",
-  "states": ["Guam"],
-  "region": "OCONUS",
+  "states": [
+    "Guam"
+  ],
   "tagline": "The Navy's strategic submarine and logistics hub in the western Pacific, at Apra Harbor on Guam.",
-  "coords": { "lat": 13.43, "lng": 144.66, "label": "Santa Rita, Guam" },
+  "coords": {
+    "lat": 13.43,
+    "lng": 144.66,
+    "label": "Santa Rita, Guam"
+  },
   "tz": "Pacific/Guam",
   "last_full_review": "2026-06-25",
   "_note": "Navy base on Guam (U.S. territory in the western Pacific). Region flagged OCONUS. Guam is a US TERRITORY: uses OHA (not in the BAH file) + DoDEA Pacific schools, and is treated as an overseas tour for pay/logistics, so OCONUS template (OHA/DoDEA, no BAH/RentCast/SchoolDigger/rent-buy). Apra Harbor; homeports attack submarines + a major logistics/expeditionary hub. Andersen AFB (already in app) is also on Guam. Medical: U.S. Naval Hospital Guam. Facts verified from official sources (cnic.navy.mil Joint Region Marianas/NB Guam, USNH Guam, DeCA/NEX, DoDEA Pacific, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Navy",
-        "Location": "Santa Rita, Guam (Apra Harbor, western Pacific)",
-        "Role": "Strategic submarine, logistics, and expeditionary hub",
-        "Homeports": "Attack submarines and support ships",
-        "Status": "Guam is a U.S. territory; this is treated as an overseas tour",
-        "Also on Guam": "Andersen Air Force Base (Joint Region Marianas)"
+        "Major units": "30th Naval Construction Regiment, Commander, Navy Expeditionary Forces Command Pacific (CTF-75), Commander, Submarine Squardron 15 (COMSUBRON-15), Explosive Ordnance Mobile Unit FIVE (EODMU-5), Helicopter Sea Combat Squadron TWO-FIVE (HSC-25), Joint Region Marianas",
+        "Directory address": "Naval Base Guam, Bldg. 104 Santa Rita Guam 96915"
       },
-      "source": { "label": "Naval Base Guam (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/jrm/installations/navbase_guam.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Naval Base Guam, at Apra Harbor, is a strategic U.S. Navy hub in the western Pacific. It homeports attack submarines and serves as a key logistics and expeditionary base, central to the U.S. posture across the Indo-Pacific.",
         "Guam is a U.S. territory, so while it's American soil, a tour here is treated as overseas for pay and logistics. The island pairs a strategic mission with a tropical setting and a distinct CHamoru culture; Andersen Air Force Base shares the island under Joint Region Marianas."
       ],
-      "source": { "label": "Naval Base Guam (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/jrm/installations/navbase_guam.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/jrm/installations/navbase_guam.html",
+        "label": "Naval Base Guam (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,19 +57,34 @@
       "title": "An Island Territory Tour: Tropical, Strategic, and Remote",
       "type": "killer",
       "data": {
-        "subtitle": "Guam is a beautiful tropical island, but it's remote and everything ships in. The main choice is on-base housing versus renting on the island with the Overseas Housing Allowance (OHA).",
         "intro": [
           "Because Guam is a U.S. territory treated as an overseas tour, you'll use the Overseas Housing Allowance (OHA) rather than the stateside BAH, or take government housing. On-base housing is popular given island logistics.",
           "Off base, families rent around the island, balancing a richer local experience against island prices and the realities of a remote Pacific posting."
         ],
+        "subtitle": "Guam is a beautiful tropical island, but it's remote and everything ships in. The main choice is on-base housing versus renting on the island with the Overseas Housing Allowance (OHA).",
         "recommendations": [
-          { "who": "Easiest logistics", "advice": "Government/on-base housing keeps you close to work and services, popular on a remote island." },
-          { "who": "Island living", "advice": "Renting on the economy around the island offers more local immersion, with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns government housing and approves economy rentals, and helps with leases and OHA, so start there." },
-          { "who": "Plan island realities", "advice": "Higher prices, shipping times, and typhoon season are part of a Guam tour; budget and prepare." }
+          {
+            "who": "Easiest logistics",
+            "advice": "Government/on-base housing keeps you close to work and services, popular on a remote island."
+          },
+          {
+            "who": "Island living",
+            "advice": "Renting on the economy around the island offers more local immersion, with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns government housing and approves economy rentals, and helps with leases and OHA, so start there."
+          },
+          {
+            "who": "Plan island realities",
+            "advice": "Higher prices, shipping times, and typhoon season are part of a Guam tour; budget and prepare."
+          }
         ]
       },
-      "source": { "label": "Naval Base Guam (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/jrm/installations/navbase_guam.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/jrm/installations/navbase_guam.html",
+        "label": "Naval Base Guam (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -63,22 +92,35 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Access follows standard installation rules. Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Requirements can change with force-protection levels, so confirm the current details on the official Naval Base Guam site before you go."
+        "The welcome and visitors center contact is NBG Visitor Control Center, Naval Base Guam, Bldg. 1657A, Santa Rita, GU 96915 (671-339-5208)."
       ],
-      "source": { "label": "Naval Base Guam (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/jrm/installations/navbase_guam.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: contacts, welcome center (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "Housing (Government & OHA)",
       "type": "prose",
       "data": [
-        "Naval Base Guam (with Joint Region Marianas) has government family housing on the island, and many families instead rent on the economy and receive the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns government housing and approves economy rentals; it also helps with leases, utilities, and OHA. Start there as soon as you have orders."
+        "Government housing on Guam is available.",
+        "Service members have the option of living in government housing or out in the community.",
+        "The Navy Housing Office is located at Building 3190 on Naval Base Guam.",
+        "Housing office: Housing Office - Naval Base Guam, Naval Base Guam Bldg. 3190, Sumay Drive, Santa Rita, GU 96910 (671-333-2081)."
       ],
-      "source": { "label": "Naval Base Guam (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/jrm/installations/navbase_guam.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
@@ -88,70 +130,253 @@
         "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools on Guam, serving students from elementary through high school across the island's installations.",
         "Confirm current schools, boundaries, and registration through DoDEA Pacific and the command, and bring records and immunizations when you register."
       ],
-      "source": { "label": "DoDEA Pacific (official)", "url": "https://www.dodea.edu/pacific" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "U.S. Naval Hospital Guam",
-        "Care": "A military hospital with primary and specialty outpatient care and inpatient services; complex care may require off-island referral",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "Branch Health Clinic Apra Harbor, Naval Base Guam, next to NEX Gas Station, Santa Rita, GU 96915 (671-344-9222)",
+        "Hospital": "U.S. Naval Hospital Guam, Bldg. 50, Farenholt Ave, Agana Heights, GU 96910 (671-344-9340)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "U.S. Naval Hospital Guam (official)", "url": "https://guam.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Naval Base Guam Commissary (DeCA)",
-        "Exchange": "Navy Exchange (NEX) Guam"
+        "Exchange": "Navy Exchange (NEX) Guam",
+        "Commissary": "Naval Base Guam Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-region-marianas-naval-base-guam",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: in-depth overview (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: health care (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["A Guam PCS is treated as an overseas move, with island-specific steps like vehicle shipping. Start early to settle in smoothly."],
+        "intro": [
+          "A Guam PCS is treated as an overseas move, with island-specific steps like vehicle shipping. Start early to settle in smoothly."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose government housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Plan your vehicle and getting around", "text": "Arrange vehicle shipping early (it can take time to the island) and handle Guam registration on arrival." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA Guam schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at U.S. Naval Hospital Guam; know that some complex care requires off-island referral." }
+          {
+            "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your command and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose government housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Arrange vehicle shipping early (it can take time to the island) and handle Guam registration on arrival.",
+            "title": "Plan your vehicle and getting around"
+          },
+          {
+            "text": "Register with the DoDEA Guam schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at U.S. Naval Hospital Guam; know that some complex care requires off-island referral.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "About the programs": "The Naval Base Guam CDC and the Naval Hospital CDC care for children 6 weeks to 5 years; Child Development Homes also provide care. School Age Care runs in the CDC, and the Teen Center serves ages 13 to 18. The directory says the CDC has a waiting list for daily and drop-in care, with priority for single parents and dual-military families",
+        "Child Development Center 1": "Child Development Center (6 weeks - 5 yrs old), Naval Base Guam, Building 1983, Santa Rita Guam 96915",
+        "Child Development Center 2": "Child Development Center (6 weeks - 5 yrs old), U.S. Naval Hospital Guam, Naval Hospital, Bldg. 10 Fareholt Ave., PSC 455, Box 169, FPO Guam 96540-1099"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Naval Base Guam child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Office, Naval Base Guam, Bldg 1983 D Child Development Center, Haputo Road, Santa Rita, GU 96915",
+        "EFMP enrollment": "U.S. Naval Hospital Guam, 50 Farenholt Avenue, Agana Heights, GU 96919",
+        "EFMP family support": "Fleet and Family Support Center, Naval Base Guam, Bldg. 106, Santa Rita, GU 96915"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "If you live on Naval Base Guam, register your dogs and cats with the Boller Veterinary Treatment Facility (Building 104). Government housing allows pets with limits on size, number and type; exotic animals and some dog breeds are not allowed, and each housing area differs, so tell the housing office your pets' number, size and weight before you ship them.",
+        "Guam has been rabies-free since 1972. The directory says every live animal coming to Guam needs an entry permit from Guam's Department of Agriculture, and dogs and cats from places other than Hawaii, Australia, New Zealand, Japan and the British Isles face one of three quarantine periods: 120 days, a calculated period, or up to five days at an approved facility. The shorter periods need a rabies antibody (OIE-FAVN) test and rabies certificates sent in advance. Start early: the directory calls shipping a pet to Guam lengthy and expensive."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Naval Base Guam shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/housing/housing",
+          "label": "Military OneSource installation directory, Naval Base Guam housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/housing/government-housing",
+          "label": "Military OneSource installation directory, Naval Base Guam government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Naval Base Guam temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office - Naval Base Guam: 671-333-2081",
+        "School liaison": "School Liaison Office: 671-333-1847",
+        "Visitor center": "NBG Visitor Control Center: 671-339-5208",
+        "Clinic or hospital": "U.S. Naval Hospital Guam: 671-344-9340",
+        "Family support center": "Fleet and Family Support Center: 671-333-2056",
+        "ID card office (DEERS / RAPIDS)": "Naval Base Guam ID Card Office: 671-339-8301"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-region-marianas-naval-base-guam/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is Guam overseas or stateside?", "a": "Guam is a U.S. territory, so it's American soil, but a tour here is treated as overseas for pay and logistics. You'll use OHA (not BAH) and DoDEA schools, which is why we group it under OCONUS." },
-        { "q": "Where do families live?", "a": "In government housing or on the economy around the island using OHA. On-base/government housing is popular given island logistics." },
-        { "q": "What's island life like?", "a": "Tropical and beautiful, with great diving and beaches, but remote: higher prices, shipping times, and typhoon season are realities to plan for." },
-        { "q": "What about the other Guam base?", "a": "Andersen Air Force Base is also on Guam, under Joint Region Marianas. Naval Base Guam is the Navy's submarine and logistics hub at Apra Harbor." }
+        {
+          "a": "Guam is a U.S. territory, so it's American soil, but a tour here is treated as overseas for pay and logistics. You'll use OHA (not BAH) and DoDEA schools, which is why we group it under OCONUS.",
+          "q": "Is Guam overseas or stateside?"
+        },
+        {
+          "a": "In government housing or on the economy around the island using OHA. On-base/government housing is popular given island logistics.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Tropical and beautiful, with great diving and beaches, but remote: higher prices, shipping times, and typhoon season are realities to plan for.",
+          "q": "What's island life like?"
+        },
+        {
+          "a": "Andersen Air Force Base is also on Guam, under Joint Region Marianas. Naval Base Guam is the Navy's submarine and logistics hub at Apra Harbor.",
+          "q": "What about the other Guam base?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Tumon Bay", "category": "Beach", "blurb": "Guam's resort beach strip with snorkeling and dining.", "maps_query": "Tumon Bay, Guam" },
-        { "name": "Two Lovers Point", "category": "Outdoors", "blurb": "A famous clifftop overlook with sweeping ocean views.", "maps_query": "Two Lovers Point, Guam" },
-        { "name": "War in the Pacific National Historical Park", "category": "History", "blurb": "WWII sites and beaches preserved across the island.", "maps_query": "War in the Pacific National Historical Park, Guam" },
-        { "name": "Ritidian Point", "category": "Outdoors", "blurb": "A pristine beach and wildlife refuge at the island's north end.", "maps_query": "Ritidian Point, Guam" }
-      ]
+        {
+          "name": "Tumon Bay",
+          "blurb": "Guam's resort beach strip with snorkeling and dining.",
+          "category": "Beach",
+          "maps_query": "Tumon Bay, Guam"
+        },
+        {
+          "name": "Two Lovers Point",
+          "blurb": "A famous clifftop overlook with sweeping ocean views.",
+          "category": "Outdoors",
+          "maps_query": "Two Lovers Point, Guam"
+        },
+        {
+          "name": "War in the Pacific National Historical Park",
+          "blurb": "WWII sites and beaches preserved across the island.",
+          "category": "History",
+          "maps_query": "War in the Pacific National Historical Park, Guam"
+        },
+        {
+          "name": "Ritidian Point",
+          "blurb": "A pristine beach and wildlife refuge at the island's north end.",
+          "category": "Outdoors",
+          "maps_query": "Ritidian Point, Guam"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

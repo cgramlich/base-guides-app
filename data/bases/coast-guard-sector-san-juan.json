@@ -7,7 +7,6 @@
   "states": [
     "Puerto Rico"
   ],
-  "region": "OCONUS",
   "tagline": "The Coast Guard's Caribbean hub, guarding the waters around Puerto Rico and the U.S. Virgin Islands.",
   "coords": {
     "lat": 18.46,
@@ -28,8 +27,8 @@
         "Coast Guard district": "Southeast District (Atlantic Area)"
       },
       "source": {
-        "label": "U.S. Coast Guard Atlantic Area: Sector San Juan unit page (read 2026-11-23)",
-        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Southeast-District/Units/Sector-San-Juan/"
+        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Southeast-District/Units/Sector-San-Juan/",
+        "label": "U.S. Coast Guard Atlantic Area: Sector San Juan unit page (read 2026-11-23)"
       },
       "verified": "2026-11-23"
     },
@@ -42,8 +41,8 @@
         "Puerto Rico is a U.S. territory, so it's American soil, but a tour here is treated as a non-foreign overseas assignment for pay and logistics: you use the Overseas Housing Allowance (OHA) rather than BAH, with a tropical island setting and a rich Puerto Rican culture."
       ],
       "source": {
-        "label": "Coast Guard Sector San Juan (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector San Juan (official)"
       },
       "verified": "2026-06-25"
     },
@@ -52,11 +51,11 @@
       "title": "An Island Territory Tour: Tropical and a Bit Different",
       "type": "killer",
       "data": {
-        "subtitle": "Puerto Rico is a U.S. territory that functions like an overseas tour. Most families rent on the local economy with OHA, leaning on the base and the DoDEA school community.",
         "intro": [
           "Because Puerto Rico is non-foreign OCONUS, you'll use the Overseas Housing Allowance (OHA) for rentals rather than BAH. Most families live on the local economy around San Juan.",
           "Spanish is the primary language, and island logistics (shipping, power reliability, higher prices for imported goods) are part of the experience, balanced against beaches, culture, and a warm climate year-round."
         ],
+        "subtitle": "Puerto Rico is a U.S. territory that functions like an overseas tour. Most families rent on the local economy with OHA, leaning on the base and the DoDEA school community.",
         "recommendations": [
           {
             "who": "Use OHA on the economy",
@@ -77,38 +76,38 @@
         ]
       },
       "source": {
-        "label": "Coast Guard Sector San Juan (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector San Juan (official)"
       },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "type": "prose",
       "title": "Access",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the sector",
       "data": [
         "If family or guests don't have a military ID, ask the sector how visitors get on base before they come."
       ],
       "source": {
-        "label": "Coast Guard Sector San Juan (official)",
-        "url": "https://www.uscg.mil/"
-      },
-      "advice": true,
-      "confirm_with": "the sector"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector San Juan (official)"
+      }
     },
     {
       "id": "housing",
-      "type": "prose",
       "title": "Housing",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the Coast Guard housing office",
       "data": [
         "Ask your sponsor and the Coast Guard housing office what housing is open to your family, and whether there is a wait, before you sign a lease."
       ],
       "source": {
-        "label": "Coast Guard Sector San Juan (official)",
-        "url": "https://www.uscg.mil/"
-      },
-      "advice": true,
-      "confirm_with": "the Coast Guard housing office"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector San Juan (official)"
+      }
     },
     {
       "id": "rio_bayamon_housing",
@@ -119,57 +118,59 @@
         "In the Coast Guard, assignment to Coast Guard housing is generally mandatory when a home is available, and BAH starts only after the housing office releases you to rent in town."
       ],
       "source": {
-        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)",
-        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/"
+        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/",
+        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)"
       },
       "verified": "2026-11-24"
     },
     {
       "id": "schools",
-      "type": "prose",
       "title": "Schools",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
         "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
       "source": {
-        "label": "DoDEA (official)",
-        "url": "https://www.dodea.edu/"
-      },
-      "advice": true,
-      "confirm_with": "the school district"
+        "url": "https://www.dodea.edu/",
+        "label": "DoDEA (official)"
+      }
     },
     {
       "id": "healthcare",
-      "type": "facts",
       "title": "Healthcare",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
         "What to do": "Ask your sponsor or the sector where your family will get care, and check your TRICARE plan before you move."
       },
       "source": {
-        "label": "TRICARE",
-        "url": "https://www.tricare.mil/"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor and TRICARE"
+        "url": "https://www.tricare.mil/",
+        "label": "TRICARE"
+      }
     },
     {
       "id": "shopping",
-      "type": "facts",
       "title": "Shopping",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
         "What to do": "Ask your sponsor or the sector where the nearest commissary and exchange are."
       },
       "source": {
-        "label": "DeCA store locations",
-        "url": "https://corp.commissaries.com/shopping/store-locations"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor"
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      }
     },
     {
       "id": "pcs_first_30",
-      "type": "pcs_first30",
       "title": "Your First 30 Days (OCONUS)",
+      "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "A Puerto Rico PCS is treated as a non-foreign overseas move, with island-specific steps like vehicle shipping. Start early."
@@ -200,9 +201,7 @@
             "title": "Set up healthcare"
           }
         ]
-      },
-      "advice": true,
-      "confirm_with": "your command and your sponsor"
+      }
     },
     {
       "id": "pets",
@@ -213,15 +212,17 @@
         "According to the Puerto Rico Department of Natural Resources, exotic pets such as snakes, birds and reptiles need pre-approval before they come to the island. Check current rules with USDA APHIS and the Puerto Rico Department of Agriculture before you travel."
       ],
       "source": {
-        "label": "Military OneSource installation directory, Fort Buchanan shipping pets (Puerto Rico entry rules)",
-        "url": "https://installations.militaryonesource.mil/military-installation/fort-buchanan/moving/shipping-pets"
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-buchanan/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Fort Buchanan shipping pets (Puerto Rico entry rules)"
       },
       "verified": "2026-11-22"
     },
     {
       "id": "faq",
-      "type": "faq",
       "title": "FAQ",
+      "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
           "a": "No. Puerto Rico is non-foreign OCONUS, so you receive the Overseas Housing Allowance (OHA) for rentals (plus COLA), not the stateside BAH. That's why this guide shows OHA instead of a BAH calculator.",
@@ -239,41 +240,40 @@
           "a": "Tropical and culturally rich, with beaches and rainforest, balanced against island logistics, Spanish as the main language, and hurricane season.",
           "q": "What's the tour like?"
         }
-      ],
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office"
+      ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
         {
           "name": "Old San Juan",
-          "category": "History",
           "blurb": "Colorful colonial streets and the El Morro and San Cristóbal forts.",
+          "category": "History",
           "maps_query": "Old San Juan, Puerto Rico"
         },
         {
           "name": "El Yunque National Forest",
-          "category": "Outdoors",
           "blurb": "The only tropical rainforest in the U.S. national forest system.",
+          "category": "Outdoors",
           "maps_query": "El Yunque National Forest, Puerto Rico"
         },
         {
           "name": "San Juan beaches (Condado/Isla Verde)",
-          "category": "Beach",
           "blurb": "Popular city beaches and resorts.",
+          "category": "Beach",
           "maps_query": "Condado Beach, San Juan Puerto Rico"
         },
         {
           "name": "Bioluminescent bays",
-          "category": "Outdoors",
           "blurb": "Glowing waters at night, including on nearby Vieques and at Fajardo.",
+          "category": "Outdoors",
           "maps_query": "Laguna Grande bioluminescent bay, Fajardo Puerto Rico"
         }
-      ]
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

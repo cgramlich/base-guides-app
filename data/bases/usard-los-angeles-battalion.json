@@ -13,7 +13,6 @@
     "lng": -118.5166,
     "label": "Encino, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "CA037"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-los-angeles-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-los-angeles-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Los Angeles Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,118 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Options": "The directory says there is government family-leased housing, post housing at Fort MacArthur in San Pedro, and post housing at Point Mugu and Port Hueneme; housing off post can be expensive",
+        "Housing contact": "Los Angeles Recruiting Battalion Facilities Manager, 6337 Balboa Blvd., Encino, CA 91316 (the directory's housing card)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-los-angeles-battalion",
+        "label": "Military OneSource installation directory, Los Angeles Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-los-angeles-battalion/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Families": "Call TRICARE West at in-processing to get a primary care manager; families normally get one at those facilities or the clinic at Fort MacArthur, sometimes a civilian network doctor",
+        "Soldiers": "Medical and dental care for soldiers is at Los Angeles Air Force Base, Point Mugu or Port Hueneme",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-los-angeles-battalion",
+        "label": "Military OneSource installation directory, Los Angeles Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES, 483 N. Aviation Boulevard, Building 252, El Segundo, CA 90245",
+        "Shoppette": "Fort Mac Shoppette, 2901 Arthur MacArthur Road, Bldg 425, San Pedro, CA 90731",
+        "Commissary": "Los Angeles AFB Commissary, 483 N. Aviation Blvd., B-251, El Segundo, CA 90245"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-los-angeles-battalion/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-los-angeles-battalion/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Los Angeles AFB Child Development Center, 483 N. Aviation Blvd, Building 281 (61 FSS)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-los-angeles-battalion/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, Los Angeles AFB, Bldg. 272, Room C1-209"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-los-angeles-battalion/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Los Angeles Recruiting Battalion Facilities Manager: 818-609-8744",
+        "Family support center": "Soldier and Family Assistance Program Manager: 747-261-8894",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 310-653-5114"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-los-angeles-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +159,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA037",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA037"
       }
     },
     {
@@ -67,16 +177,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Encino"
+        "city": "Encino",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

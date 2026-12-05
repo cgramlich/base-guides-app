@@ -13,7 +13,6 @@
     "lng": -86.6516,
     "label": "Redstone Arsenal, AL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "AL003"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-2nd-medical-recruiting-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-2nd-medical-recruiting-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, 2nd Medical Recruiting Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,42 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The battalion covers Tennessee, Mississippi, Alabama, Georgia, North Carolina, South Carolina and Florida. For members stationed at Redstone Arsenal, Huntsville, the Housing Office is at 3494 Honest John Road, Redstone Arsenal, AL. Elsewhere, the directory points to the closest military base's housing office, Military OneSource and the U.S. Army Recruiting Division Leased Government Housing program."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-2nd-medical-recruiting-battalion",
+        "label": "Military OneSource installation directory, 2nd Medical Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "After a move": "Update your address and duty station in DEERS; once it reaches TRICARE (about 24 to 48 hours), call TRICARE for a new primary care manager",
+        "TRICARE region": "East (tricare.mil lists Alabama and the battalion's other states in the East Region)",
+        "Redstone Arsenal": "Fox Army Health Center, 4100 Goss Road, Redstone Arsenal, AL, is the military treatment facility for members and families stationed there"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-2nd-medical-recruiting-battalion",
+        "label": "Military OneSource installation directory, 2nd Medical Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +83,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA AL003",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AL003"
       }
     },
     {
@@ -67,16 +101,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "AL",
-        "city": "Redstone Arsenal"
+        "city": "Redstone Arsenal",
+        "state": "AL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }
