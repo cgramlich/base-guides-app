@@ -389,6 +389,19 @@
     .efmp-line{margin-bottom:14px;}
     .efmp-line p{margin:0;}
     .efmp-line .srcline{margin-top:8px;}
+    /* SPOUSE WORK: the website's part. A job title is a link of its own, not a link inside a sentence, so it keeps
+       the 44px target (TAP TARGETS); the links in the source lines and boxes are inside sentences. */
+    .spouse-work > p:first-child{margin-top:0;}
+    .spouse-jobs{list-style:none; margin:12px 0 0; padding:0; border-top:1px solid var(--n-ink);}
+    .spouse-jobs li{padding:6px 0 12px; border-bottom:1px solid var(--n-line); font-size:14px;}
+    .spouse-job-title{display:inline-flex; align-items:center; min-height:44px; font-weight:500; font-size:15px; color:var(--n-ink);}
+    .spouse-job-place{color:var(--n-dim);}
+    .spouse-job-terms{display:flex; flex-wrap:wrap; gap:4px 16px;}
+    .spouse-box{margin-top:16px; padding:2px 0 2px 14px; border-left:4px solid var(--n-ink);}
+    .spouse-box h4{margin:0; font-size:14px; font-weight:600; color:var(--n-dim);}
+    .spouse-box p{margin:8px 0 0;}
+    .spouse-box-link{font-size:13px; color:var(--n-dim);}
+    .spouse-box-link a, .spouse-jobs a{word-break:break-word;}
     .feedback{ margin:22px 0 4px; padding:14px 0; border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); text-align:center; }
     .feedback-q{ display:block; font-size:14px; color:var(--n-dim); margin-bottom:7px; }
     .feedback-link{ display:inline-flex; align-items:center; min-height:44px; color:var(--n-ink); font-weight:500; font-size:14.5px; }
@@ -851,7 +864,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.38.0";
+    const APP_VERSION = "0.39.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -870,6 +883,11 @@
     // another address cannot read it, and the checklist screen then says it could not load.
     const PCS_CHECKLIST_URL = WEBSITE_URL + "/pcs-checklist/data";
     const PCS_CHECKLIST_FORMAT = 1;
+    // A guide's SPOUSE WORK part is the website's too (section SPOUSE WORK; Chief, card "Next gaps", 2026-12-05, "Both
+    // next"): the address takes the guide's slug, and the format follows the same rule as the checklist's (the
+    // website's SPOUSE_WORK_FOR_APP_FORMAT). The same WARNING: only this app's origin may read the answer.
+    const SPOUSE_WORK_URL = WEBSITE_URL + "/data/spouse-work/";
+    const SPOUSE_WORK_FORMAT = 1;
 
     // WHAT EACH LIVE LOOKUP COSTS, and so whether a screen may load it by itself.
     // RULE (Chris, decision card 2026-11-25, paid lookups: "Free data first, then a cap"): a
@@ -1919,6 +1937,147 @@
       );
     }
 
+    /* ---------------- SPOUSE WORK (the website's "Work for military spouses" part of a guide) ----------------
+       RULE (Chief, decision card "Next gaps", 2026-12-05, "Both next": after the PCS checklist, Spouse work comes to the
+       app): the app has no spouse work words or jobs of its own. It draws the part milspoliving.com shows on the
+       guide's page, read from SPOUSE_WORK_URL + the guide's slug (CONFIG): the intro, the federal jobs open to military
+       spouses that the website stored from USAJOBS and that are still open, the check line, the USAJOBS search link,
+       then the boxes (career help, the professional license), each link with the day the website checked its page.
+       What the answer holds and why: the website's src/lib/spouse-work-for-app.ts. The website decides which guides
+       have the part (every installation page; a guide-only page with a U.S. map point) and answers `part: null` for
+       the others; the app adds nothing.
+       WHERE IT GOES: after the guide's own schools text (the first part whose stored id or title names schools),
+       and after "Schools near the base" when that list comes right after it; else at the end. The website's rule
+       (areaPartAnchors in its src/lib/guide-page-plan.ts): its school list follows the schools text, and the spouse
+       work part "follows the school list", because the approved page order has "schools and work" as one step.
+       "Schools near the base" (type schools_live) is the app's school list. The website never draws that stored
+       part (LIVE_ONLY_TYPES in its src/lib/guides.ts), so it is never the anchor here either.
+       WARNING: placed right after the schools text, the part sat above the school list, one place earlier than
+       on the website (found drawing Fort Campbell against the preview, 2026-12-06).
+       ACCURACY: an answer of another format, or with any piece the part could not show right (a job without its
+       closing date, a link that is not https, a box without its checked dates), is refused whole and logged
+       "[SPOUSE]": half a part is never shown. A failed or refused fetch means no part; it never holds up the guide.
+       The words are not run through TERMS ON FIRST USE: the website draws this part as written, outside its guide
+       text walk, and so does the app (the part is placed after the walk).
+       ROAD NOT TAKEN: a copy on the phone for offline use, as the checklist keeps. Jobs close; the website leaves a
+       closed job out each time it refills, and a copy would show closed jobs as open. Offline, the guide shows
+       without the part. The browser keeps the answer up to an hour (the website's Cache-Control), so opening the
+       same guide again does not ask again. */
+    const SPOUSE_LOG = "[SPOUSE]";
+    const SPOUSE_WORK_SECTION_ID = "spouse_work";
+    const SCHOOL_LIST_TYPE = "schools_live";   // "Schools near the base" (WHERE IT GOES above)
+
+    /** The route's answer as the guide screen uses it: { part } (null when the guide's page has no part), or
+        { part: null, problem: "format" | "shape", format }. Only the fields the part draws are kept. */
+    function readSpouseWork(answer) {
+      if (!answer || typeof answer !== "object" || Array.isArray(answer)) return { part: null, problem: "shape" };
+      if (answer.format !== SPOUSE_WORK_FORMAT) return { part: null, problem: "format", format: answer.format };
+      const refused = { part: null, problem: "shape" };
+      const isText = (v) => typeof v === "string" && v.trim() !== "";
+      const isTextOrNull = (v) => v === null || isText(v);
+      const isWebAddress = (v) => isText(v) && /^https:\/\//.test(v);
+      const isDay = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+      // The page link may lead to the website only.
+      if (!isText(answer.page) || answer.page.indexOf(WEBSITE_URL + "/") !== 0) return refused;
+      if (answer.part === null) return { part: null };
+      const p = answer.part;
+      if (!p || typeof p !== "object" || !isText(p.title) || !isText(p.intro) || !isText(p.notEndorsed)) return refused;
+      if (!isTextOrNull(p.sampleNotice) || !isTextOrNull(p.checkedLine)) return refused;
+      if (!p.search || !isText(p.search.text) || !isWebAddress(p.search.url)) return refused;
+      if (!Array.isArray(p.jobs) || !Array.isArray(p.boxes) || p.boxes.length === 0) return refused;
+      const jobOk = (j) => j && isText(j.title) && isWebAddress(j.url) && isTextOrNull(j.agency) && isText(j.place)
+        && isText(j.pay) && isDay(j.closeDate) && isText(j.closesText);
+      const linkOk = (l) => l && isTextOrNull(l.lead) && isText(l.label) && isWebAddress(l.url) && isDay(l.checkedDay) && isText(l.checkedText);
+      const boxOk = (b) => b && isText(b.title) && Array.isArray(b.sentences) && b.sentences.every(isText)
+        && Array.isArray(b.links) && b.links.length > 0 && b.links.every(linkOk);
+      if (!p.jobs.every(jobOk) || !p.boxes.every(boxOk)) return refused;
+      return {
+        part: {
+          title: p.title,
+          intro: p.intro,
+          sampleNotice: p.sampleNotice,
+          jobs: p.jobs.map((j) => ({ title: j.title, url: j.url, agency: j.agency, place: j.place, pay: j.pay, closeDate: j.closeDate, closesText: j.closesText })),
+          checkedLine: p.checkedLine,
+          search: { text: p.search.text, url: p.search.url },
+          notEndorsed: p.notEndorsed,
+          boxes: p.boxes.map((b) => ({
+            title: b.title,
+            sentences: b.sentences.slice(),
+            links: b.links.map((l) => ({ lead: l.lead, label: l.label, url: l.url, checkedText: l.checkedText })),
+          })),
+        },
+      };
+    }
+
+    /** The part of one guide, or null for none (no part on its page, a failed fetch, a refused answer). Never throws. */
+    async function fetchSpouseWork(slug) {
+      try {
+        const r = await fetch(SPOUSE_WORK_URL + encodeURIComponent(slug), { credentials: "omit" });
+        // 404: the website has no guide page with this slug. Not an error worth a log line.
+        if (r.status === 404) return null;
+        if (!r.ok) { console.warn(SPOUSE_LOG, "not loaded: HTTP " + r.status); return null; }
+        const read = readSpouseWork(await r.json());
+        if (read.problem === "format") console.warn(SPOUSE_LOG, "format " + read.format + " not known; the part is left out");
+        else if (read.problem) console.warn(SPOUSE_LOG, "answer refused (shape); the part is left out");
+        return read.part;
+      } catch (e) {
+        console.warn(SPOUSE_LOG, "not loaded:", e && e.message);
+        return null;
+      }
+    }
+
+    /** The guide's parts with the spouse work part placed (WHERE IT GOES above). `storedSections` are the guide's own,
+        for the stored ids and titles; `sections` are the ones drawn, in the same order with the story placed. */
+    function withSpouseWorkSection(sections, storedSections, part) {
+      if (!part) return sections;
+      const spouseSection = { id: SPOUSE_WORK_SECTION_ID, type: "spouse_work", title: part.title, data: part };
+      const schoolsText = (storedSections || []).find((s) => s && s.type !== SCHOOL_LIST_TYPE &&
+        /school/i.test((s.id || "") + " " + (s.title || "")));
+      const anchorAt = schoolsText ? sections.findIndex((s) => s && s.id === schoolsText.id) : -1;
+      if (anchorAt < 0) return [...sections, spouseSection];
+      let insertAt = anchorAt + 1;
+      while (sections[insertAt] && sections[insertAt].type === SCHOOL_LIST_TYPE) insertAt += 1;
+      return [...sections.slice(0, insertAt), spouseSection, ...sections.slice(insertAt)];
+    }
+
+    function SpouseWorkBody({ data }) {
+      return (
+        <div className="spouse-work">
+          <p>{data.intro}</p>
+          {data.sampleNotice ? <p className="pending">{data.sampleNotice}</p> : null}
+          {data.jobs.length ? (
+            <ul className="spouse-jobs">
+              {data.jobs.map((job) => (
+                <li key={job.url}>
+                  <a className="spouse-job-title" href={job.url} target="_blank" rel="noopener noreferrer">{job.title}</a>
+                  {job.agency ? <div>{job.agency}</div> : null}
+                  <div className="spouse-job-place">{job.place}</div>
+                  {/* Two spans with a gap, no separator character: the website's way (its copy stays ASCII). */}
+                  <div className="spouse-job-terms"><span>{job.pay}</span><span>{job.closesText}</span></div>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+          <p className="srcline">
+            {data.checkedLine ? data.checkedLine + " " : null}
+            <a href={data.search.url} target="_blank" rel="noopener noreferrer">{data.search.text}</a>. {data.notEndorsed}
+          </p>
+          {data.boxes.map((box) => (
+            <div className="spouse-box" key={box.title}>
+              <h4>{box.title}</h4>
+              {box.sentences.map((sentence) => <p key={sentence}>{sentence}</p>)}
+              {box.links.map((link) => (
+                <p className="spouse-box-link" key={link.url}>
+                  {link.lead ? link.lead + " " : null}
+                  <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>. {link.checkedText}.
+                </p>
+              ))}
+            </div>
+          ))}
+        </div>
+      );
+    }
+
     function SectionBody({ s, coords }) {
       switch (s.type) {
         case "facts": return <Facts data={s.data} />;
@@ -1933,6 +2092,7 @@
         case "pcs_first30": return <PCSFirst30 data={s.data} />;
         case "faq": return <FAQ data={s.data} />;
         case "story": return <StoryBody data={s.data} />;
+        case "spouse_work": return <SpouseWorkBody data={s.data} />;
         case "places_pending":
           return <div className="live-note">{s.note || "Live nearby recommendations (Google Places) appear here in the app."}</div>;
         case "pending":
@@ -5466,9 +5626,10 @@
       const [attempt, setAttempt] = useState(0);             // a new value fetches the same guide again
       const [openId, setOpenId] = useState(null);
       const [story, setStory] = useState(null);
+      const [spouseWork, setSpouseWork] = useState(null);
       useEffect(() => {
         let live = true;
-        setData(null); setLoadFailure(null); setStory(null);
+        setData(null); setLoadFailure(null); setStory(null); setSpouseWork(null);
         fetchJSON(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
           .then((d) => { if (live) { setData(d); setOpenId(d.sections && d.sections[0] ? d.sections[0].id : null); } })
           .catch((e) => {
@@ -5480,12 +5641,17 @@
         // fetch must never block the guide, so any error just means "no story section".
         const url = storyUrl(slug);
         if (url) fetchJSON(url).then((d) => { if (live) setStory(d); }).catch(() => {});
+        // The website's spouse work part (SPOUSE WORK): the same rule, it never blocks the guide.
+        fetchSpouseWork(slug).then((part) => { if (live) setSpouseWork(part); });
         return () => { live = false; };
       }, [slug, attempt]);
       const tryAgain = useCallback(() => setAttempt((n) => n + 1), []);
       // The words this screen draws: each term written out at its first use (TERMS ON FIRST USE). Called before the
       // early returns below, as every hook must be.
       const guideText = React.useMemo(() => (data ? guideTextSpelledOut(data.tagline, withStorySection(data.sections || [], story)) : null), [data, story]);
+      // The parts drawn: the guide's own (terms written out), then the website's spouse work part placed after the
+      // walk, as the website draws it (SPOUSE WORK).
+      const drawnSections = React.useMemo(() => (guideText ? withSpouseWorkSection(guideText.sections, data.sections, spouseWork) : null), [guideText, data, spouseWork]);
       // Listens only while the failure shows, so a guide on screen is never fetched again behind the reader.
       useEffect(() => {
         if (!loadFailure) return undefined;
@@ -5527,7 +5693,7 @@
           }} />
           <div style={{ marginTop: 12 }}>
             <GuideDialsUsNumbers.Provider value={dialsUsNumbers(data.states)}>
-              {guideText.sections.map((s) => (
+              {drawnSections.map((s) => (
                 <React.Fragment key={s.id}>
                   <Accordion s={s} coords={data.coords}
                     open={openId === s.id}

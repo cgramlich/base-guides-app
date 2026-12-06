@@ -329,6 +329,25 @@ Chief's cards "Next gaps" (2026-12-05: the app reads the website's sourced check
   new privacy words are live on milspoliving.com (the route answers only the origin `https://cgramlich.github.io`).
 - `bg_pcs_done` (the old list's ticks) is no longer read; its ids name steps that no longer exist.
 
+## Spouse work: the website's part, drawn as it is (app 0.39.0)
+Chief's card "Next gaps" (2026-12-05, "Both next": the checklist first, then Spouse work). Section SPOUSE WORK in index.html.
+- The app has NO spouse work words or jobs of its own. Each guide fetches `SPOUSE_WORK_URL` + its slug (CONFIG:
+  `WEBSITE_URL + "/data/spouse-work/"`, format `SPOUSE_WORK_FORMAT` = 1; the website's `src/lib/spouse-work-for-app.ts`)
+  and draws the answer: intro, the stored USAJOBS jobs still open, the check line, the USAJOBS search link, then the
+  career help and license boxes, each link with the day the website checked it. `part: null` (a short guide, a guide
+  abroad) or a 404 = no part.
+- Placed after the guide's schools text (the first part whose stored id or title names schools) and after "Schools near
+  the base" (type `schools_live`) when that list follows it, else at the end: the website's order, schools text, school
+  list, spouse work (checked against the preview's Fort Campbell and Camp Atterbury pages, 2026-12-06). Placed after
+  TERMS ON FIRST USE: the website draws the part as written, so does the app.
+- An answer of another format, or with any piece the part cannot show right, is refused whole (`[SPOUSE]` in the log). A
+  failed fetch never holds up the guide.
+- No copy on the phone, on purpose: jobs close, and a copy would show closed jobs offline. The browser keeps the answer up
+  to the hour the website allows. `sw.js` never answers or caches the route.
+- Check: `node checks/spouse-work.mjs` (the reader on good and broken answers, and the placement).
+- WARNING, GOING LIVE: this release must not reach readers before the website's `/data/spouse-work/<slug>` route is live
+  on milspoliving.com. Until then the fetch fails and guides show without the part.
+
 ## Side safe areas (app 0.33.1, Chris 2026-11-28)
 The body is padded by env(safe-area-inset-left/right) and the tab bar's edges follow them (style block, "the
 phone's side safe areas"). The iPhone Duo's outer screen puts the clock in a column down the right edge and
@@ -437,6 +456,7 @@ no `sections` list.
   confirm it transforms cleanly BEFORE delivering, then content-grep each change.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
+- After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
 - After a change to the PCS CHECKLIST section or Home's next step, run the check against the website's checkout (its
   path last); it must end "all passed":
   `node --experimental-strip-types --import <website>/scripts/data/node/register.mjs checks/pcs-checklist.mjs <website>`
