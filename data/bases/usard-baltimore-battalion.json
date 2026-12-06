@@ -13,7 +13,6 @@
     "lng": -76.7455,
     "label": "Fort Meade, MD"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "MD133"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-baltimore-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-baltimore-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Baltimore Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,104 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Battalion": "The battalion headquarters is on Fort Meade: S-4/Facilities Management, Baltimore Recruiting BN Headquarters, 4550 Parade Field Lane, Room 241B, Fort Meade, MD 20755 (the directory's housing card)",
+        "Single soldiers": "Bachelor Housing Office, 6405 Simmons Road, Fort Meade"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-baltimore-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-baltimore-battalion/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Soldiers in Prime use the military dental clinic unless referred out; soldiers in Prime Remote use civilian dentists; most families enroll with United Concordia",
+        "TRICARE": "Most soldiers and families are in TRICARE Prime; some qualify for Prime Remote. The US Family Health Plan through Johns Hopkins Medicine is also available",
+        "TRICARE region": "East (tricare.mil lists Maryland in the East Region)",
+        "Fort Meade clinic": "Kimbrough Ambulatory Care Center, 2480 Llewellyn Ave., Fort Meade, MD"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-baltimore-battalion",
+        "label": "Military OneSource installation directory, Baltimore Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-baltimore-battalion/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "Fort Meade Commissary, Towne Center, MacArthur Road at Mapes Road"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-baltimore-battalion/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Child & Youth Services Parent Central Services, 4550 Parade Field Lane, Fort Meade",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Centers": "On Fort Meade: CDC I, 4725 Ruffner Rd; CDC II, Building 3100 MacArthur Road; CDC III, 910 Ernie Pyle Road; CDC IV, 2410 85th Medical Battalion Ave"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-baltimore-battalion/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "S-4/Facilities Management: 301-677-7057",
+        "Clinic or hospital": "Kimbrough Ambulatory Care Center: 301-677-8392",
+        "Family support center": "Soldier & Family Assistance Program Manager: 301-677-7060",
+        "ID card office (DEERS / RAPIDS)": "ID Cards: 301-677-3342"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-baltimore-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +145,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MD133",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MD133"
       }
     },
     {
@@ -67,16 +163,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MD",
-        "city": "Fort Meade"
+        "city": "Fort Meade",
+        "state": "MD"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

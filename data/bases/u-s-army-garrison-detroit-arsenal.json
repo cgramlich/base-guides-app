@@ -13,7 +13,6 @@
     "lng": -83.041,
     "label": "Warren, MI"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,214 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 150-200 active-duty soldiers; 8,000+ civilians and contractors.",
         "Branch": "U.S. Army",
         "Location": "Warren, MI",
-        "Housing allowance area": "MI142",
-        "Size": "The official directory says it 150-200 active-duty soldiers; 8,000+ civilians and contractors."
+        "Housing allowance area": "MI142"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Detroit Arsenal: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/u-s-army-garrison-detroit-arsenal",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Detroit Arsenal: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The USAG-DTA Visitor Control Center is at 6501 E. 11 Mile Road, Building 232, Warren. Visitors must pass a background check and show valid ID with the REAL ID marking, plus proof of insurance and registration if they drive on; temporary ID cards are issued at the visitor center at the gate. Every passenger needs ID.",
+        "At Selfridge Air National Guard Base, 20 miles north, the driver needs a military ID, a valid driver's license, vehicle registration and proof of insurance. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/u-s-army-garrison-detroit-arsenal",
+        "label": "Military OneSource installation directory, USAG Detroit Arsenal in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no on-base family or bachelor housing at the Detroit Arsenal, no barracks at the arsenal or at Selfridge Air National Guard Base, and no temporary quarters at either.",
+        "All military personnel, families and single members alike, must report to the Housing Services Office before renting, buying or leasing (6501 E. 11 Mile Road, Building 205, Warren). It helps find homes in Macomb, Oakland and Wayne counties, checks leases for a military clause, and lists hotels that accept per diem rates."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal/housing/housing",
+        "label": "Military OneSource installation directory, Detroit Arsenal housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal/housing/government-housing",
+          "label": "Military OneSource installation directory, Detroit Arsenal government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Detroit Arsenal temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/u-s-army-garrison-detroit-arsenal",
+          "label": "Military OneSource installation directory, USAG Detroit Arsenal in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Active duty": "Enrolled in TRICARE Prime Remote with a local network primary care manager",
+        "TRICARE region": "East (the directory and tricare.mil list Michigan in the East Region)",
+        "Military clinic": "None in the Detroit Arsenal area; beneficiaries use TRICARE network civilian providers",
+        "Benefits counselor": "Beneficiary Counseling and Assistance Coordinator, Military Medical Readiness and Occupational Health Center, Building 230, Detroit Arsenal",
+        "TRICARE Service Center": "45401 North Jefferson Ave., Building 825, Selfridge ANGB, MI"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal/health/health-care",
+        "label": "Military OneSource installation directory, Detroit Arsenal health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Base Exchange/Post Exchange, 28707 George Avenue, Building 700, Selfridge ANGB, MI",
+        "Commissary": "At Selfridge ANGB, about 20 miles north: Commissary, 28839 George Avenue, Building 701, Selfridge ANGB, MI 48045"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/u-s-army-garrison-detroit-arsenal",
+          "label": "Military OneSource installation directory, USAG Detroit Arsenal in-depth overview"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/selfridge-angb",
+          "label": "DeCA, Selfridge ANGB commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Central Registration, Building 234; bring immunization records and each working parent's LES or pay stub. Fees follow total family income",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Services": "Bldg 273: kindergarten to 5th grade, on school breaks, in-service days and summer, following the Warren Consolidated School District calendar",
+        "Child Development Centers": "DTA CDC, 6501 East 11 Mile Road, Bldg 273, Warren; and Bryant CDC, 44450 N. Jefferson, Bldg. 971, Selfridge ANGB: full-day programs for infants to preschoolers"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Detroit Arsenal child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP": "Family Support/EFMP, Army Community Service, 6501 E. 11 Mile Road, Building 230, Rm 1H055",
+        "Child care": "CYS has a Multi-Disciplinary Inclusion Team for children with special needs; the Detroit Arsenal does not offer EFMP respite care, but Child Care Aware lists community providers",
+        "School liaison": "School Liaison, 6501 E. Eleven Mile Road, Building 237"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Detroit Arsenal child care"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The directory says pets are not permitted on the Detroit Arsenal; service animals are welcome. There are no veterinary services at the Detroit Arsenal or at Selfridge Air National Guard Base."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-detroit-arsenal/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Detroit Arsenal shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office (directory housing card): 520-942-1522",
+        "School liaison": "School Liaison: 586-282-4329",
+        "Visitor center": "USAG-DTA Visitor Control Center: 586-282-5757",
+        "Family support center": "Army Community Service: 586-282-0489",
+        "ID card office (DEERS / RAPIDS)": "USAG-DTA Visitor Control Center: 586-282-8074"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-detroit-arsenal/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +239,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MI142",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MI142"
       }
     },
     {
@@ -68,16 +257,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MI",
-        "city": "Warren"
+        "city": "Warren",
+        "state": "MI"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

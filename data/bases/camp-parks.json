@@ -13,7 +13,6 @@
     "lng": -121.9011,
     "label": "Camp Parks, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "CA018"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/camp-parks"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-parks",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp Parks: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,119 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Camp Parks (Parks Reserve Forces Training Area, Dublin, California) has on-post family housing, The Villages at Camp Parks, opened in 2005. The directory says to contact The Villages at Camp Parks for the application process.",
+        "Service members looking for housing off post must check in with the Housing Management Office, which helps find off-post homes and local resources. The directory lists it as the Army Family Housing Office, Bldg. 312, 9th Street. The directory warns that the Dublin, Pleasanton, Livermore and San Ramon area has rents and home prices well above the national average, and that most personnel commute.",
+        "Camp Parks Lodging is open to service members, their guests and family members, retirees, civilian employees on TDY orders and other authorized DoD travelers."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-parks/housing/housing",
+        "label": "Military OneSource installation directory, Camp Parks housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-parks/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/camp-parks",
+          "label": "Military OneSource installation directory, Camp Parks in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-parks/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Camp Parks temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Families": "Personnel and their families can use TRICARE at any medical facility that accepts it",
+        "On Camp Parks": "No medical treatment facility (the directory says so)",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)",
+        "Troop medical support": "Valley Care Hospital in Pleasanton"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-parks/health/health-care",
+        "label": "Military OneSource installation directory, Camp Parks health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Army & Air Force Exchange Service (AAFES), 677 Powers St., Camp Parks, CA 94568 (the directory files it under commissary/shoppette and lists no commissary)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-parks/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "Outreach Support Services/School Liaison, Bldg. 312 9th Street, Dublin, CA 94568"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-parks/program-service=12",
+        "label": "Military OneSource installation directory, contacts: School Liaison Program"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The directory says Camp Parks Lodging has a limited number of pet spaces, and that off-post rentals in the area charge extra pet deposits and some raise the rent for tenants with pets. It lists no veterinary clinic."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-parks/housing/temporary-housing",
+        "label": "Military OneSource installation directory, Camp Parks temporary housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-parks/housing/housing",
+          "label": "Military OneSource installation directory, Camp Parks housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Army Family Housing Office: 925-875-4688",
+        "School liaison": "Outreach Support Services/School Liaison: 925-875-4679",
+        "Family support center": "Army Community Service (ACS): 925-875-4678"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-parks/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +160,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA018",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA018"
       }
     },
     {
@@ -67,16 +178,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Camp Parks"
+        "city": "Camp Parks",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

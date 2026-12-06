@@ -13,7 +13,6 @@
     "lng": -89.6006,
     "label": "Stennis Space Center, MS"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "LA116"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/stennis-space-center"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/stennis-space-center",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Stennis Space Center: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,113 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover healthcare. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Stennis Space Center is a NASA center, not a Department of Defense installation. Visitors, including military family members, must check in at the North or South gate reception center. They must be approved in advance and on the command access list, receive a visitor badge, and be escorted by a badged Stennis employee through the security gate.",
+        "There are no public tours; the official visitor center is INFINITY Science Center, outside the gates. Confirm current visitor rules with your command before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/stennis-space-center",
+        "label": "Military OneSource installation directory, Stennis Space Center in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Stennis Space Center sits inside a buffer zone, so families live in nearby communities in Mississippi and Louisiana. Slidell, Louisiana, west of the center, has privatized military housing, including the Nickel Creek development; other choices are Picayune and Diamondhead, Mississippi.",
+        "The housing referral office for Stennis is at NCBC Gulfport, Building 452, 22 Olson Ave., about 45 minutes east, which also has a Navy Lodge and full base services."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/stennis-space-center/housing/housing",
+        "label": "Military OneSource installation directory, Stennis Space Center housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=stennis-space-center/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "The nearest commissary is at NCBC Gulfport, Building 32, 337 CBC Second St.; Keesler AFB, further east, has a large commissary and exchange",
+        "On the center": "Navy Exchange Mini-Mart and gas station, Building 272, 2124 Road H"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=stennis-space-center/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=stennis-space-center/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/stennis-space-center/housing/housing",
+          "label": "Military OneSource installation directory, Stennis Space Center housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Navy Child Development Center, Building 2120, H Road, Stennis Space Center"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=stennis-space-center/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Exceptional Family Member Liaison, Fleet and Family Support Center, Facility 30, 245 Moreell Avenue, NCBC Gulfport"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=stennis-space-center/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Referral Office: 228-871-2586",
+        "Family support center": "Fleet and Family Support Center: 228-871-3000"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=stennis-space-center/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +154,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA LA116",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA LA116"
       }
     },
     {
@@ -67,16 +172,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MS",
-        "city": "Stennis Space Center"
+        "city": "Stennis Space Center",
+        "state": "MS"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

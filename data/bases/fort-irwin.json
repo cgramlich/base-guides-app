@@ -4,9 +4,15 @@
   "name": "Fort Irwin",
   "short_name": "Irwin",
   "branch": "U.S. Army",
-  "states": ["CA"],
+  "states": [
+    "CA"
+  ],
   "tagline": "The Army's National Training Center, a remote force-on-force proving ground in the Mojave Desert.",
-  "coords": { "lat": 35.26, "lng": -116.68, "label": "Barstow, CA (Mojave Desert)" },
+  "coords": {
+    "lat": 35.26,
+    "lng": -116.68,
+    "label": "Barstow, CA (Mojave Desert)"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-06-25",
   "_note": "Army National Training Center (Mojave Desert, ~37 mi NE of Barstow; remote). Facts verified from official sources (home.army.mil/irwin, weed-irwin.tricare.mil, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA CA028 (Barstow/Fort Irwin) via the bah_rates single source of truth. Most families live on post given the remote location. Housing partner not named pending confirmation. California is TRICARE West. Medium-confidence flags: base coords (approx), off-base ZIP 92311 (Barstow).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Mojave Desert, CA (~37 mi NE of Barstow)",
-        "Known as": "The National Training Center (NTC)",
-        "Mission": "Large-scale, force-on-force combat training rotations",
-        "Resident OPFOR": "11th Armored Cavalry Regiment (the Blackhorse)",
-        "Setting": "Remote high desert; most families live on post"
+        "Location": "Fort Irwin is located approximately 39 miles northeast of Barstow, California midway between Las Vegas, Nevada and Los Angeles, California",
+        "Directory address": "Reception Campus, Bldg 109 Langford Lake Rd, Fort Irwin CA 92310-1420"
       },
-      "source": { "label": "Fort Irwin / NTC (official)", "url": "https://home.army.mil/irwin/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-irwin",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Fort Irwin is the Army's National Training Center, where brigades rotate through large-scale, force-on-force exercises against a dedicated opposing force, the 11th Armored Cavalry Regiment. It is one of the Army's premier combat-training installations.",
         "It sits deep in the Mojave Desert about 37 miles northeast of Barstow, which shapes everything about living here: it is remote, self-contained, and tight-knit."
       ],
-      "source": { "label": "Fort Irwin / NTC (official)", "url": "https://home.army.mil/irwin/" },
+      "source": {
+        "url": "https://home.army.mil/irwin/",
+        "label": "Fort Irwin / NTC (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,31 +57,49 @@
       "title": "A Remote Desert Post: Plan to Live On Base",
       "type": "killer",
       "data": {
-        "subtitle": "Fort Irwin is genuinely isolated, so the on-base versus off-base question mostly answers itself: the great majority of families live on post, because the nearest town is a 37-mile drive.",
         "intro": [
           "The NTC's location in the open Mojave means there is no commuter town next door. Barstow, about 37 miles away on I-15, is the only real off-post option, so most families with children live on post.",
           "On-base living is convenient and community-focused, with schools, a hospital, and services on the installation. The trade is the remoteness and the desert climate, with the nearest big city (and airport) a longer drive toward Las Vegas or the Inland Empire."
         ],
+        "subtitle": "Fort Irwin is genuinely isolated, so the on-base versus off-base question mostly answers itself: the great majority of families live on post, because the nearest town is a 37-mile drive.",
         "recommendations": [
-          { "who": "Most families: on post", "advice": "Given the 37-mile drive to town, the great majority of families live on post, close to work, schools, and Weed Army Community Hospital." },
-          { "who": "Off post: Barstow", "advice": "Barstow is the only practical off-post community; expect the long daily commute if you choose it." },
-          { "who": "Plan for the desert", "advice": "Summers are extreme; plan for heat and budget for the drive when you stock up or travel." },
-          { "who": "Embrace the community", "advice": "Isolation makes the on-post community close; lean into unit and family programs to make the tour." }
+          {
+            "who": "Most families: on post",
+            "advice": "Given the 37-mile drive to town, the great majority of families live on post, close to work, schools, and Weed Army Community Hospital."
+          },
+          {
+            "who": "Off post: Barstow",
+            "advice": "Barstow is the only practical off-post community; expect the long daily commute if you choose it."
+          },
+          {
+            "who": "Plan for the desert",
+            "advice": "Summers are extreme; plan for heat and budget for the drive when you stock up or travel."
+          },
+          {
+            "who": "Embrace the community",
+            "advice": "Isolation makes the on-post community close; lean into unit and family programs to make the tour."
+          }
         ]
       },
-      "source": { "label": "Fort Irwin / NTC (official)", "url": "https://home.army.mil/irwin/" },
+      "source": {
+        "url": "https://home.army.mil/irwin/",
+        "label": "Fort Irwin / NTC (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Fort Irwin site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Fort Irwin / NTC (official)", "url": "https://home.army.mil/irwin/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/irwin/",
+        "label": "Fort Irwin / NTC (official)"
+      }
     },
     {
       "id": "housing",
@@ -76,8 +109,17 @@
         "Fort Irwin has privatized on-post family housing, and because the post is remote, most families live on post rather than commuting from Barstow.",
         "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
       ],
-      "source": { "label": "Fort Irwin / NTC (official)", "url": "https://home.army.mil/irwin/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +130,109 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CA028 (Barstow/Fort Irwin)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA028 (Barstow/Fort Irwin)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "92311", "label": "Barstow, CA" }
+      "data": {
+        "zip": "92311",
+        "label": "Barstow, CA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend public schools, including schools on the installation operated by the Silver Valley Unified School District. Off post, Barstow Unified serves the nearest town.",
-        "Your assigned schools depend on your address, so confirm the campus for any neighborhood you are considering."
+        "The Schools located on Fort Irwin are governed by the California Board of Education and are part of the California Public Schools System."
       ],
-      "source": { "label": "Silver Valley Unified School District (official)", "url": "https://www.svusd.us/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CA", "city": "Barstow" }
+      "data": {
+        "city": "Barstow",
+        "state": "CA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Weed Army Community Hospital",
         "Care": "A modern hospital on post with primary care, pediatrics, behavioral health, emergency care, pharmacy, and lab",
+        "Hospital": "Weed Army Community Hospital",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Weed Army Community Hospital (official)", "url": "https://weed-irwin.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: health care (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Irwin Commissary (DeCA)",
-        "Exchange": "Fort Irwin Exchange (AAFES / PX)"
+        "Exchange": "Fort Irwin Exchange (AAFES / PX)",
+        "Commissary": "Fort Irwin Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-irwin",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Irwin: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. At remote Fort Irwin most families simply take on-post housing, but here's the general framework if you're weighing Barstow."],
+        "buy": [
+          "You expect to be here three or more years and want to settle in Barstow.",
+          "You want to use your VA loan and build equity.",
+          "You're comfortable with the long commute and a small resale market.",
+          "You've found a home you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "You prefer on-post housing for the short commute and community.",
           "You'd rather not own in a small, isolated market.",
           "Your BAH comfortably covers rent if you go off post."
         ],
-        "buy": [
-          "You expect to be here three or more years and want to settle in Barstow.",
-          "You want to use your VA loan and build equity.",
-          "You're comfortable with the long commute and a small resale market.",
-          "You've found a home you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. At remote Fort Irwin most families simply take on-post housing, but here's the general framework if you're weighing Barstow."
         ],
         "bottom_line": "There is no universal right answer, but the remoteness leads most Fort Irwin families to live on post. If you consider Barstow, weigh the 37-mile commute and a small market. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +241,183 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics, and at a remote post like this, planning ahead matters even more."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics, and at a remote post like this, planning ahead matters even more."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging before you arrive; off-post options are far away. You can claim Temporary Lodging Expense (TLE) for a limited number of days." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Most families live on post here; get on the housing list early." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact Silver Valley Unified (on post) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Weed Army Community Hospital." }
+          {
+            "text": "Book on-base lodging before you arrive; off-post options are far away. You can claim Temporary Lodging Expense (TLE) for a limited number of days.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Most families live on post here; get on the housing list early.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact Silver Valley Unified (on post) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Weed Army Community Hospital.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Care offered": "The CDC offers full-day, part-day preschool and hourly care for children 6 weeks to 5 years (kindergarten)",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School-Age Care (SAC), Bldg 1322 P.O. Box 105014, Fort Irwin, CA 92310-5014",
+        "Child Development Center": "Child Development Center, Bldg. 4150 Barstow Rd, Fort Irwin, CA 92310-5014"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-irwin/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-irwin/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Langford Lake Rd., Bldg. 21, Fort Irwin, CA 92310",
+        "Before you come": "The directory asks soldiers with exceptional family members to contact the Weed Army Community Hospital EFMP Case Coordinator before coming to Fort Irwin, to make sure services are available",
+        "EFMP enrollment": "Weed Army Community Hospital (WACH) - EFMP Enrollment, Bldg. 390 North Loop, Rm 2598, Fort Irwin, CA 92310",
+        "EFMP family support": "EFMP Family Support, Bldg 109 Langford Lake Rd., Attn: ACS/EFMP, Fort Irwin, CA 92310"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-irwin/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-irwin/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-irwin/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Paws & Claws is the boarding kennel on post. The Landmark Inn on post allows pets only when Paws & Claws is full, with a statement of non-availability from the kennel, proof of vaccination and at most two pets. Paws & Claws asks for rabies, distemper, Bordetella and a negative fecal test for dogs, and rabies for cats.",
+        "Veterinary Services is on Critter Pathway. For any move, ask the on-post veterinarian about travel requirements; health certificates for domestic travel are good for 10 days by air and 30 days by ground, and international moves need a few months of preparation."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-irwin/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office (HSO)/Residential Communities Initiative (RCI): 760-380-3576",
+        "School liaison": "School Liaison: 760-380-6880",
+        "Clinic or hospital": "Weed Army Community Hospital (WACH) - Emergency Room: 760-383-5155",
+        "Family support center": "Army Community Service: 760-380-4991",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 760-380-3100"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-irwin/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Fort Irwin?", "a": "It's the Army's National Training Center, where units rotate through large force-on-force exercises against the 11th Armored Cavalry Regiment, in the Mojave Desert." },
-        { "q": "Do families live on or off post?", "a": "Mostly on post. The nearest town, Barstow, is about 37 miles away, so the great majority of families with children live on the installation." },
-        { "q": "What's the climate like?", "a": "High desert: hot summers, cooler nights, and isolation. Plan for the heat and the drive for big-city amenities." },
-        { "q": "What is the BAH area?", "a": "Fort Irwin is MHA CA028 (Barstow/Fort Irwin). Use the calculator above for your grade." }
+        {
+          "a": "It's the Army's National Training Center, where units rotate through large force-on-force exercises against the 11th Armored Cavalry Regiment, in the Mojave Desert.",
+          "q": "What is Fort Irwin?"
+        },
+        {
+          "a": "Mostly on post. The nearest town, Barstow, is about 37 miles away, so the great majority of families with children live on the installation.",
+          "q": "Do families live on or off post?"
+        },
+        {
+          "a": "High desert: hot summers, cooler nights, and isolation. Plan for the heat and the drive for big-city amenities.",
+          "q": "What's the climate like?"
+        },
+        {
+          "a": "Fort Irwin is MHA CA028 (Barstow/Fort Irwin). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. The post is remote, so tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Barstow", "category": "In town", "blurb": "The nearest city, with shopping, Route 66 history, and outlet malls, about 37 miles away.", "maps_query": "Barstow, CA" },
-        { "name": "Calico Ghost Town", "category": "History", "blurb": "A restored Old West silver-mining town near Barstow.", "maps_query": "Calico Ghost Town, Yermo CA" },
-        { "name": "Las Vegas", "category": "Day trip", "blurb": "The entertainment capital, a couple of hours northeast on I-15.", "maps_query": "Las Vegas Strip, NV" },
-        { "name": "Mojave National Preserve", "category": "Outdoors", "blurb": "Dunes, lava tubes, and Joshua trees across the eastern Mojave.", "maps_query": "Mojave National Preserve, CA" }
-      ]
+        {
+          "name": "Barstow",
+          "blurb": "The nearest city, with shopping, Route 66 history, and outlet malls, about 37 miles away.",
+          "category": "In town",
+          "maps_query": "Barstow, CA"
+        },
+        {
+          "name": "Calico Ghost Town",
+          "blurb": "A restored Old West silver-mining town near Barstow.",
+          "category": "History",
+          "maps_query": "Calico Ghost Town, Yermo CA"
+        },
+        {
+          "name": "Las Vegas",
+          "blurb": "The entertainment capital, a couple of hours northeast on I-15.",
+          "category": "Day trip",
+          "maps_query": "Las Vegas Strip, NV"
+        },
+        {
+          "name": "Mojave National Preserve",
+          "blurb": "Dunes, lava tubes, and Joshua trees across the eastern Mojave.",
+          "category": "Outdoors",
+          "maps_query": "Mojave National Preserve, CA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. The post is remote, so tap 'Use my location' to re-center on where you are."
     }
   ]
 }

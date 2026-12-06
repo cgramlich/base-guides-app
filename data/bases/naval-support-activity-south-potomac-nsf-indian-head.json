@@ -13,7 +13,6 @@
     "lng": -77.2016,
     "label": "Indian Head, MD"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,200 @@
         "Housing allowance area": "MD134"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity South Potomac (NSF Indian Head): installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists Pass and ID in Building 1779, 4150 Greenhouse Circle; the ID/CAC office is in the same building. From the Washington area, take Route 210 (Indian Head Highway) to Indian Head.",
+        "Contact your command for check-in procedures when you get PCS orders. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NSF Indian Head check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-south-potomac-nsf-indian-head",
+          "label": "Military OneSource installation directory, NSF Indian Head in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Base housing is privatized (Public/Private Venture): Liberty Military Housing builds, renovates, maintains and manages it, from Building 1659, 3946 Welsh Street. There are 136 enlisted single-family homes and 15 officer homes, a few of them built for disability access.",
+        "Apply with DD Form 1746, a copy of your orders and your Page 2, sent to the housing office. You are placed on the waiting list by grade and family size; Exceptional Family Members in Category IV and V get priority placement, though not above the freeze zone.",
+        "Off-base housing near the base is very limited and expensive; the directory says cheaper homes are 15 to 60 miles away. There is no Navy Lodge at Indian Head, so arrange a motel ahead of time; Waldorf, MD has more."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/housing/housing",
+        "label": "Military OneSource installation directory, NSF Indian Head housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/housing/government-housing",
+          "label": "Military OneSource installation directory, NSF Indian Head government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSF Indian Head temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Health Clinic, Building 1600, 4141 West Wilson Road: routine and acute care for active duty and their families, with limited ancillary services",
+        "TRICARE region": "East (tricare.mil lists Maryland in the East Region)",
+        "Military hospitals": "Fort Belvoir Community Hospital (37.5 miles); Walter Reed National Military Medical Center, Bethesda (about 53 miles), the primary military medical facility",
+        "Nearest emergency rooms": "University of Maryland Charles Regional Medical Center, La Plata (14 miles); Fort Washington Medical Center (15 miles)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/health/health-care",
+        "label": "Military OneSource installation directory, NSF Indian Head health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Indian Head Navy Exchange, Building 323, 101 Strauss Ave. (the directory lists it for commissary items too)",
+        "Commissary": "The directory lists no separate commissary at Indian Head"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "My Generation Youth Center, Building 441, 3992 Stark Road",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Homes": "Certified caregivers in the local community for children 6 weeks to 12 years",
+        "Child Development Center": "Building 1901, 4250 CDC Drive: full and part day care for children 6 weeks to 5 years; for children of active duty, active reservists, DoD employees and contractors"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NSF Indian Head child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Category IV and V Exceptional Family Members get priority placement on the housing waiting list",
+        "School liaison": "School Liaison, Building 1901, 4250 CDC Drive",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building 1600, 4141 West Wilson Road",
+        "EFMP family support": "Fleet and Family Support Center at Dahlgren, Suite 208, 6027 School House Lane, Dahlgren, VA (the directory lists the Dahlgren office for Indian Head)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/housing/government-housing",
+          "label": "Military OneSource installation directory, NSF Indian Head government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Charles County licenses dogs, cats and ferrets in the community; bring a current rabies vaccination certificate (and a spay/neuter certificate if you have one). There is no quarantine for pets arriving from overseas with a vet's certificate of good health and current rabies shots. The directory lists no veterinary clinic on the base."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-south-potomac-nsf-indian-head/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSF Indian Head shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Government Housing- Liberty Military Housing: 301-743-6920",
+        "School liaison": "School Liaison: 540-653-2070",
+        "Visitor center": "Naval Support Activity South Potomac Indian Head: 301-744-4379",
+        "Clinic or hospital": "Branch Medical Clinic: 301-744-4061",
+        "Family support center": "Fleet and Family Support Center: 540-653-1839",
+        "ID card office (DEERS / RAPIDS)": "Off-Base ID/CAC Card Processing: 301-744-4251"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-south-potomac-nsf-indian-head/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +230,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MD134",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MD134"
       }
     },
     {
@@ -67,16 +248,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MD",
-        "city": "Indian Head"
+        "city": "Indian Head",
+        "state": "MD"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

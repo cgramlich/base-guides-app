@@ -13,7 +13,6 @@
     "lng": -117.2379,
     "label": "San Diego, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,206 @@
         "Housing allowance area": "CA038"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Base Point Loma: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "All visitors must enter Naval Base Point Loma through the Main Gate (Post 6), at the end of Rosecrans Street. Go directly to the gate and be ready to stop and show a Department of Defense ID card; base security can direct you. The main gate is also the best place for current information on ships in port.",
+        "The directory gives no pass rules for visitors without a DoD ID. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-base-point-loma",
+        "label": "Military OneSource installation directory, Naval Base Point Loma in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Naval Base Point Loma check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing for every Navy family in San Diego, including Point Loma, is assigned by the Navy Region Southwest Family Housing Welcome Center at Naval Base San Diego (Building 3544, 2625 LeHardy Street). There are about 9,130 government homes at 38 sites around San Diego. The homes are a public-private venture with Lincoln; you sign a six-month lease and pay your BAH by allotment. All officers and enlisted members with family members may apply, and EFMP Category IV or V families are housed on a priority basis.",
+        "Apply in person or by mail with the housing assessment package, orders showing your detachment date, your Page 2 or record of emergency data and an LES; a mailed application must be confirmed within 30 days of reporting. Your control date is usually your detachment date if you apply within 30 days, and you must renew your application every six months.",
+        "Single members: Naval Base Point Loma has barracks for qualified single service members; check in at the billeting office for a room. San Diego bases have no temporary housing, so reserve a Navy Lodge or hotel early."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/housing/housing",
+        "label": "Military OneSource installation directory, Naval Base Point Loma housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/housing/government-housing",
+          "label": "Military OneSource installation directory, Naval Base Point Loma government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Health Clinic Naval Training Center, 2051 Cushing Road (the directory's clinic listing for Point Loma)",
+        "Hospital": "Naval Medical Center San Diego, 34800 Bob Wilson Drive: the largest military medical facility in the world, with a network of clinics on the San Diego bases",
+        "Priority": "Active-duty members first, then their family members, then retirees and their families",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/health/health-care",
+        "label": "Military OneSource installation directory, Naval Base Point Loma health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange Main Store, Naval Base San Diego, Building 3187A, 2260 Callagan Highway",
+        "Commissary": "Main Commissary at Naval Base San Diego, Building 3626, 2525 Callagan Highway (the directory's commissary listing for Point Loma)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Register on MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system, as soon as you have orders: the directory says child care in San Diego is in high demand.",
+        "Who is eligible": "Active duty, reservists, DoD civilians and contract employees in Navy Region Southwest; priority may go to dual active-duty families, single parents and members on individual augmentee orders",
+        "Give Parents a Break": "Free evening care for qualifying families identified by their command; EFMP Category 4 and 5 families may get free respite care through Child Care Aware",
+        "Child Development Center": "Naval Base Point Loma CDC, Building 377, 140 Sylvester Rd; all San Diego Navy CDCs are DoD certified and NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Naval Base Point Loma child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "EFMP Category IV or V families are housed on a priority basis in San Diego",
+        "School liaison": "School Liaison, Building 140, 140 Sylvester Rd",
+        "EFMP enrollment": "EFMP Coordinator, Naval Medical Center San Diego, Building 2, 34800 Bob Wilson Drive",
+        "EFMP case liaisons": "Fleet and Family Support Center, Buildings 140 and 211, 140 Sylvester Road, Point Loma"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/housing/government-housing",
+          "label": "Military OneSource installation directory, Naval Base Point Loma government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets are allowed in some San Diego military housing communities; tell the San Diego housing office about your pet ahead of time to learn the restrictions. Each base has its own rules, and some pets are not allowed on any installation, so check before bringing a pet on base.",
+        "The nearest military veterinary clinic in the directory is at MCAS Miramar, 6360 Bauer Road. The Navy Lodge at Naval Base San Diego is the only military lodge in San Diego that takes pets; the Navy Gateway Inns & Suites at Point Loma also allow them."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Naval Base Point Loma shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-point-loma/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Naval Base Point Loma temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 619-556-8443",
+        "School liaison": "School Liaison: 619-553-8290",
+        "Clinic or hospital": "NBHC Naval Training Center: 619-881-9001",
+        "Family support center": "CNRSW Fleet and Family Support Center: 619-553-7505",
+        "ID card office (DEERS / RAPIDS)": "ID Card Lab: 619-553-0511"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-point-loma/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +236,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA038",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA038"
       }
     },
     {
@@ -67,16 +254,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "San Diego"
+        "city": "San Diego",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

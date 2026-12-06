@@ -1,0 +1,139 @@
+{
+  "slug": "camp-navajo",
+  "schema_version": "0.1",
+  "name": "Camp Navajo (Arizona National Guard)",
+  "short_name": "Camp Navajo",
+  "branch": "National Guard",
+  "states": [
+    "AZ"
+  ],
+  "tagline": "An Arizona National Guard training and storage installation, a former ordnance depot, with billeting for people training there and an RV park.",
+  "coords": {
+    "lat": 35.1936,
+    "lng": -111.8419,
+    "label": "Bellemont, AZ"
+  },
+  "last_full_review": "2026-11-22",
+  "_note": "Written on 2026-11-22 by scripts/guides/write_guard_site_guides.py from the official pages named in each section (gap guides, Chris, decision card 2026-11-22 \"Add all 104\"). The ZIP used for the housing allowance area (86003) is the ZIP of the OpenStreetMap point; the pages read give no street address.",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Branch": "Arizona National Guard",
+        "History": "Built in 1942 as Navajo Ordnance Depot; under Arizona National Guard control since 1982",
+        "Location": "Bellemont area, Coconino County, Arizona",
+        "Missions": "Training areas and ranges, industrial storage (778 igloo magazines, 600,000 square feet of warehouse) and MWR",
+        "Housing allowance area": "ZZ870 (county cost group 870)"
+      },
+      "source": {
+        "url": "https://dema.az.gov/arizona-national-guard/training-area-ranges/camp-navajo",
+        "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "about_this_guide",
+      "title": "About this guide",
+      "type": "prose",
+      "data": [
+        "Camp Navajo is a training and storage installation. Its pages describe billeting for training units and other authorized users and an RV park, and list no family housing.",
+        "This guide covers what those official pages say. Ask your unit before you move."
+      ],
+      "source": {
+        "url": "https://dema.az.gov/arizona-national-guard/training-area-ranges/camp-navajo",
+        "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The official pages list no family housing on Camp Navajo.",
+        "The Housing Office (Building 68, northwest entrance) provides individual rooms and open-bay billeting year round to government organizations; federal, state and non-profit groups may get rooms with an approved request. The rooms exist to support Army National Guard training: other users are scheduled space available and may be cancelled at short notice. Priority runs from DoD uniformed personnel and guests down to approved local youth and non-profit groups. Towels, linen and toiletries are not included, and payment is by money order or cashier's check made out to the State of Arizona.",
+        "Pine View RV Park is open in season to current military, retirees, veterans and current DEMA employees with ID; members on PCS, TDY or official orders can reserve, others are first come, first served, and stays are limited to 14 days."
+      ],
+      "source": {
+        "url": "https://dema.az.gov/camp-navajo-housing",
+        "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://dema.az.gov/arizona-national-guard/training-area-ranges/camp-navajo/campground-and-recreational-vehicle-park",
+          "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo Campground and Recreational Vehicle Park Regulations"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets are not allowed in Camp Navajo billeting.",
+        "In the RV park and anywhere on Camp Navajo, pets must be leashed at all times, never left unattended, and cleaned up after."
+      ],
+      "source": {
+        "url": "https://dema.az.gov/camp-navajo-housing",
+        "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://dema.az.gov/arizona-national-guard/training-area-ranges/camp-navajo/campground-and-recreational-vehicle-park",
+          "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo Campground and Recreational Vehicle Park Regulations"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing Office": "(928) 773-3152",
+        "RV park camp host": "(928) 699-8866"
+      },
+      "source": {
+        "url": "https://dema.az.gov/camp-navajo-housing",
+        "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo Housing (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "more_sources": [
+        {
+          "url": "https://dema.az.gov/arizona-national-guard/training-area-ranges/camp-navajo/campground-and-recreational-vehicle-park",
+          "label": "Arizona Department of Emergency and Military Affairs, Camp Navajo Campground and Recreational Vehicle Park Regulations"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "bah",
+      "title": "BAH Calculator",
+      "type": "bah",
+      "data": {
+        "mha": "ZZ870",
+        "year": 2026,
+        "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+      },
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ZZ870 (county cost group 870), looked up for ZIP 86003"
+      },
+      "verified": "2026-11-22"
+    }
+  ],
+  "_left_out": {
+    "refused": "dema.az.gov refused curl and WebFetch (403, bot check); its pages were read through the lead's Firecrawl fetch on 2026-11-22.",
+    "shopping": "No exchange or commissary on the pages read.",
+    "child_care": "No child care on the pages read.",
+    "healthcare": "No clinic on the pages read.",
+    "gates_access": "No gate or visitor rules on the pages read; RV campers check in with the camp host.",
+    "special_needs": "No EFMP office on the pages read.",
+    "on_base_housing/rates": "Lodging and RV rates are prices; left out.",
+    "first_week_contacts/ID cards": "The page says the Camp Navajo DEERS/ID office closed at the end of July 2025."
+  },
+  "guide_kind": "sourced",
+  "coords_source": "approximate point on the installation (OpenStreetMap military area), Coconino County, from public maps (OpenStreetMap); not a survey point"
+}

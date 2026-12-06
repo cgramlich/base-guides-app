@@ -13,7 +13,6 @@
     "lng": -97.4305,
     "label": "Fort Worth, TX"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,201 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 275 active duty officers + 4,500 active duty enlisted.",
         "Branch": "U.S. Navy",
         "Location": "Fort Worth, TX",
-        "Housing allowance area": "TX356",
-        "Size": "The official directory says it 275 active duty officers + 4,500 active duty enlisted."
+        "Housing allowance area": "TX356"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-fort-worth"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-fort-worth",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Joint Reserve Base Fort Worth: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-joint-reserve-base-fort-worth",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Joint Reserve Base Fort Worth: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Enter at the Main Gate, where the Visitor Control Center is, at 1303 Military Parkway; from the city, bear right after the QuikTrip gas station and follow Pumphrey Drive to the gate. The base is about 7 miles west of downtown Fort Worth, near State Highway 183 and Interstate 30.",
+        "No public transportation is allowed onto the base: taxis and other public rides stop at the main gate, so arrange a ride on base with the office you report to before you arrive. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-joint-reserve-base-fort-worth",
+        "label": "Military OneSource installation directory, NAS JRB Fort Worth in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "NAS JRB Fort Worth has about 83 family homes and no plans to add more, so most members assigned here live in community housing. Add your name to the on-base waiting list as soon as you arrive, and within 30 days, so you keep government-funded move-in help if a home comes open later.",
+        "The Family Housing Office and the Housing Referral Office are at 1330 Military Parkway; the referral office lists rentals and helps with landlord problems and discrimination complaints. Single members and families on PCS orders can stay in the Combined Bachelor Quarters (Navy Gateway Inns & Suites), 1565 Doolittle, or the Navy Lodge on base; drilling reservists have priority on drill weekends."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-fort-worth/housing/housing",
+        "label": "Military OneSource installation directory, NAS JRB Fort Worth housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-fort-worth/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NAS JRB Fort Worth temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Medical and Dental Clinic, 1710 Doolittle Avenue",
+        "Emergency": "Go to the nearest emergency room that is part of a hospital; TRICARE does not reimburse urgent care centers, the directory warns",
+        "Who is seen": "Active-duty members only. Family members are not seen on base: they enroll with local TRICARE providers and in a TRICARE dental plan",
+        "TRICARE region": "West (tricare.mil lists Texas in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-fort-worth/health/health-care",
+        "label": "Military OneSource installation directory, NAS JRB Fort Worth health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES exchange, 1880 Military Parkway",
+        "Commissary": "Fort Worth NAS Commissary (DeCA), 1765 Military Parkway"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/fort-worth-nas",
+          "label": "DeCA, Fort Worth NAS commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care Program, 1145 Hercules",
+        "Child Development Center": "3190 Haile Street: full-day care, hourly or drop-in care and a preschool program"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-fort-worth/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NAS JRB Fort Worth child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Family support": "Fleet and Family Support Center, 3175 Vandenberg Avenue",
+        "School liaison": "School Liaison, 1525 Chenault Avenue",
+        "EFMP enrollment": "Naval Branch Health Clinic, 1710 Doolittle Avenue"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=26",
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Cats and dogs living on the base must be licensed and vaccinated every year; single-tag licenses come from participating veterinary clinics. There are no kennels on the base, and the directory's pets page says to use a community veterinarian and to check with MWR about veterinary services."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-joint-reserve-base-fort-worth/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS JRB Fort Worth shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office: 817-782-5710",
+        "School liaison": "School Liaison: 817-782-7376",
+        "Visitor center": "Main Gate - Visitor Control Center: 817-782-3058",
+        "Clinic or hospital": "Branch Medical/Dental Clinic (Co-located): 817-782-5900",
+        "Family support center": "Fleet and Family Support Center: 817-782-5287",
+        "ID card office (DEERS / RAPIDS)": "I.D. Card Office: 817-782-5244"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-joint-reserve-base-fort-worth/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +226,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA TX356",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX356"
       }
     },
     {
@@ -68,16 +244,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TX",
-        "city": "Fort Worth"
+        "city": "Fort Worth",
+        "state": "TX"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

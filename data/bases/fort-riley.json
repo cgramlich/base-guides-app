@@ -4,9 +4,15 @@
   "name": "Fort Riley",
   "short_name": "Riley",
   "branch": "U.S. Army",
-  "states": ["KS"],
+  "states": [
+    "KS"
+  ],
   "tagline": "Home of the 1st Infantry Division, the 'Big Red One,' in the Kansas Flint Hills.",
-  "coords": { "lat": 39.08, "lng": -96.81, "label": "Junction City, KS" },
+  "coords": {
+    "lat": 39.08,
+    "lng": -96.81,
+    "label": "Junction City, KS"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-11-11",
   "_note": "Army post (Flint Hills, KS; Junction City + Manhattan/KSU). Facts verified from official sources (home.army.mil/riley, irwin.tricare.mil, riley.corviaspm.com, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA KS100 (Fort Riley) via the bah_rates single source of truth. Housing operated by Corvias. Medium-confidence flags: base coords (approx), representative off-base ZIP 66441 (Junction City). Rechecked 2026-11-11 (research/riley-facts.md): USD 475 runs all five on-post schools; gates per the visitor page of 9/11/26 (Trooper and Four Corners closed); Corvias Military Living about 3,865 homes; IACH keeps its ER per Sen. Marshall 5/1/26; Kansas taxes residents' military pay only; KDOR Pub. 1700 sales tax; drive times to gates, not the hospital.",
@@ -17,13 +23,16 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
+        "Setting": "Rolling Kansas prairie",
         "Location": "Junction City / Manhattan, KS (Flint Hills)",
-        "Signature unit": "1st Infantry Division (Big Red One)",
         "Distinction": "Oldest continuously serving division in the Regular Army",
         "Nearby towns": "Junction City and Grandview Plaza (Geary County); Manhattan and Ogden (Riley County)",
-        "Setting": "Rolling Kansas prairie"
+        "Signature unit": "1st Infantry Division (Big Red One)"
       },
-      "source": { "label": "Fort Riley, About", "url": "https://home.army.mil/riley/about" },
+      "source": {
+        "url": "https://home.army.mil/riley/about",
+        "label": "Fort Riley, About"
+      },
       "verified": "2026-11-11"
     },
     {
@@ -34,7 +43,10 @@
         "Fort Riley is home to the 1st Infantry Division, the 'Big Red One,' the oldest continuously serving division in the Regular Army. It sits in the Flint Hills of northeast Kansas.",
         "The division deploys units in 2026. The Little Apple Post reported in January 2026 that at the low point 6,000 to 8,000 soldiers would remain on post, with about 15,000 family members staying."
       ],
-      "source": { "label": "Little Apple Post, January 22, 2026", "url": "https://littleapplepost.com/posts/4f39a1b9-558e-4902-89e1-f4a5c93328b1" },
+      "source": {
+        "url": "https://littleapplepost.com/posts/4f39a1b9-558e-4902-89e1-f4a5c93328b1",
+        "label": "Little Apple Post, January 22, 2026"
+      },
       "verified": "2026-11-11"
     },
     {
@@ -42,19 +54,34 @@
       "title": "Junction City or Manhattan? Flint Hills Living",
       "type": "killer",
       "data": {
-        "subtitle": "The main choice is the Junction City side in Geary County, the district that runs every school on post, or Manhattan and Ogden in Riley County. Kansas property tax doesn't change with your state of residence, so it comes down to schools, prices, sales tax and your gate.",
         "intro": [
           "BAH is the same wherever you live, and Kansas assesses every home at 11.5% of its value whatever your state of residence; the first $75,000 is exempt from the 20-mill statewide school levy (about $172 a year). Ask the county for the combined mill levy at any address; it varies by city. Sales tax is 9.75% in Junction City and Grandview Plaza, 9.15% in Manhattan (Riley County part), 8.2% in Ogden and 7.75% in Milford.",
           "Zillow's typical home value in September 2026 was $200,051 in Junction City (down 3.1% in a year), $294,183 in Manhattan (up 4.5%) and $177,742 in Ogden (up 16.9%). Typical rents were $1,132 in Junction City and $1,315 in Manhattan, including apartments."
         ],
+        "subtitle": "The main choice is the Junction City side in Geary County, the district that runs every school on post, or Manhattan and Ogden in Riley County. Kansas property tax doesn't change with your state of residence, so it comes down to schools, prices, sales tax and your gate.",
         "recommendations": [
-          { "who": "Shortest drive", "advice": "Grandview Plaza is about 3 minutes from Henry Gate, Ogden about 3 from Ogden Gate and Junction City about 8 from Grant or Henry Gate, with no traffic." },
-          { "who": "Manhattan", "advice": "Home of Kansas State University, about 17 minutes from Ogden Gate. Typical values rose 4.5% in the year to September 2026, and sales tax is 9.15% against 9.75% in Junction City. Schools are Manhattan-Ogden USD 383." },
-          { "who": "On-post option", "advice": "Corvias Military Living manages about 3,865 homes in five neighborhoods. Wait times vary by rank and bedroom needs." },
-          { "who": "Same schools as on post", "advice": "Living in Junction City keeps children in Geary County Schools (USD 475), which runs all five schools on post, so a move on or off post needn't change schools." }
+          {
+            "who": "Shortest drive",
+            "advice": "Grandview Plaza is about 3 minutes from Henry Gate, Ogden about 3 from Ogden Gate and Junction City about 8 from Grant or Henry Gate, with no traffic."
+          },
+          {
+            "who": "Manhattan",
+            "advice": "Home of Kansas State University, about 17 minutes from Ogden Gate. Typical values rose 4.5% in the year to September 2026, and sales tax is 9.15% against 9.75% in Junction City. Schools are Manhattan-Ogden USD 383."
+          },
+          {
+            "who": "On-post option",
+            "advice": "Corvias Military Living manages about 3,865 homes in five neighborhoods. Wait times vary by rank and bedroom needs."
+          },
+          {
+            "who": "Same schools as on post",
+            "advice": "Living in Junction City keeps children in Geary County Schools (USD 475), which runs all five schools on post, so a move on or off post needn't change schools."
+          }
         ]
       },
-      "source": { "label": "Kansas Department of Revenue, property tax basics", "url": "https://ksrevenue.gov/propertyvaluation/ptbasics/slide04.html" },
+      "source": {
+        "url": "https://ksrevenue.gov/propertyvaluation/ptbasics/slide04.html",
+        "label": "Kansas Department of Revenue, property tax basics"
+      },
       "verified": "2026-11-11"
     },
     {
@@ -65,7 +92,10 @@
         "Henry Gate (I-70 Exit 301) is the main gate and is open 24 hours; the Visitor Control Center is in Building 885 just outside it (785-239-2982; weekdays 5 a.m. to 9 p.m., weekends and holidays 8 a.m. to 4 p.m.). Ogden Gate (K-18 from Manhattan) is open 24/7, and the post lists Grant Gate (Grant Avenue from Junction City) as currently open 24/7.",
         "Parker Gate, off U.S. 77, is open around the clock only while Four Corners Gate is closed for Rubio Road repairs; normally it opens weekdays 5 a.m. to 7 p.m. Trooper Gate is closed. Visitors need a REAL ID-compliant license or ID, and a second ID may be required. Gate status changes, so confirm on the official site before you go."
       ],
-      "source": { "label": "Fort Riley visitor information", "url": "https://home.army.mil/riley/about/visitor-info" },
+      "source": {
+        "url": "https://home.army.mil/riley/about/visitor-info",
+        "label": "Fort Riley visitor information"
+      },
       "verified": "2026-11-11"
     },
     {
@@ -76,7 +106,10 @@
         "On-post family housing is privatized and managed by Corvias Military Living: about 3,865 homes in five neighborhoods (Colyer Forsyth, Ellis Heights, Historic Main Post, McClellan Place and Warner-Peterson).",
         "Wait times vary by rank and bedroom needs. Corvias Leasing and Relocation Office: 45 Barry Avenue, 785-717-2258, weekdays 8 a.m. to 5 p.m. Army Housing Office: 785-239-3525."
       ],
-      "source": { "label": "Military OneSource, Fort Riley housing", "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/housing/housing" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/housing/housing",
+        "label": "Military OneSource, Fort Riley housing"
+      },
       "verified": "2026-11-11"
     },
     {
@@ -88,14 +121,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA KS100 (Fort Riley)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA KS100 (Fort Riley)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "66441", "label": "Junction City, KS" }
+      "data": {
+        "zip": "66441",
+        "label": "Junction City, KS"
+      }
     },
     {
       "id": "schools",
@@ -105,25 +144,34 @@
         "There are no DoD schools at Fort Riley. Geary County Schools (USD 475) runs all five schools on post (Ware, Seitz, Fort Riley and Morris Hill elementaries and Fort Riley Middle School), and high school students go to Junction City High School, which reported a 91.7% graduation rate in March 2026 (year not given). Manhattan and Ogden are Manhattan-Ogden USD 383, which reported 83.3% across the district for 2025. One is a school and the other a district, so compare high schools on the Kansas report card.",
         "Before you have a Fort Riley address, you can enroll at Morris Hill Elementary or Fort Riley Middle School with any address in the continental United States. Off post, your district depends on the address, so confirm it. School Liaison Office: 6620 Normandy Drive, 785-240-3261."
       ],
-      "source": { "label": "Military OneSource, Fort Riley education", "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/education/education" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/education/education",
+        "label": "Military OneSource, Fort Riley education"
+      },
       "verified": "2026-11-11"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "KS", "city": "Junction City" }
+      "data": {
+        "city": "Junction City",
+        "state": "KS"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Irwin Army Community Hospital",
         "Care": "Hospital on post with emergency care (785-239-7777) and inpatient care. After reports in late 2024 of a possible downgrade, Sen. Roger Marshall said on May 1, 2026 that the Defense Health Agency confirmed no downgrades or reductions at this time.",
+        "Hospital": "Irwin Army Community Hospital",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Military OneSource, Fort Riley health care", "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/health/health-care" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/health/health-care",
+        "label": "Military OneSource, Fort Riley health care"
+      },
       "verified": "2026-11-11"
     },
     {
@@ -131,29 +179,42 @@
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Riley Commissary, 2310 Trooper Drive (DeCA)",
-        "Exchange": "Fort Riley Exchange (AAFES / PX)"
+        "Exchange": "Fort Riley Exchange (AAFES / PX)",
+        "Commissary": "Fort Riley Commissary, 2310 Trooper Drive (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Riley: contacts, commissary (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-riley",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Riley: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "You've checked resale on your side of post: typical values fell 3.1% in Junction City and rose 4.5% in Manhattan in the year to September 2026.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "You've checked resale on your side of post: typical values fell 3.1% in Junction City and rose 4.5% in Manhattan in the year to September 2026.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. Prices are moving in opposite directions on the two sides of post, so check resale where you'd buy. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,41 +223,199 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on Junction City and Manhattan before you sign anything." },
-          { "title": "Sort your vehicle and base access", "text": "You can keep your car registered in your home state. If you register it in Kansas and Kansas isn't your legal residence, it's exempt from vehicle property tax but not sales tax; bring your LES to the county treasurer. Geary County says a car registered elsewhere for less than six months may owe sales tax, leased cars don't qualify and out-of-state cars need a VIN inspection." },
-          { "title": "Enroll the kids in school", "text": "Children on post attend Geary County Schools (USD 475). Before you move, you can enroll at Morris Hill Elementary or Fort Riley Middle School with any address in the continental United States. School Liaison: 785-240-3261." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Irwin Army Community Hospital or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on Junction City and Manhattan before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "You can keep your car registered in your home state. If you register it in Kansas and Kansas isn't your legal residence, it's exempt from vehicle property tax but not sales tax; bring your LES to the county treasurer. Geary County says a car registered elsewhere for less than six months may owe sales tax, leased cars don't qualify and out-of-state cars need a VIN inspection.",
+            "title": "Sort your vehicle and base access"
+          },
+          {
+            "text": "Children on post attend Geary County Schools (USD 475). Before you move, you can enroll at Morris Hill Elementary or Fort Riley Middle School with any address in the continental United States. School Liaison: 785-240-3261.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Irwin Army Community Hospital or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "On post": "The directory says Fort Riley has four CDCs for children 6 weeks to 5 years (full-day care, part-day preschool and hourly care); Family Child Care homes are run by military family members",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School-Age Service (SAS), 5810 Thomas Ave, Fort Riley, KS 66442",
+        "Child Development Center 1": "Parent Central: Child Development Center, 6620 Normandy Drive, Fort Riley, KS 66442",
+        "Child Development Center 2": "1st Division Child Development Center, 4012 First Division Road, Fort Riley, KS 66442",
+        "Child Development Center 3": "Warren East Child Development Center, 6981 Warren Rd, Fort Riley, KS 66442"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Officer, 6620 Normandy Drive, Custer Hill, Fort Riley, KS 66442",
+        "EFMP enrollment": "Irwin Army Community Hospital & Clinics - EFMP Enrollment, 650 Huebner Rd, Room 1G100, 1st Floor, adjacent to Medical Home #4, Fort Riley, KS 66442",
+        "EFMP family support": "EFMP Family Support, 7264 Normandy Drive, Custer Hill, Fort Riley, KS 66442"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "On-post family housing (privatized, Corvias Military Living) allows at most two pets (dogs or cats) per household; more needs an exception to policy through Corvias for the Garrison Commander. Fort Riley follows the Department of the Army pet policy: Pit Bulls, American Staffordshire Bull Terriers or English Staffordshire Bull Terriers, Rottweilers, Presa Canarios, Doberman Pinschers, Chows, Akitas, Mastiffs, Great Danes, Alaskan Malamutes and wolf hybrids are not allowed on Fort Riley or in family housing. Exotic pets such as monkeys and snakes are not permitted.",
+        "The on-post lodging has pet-friendly family suites, subject to availability; ask when you reserve. The Fort Riley animal shelter can point you to off-post pet care. The directory lists Fort Riley Veterinary Treatment at 226 Custer Ave, Main Post."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/housing/housing",
+        "label": "Military OneSource installation directory, Fort Riley housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-riley/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Riley temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Leasing Office- Corvias Military Living: 785-717-2258",
+        "School liaison": "School Liaison Officer: 785-240-3261",
+        "Visitor center": "Visitor Control Center: 785-239-2982",
+        "Clinic or hospital": "Irwin Army Community Hospital & Clinics (Beneficiary Counseling and Assistance Coordinator): 785-239-7739",
+        "Family support center": "Army Community Service: 785-239-9435",
+        "ID card office (DEERS / RAPIDS)": "ID Card Center: 785-239-3654"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-riley/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's based at Fort Riley?", "a": "The 1st Infantry Division, the 'Big Red One,' the oldest continuously serving division in the Army. The post counts about 15,400 active-duty soldiers." },
-        { "q": "Junction City or Manhattan?", "a": "Junction City is closer to Henry and Grant gates, cheaper (typical value $200,051 in September 2026) and in the same school district as the post. Manhattan, about 17 minutes from Ogden Gate, costs more ($294,183) but values are rising, and sales tax is lower (9.15% against 9.75%)." },
-        { "q": "Is it affordable?", "a": "It depends on the side of post. Typical rents in September 2026 were $1,132 in Junction City and $1,315 in Manhattan, including apartments (Zillow). Compare them with your BAH above for the size of home you need." },
-        { "q": "What is the BAH area?", "a": "Fort Riley is MHA KS100. Use the calculator above for your grade." },
-        { "q": "Does Kansas tax my military pay?", "a": "Only if Kansas is your legal residence: 5.2% on the first $23,000 of taxable income and 5.58% above that ($46,000 for joint returns), with no automatic cut for 2026 or 2027. A nonresident member's military pay isn't taxed, nor a spouse's Kansas wages when the spouse is in Kansas only because of the orders. Military retirement pay is exempt." }
+        {
+          "a": "The 1st Infantry Division, the 'Big Red One,' the oldest continuously serving division in the Army. The post counts about 15,400 active-duty soldiers.",
+          "q": "What's based at Fort Riley?"
+        },
+        {
+          "a": "Junction City is closer to Henry and Grant gates, cheaper (typical value $200,051 in September 2026) and in the same school district as the post. Manhattan, about 17 minutes from Ogden Gate, costs more ($294,183) but values are rising, and sales tax is lower (9.15% against 9.75%).",
+          "q": "Junction City or Manhattan?"
+        },
+        {
+          "a": "It depends on the side of post. Typical rents in September 2026 were $1,132 in Junction City and $1,315 in Manhattan, including apartments (Zillow). Compare them with your BAH above for the size of home you need.",
+          "q": "Is it affordable?"
+        },
+        {
+          "a": "Fort Riley is MHA KS100. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        },
+        {
+          "a": "Only if Kansas is your legal residence: 5.2% on the first $23,000 of taxable income and 5.58% above that ($46,000 for joint returns), with no automatic cut for 2026 or 2027. A nonresident member's military pay isn't taxed, nor a spouse's Kansas wages when the spouse is in Kansas only because of the orders. Military retirement pay is exempt.",
+          "q": "Does Kansas tax my military pay?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "1st Infantry Division Museum", "category": "History", "blurb": "The Big Red One's museum and the Cavalry Museum on Fort Riley.", "maps_query": "1st Infantry Division Museum, Fort Riley KS" },
-        { "name": "Konza Prairie", "category": "Outdoors", "blurb": "A protected tallgrass prairie with hiking trails near Manhattan.", "maps_query": "Konza Prairie Nature Trail, Manhattan KS" },
-        { "name": "Aggieville (Manhattan)", "category": "Food & shopping", "blurb": "Kansas State's historic shopping and nightlife district.", "maps_query": "Aggieville, Manhattan KS" },
-        { "name": "Milford Lake", "category": "Outdoors", "blurb": "Kansas's largest lake, just west of Junction City, for boating and fishing.", "maps_query": "Milford Lake, KS" }
-      ]
+        {
+          "name": "1st Infantry Division Museum",
+          "blurb": "The Big Red One's museum and the Cavalry Museum on Fort Riley.",
+          "category": "History",
+          "maps_query": "1st Infantry Division Museum, Fort Riley KS"
+        },
+        {
+          "name": "Konza Prairie",
+          "blurb": "A protected tallgrass prairie with hiking trails near Manhattan.",
+          "category": "Outdoors",
+          "maps_query": "Konza Prairie Nature Trail, Manhattan KS"
+        },
+        {
+          "name": "Aggieville (Manhattan)",
+          "blurb": "Kansas State's historic shopping and nightlife district.",
+          "category": "Food & shopping",
+          "maps_query": "Aggieville, Manhattan KS"
+        },
+        {
+          "name": "Milford Lake",
+          "blurb": "Kansas's largest lake, just west of Junction City, for boating and fishing.",
+          "category": "Outdoors",
+          "maps_query": "Milford Lake, KS"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

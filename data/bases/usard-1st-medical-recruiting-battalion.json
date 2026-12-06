@@ -13,7 +13,6 @@
     "lng": -76.7455,
     "label": "Fort Meade, MD"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "MD133"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-1st-medical-recruiting-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-1st-medical-recruiting-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, 1st Medical Recruiting Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,142 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The battalion headquarters is on Fort George G. Meade, Maryland; its companies and centers run from Charleston, West Virginia, to Portland, Maine, plus Landstuhl, Germany, and many are more than 50 miles from an installation. Housing help comes from the nearest installation housing office or the U.S. Army Recruiting Division Leased Housing Program.",
+        "Fort Meade's family housing is privatized under the Residential Communities Initiative and run by Corvias, which handles eligibility, applications and waiting lists; personnel assigned to Fort Meade have priority over those within 50 miles. The directory lists the RCI and Housing Services Office at 2965 2nd Army Drive and Unaccompanied Personnel Housing at 6405 Simmons Road. The IHG Army Hotel (Candlewood Suites) is at 4690 Cooper Ave., Fort Meade."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-1st-medical-recruiting-battalion/housing/housing",
+        "label": "Military OneSource installation directory, 1st Medical Recruiting Battalion housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-1st-medical-recruiting-battalion",
+          "label": "Military OneSource installation directory, 1st Medical Recruiting Battalion in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-1st-medical-recruiting-battalion/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-1st-medical-recruiting-battalion/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Fort Meade": "Kimbrough Ambulatory Care Center, 2480 Llewellyn Avenue, Fort Meade, MD",
+        "Moving regions": "If you move to a different TRICARE region, do not change your enrollment until you arrive",
+        "TRICARE region": "Fort Meade: East (tricare.mil lists Maryland in the East Region)",
+        "TRICARE Prime Remote": "Most active-duty soldiers in Recruiting are enrolled in TRICARE Prime Remote because they live and work far from an installation; TRICARE uses home and work ZIP codes to decide"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-1st-medical-recruiting-battalion/health/health-care",
+        "label": "Military OneSource installation directory, 1st Medical Recruiting Battalion health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-1st-medical-recruiting-battalion/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange, Bldg 2799 Rose Street (MacArthur Road at Mapes Road); Ft Meade Express with Class Six, 2790 MacArthur Rd, Bldg 4706",
+        "Commissary": "Fort Meade Commissary, Bldg. 2786 MacArthur Rd."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-1st-medical-recruiting-battalion/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-1st-medical-recruiting-battalion/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Fort Meade": "Child and Youth Services, 4550 Parade Field Lane, 3rd floor; personnel assigned to Fort Meade register with CYS Parent Central Services",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Away from an installation": "Army Fee Assistance helps sponsors without on-installation care pay off-post fees comparable to on-post rates, for children from birth to 12, with a state-licensed or accredited provider"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-1st-medical-recruiting-battalion/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, 1st Medical Recruiting Battalion child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-1st-medical-recruiting-battalion/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Fort Meade family housing allows two pets; exotic pets such as monkeys and snakes are not allowed, and full or mixed-breed Pit Bulls, Staffordshire Bull Terriers, Rottweilers, Chows, Doberman Pinschers and wolf hybrids are prohibited. All pets must be registered within 10 days of arrival on post. The Pet Care Center on Fort Meade offers boarding and daycare."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-1st-medical-recruiting-battalion/moving/shipping-pets",
+        "label": "Military OneSource installation directory, 1st Medical Recruiting Battalion shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usard-1st-medical-recruiting-battalion/housing/housing",
+          "label": "Military OneSource installation directory, 1st Medical Recruiting Battalion housing (pets)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "RCI and Housing Services Office: 301-677-7748",
+        "Clinic or hospital": "Kimbrough Ambulatory Care Center - Appointments: 833-286-3734",
+        "Family support center": "Army Community Service: 301-677-5590",
+        "ID card office (DEERS / RAPIDS)": "ID Cards: 301-677-9590"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-1st-medical-recruiting-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +183,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MD133",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MD133"
       }
     },
     {
@@ -67,16 +201,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MD",
-        "city": "Fort Meade"
+        "city": "Fort Meade",
+        "state": "MD"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

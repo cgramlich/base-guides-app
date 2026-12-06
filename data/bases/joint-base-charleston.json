@@ -4,9 +4,15 @@
   "name": "Joint Base Lindsey Graham",
   "short_name": "JB Lindsey Graham",
   "branch": "U.S. Air Force / U.S. Navy",
-  "states": ["SC"],
+  "states": [
+    "SC"
+  ],
   "tagline": "C-17 airlift at the Air Base and Navy nuclear-power training at the Weapons Station, in the heart of the Lowcountry.",
-  "coords": { "lat": 32.8987, "lng": -80.0405, "label": "North Charleston, SC (Air Base)" },
+  "coords": {
+    "lat": 32.8987,
+    "lng": -80.0405,
+    "label": "North Charleston, SC (Air Base)"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-24",
   "_note": "Joint base, two installations ~10 miles apart: the Air Base (North Charleston) + the Weapons Station (Goose Creek). Facts verified from official sources (jbcharleston.jb.mil, charleston.tricare.mil, housing.af.mil, jbcharlestonfamilyhousing.com, DeCA/AAFES). BAH MHA SC259 (Charleston) via the bah_rates single source of truth. Medium-confidence flags: base coords (Air Base side, approx), representative off-base ZIP 29483 (Summerville), two housing partners (Hunt on the Air Base, Balfour Beatty at the Weapons Station).",
@@ -16,16 +22,26 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Branch": "U.S. Air Force / U.S. Navy",
         "Formerly": "Joint Base Charleston, renamed Joint Base Lindsey Graham on August 10, 2026",
-        "Branch": "Air Force + Navy (joint base)",
-        "Location": "North Charleston & Goose Creek, SC",
-        "Host wing": "628th Air Base Wing",
-        "Air Base": "437th & 315th Airlift Wings (C-17 Globemaster III)",
-        "Weapons Station": "Naval Nuclear Power Training Command, NIWC Atlantic",
-        "Layout": "Two installations about 10 miles apart"
+        "Location": "Joint Base Lindsey Graham (Air Base) is located about 10 miles from downtown Charleston, South Carolina, on approximately 3,400 acres of land within the North Charleston city limits in Charleston County",
+        "Directory address": "104 E. Simpson Street, Building 500, Charleston SC 29404"
       },
-      "source": { "label": "Joint Base Charleston (official)", "url": "https://www.jbcharleston.jb.mil/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-charleston",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lindsey Graham: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/joint-base-charleston",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lindsey Graham: in-depth overview (read 2026-12-03)"
+        },
+        {
+          "url": "https://www.dvidshub.net/news/572000/joint-base-charleston-renamed-honor-lindsey-graham",
+          "label": "DVIDS (Defense Department), \"Joint Base Charleston Renamed in Honor of Lindsey Graham\", August 10, 2026 (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -35,7 +51,10 @@
         "Joint Base Lindsey Graham spans two installations under the 628th Air Base Wing. The Air Base in North Charleston flies the C-17 Globemaster III with the active-duty 437th Airlift Wing and the Air Force Reserve 315th Airlift Wing, which share the same aircraft.",
         "The Weapons Station in Goose Creek is built around the Navy's nuclear power training pipeline (Naval Nuclear Power Training Command and the prototype training unit), along with Naval Information Warfare Center (NIWC) Atlantic and dozens of other tenant commands."
       ],
-      "source": { "label": "Joint Base Charleston (official)", "url": "https://www.jbcharleston.jb.mil/" },
+      "source": {
+        "url": "https://www.jbcharleston.jb.mil/",
+        "label": "Joint Base Charleston (official)"
+      },
       "verified": "2026-06-24"
     },
     {
@@ -43,19 +62,34 @@
       "title": "Air Base or Weapons Station? Living in the Lowcountry",
       "type": "killer",
       "data": {
-        "subtitle": "JB Lindsey Graham is two installations about 10 miles apart in a fast-growing, popular metro. Which one you report to, plus traffic and the Lowcountry's flooding, should drive where you settle.",
         "intro": [
           "Joint Base Lindsey Graham has two halves: the Air Base in North Charleston (the C-17 airlift mission) and the Weapons Station up in Goose Creek (Navy nuclear power training and NIWC Atlantic). They are roughly 10 miles apart, so the first question is which side you report to.",
           "Charleston is one of the most popular places the military will send you, which means demand, traffic, and rising prices. It is also the Lowcountry, where tidal and heavy-rain flooding is a real factor in some neighborhoods. Where you live becomes a balance of commute, budget, and staying out of the flood-prone spots."
         ],
+        "subtitle": "JB Lindsey Graham is two installations about 10 miles apart in a fast-growing, popular metro. Which one you report to, plus traffic and the Lowcountry's flooding, should drive where you settle.",
         "recommendations": [
-          { "who": "Assigned to the Air Base", "advice": "North Charleston and Summerville keep the commute reasonable, with Summerville long popular with families for its Dorchester Two schools." },
-          { "who": "Assigned to the Weapons Station", "advice": "Goose Creek, Hanahan, and Moncks Corner sit closest to the Weapons Station in Berkeley County." },
-          { "who": "Mind the water", "advice": "The Lowcountry sees tidal and storm flooding. Check the flood zone and insurance for any home, especially near the water, before you commit." },
-          { "who": "Buying in a hot market", "advice": "Charleston prices have climbed and inventory moves fast. Run your BAH against current rents and prices, and lean on a local agent who knows the flood maps." }
+          {
+            "who": "Assigned to the Air Base",
+            "advice": "North Charleston and Summerville keep the commute reasonable, with Summerville long popular with families for its Dorchester Two schools."
+          },
+          {
+            "who": "Assigned to the Weapons Station",
+            "advice": "Goose Creek, Hanahan, and Moncks Corner sit closest to the Weapons Station in Berkeley County."
+          },
+          {
+            "who": "Mind the water",
+            "advice": "The Lowcountry sees tidal and storm flooding. Check the flood zone and insurance for any home, especially near the water, before you commit."
+          },
+          {
+            "who": "Buying in a hot market",
+            "advice": "Charleston prices have climbed and inventory moves fast. Run your BAH against current rents and prices, and lean on a local agent who knows the flood maps."
+          }
         ]
       },
-      "source": { "label": "Joint Base Charleston (official)", "url": "https://www.jbcharleston.jb.mil/" },
+      "source": {
+        "url": "https://www.jbcharleston.jb.mil/",
+        "label": "Joint Base Charleston (official)"
+      },
       "verified": "2026-06-24"
     },
     {
@@ -63,11 +97,13 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Each installation controls its own gates. Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details for the Air Base or the Weapons Station on the official Joint Base Lindsey Graham site before you go."
+        "The welcome and visitors center contact is Welcome Center (Visitor's Center) - Air Base, 700 W. Hill Boulevard, Building 1953, Charleston, SC 29404 (843-963-5729)."
       ],
-      "source": { "label": "Joint Base Charleston (official)", "url": "https://www.jbcharleston.jb.mil/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lindsey Graham: contacts, welcome center (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
@@ -77,8 +113,17 @@
         "On-base family housing is privatized, and the partner differs by installation: the Air Base is managed by Hunt Military Communities, and the Weapons Station is managed by Balfour Beatty Communities.",
         "Eligibility and availability vary by rank and family size, so start with the housing office for your installation and the partner for current options and waitlists."
       ],
-      "source": { "label": "Air Force Housing - JB Charleston (official)", "url": "https://www.housing.af.mil/Home/Installations/Joint-Base-Charleston/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-charleston/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lindsey Graham: housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-charleston",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lindsey Graham: installation page (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "bah",
@@ -89,73 +134,100 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA SC259 (Charleston)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA SC259 (Charleston)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "29483", "label": "Summerville, SC" }
+      "data": {
+        "zip": "29483",
+        "label": "Summerville, SC"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here, so children attend the local civilian public schools. Three districts cover most military families: Dorchester District Two (Summerville), Berkeley County (Goose Creek, Hanahan, Moncks Corner), and Charleston County (North Charleston).",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Marrington Elementary School serves grades K-5, and Marrington Middle School of the Arts, a National Blue Ribbon Award Winner for grades 6-8.",
+        "Any active-duty military family attached to Joint Base Lindsey Graham, and living in Berkeley County, may arrange to have their children attend these schools."
       ],
-      "source": { "label": "Dorchester School District Two (official)", "url": "https://www.ddtwo.org/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-charleston/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lindsey Graham: education (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "SC", "city": "Summerville" }
+      "data": {
+        "city": "Summerville",
+        "state": "SC"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Air Base": "628th Medical Group (Air Base clinic)",
-        "Weapons Station": "Naval Health Clinic Charleston (Joint Ambulatory Care Clinic)",
-        "Care": "Outpatient; inpatient and specialty care referred to local network hospitals",
-        "TRICARE region": "East (Humana Military)"
+        "Clinic": "Air Force - Military Treatment Facility, 204 W. Hill Boulevard, Building 364, Charleston, SC 29404 (843-963-6880)",
+        "Clinic (also)": "Naval Health Clinic Charleston - Weapons Station, 110 NNPTC Circle, Bldg 2418, WS - Goose Creek, SC 29445 (843-794-6000)",
+        "TRICARE region": "East"
       },
-      "source": { "label": "628th Medical Group (official)", "url": "https://charleston.tricare.mil/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Lindsey Graham: contacts, hospitals and clinics (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Commissary (DeCA) at both the Air Base and the Weapons Station",
-        "Exchange": "Exchange (AAFES / NEX) at both installations"
+        "Exchange": "Exchange (AAFES / NEX) at both installations",
+        "Commissary": "Commissary (DeCA) at both the Air Base and the Weapons Station"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. Run your BAH against the rent and home prices above, weigh your tour length and the local market, and talk to a lender and an agent who work with military families before you commit. In Charleston, factor flood zones and insurance into the math."
       }
@@ -164,41 +236,196 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Two locations": "The joint base is split between the Air Base and the Weapons Station, so there is one Child Development Center at each; both are open to all service families assigned to the joint base. The Youth Center serves school-age children",
+        "Child Development Center 1": "Child Development Center - Air Force, 1654 East Jackson Drive, Building 227, Charleston, SC 29404",
+        "Child Development Center 2": "Child Development Center - Weapons Station, Von Steuben Street, Building 1693, Charleston-WS, Goose Creek, SC 29445"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-charleston/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program, 101 E. Hill Blvd, Bldg 503, Room 106, Charleston, SC 29404",
+        "EFMP medical (Air Force)": "Exceptional Family Member Program - Medical - Air Force, 204 W. Hill Boulevard, Building 1000, Charleston, SC 29404",
+        "EFMP family support (Air Base)": "Military & Family Readiness Center, 104 E. Simpson Street, Building 500, Charleston, SC 29404",
+        "EFMP enrollment (Navy personnel)": "Naval Health Clinic - EFMP Enrollment for Navy Personnel - Weapons Station, 110 NNPTC Circle, Goose Creek, SC 29445",
+        "EFMP family support (Weapons Station)": "Military & Family Readiness Center - Weapons Station, 1005 Jefferson Avenue, Bldg 755, Goose Creek, SC 29445"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "If you live on base, register your pet at the base veterinary clinic, with a current rabies certificate, and keep all shots current.",
+        "Air Base privatized housing (Hunt) allows at most two domestic animals per home; a fish tank or bird cage counts as one, and fish tanks need liability insurance. Only dogs, cats, birds and fish are allowed. Breeds considered aggressive that may not be permitted: Akita, American Bull Dog, Chow, Doberman, Great Dane, Alaskan Malamute, Pit Bull, Perro de Presa Canario, Siberian Husky and Rottweiler. Weapons Station housing (JBWS Charleston Homes, Balfour Beatty) also allows two pets per home, with breed restrictions.",
+        "There is no quarantine in South Carolina for pets from overseas if you carry a valid veterinary certificate and proof of current rabies shots. There is no pet boarding on the joint base, and only a few lodging units are pet-friendly; reserve early. The directory lists the Air Base veterinary clinic at 107 Scarton Lane."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-charleston/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-charleston/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Joint Base Lindsey Graham temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Welcome Center - Air Base: 843-963-2261",
+        "School liaison": "School Liaison Program: 843-963-2931",
+        "Visitor center": "Welcome Center (Visitor's Center) - Air Base: 843-963-5729",
+        "Clinic or hospital": "Air Force - Military Treatment Facility: 843-963-6880",
+        "Family support center": "Military & Family Readiness Center - Weapons Station: 843-963-8883",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing - Air Base: 843-963-0673"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-charleston/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Air Base or Weapons Station, what's the difference?", "a": "The Air Base in North Charleston flies the C-17 airlift mission; the Weapons Station in Goose Creek is built around Navy nuclear power training and NIWC Atlantic. They are about 10 miles apart, so where you live should follow which one you report to." },
-        { "q": "Where do military families live?", "a": "Summerville (Dorchester Two schools) is a longtime favorite; Goose Creek, Hanahan, and Moncks Corner sit closer to the Weapons Station; North Charleston is closest to the Air Base." },
-        { "q": "Is flooding really a concern?", "a": "Yes. The Lowcountry sees tidal and heavy-rain flooding in some areas. Check the flood zone and insurance for any home, especially near the water, before you commit." },
-        { "q": "Who runs on-base housing?", "a": "Two partners: Hunt Military Communities on the Air Base side and Balfour Beatty Communities at the Weapons Station." },
-        { "q": "What is the BAH area?", "a": "Joint Base Lindsey Graham is MHA SC259 (Charleston). Use the calculator above for your grade." }
+        {
+          "a": "The Air Base in North Charleston flies the C-17 airlift mission; the Weapons Station in Goose Creek is built around Navy nuclear power training and NIWC Atlantic. They are about 10 miles apart, so where you live should follow which one you report to.",
+          "q": "Air Base or Weapons Station, what's the difference?"
+        },
+        {
+          "a": "Summerville (Dorchester Two schools) is a longtime favorite; Goose Creek, Hanahan, and Moncks Corner sit closer to the Weapons Station; North Charleston is closest to the Air Base.",
+          "q": "Where do military families live?"
+        },
+        {
+          "a": "Yes. The Lowcountry sees tidal and heavy-rain flooding in some areas. Check the flood zone and insurance for any home, especially near the water, before you commit.",
+          "q": "Is flooding really a concern?"
+        },
+        {
+          "a": "Two partners: Hunt Military Communities on the Air Base side and Balfour Beatty Communities at the Weapons Station.",
+          "q": "Who runs on-base housing?"
+        },
+        {
+          "a": "Joint Base Lindsey Graham is MHA SC259 (Charleston). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Charleston Historic District & The Battery", "category": "History", "blurb": "The famous waterfront promenade, Rainbow Row, and antebellum streets of downtown Charleston.", "maps_query": "The Battery, Charleston SC" },
-        { "name": "Patriots Point & USS Yorktown", "category": "Museum", "blurb": "A naval and maritime museum in Mount Pleasant centered on the WWII aircraft carrier USS Yorktown.", "maps_query": "Patriots Point Naval and Maritime Museum, Mount Pleasant SC" },
-        { "name": "Folly Beach", "category": "Outdoors", "blurb": "A laid-back barrier-island beach town just south of the city.", "maps_query": "Folly Beach, SC" },
-        { "name": "Charleston City Market", "category": "Shopping", "blurb": "A historic downtown market with local sweetgrass baskets, crafts, and food.", "maps_query": "Charleston City Market, SC" }
-      ]
+        {
+          "name": "Charleston Historic District & The Battery",
+          "blurb": "The famous waterfront promenade, Rainbow Row, and antebellum streets of downtown Charleston.",
+          "category": "History",
+          "maps_query": "The Battery, Charleston SC"
+        },
+        {
+          "name": "Patriots Point & USS Yorktown",
+          "blurb": "A naval and maritime museum in Mount Pleasant centered on the WWII aircraft carrier USS Yorktown.",
+          "category": "Museum",
+          "maps_query": "Patriots Point Naval and Maritime Museum, Mount Pleasant SC"
+        },
+        {
+          "name": "Folly Beach",
+          "blurb": "A laid-back barrier-island beach town just south of the city.",
+          "category": "Outdoors",
+          "maps_query": "Folly Beach, SC"
+        },
+        {
+          "name": "Charleston City Market",
+          "blurb": "A historic downtown market with local sweetgrass baskets, crafts, and food.",
+          "category": "Shopping",
+          "maps_query": "Charleston City Market, SC"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

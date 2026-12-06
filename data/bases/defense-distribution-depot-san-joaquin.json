@@ -13,7 +13,6 @@
     "lng": -121.3816,
     "label": "Tracy, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it workforce of approximately 1,300 to 1,500.",
         "Branch": "Defense Logistics Agency",
         "Location": "Tracy, CA",
-        "Housing allowance area": "CA035",
-        "Size": "The official directory says it workforce of approximately 1,300 to 1,500."
+        "Housing allowance area": "CA035"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Defense Distribution Depot San Joaquin: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-distribution-depot-san-joaquin",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Defense Distribution Depot San Joaquin: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,106 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover shopping. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The depot is in Tracy: from I-5 South take exit 458A toward Tracy, follow West 11th Street about 4 miles, turn left onto South Chrisman Rd. and drive about a mile; the Main Gate and Employee Gate are on the left. Trucks use a separate truck gate.",
+        "Civilians contact the Pass & ID Office at Tracy Depot; military members report directly to their unit of assignment. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-distribution-depot-san-joaquin",
+        "label": "Military OneSource installation directory, Defense Distribution Depot San Joaquin in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Defense Distribution Depot San Joaquin check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says Defense Distribution Depot San Joaquin has no government or contracted housing and no lodging of any sort. The nearest military lodging it names is the IHG Army Hotel on the Camp Parks Reserve Forces Training Area; otherwise use local hotels."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin/housing/housing",
+        "label": "Military OneSource installation directory, Defense Distribution Depot San Joaquin housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Defense Distribution Depot San Joaquin temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Care": "Medical care is through TRICARE West network doctors and hospitals",
+        "On the depot": "The directory says there are no medical or dental facilities, but there are first responders for emergencies",
+        "TRICARE region": "West (the directory and tricare.mil both put the depot / California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin/health/health-care",
+        "label": "Military OneSource installation directory, Defense Distribution Depot San Joaquin health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "The directory says School Age Services and Youth Services are not available at the depot",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center": "Bldg 32, 25600 S. Chrisman Rd, Tracy, on the depot: ages 6 weeks to 5 years (or school age)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Defense Distribution Depot San Joaquin child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-distribution-depot-san-joaquin/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Get a city or county license for your pet, depending on where you live. There are no pet boarding facilities on the depot; find a kennel near your home. For pet travel, the directory refers you to the Traffic Management Office at Travis Air Force Base."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-distribution-depot-san-joaquin/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Defense Distribution Depot San Joaquin shipping pets"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +154,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA035",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA035"
       }
     },
     {
@@ -68,16 +172,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Tracy"
+        "city": "Tracy",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

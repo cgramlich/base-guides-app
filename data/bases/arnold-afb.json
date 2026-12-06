@@ -13,7 +13,6 @@
     "lng": -86.1982,
     "label": "Tullahoma, TN"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,148 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 40 active-duty military; 3,045 total personnel.",
         "Branch": "U.S. Air Force",
         "Location": "Tullahoma, TN",
-        "Housing allowance area": "ZZ630",
-        "Size": "The official directory says it 40 active-duty military; 3,045 total personnel."
+        "Housing allowance area": "ZZ630"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/arnold-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/arnold-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Arnold AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/arnold-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Arnold AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists no visitor center card for Arnold AFB; its ID card office is the Visitor Center - ID Cards, 1110 Main Gate. The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=50",
+        "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at Arnold AFB is privatized: the directory lists the privatized housing community manager as Arnold Family Housing, 3211 Vandenberg Drive, Tullahoma, TN (www.arnoldfamilyhousing.com). The base Housing Office / Housing Referral Office is at 100 Kindel Drive, Suite B317.",
+        "Temporary lodging is the Wingo Inn, Building 3027, 4176 Westover Road, on Woods Reservoir. Members on orders reserve through the front desk; space-available travelers can reserve up to 30 days ahead."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=7",
+        "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/arnold-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Arnold AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On base": "Medical Aid Station, Bldg 225, 225 Von Karman Road (the directory lists no other medical facility for Arnold AFB)",
+        "TRICARE region": "East (tricare.mil lists Tennessee in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange, 125 Von Karman Road, Bldg. 2840, Arnold AFB, TN 37389",
+        "Commissary": "Commissary, 125 Von Karman Road, Arnold AFB, TN 37389"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP family support": "The directory's EFMP Family Support contact for Arnold AFB is the Eglin Military & Family Readiness Center, 310 W. Van Matre Ave., Bldg 210, Eglin AFB, FL"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The Wingo Inn has two pet suites; if they are taken, the front desk gives a list of local kennels on request. The directory lists no veterinary clinic for Arnold AFB."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/arnold-afb/housing/temporary-housing",
+        "label": "Military OneSource installation directory, Arnold AFB temporary housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Housing Referral Office: 931-454-7687",
+        "Clinic or hospital": "Medical Aid Station: 931-454-5351",
+        "ID card office (DEERS / RAPIDS)": "Visitor Center - ID Cards: 931-454-5453"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=arnold-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +173,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA ZZ630",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ZZ630"
       }
     },
     {
@@ -68,16 +191,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TN",
-        "city": "Tullahoma"
+        "city": "Tullahoma",
+        "state": "TN"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

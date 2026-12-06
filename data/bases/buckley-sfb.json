@@ -4,9 +4,15 @@
   "name": "Buckley SFB",
   "short_name": "Buckley",
   "branch": "U.S. Space Force",
-  "states": ["CO"],
+  "states": [
+    "CO"
+  ],
   "tagline": "A missile-warning and space operations hub in the Denver metro, in Aurora, Colorado.",
-  "coords": { "lat": 39.70, "lng": -104.75, "label": "Aurora, CO" },
+  "coords": {
+    "lat": 39.7,
+    "lng": -104.75,
+    "label": "Aurora, CO"
+  },
   "tz": "America/Denver",
   "last_full_review": "2026-06-25",
   "_note": "Space Force base (Aurora, Denver metro CO). CONUS full template (BAH MHA CO045 Denver; RentCast/SchoolDigger work). Space Base Delta 2; missile warning / space domain awareness (SBIRS) + Aerospace Data Facility; also hosts the 140th Wing (Colorado ANG, F-16). 4th Space Force base in app (Peterson, Vandenberg, Patrick, Buckley) -> Space Force filter chip. Note: separate MHA from Peterson (Colorado Springs); Buckley is Denver CO045. Medical: Buckley clinic. Facts verified from official sources (buckley.spaceforce.mil, TRICARE clinic, DeCA/AAFES, Wikipedia for corroborated headline facts). Colorado is TRICARE West. Medium-confidence flags: base coords (approx), off-base ZIP 80011 (Aurora).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Space Force",
-        "Location": "Aurora, CO (Denver metro)",
-        "Major unit": "Space Base Delta 2",
-        "Mission": "Missile warning, space domain awareness, and intelligence (SBIRS, Aerospace Data Facility)",
-        "Also hosts": "The 140th Wing (Colorado Air National Guard, F-16)",
-        "Setting": "The Denver metro at the foot of the Rockies"
+        "Major units": "United States Space Force, Colorado Air National Guard, Air Combat Command, Air Force Reserve Command",
+        "Directory address": "1540 S Vail Street, Buckley SFB CO 80011"
       },
-      "source": { "label": "Buckley SFB (official)", "url": "https://www.buckley.spaceforce.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/buckley-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/buckley-afb/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: major units (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Buckley Space Force Base, run by Space Base Delta 2, is a key node for missile warning and space domain awareness, operating space-based infrared systems and hosting a major intelligence presence. The Colorado Air National Guard's 140th Wing also flies F-16s from here.",
         "In Aurora within the Denver metro, it offers big-city amenities and quick access to the Rocky Mountains, with the cost of living rising as the metro has grown."
       ],
-      "source": { "label": "Buckley SFB (official)", "url": "https://www.buckley.spaceforce.mil/" },
+      "source": {
+        "url": "https://www.buckley.spaceforce.mil/",
+        "label": "Buckley SFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +57,34 @@
       "title": "Big-City Denver Living at the Foot of the Rockies",
       "type": "killer",
       "data": {
-        "subtitle": "Buckley is a true metro assignment with mountains nearby. The main choice is which Denver-area suburb fits your commute and schools, with costs higher than Colorado Springs.",
         "intro": [
           "The Denver metro has grown fast, so housing costs more than Colorado Springs (Peterson), but the amenities and Rocky Mountain access are a big draw. On-base housing is available; many live off base across the metro.",
           "Where you live mostly comes down to commute and schools across Aurora and the surrounding suburbs, with the mountains an easy weekend away."
         ],
+        "subtitle": "Buckley is a true metro assignment with mountains nearby. The main choice is which Denver-area suburb fits your commute and schools, with costs higher than Colorado Springs.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Aurora surrounds the base for the shortest commute and lots of amenities." },
-          { "who": "Family suburbs", "advice": "Aurora's Cherry Creek school area and suburbs like Centennial and Parker are popular with families." },
-          { "who": "On-base option", "advice": "On-base housing is available and convenient in this pricier metro; get on the list early." },
-          { "who": "Enjoy Colorado", "advice": "Downtown Denver, the airport, and the Rockies are all within easy reach for work and play." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Aurora surrounds the base for the shortest commute and lots of amenities."
+          },
+          {
+            "who": "Family suburbs",
+            "advice": "Aurora's Cherry Creek school area and suburbs like Centennial and Parker are popular with families."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing is available and convenient in this pricier metro; get on the list early."
+          },
+          {
+            "who": "Enjoy Colorado",
+            "advice": "Downtown Denver, the airport, and the Rockies are all within easy reach for work and play."
+          }
         ]
       },
-      "source": { "label": "Buckley SFB (official)", "url": "https://www.buckley.spaceforce.mil/" },
+      "source": {
+        "url": "https://www.buckley.spaceforce.mil/",
+        "label": "Buckley SFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +92,39 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Buckley SFB site before you go."
+        "The welcome and visitors center contact is Pass & Visitor Control Center, 1140 S Aspen St, Aurora, CO 80011 (720-847-9381)."
       ],
-      "source": { "label": "Buckley SFB (official)", "url": "https://www.buckley.spaceforce.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: contacts, welcome center (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "Buckley SFB has privatized on-base family housing across several neighborhoods, a convenient option in the pricier Denver metro.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "Buckley Space Force Base (BSFB) military housing is privatized.",
+        "Hunt companies owns and operates the on-base family housing community.",
+        "Housing office: Housing Office/Government Housing, 17300 E Keystone Blvd, Buckley SFB, CO 80011 (720-847-5692).",
+        "Housing referral or privatized housing office: Privatized Housing Manager, 17300 E Keystone Boulevard, Buckley SFB, CO 80011 (720-847-5692)."
       ],
-      "source": { "label": "Buckley SFB (official)", "url": "https://www.buckley.spaceforce.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/buckley-afb/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: contacts, housing office (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: contacts, housing referral and privatization (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "bah",
@@ -88,72 +135,105 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA CO045 (Denver)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CO045 (Denver)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "80011", "label": "Aurora, CO" }
+      "data": {
+        "zip": "80011",
+        "label": "Aurora, CO"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. Cherry Creek and Aurora Public Schools serve the area nearest the base, with Douglas County and other metro districts depending on where you live.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
-      "source": { "label": "Cherry Creek School District (official)", "url": "https://www.cherrycreekschools.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.cherrycreekschools.org/",
+        "label": "Cherry Creek School District (official)"
+      }
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "CO", "city": "Aurora" }
+      "data": {
+        "city": "Aurora",
+        "state": "CO"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Buckley SFB Clinic",
-        "Care": "Outpatient primary and some specialty care on base; inpatient, emergency, and complex care via the Denver-area network (and the VA medical center in Aurora)",
-        "TRICARE region": "West (TriWest)"
+        "Appointments": "Medical Clinic Appointment Line, 275 S. Aspen Street, Bldg 600 & 392 (Stop 89 & 80), Buckley SFB, CO 80011 (719-526-2273)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "Buckley SFB Clinic (TRICARE)", "url": "https://www.tricare.mil/mtf/Buckley" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: contacts, hospitals and clinics (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Buckley SFB Commissary (DeCA)",
-        "Exchange": "Buckley SFB Exchange (AAFES / BX)"
+        "Exchange": "Buckley SFB Exchange (AAFES / BX)",
+        "Commissary": "Buckley SFB Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations (read 2026-11-28)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/buckley-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Buckley SFB: in-depth overview (read 2026-11-28)"
+        }
+      ],
+      "verified": "2026-11-28"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and in the growing, pricier Denver metro the call depends on tour length and your budget."],
+        "buy": [
+          "You expect a longer tour or repeat Colorado assignments (Front Range bases are common).",
+          "You can afford the entry price and want to build equity with your VA loan.",
+          "You've found a suburb and commute that work and plan to hold the home.",
+          "You're comfortable with a higher-cost, appreciating market."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "Denver-metro prices put a purchase out of comfortable reach for your budget.",
           "You want flexibility in a fast-moving market.",
           "On-base housing or renting keeps you closer in without overextending."
         ],
-        "buy": [
-          "You expect a longer tour or repeat Colorado assignments (Front Range bases are common).",
-          "You can afford the entry price and want to build equity with your VA loan.",
-          "You've found a suburb and commute that work and plan to hold the home.",
-          "You're comfortable with a higher-cost, appreciating market."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and in the growing, pricier Denver metro the call depends on tour length and your budget."
         ],
         "bottom_line": "There is no universal right answer. The Denver metro has grown pricey, so weigh your budget and tour length. Many take on-base housing or rent; longer or repeat Colorado tours can make buying worthwhile. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +242,190 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. In a big metro, starting early pays off."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. In a big metro, starting early pays off."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-base housing is convenient in this pricier metro; get on the list early and get the office's read on the suburbs before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Colorado vehicle registration (and emissions where required), and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Cherry Creek, Aurora, or another metro district) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the Buckley clinic or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-base housing is convenient in this pricier metro; get on the list early and get the office's read on the suburbs before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Colorado vehicle registration (and emissions where required), and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Cherry Creek, Aurora, or another metro district) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the Buckley clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Ages": "The directory says both centers take children from 6 weeks to kindergarten age, with full-time care and hourly care on a space-available basis; each center has a waiting list",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Programs, 17910 E. A-Basin, Bldg. 351, Buckley SFB, CO 80011",
+        "Child Development Center 1": "A-Basin Child Development Center (CDC), 17910 E. A-Basin, Bldg. 351 (Stop 45), Buckley SFB, CO 80011",
+        "Child Development Center 2": "Crested Butte Child Development Center (CDC), 18600 E. Crested Butte, Bldg 725 (Stop 24), Buckley SFB, CO 80011"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/buckley-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 17851 E. Breckenridge Ave, Bldg 350, Buckley SFB, CO 80011",
+        "EFMP enrollment": "Medical - EFMP Enrollment, 18230 E. Silver Creek Street, Bldg 392 (Stop 89), Buckley SFB, CO 80011",
+        "EFMP family support": "Military & Family Readiness Center - EFMP Family Support, 18401 E. A-Basin Avenue, Bldg. 606, Buckley SFB, CO 80011"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There is no quarantine for pets arriving in Colorado from overseas. The directory says owners need a current health certificate, no older than 30 days, showing the pet is free of disease and has current rabies shots.",
+        "In the Denver and Aurora area, cats and dogs over six months must be licensed with Aurora Animal Services or the City of Denver within 30 days of arrival. Aurora and Denver ordinances require dogs and cats to be spayed or neutered, and dogs must be on the owner's property or on a leash at all times.",
+        "There are no kennels on Buckley SFB; book boarding in the area as soon as you know your arrival date. The temporary lodging facility has designated pet units, and asks for current rabies, distemper, parvovirus and parainfluenza records at check-in."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/buckley-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/buckley-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Buckley temporary housing (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Government Housing: 720-847-5692",
+        "School liaison": "School Liaison: 720-847-6694",
+        "Visitor center": "Pass & Visitor Control Center: 720-847-9381",
+        "Clinic or hospital": "Medical Clinic Appointment Line: 719-526-2273",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight / Customer Services: 720-847-4357"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=buckley-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Buckley SFB known for?", "a": "It's a Space Force base in the Denver metro focused on missile warning and space domain awareness (run by Space Base Delta 2), and it also hosts the Colorado Air National Guard's 140th Wing flying F-16s." },
-        { "q": "How is it different from Peterson?", "a": "Both are Colorado Space Force bases, but Buckley is in the Denver metro (BAH area CO045) while Peterson is in Colorado Springs (a separate, generally lower-cost area)." },
-        { "q": "Where do families live?", "a": "On-base housing is available; many live off base across the Denver suburbs. Aurora is closest, with Cherry Creek schools and suburbs like Centennial and Parker popular for families." },
-        { "q": "What is the BAH area?", "a": "Buckley is MHA CO045 (Denver). Use the calculator above for your grade." }
+        {
+          "a": "It's a Space Force base in the Denver metro focused on missile warning and space domain awareness (run by Space Base Delta 2), and it also hosts the Colorado Air National Guard's 140th Wing flying F-16s.",
+          "q": "What is Buckley SFB known for?"
+        },
+        {
+          "a": "Both are Colorado Space Force bases, but Buckley is in the Denver metro (BAH area CO045) while Peterson is in Colorado Springs (a separate, generally lower-cost area).",
+          "q": "How is it different from Peterson?"
+        },
+        {
+          "a": "On-base housing is available; many live off base across the Denver suburbs. Aurora is closest, with Cherry Creek schools and suburbs like Centennial and Parker popular for families.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Buckley is MHA CO045 (Denver). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Downtown Denver", "category": "Day trip", "blurb": "Sports, dining, and museums in the Mile High City.", "maps_query": "Downtown Denver, CO" },
-        { "name": "Rocky Mountains (Front Range)", "category": "Outdoors", "blurb": "Skiing, hiking, and peaks an easy drive west.", "maps_query": "Rocky Mountain National Park, CO" },
-        { "name": "Cherry Creek State Park", "category": "Outdoors", "blurb": "A reservoir and trails close to the base.", "maps_query": "Cherry Creek State Park, Aurora CO" },
-        { "name": "Stanley Marketplace", "category": "Food & shopping", "blurb": "A popular food and shopping hall in Aurora.", "maps_query": "Stanley Marketplace, Aurora CO" }
-      ]
+        {
+          "name": "Downtown Denver",
+          "blurb": "Sports, dining, and museums in the Mile High City.",
+          "category": "Day trip",
+          "maps_query": "Downtown Denver, CO"
+        },
+        {
+          "name": "Rocky Mountains (Front Range)",
+          "blurb": "Skiing, hiking, and peaks an easy drive west.",
+          "category": "Outdoors",
+          "maps_query": "Rocky Mountain National Park, CO"
+        },
+        {
+          "name": "Cherry Creek State Park",
+          "blurb": "A reservoir and trails close to the base.",
+          "category": "Outdoors",
+          "maps_query": "Cherry Creek State Park, Aurora CO"
+        },
+        {
+          "name": "Stanley Marketplace",
+          "blurb": "A popular food and shopping hall in Aurora.",
+          "category": "Food & shopping",
+          "maps_query": "Stanley Marketplace, Aurora CO"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

@@ -13,7 +13,6 @@
     "lng": -77.0304,
     "label": "Mechanicsburg, PA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it approximately 4,300 civilian, military and industry partners.",
         "Branch": "U.S. Navy",
         "Location": "Mechanicsburg, PA",
-        "Housing allowance area": "PA247",
-        "Size": "The official directory says it approximately 4,300 civilian, military and industry partners."
+        "Housing allowance area": "PA247"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mechanicsburg"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mechanicsburg",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Mechanicsburg: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-mechanicsburg",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Mechanicsburg: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -41,6 +47,20 @@
       ]
     },
     {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets must be licensed on Naval Support Activity Mechanicsburg and vaccinated against rabies. Local towns also require dogs, and most require cats, to be registered at the city or town hall. Pennsylvania has no pet quarantine unless an animal is suspected of carrying rabies.",
+        "There is no veterinary clinic on the activity; the military veterinary clinic the directory names is run by the Army Veterinary Corps on Fort Dix, New Jersey."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mechanicsburg/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSA Mechanicsburg shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
       "id": "bah",
       "title": "BAH Calculator",
       "type": "bah",
@@ -50,8 +70,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA PA247",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA PA247"
       }
     },
     {
@@ -68,16 +88,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "PA",
-        "city": "Mechanicsburg"
+        "city": "Mechanicsburg",
+        "state": "PA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

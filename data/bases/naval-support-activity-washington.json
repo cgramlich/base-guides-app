@@ -13,7 +13,6 @@
     "lng": -77.0131,
     "label": "Washington, DC"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "DC053"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Washington: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,159 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing for NSA Washington is at Joint Base Anacostia-Bolling, three miles south of the Navy Yard, where the Navy Housing Service Center is at 21 MacDill Blvd, Washington, DC. The JBAB housing office serves both Navy and Air Force families and unaccompanied members. The directory names Bolling Family Housing, run by Hunt, for the family homes; the Navy Yard also has a housing office in Building 2, 1205 Warrington Avenue SE.",
+        "Temporary lodging: the Navy Lodge (Building 4412, 12 Beyer Road SW) and the Gateway Inn on Joint Base Anacostia-Bolling, which has a few pet-friendly rooms."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington/housing/housing",
+        "label": "Military OneSource installation directory, NSA Washington housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington/housing/government-housing",
+          "label": "Military OneSource installation directory, NSA Washington government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSA Washington temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Washington Navy Yard Branch Medical Clinic (Deployment Medical Clinic), Building 175, 915 N Street SE: used by active-duty members stationed at NSA Washington and the Navy Yard",
+        "Dental": "Free care for active duty at military dental clinics in the region; no dental services for family members on local installations, so use the family member dental plan",
+        "Families": "Family members register for a TRICARE option on arrival; TRICARE Prime enrollees can choose a military treatment facility in the National Capital Region",
+        "TRICARE region": "East (tricare.mil lists the District of Columbia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington/health/health-care",
+        "label": "Military OneSource installation directory, NSA Washington health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-washington/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building 184, 1334 Parsons Avenue SE, Washington Navy Yard (the directory files it under commissary too)",
+        "Commissary": "The directory lists no separate commissary at the Navy Yard"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-washington/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-washington/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Small group care in homes at Joint Base Anacostia-Bolling",
+        "Youth and referral": "Youth Center and child care resource and referral, Building 4485, JBAB",
+        "Child Development Centers": "Joint Base Anacostia-Bolling child and youth programs, for children 6 weeks to 12 years; CDC III is at 2633 Robbins Road SW, JBAB"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NSA Washington child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-washington/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "Washington Navy Yard School Liaison, Building 101, 1411 Parsons Ave SE",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building 175, 915 N Street SE, Washington Navy Yard"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-washington/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-washington/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There is no veterinary clinic on Naval Support Activity Washington; the closest military clinic the directory names is on Joint Base Andrews. Ask about your pet when you book DoD lodging: the Gateway Inn at JBAB has a few pet rooms, and pets need their own kennel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSA Washington shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-washington/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSA Washington temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office, Washington Navy Yard: 202-433-5912",
+        "School liaison": "Washington Navy Yard School Liaison: 202-200-8654",
+        "Clinic or hospital": "Washington Navy Yard medical clinic: 202-433-2640",
+        "ID card office (DEERS / RAPIDS)": "Personnel Support Detachment (PSD) Washington, Anacostia Annex, Building 92: 202-433-4012"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-washington/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +200,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA DC053",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA DC053"
       }
     },
     {
@@ -67,16 +218,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "DC",
-        "city": "Washington"
+        "city": "Washington",
+        "state": "DC"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

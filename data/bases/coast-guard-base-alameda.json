@@ -26,8 +26,8 @@
         "Directory address": "42 Eagle Rd., Alameda CA 94501"
       },
       "source": {
-        "label": "MilitaryINSTALLATIONS (Defense Department), USCG Base Alameda: installation page (read 2026-11-23)",
-        "url": "https://installations.militaryonesource.mil/military-installation/uscg-alameda"
+        "url": "https://installations.militaryonesource.mil/military-installation/uscg-alameda",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USCG Base Alameda: installation page (read 2026-11-23)"
       },
       "verified": "2026-11-23"
     },
@@ -40,8 +40,8 @@
         "It sits in the heart of the San Francisco Bay Area, one of the most expensive regions in the country, which shapes nearly every housing decision here."
       ],
       "source": {
-        "label": "Coast Guard Base Alameda (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Base Alameda (official)"
       },
       "verified": "2026-06-25"
     },
@@ -50,11 +50,11 @@
       "title": "The Bay Area: Expensive, So Commute vs. Price Rules",
       "type": "killer",
       "data": {
-        "subtitle": "The Bay Area is among the priciest markets anywhere. The central question is how far from the island you'll go to make your BAH stretch.",
         "intro": [
           "Housing is the defining challenge here. On-base/military housing is in high demand and a real money-saver; off base, families spread across the East Bay trading commute for price.",
           "Where you live mostly comes down to commute and budget across Alameda, Oakland, and the East Bay suburbs, with BART and bridges shaping the daily drive."
         ],
+        "subtitle": "The Bay Area is among the priciest markets anywhere. The central question is how far from the island you'll go to make your BAH stretch.",
         "recommendations": [
           {
             "who": "Shortest commute",
@@ -75,24 +75,24 @@
         ]
       },
       "source": {
-        "label": "Coast Guard Base Alameda (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Base Alameda (official)"
       },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "type": "prose",
       "title": "Access",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the base command",
       "data": [
         "If family or guests don't have a military ID, ask the base command how visitors get on base before they come."
       ],
       "source": {
-        "label": "Coast Guard Base Alameda (official)",
-        "url": "https://www.uscg.mil/"
-      },
-      "advice": true,
-      "confirm_with": "the base command"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Base Alameda (official)"
+      }
     },
     {
       "id": "housing",
@@ -103,8 +103,8 @@
         "Eligibility and availability vary, so start with the Coast Guard housing office as early as possible for current options and waitlists."
       ],
       "source": {
-        "label": "Base Alameda Area Housing Office (read 2026-11-22)",
-        "url": "https://dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Alameda/Alameda-Personnel-Support-Department/Alameda-Area-Housing-Office"
+        "url": "https://dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Alameda/Alameda-Personnel-Support-Department/Alameda-Area-Housing-Office",
+        "label": "Base Alameda Area Housing Office (read 2026-11-22)"
       },
       "verified": "2026-11-22"
     },
@@ -118,8 +118,8 @@
         "In the Coast Guard, assignment to Coast Guard housing is generally mandatory when a home is available, and BAH starts only after the housing office releases you to rent in town."
       ],
       "source": {
-        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)",
-        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/"
+        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/",
+        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)"
       },
       "verified": "2026-11-24"
     },
@@ -133,8 +133,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA018 (Oakland) — Coast Guard uses the same BAH tables",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA018 (Oakland) — Coast Guard uses the same BAH tables"
       },
       "verified": "2026-11-23"
     },
@@ -149,59 +149,61 @@
     },
     {
       "id": "schools",
-      "type": "prose",
       "title": "Schools",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
         "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
       "source": {
-        "label": "Alameda Unified School District (official)",
-        "url": "https://www.alamedaunified.org/"
-      },
-      "advice": true,
-      "confirm_with": "the school district"
+        "url": "https://www.alamedaunified.org/",
+        "label": "Alameda Unified School District (official)"
+      }
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Alameda"
+        "city": "Alameda",
+        "state": "CA"
       }
     },
     {
       "id": "healthcare",
-      "type": "facts",
       "title": "Healthcare",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
         "What to do": "Ask your sponsor or the base command where your family will get care, and check your TRICARE plan before you move."
       },
       "source": {
-        "label": "TRICARE",
-        "url": "https://www.tricare.mil/"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor and TRICARE"
+        "url": "https://www.tricare.mil/",
+        "label": "TRICARE"
+      }
     },
     {
       "id": "shopping",
-      "type": "facts",
       "title": "Shopping",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
         "What to do": "Ask your sponsor or the base command where the nearest commissary and exchange are."
       },
       "source": {
-        "label": "Coast Guard Exchange",
-        "url": "https://www.shopcgx.com/"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor"
+        "url": "https://www.shopcgx.com/",
+        "label": "Coast Guard Exchange"
+      }
     },
     {
       "id": "rent_buy",
-      "type": "rentbuy",
       "title": "Rent or Buy?",
+      "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
         "buy": [
           "You expect repeat Bay Area tours and can afford the very high entry price.",
@@ -219,14 +221,14 @@
           "Whether to rent or buy is the biggest money decision of most PCS moves, and in the very expensive Bay Area buying is out of reach for most on a single tour."
         ],
         "bottom_line": "There is no universal right answer, but Bay Area prices make buying impractical for most single tours, so military housing or renting is the norm. Run your BAH against the rent and home prices above, weigh your commute, and talk to a lender and an agent who work with military families before you commit."
-      },
-      "advice": true,
-      "confirm_with": "the housing office and a lender"
+      }
     },
     {
       "id": "pcs_first_30",
-      "type": "pcs_first30",
       "title": "Your First 30 Days",
+      "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "The first month at a new duty station is mostly logistics. In an expensive metro, starting early pays off."
@@ -257,14 +259,14 @@
             "title": "Set up healthcare"
           }
         ]
-      },
-      "advice": true,
-      "confirm_with": "your command and your sponsor"
+      }
     },
     {
       "id": "faq",
-      "type": "faq",
       "title": "FAQ",
+      "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
           "a": "It's the Coast Guard's Pacific Area headquarters and a major cutter homeport, on Coast Guard Island in the San Francisco Bay.",
@@ -282,41 +284,39 @@
           "a": "Very. The Bay Area is one of the costliest markets in the country, so commute and budget drive where you live.",
           "q": "Is it expensive?"
         }
-      ],
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office"
+      ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
         {
           "name": "San Francisco",
-          "category": "Day trip",
           "blurb": "World-class dining, sights, and culture across the bay.",
+          "category": "Day trip",
           "maps_query": "San Francisco, CA"
         },
         {
           "name": "USS Hornet Museum (Alameda)",
-          "category": "Museum",
           "blurb": "A historic aircraft carrier museum on the Alameda waterfront.",
+          "category": "Museum",
           "maps_query": "USS Hornet Museum, Alameda CA"
         },
         {
           "name": "Oakland waterfront / Jack London Square",
-          "category": "Food & shopping",
           "blurb": "Dining and the estuary just across from Coast Guard Island.",
+          "category": "Food & shopping",
           "maps_query": "Jack London Square, Oakland CA"
         },
         {
           "name": "Wine country (Napa/Sonoma)",
-          "category": "Day trip",
           "blurb": "Famous vineyards about an hour or two north.",
+          "category": "Day trip",
           "maps_query": "Napa Valley, CA"
         }
-      ]
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

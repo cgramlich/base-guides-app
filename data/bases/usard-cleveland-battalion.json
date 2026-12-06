@@ -13,7 +13,6 @@
     "lng": -81.6712,
     "label": "Cleveland, OH"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "OH229"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-cleveland-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-cleveland-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Cleveland Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,55 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Housing contact": "The directory's housing card for the battalion is its Facilities Manager, US Army Recruiting Battalion Cleveland, 1350 Euclid Avenue, Suite 1000, Cleveland, OH 44115"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-cleveland-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "East (tricare.mil lists Ohio in the East Region)",
+        "TRICARE Prime Remote": "The directory says the entire battalion area is covered by TRICARE Prime Remote; enroll within 90 days of moving, online through milConnect or with the regional contractor",
+        "Nearest military treatment facility": "Fort Knox, Kentucky (the directory says so)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-cleveland-battalion",
+        "label": "Military OneSource installation directory, Cleveland Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Facilities Manager: 216-802-1423"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-cleveland-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +96,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OH229",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OH229"
       }
     },
     {
@@ -67,16 +114,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OH",
-        "city": "Cleveland"
+        "city": "Cleveland",
+        "state": "OH"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

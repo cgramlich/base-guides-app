@@ -13,7 +13,6 @@
     "lng": -72.5419,
     "label": "Chicopee, MA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,177 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it more than 2,000 military and civilian employees (reserve base).",
         "Branch": "U.S. Air Force",
         "Location": "Chicopee, MA",
-        "Housing allowance area": "MA126",
-        "Size": "The official directory says it more than 2,000 military and civilian employees (reserve base)."
+        "Housing allowance area": "MA126"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/westover-arb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/westover-arb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Westover ARB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/westover-arb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Westover ARB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Use the Patriot Ave gate, the main gate: the directory says the James Street gate has no 24-hour or visitor access, and most GPS devices will not lead you to a gate that is open around the clock. Enter 2874 Westover Road, Chicopee, MA 01022, which takes you down Westover Rd. to Patriot Av.; the main gate is on the left just before the road ends.",
+        "The directory lists the Welcome/Visitors Center at 20 Patriot Ave, Chicopee. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/westover-arb",
+        "label": "Military OneSource installation directory, Westover ARB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=westover-arb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no military housing on Westover Air Reserve Base. Housing just outside the gate is managed by Atlantic Marine Corps Communities, 10 Outer Drive, Chicopee: for active-duty members of all services, and for reservists, DoD civilians and retirees when space allows.",
+        "The Flyers Inn (Building 2201, 650 Airlift Drive) offers temporary lodging; rooms for families and non-military guests are space available and cannot be reserved more than 30 days ahead, and space is limited on Unit Training Assembly weekends."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/westover-arb/housing/housing",
+        "label": "Military OneSource installation directory, Westover ARB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=westover-arb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/westover-arb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Westover ARB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/westover-arb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Westover ARB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On base": "Clinic, Bldg 2235, 390 Walker Avenue: limited medical and dental services (exams only) for Air Force Reserve personnel only",
+        "Family members": "Family members of reservists on Title 10 orders for 30 days or more, and active-duty family members, use local hospitals that accept TRICARE or the nearest military treatment facilities, which the directory names as Hanscom AFB in Massachusetts and Groton in Connecticut",
+        "TRICARE region": "East (tricare.mil lists Massachusetts in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/westover-arb/health/health-care",
+        "label": "Military OneSource installation directory, Westover ARB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=westover-arb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Shoppette": "Shoppette, 451 Airlift Drive, Chicopee, MA 01022",
+        "Military clothing": "Military Clothing Store, Bldg 5200, 291 Hercules Rd"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=westover-arb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=westover-arb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "On base": "The directory says there is no Child Development Center on Westover Air Reserve Base; the Military and Family Readiness Center (Bldg 1100, 100 Walker Avenue) gives child care referrals, and Child Care Aware of America lists providers and fee assistance",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/westover-arb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Westover ARB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=westover-arb/program-service=26",
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Westover Air Reserve Base offers no pet care services on base; look for a veterinarian in the surrounding Massachusetts towns."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/westover-arb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Westover ARB shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Family Housing: 413-331-3205",
+        "Visitor center": "Welcome/Visitors Center: 413-557-2012",
+        "Clinic or hospital": "Clinic: 413-557-1111",
+        "Family support center": "Military and Family Readiness Center: 413-557-3024",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 413-557-3874"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=westover-arb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +202,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MA126",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MA126"
       }
     },
     {
@@ -68,16 +220,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MA",
-        "city": "Chicopee"
+        "city": "Chicopee",
+        "state": "MA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

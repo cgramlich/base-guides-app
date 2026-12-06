@@ -1,0 +1,57 @@
+{
+  "slug": "pohakuloa-training-area",
+  "schema_version": "0.1",
+  "name": "Pohakuloa Training Area",
+  "short_name": "Pohakuloa TA",
+  "branch": "U.S. Army",
+  "states": [
+    "HI"
+  ],
+  "tagline": "An Army training area in Hawaii County, on the Island of Hawaii. A short guide that points to our USAG Hawaii guide.",
+  "coords": {
+    "lat": 19.7577,
+    "lng": -155.6312,
+    "label": "Hawaii County, HI"
+  },
+  "last_full_review": "2026-11-23",
+  "_note": "Short guide written on 2026-11-23 by scripts/guides/write_short_guides.py (Chris, decision card 2026-11-23 \"Short guides for all three\").",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Size": "131,805 acres, of which 108,829 acres are owned by the federal government",
+        "Where": "Hawaii County, Hawaii. The report names Hilo as the nearest city.",
+        "Run by": "U.S. Army (listed as \"Army Active\")",
+        "Buildings": "181 (177 owned, 4 held another way)",
+        "Data date": "30 September 2014 (Base Structure Report, Fiscal Year 2015 Baseline). The figures may have changed since."
+      },
+      "source": {
+        "url": "https://webarchive.library.unt.edu/web/20170214183754id_/http://www.acq.osd.mil/eie/Downloads/BSI/Base%20Structure%20Report%20FY15.pdf",
+        "label": "DoD Base Structure Report, Fiscal Year 2015 Baseline, data as of 30 September 2014 (copy archived by UNT Libraries; the original acq.osd.mil address no longer answers)"
+      },
+      "verified": "2026-11-23"
+    },
+    {
+      "id": "about_this_guide",
+      "title": "What this short guide covers",
+      "type": "prose",
+      "data": [
+        "The figures above come from the Defense Department's Base Structure Report, a snapshot of 30 September 2014. The Army's own pages about Pohakuloa did not load when we checked on 2026-11-23 (the server answered with an error, 502), and the Military OneSource installation directory does not list it. So this page does not describe the ranges, lodging or who is assigned there.",
+        "No official page we read says that families live here, so this page has no housing allowance (BAH), housing or school sections."
+      ],
+      "verified": "2026-11-23"
+    }
+  ],
+  "_left_out": {
+    "army_pages": "home.army.mil/hawaii answered 502 on 2026-11-23; nothing about the ranges, lodging or units is written.",
+    "who_supports_it": "No official page read says which garrison supports Pohakuloa; the pointer to the USAG Hawaii guide is our choice (Chris, decision card 2026-11-23), and the page says why."
+  },
+  "points_to": {
+    "slug": "schofield-barracks",
+    "reason": "The USAG Hawaii guide covers the Army's posts on Oahu (Schofield Barracks and Fort Shafter). Pohakuloa is on another island, about 200 miles away in a straight line, so check where you will live with your unit."
+  },
+  "guide_kind": "short",
+  "coords_source": "approximate point (centre of the training area outline), from public maps (OpenStreetMap, read 2026-11-23); not a survey point"
+}

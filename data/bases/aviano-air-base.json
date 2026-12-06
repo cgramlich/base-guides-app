@@ -4,10 +4,15 @@
   "name": "Aviano Air Base",
   "short_name": "Aviano",
   "branch": "U.S. Air Force",
-  "states": ["Italy"],
-  "region": "OCONUS",
+  "states": [
+    "Italy"
+  ],
   "tagline": "The only U.S. F-16 fighter wing in the Mediterranean, at the foot of the Italian Alps near Venice.",
-  "coords": { "lat": 46.03, "lng": 12.6, "label": "Pordenone, Italy" },
+  "coords": {
+    "lat": 46.03,
+    "lng": 12.6,
+    "label": "Pordenone, Italy"
+  },
   "tz": "Europe/Rome",
   "last_full_review": "2026-06-25",
   "_note": "OCONUS (Italy). US-only feeds intentionally omitted (overseas uses OHA, not BAH; no RentCast or SchoolDigger). Weather via the Open-Meteo global fallback. Distinctive: NO U.S. government accompanied family housing, so everyone lives on the Italian economy with OHA. Facts verified from official sources (aviano.af.mil, housing.af.mil, dodea.edu/europe, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -17,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Air Force (USAFE)",
-        "Location": "Aviano, Italy (Friuli; Pordenone ~10 mi, Venice ~40 mi)",
-        "Host wing": "31st Fighter Wing",
-        "Aircraft": "F-16 Fighting Falcon (the only U.S. F-16 wing in the Mediterranean)",
-        "Setting": "At the foot of the Italian Alps",
-        "Region": "OCONUS (overseas tour; OHA, not BAH)"
+        "Branch": "U.S. Air Force",
+        "Host unit": "31st Fighter Wing",
+        "Directory address": "Via Pordenone, 52 Aviano Italy 33080"
       },
-      "source": { "label": "Aviano Air Base (official)", "url": "https://www.aviano.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/aviano-air-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: in-depth overview (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Aviano Air Base is home to the 31st Fighter Wing, the only U.S. F-16 fighter wing in the Mediterranean and a key NATO airpower presence in southern Europe.",
         "It sits in the Friuli Venezia Giulia region of northeastern Italy, at the foot of the Alps, with Pordenone about 10 miles away and Venice roughly 40 miles to the south."
       ],
-      "source": { "label": "Aviano Air Base (official)", "url": "https://www.aviano.af.mil/" },
+      "source": {
+        "url": "https://www.aviano.af.mil/",
+        "label": "Aviano Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,19 +57,34 @@
       "title": "Living on the Italian Economy",
       "type": "killer",
       "data": {
-        "subtitle": "Aviano is unusual: there is no U.S. government family housing, so everyone lives off base on the Italian economy. That makes the rental process and OHA central, and the reward is an immersive northern-Italy tour.",
         "intro": [
           "Because there is no on-base accompanied housing, every family rents in the towns around the base, supported by OHA plus allowances for utilities and move-in costs. The base Housing Office helps you navigate Italian leases, which work differently from U.S. ones.",
           "The trade is the learning curve of living in Italy: the language, the rental and utility customs, and driving. The payoff is the Friuli countryside, the Alps and Adriatic close by, and Venice and the rest of Europe within easy reach."
         ],
+        "subtitle": "Aviano is unusual: there is no U.S. government family housing, so everyone lives off base on the Italian economy. That makes the rental process and OHA central, and the reward is an immersive northern-Italy tour.",
         "recommendations": [
-          { "who": "Everyone lives off base", "advice": "Plan from day one to rent on the Italian economy; the Housing Office helps with listings, leases, and the OHA process." },
-          { "who": "Town options", "advice": "Families settle in villages around Aviano and toward Pordenone; weigh commute, space, and whether you want a more American or more Italian neighborhood." },
-          { "who": "Budget with OHA", "advice": "OHA offsets rent and utilities up to a ceiling set by rank and dependents, with separate move-in and utility allowances; understand them before you sign." },
-          { "who": "Travel and explore", "advice": "The Dolomites, Venice, Slovenia, Austria, and cheap flights across Europe are all close; many families call the travel the highlight of the tour." }
+          {
+            "who": "Everyone lives off base",
+            "advice": "Plan from day one to rent on the Italian economy; the Housing Office helps with listings, leases, and the OHA process."
+          },
+          {
+            "who": "Town options",
+            "advice": "Families settle in villages around Aviano and toward Pordenone; weigh commute, space, and whether you want a more American or more Italian neighborhood."
+          },
+          {
+            "who": "Budget with OHA",
+            "advice": "OHA offsets rent and utilities up to a ceiling set by rank and dependents, with separate move-in and utility allowances; understand them before you sign."
+          },
+          {
+            "who": "Travel and explore",
+            "advice": "The Dolomites, Venice, Slovenia, Austria, and cheap flights across Europe are all close; many families call the travel the highlight of the tour."
+          }
         ]
       },
-      "source": { "label": "Aviano Air Base (official)", "url": "https://www.aviano.af.mil/" },
+      "source": {
+        "url": "https://www.aviano.af.mil/",
+        "label": "Aviano Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -63,22 +92,39 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Access and in-processing are handled through the installation, and overseas access rules differ from stateside bases. You will need status documents under the NATO SOFA.",
-        "Confirm the current visitor and access requirements on the official Aviano site before you arrive."
+        "The welcome and visitors center contact is Visitors Center, Area F, Bldg 14650 (South Gate), Access from SP 7, Aviano Italy 33081."
       ],
-      "source": { "label": "Aviano Air Base (official)", "url": "https://www.aviano.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: contacts, welcome center (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
       "title": "Housing & OHA",
       "type": "prose",
       "data": [
-        "There is no U.S. government accompanied family housing at Aviano. All families live off base on the Italian economy, renting in the towns around the installation.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH, individualized by rank, dependents, and actual rent up to a ceiling, alongside allowances for utilities and one-time move-in costs. The Housing Office helps with listings and the Italian rental process."
+        "The Housing Office inspects all community housing to ensure it meets minimum DoW adequacy standards and is considered suitable for occupancy.",
+        "Aviano Air Base has no government owned or privatized housing for families other than Senior Key and Essential personnel.",
+        "Government Controlled Leased Family Housing (FH) is available only to Key and Essential personnel as identified by the 31st Fighter Wing Commander.",
+        "Housing office: Housing Office, Area F, Bldg 1409, Viale Capt M. Pagliano, Aviano Italy 33081."
       ],
-      "source": { "label": "Aviano Air Base housing (official)", "url": "https://www.aviano.af.mil/Housing-Information/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: government housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: contacts, housing office (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "schools",
@@ -91,75 +137,276 @@
         "Once you have orders, you can start DoDEA registration online in its Student Information System (https://dodeasis.myfollett.com/aspen/logon.do). School buses run only inside the Aviano commuting area. If you have a question about a home address, before or after house hunting, ask the Student Transportation Office (avianosbo@dodea.edu).",
         "Aviano School Liaison Office: Building 116, Room 005 (Area 1), 011-39-0434-30-6084 (DSN 314-632-6084), aviano.slo@us.af.mil, https://31fss.com/school-liaison/. It supports families choosing a DoDEA school or an Italian school."
       ],
-      "source": { "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: education (read 2026-11-29)", "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/education/education" },
-      "verified": "2026-11-29",
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: education (read 2026-11-29)"
+      },
       "more_sources": [
-        { "label": "31st Force Support Squadron, Aviano Air Base: School Liaison (read 2026-11-29)", "url": "https://31fss.com/school-liaison/" },
-        { "label": "MilitaryINSTALLATIONS (Defense Department), Ramstein AB: education, eligibility for DoDEA Europe and DoDEA Pacific schools (read 2026-11-29)", "url": "https://installations.militaryonesource.mil/military-installation/ramstein-ab/education/education" },
-        { "label": "DoDEA Administrative Instruction 1344.01, Change 2 (May 2, 2025): sections 3.1 and 3.4 (read 2026-11-30)", "url": "https://dodea.widen.net/content/eldparn3lz/original/ai-1344-01-eligibility-and-enrollment-requirements-in-dodea-schools-change-2-signed-20250502-v-2.pdf" }
-      ]
+        {
+          "url": "https://31fss.com/school-liaison/",
+          "label": "31st Force Support Squadron, Aviano Air Base: School Liaison (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/ramstein-ab/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Ramstein AB: education, eligibility for DoDEA Europe and DoDEA Pacific schools (read 2026-11-29)"
+        },
+        {
+          "url": "https://dodea.widen.net/content/eldparn3lz/original/ai-1344-01-eligibility-and-enrollment-requirements-in-dodea-schools-change-2-signed-20250502-v-2.pdf",
+          "label": "DoDEA Administrative Instruction 1344.01, Change 2 (May 2, 2025): sections 3.1 and 3.4 (read 2026-11-30)"
+        }
+      ],
+      "verified": "2026-11-29"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
-        "Clinic": "31st Medical Group (Aviano)",
-        "Care": "Outpatient care on base; inpatient and specialty care referred to Italian host-nation hospitals or Landstuhl",
-        "Coverage": "TRICARE Overseas"
+        "What to do": "Ask your sponsor or the installation where your family will get care, and check your TRICARE plan before you move."
       },
-      "source": { "label": "Aviano Air Base (official)", "url": "https://www.aviano.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.aviano.af.mil/",
+        "label": "Aviano Air Base (official)"
+      }
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Aviano Commissary (DeCA)",
-        "Exchange": "Aviano Exchange (AAFES / BX)"
+        "Exchange": "Aviano Exchange (AAFES / BX)",
+        "Commissary": "Aviano Commissary (DeCA)"
       },
-      "source": { "label": "Aviano Air Base (official)", "url": "https://www.aviano.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/base-essentials/sponsorship",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: sponsorship (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: health care (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS has extra steps beyond a stateside move, and at Aviano everyone house-hunts off base, so start early."],
+        "intro": [
+          "An overseas PCS has extra steps beyond a stateside move, and at Aviano everyone house-hunts off base, so start early."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access schools, the commissary, and benefits. Confirm it through your gaining command." },
-          { "title": "Get no-fee passports and SOFA documents", "text": "Apply for no-fee passports for family members and the NATO SOFA documents that let you live in Italy. Tourist passports are separate." },
-          { "title": "Line up lodging and a sponsor", "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA) while you find a rental." },
-          { "title": "Work the Housing Office early", "text": "There is no on-base family housing, so meet the Housing Office right away for listings, Italian leases, and the OHA process." },
-          { "title": "Register the kids with DoDEA", "text": "Children attend DoDEA Europe schools; start registration early and bring records and immunizations." },
-          { "title": "Set up TRICARE Overseas", "text": "Enroll in TRICARE Overseas and get a primary care manager at the 31st Medical Group." }
+          {
+            "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access schools, the commissary, and benefits. Confirm it through your gaining command.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Apply for no-fee passports for family members and the NATO SOFA documents that let you live in Italy. Tourist passports are separate.",
+            "title": "Get no-fee passports and SOFA documents"
+          },
+          {
+            "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA) while you find a rental.",
+            "title": "Line up lodging and a sponsor"
+          },
+          {
+            "text": "There is no on-base family housing, so meet the Housing Office right away for listings, Italian leases, and the OHA process.",
+            "title": "Work the Housing Office early"
+          },
+          {
+            "text": "Children attend DoDEA Europe schools; start registration early and bring records and immunizations.",
+            "title": "Register the kids with DoDEA"
+          },
+          {
+            "text": "Enroll in TRICARE Overseas and get a primary care manager at the 31st Medical Group.",
+            "title": "Set up TRICARE Overseas"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Ages": "The CDC serves children from 6 weeks to 5 years (full-time, part-time and hourly care, and Universal Preschool); school-age care runs through the Aviano Youth Program",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Aviano Youth Program (AYP), Area 1, Bldg 116, Aviano AB Italy 33081",
+        "Family Child Care": "The directory says Family Child Care (in-home) providers are not available at Aviano AB",
+        "Arriving or leaving": "The CDC and School Age Care give hourly care priority to families in their first week of in-processing and last week of out-processing, when a space is free",
+        "Child Development Center": "Child Development Centers, Area F, Bldg 1476, Aviano Italy 33081"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program Manager, Via Pordenone, 52, Building 116, Room 005 (Area 1), Aviano Italy 33080",
+        "EFMP enrollment": "EFMP Enrollment, Area 1, Bldg 121, Aviano Italy 33081",
+        "EFMP family support": "Military & Family Readiness Center - EFMP Family Support, Area F, Bldg 1431, Aviano Italy 33081"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Italy applies the European Union's pet rules. The rules for a dog, cat or ferret that travels with its owner from outside the EU, such as from the United States, are in Commission Delegated Regulation (EU) 2026/131. That regulation sits under the EU Animal Health Law, Regulation (EU) 2016/429. Some official pages still cite the older Regulation (EU) No 576/2013, among them the Italian Ministry of Health's page (last updated July 3, 2024). The pet must travel with its owner or a person the owner authorizes, and at most five pets may move in one vehicle. It needs a microchip and a rabies vaccination, given at 12 weeks of age or older and not before the microchip. It also needs an animal health certificate and the owner's written declaration that the move is not commercial. Pets from the United States need no rabies antibody test, but must enter through a designated Travellers' Point of Entry. Young pets that are unvaccinated or not yet protected cannot be brought into the EU from outside it. Italy is not one of the countries that require a tapeworm treatment for dogs.",
+        "Rabies timing. Under the EU rule, a first (primary) vaccination becomes valid no less than 21 days after it is completed, and every later shot must be given while the one before is still valid. USDA's instructions for pets vaccinated in the United States add: a primary vaccination is the first rabies shot after the microchip, or the first after any lapse. After it, the pet must wait at least 21 days, or the vaccine manufacturer's recommended immunity period, before it travels; some manufacturers recommend 30 days, so ask your vet to record the right period on the rabies certificate. A primary vaccination given in the United States is valid for 1 year only, even a 3-year vaccine. A booster is any rabies shot given within 1 year of the primary. It is valid for 1 to 3 years, depending on the manufacturer. The pet may travel right after a booster, with no wait, as long as the primary is also listed on the health certificate. A lapse of even one day makes the next shot a primary again. A shot given before the microchip, or without scanning it first, does not count.",
+        "Examples from USDA: a primary vaccination given on March 1 with a 21-day period is valid for travel from March 22; with a 30-day period, from March 31. A booster given on March 1, with no lapse since the primary, is valid from March 1. If the last shot before the trip is a booster, bring all the rabies certificates that show there was no lapse since the primary.",
+        "The certificate (USDA). Use the EU \"Non-Commercial Health Certificate for Pet Dogs, Cats, and Ferrets\" (new versions in effect since October 1, 2026) for five or fewer pets. It applies when the owner travels with the pet on the same flight, or when a person the owner names travels with the pet no later than 5 days after the owner. A USDA-accredited veterinarian issues it and submits it through USDA's online system (VEHCS). It is valid for 30 days after the vet issues it, and USDA must endorse it within 10 days of the pet's arrival in the EU. A military veterinarian (a Veterinary Corps officer or GS-0701 government veterinarian of the U.S. Army Veterinary Service at a military treatment facility) may issue it instead, with no USDA endorsement, within 10 days of the pet's arrival. The owner, or the person named, signs the declaration on the last page, and it travels with the pet. If no one can travel with the pet, if six or more pets travel (USDA lists an exception for competitions and shows), or if the pet is changing owners, use the commercial certificate; a USDA-accredited vet must then inspect the pet within 48 hours before it leaves the United States.",
+        "Aviano's own advice, from the installation directory (an installation page, separate from the EU rule): it asks for a 15-digit microchip, and says a first or overdue rabies vaccine must be given at least 31 days before travel. That is longer than the EU's 21-day minimum; where the two differ, plan for the longer wait and confirm with the vet clinic. It recommends a complete leptospirosis vaccination series before or on arrival, because the disease is common in northern Italy. The Mountain View Lodge on base takes pets in designated rooms by reservation, at most two. If a room is free on base you must stay on base; no statement of non-availability is issued for staying off base because of pets.",
+        "The Aviano Veterinary Treatment Facility is in Building 1410 on the flightline (Area F): 011-390-434-30-8485 (DSN 314-632-8485), usaf.aviano.31-mdg.mbx.vet-clinic@health.mil. It gives routine care to pets of military and Defense Department families at Aviano, but not emergency care or care after hours. For later travel within the EU, the directory says a pet needs an EU pet passport; ask the clinic for the paperwork before you book that appointment."
+      ],
+      "source": {
+        "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-italy",
+        "label": "USDA APHIS, Pet Travel From the United States to Italy (read 2026-11-29)"
+      },
+      "more_sources": [
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+          "label": "European Commission, Bringing a pet into the EU from a non-EU country (read 2026-11-29)"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets_en",
+          "label": "European Commission, Dogs, cats and ferrets: the EU rules and where they are laid down (read 2026-11-29)"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/listing-territories-and-non-eu-countries_en",
+          "label": "European Commission, non-EU countries whose pets need no rabies antibody test (the United States is listed) (read 2026-11-29)"
+        },
+        {
+          "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/young-animals_en",
+          "label": "European Commission, young dogs, cats and ferrets (read 2026-11-29)"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2026/131/oj/eng",
+          "label": "EUR-Lex, Commission Delegated Regulation (EU) 2026/131 on non-commercial movement of pet animals (the regulation the European Commission's pages cite)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/aviano-air-base/moving/shipping-pets",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base: shipping pets (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=59",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Aviano Air Base contacts: Veterinary Services (read 2026-11-29)"
+        }
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 011-390-434-30-2272",
+        "School liaison": "School Liaison Program Manager: 011-39-0434-30-6084",
+        "Visitor center": "Visitors Center: 011-390-434-30-3075",
+        "Family support center": "Military & Family Readiness Center: 011-390-434-30-5407"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=aviano-air-base/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is there housing on base?", "a": "No. Aviano has no U.S. government accompanied family housing, so every family rents off base on the Italian economy, with OHA and allowances covering the cost." },
-        { "q": "Do I get BAH here?", "a": "No. Overseas you receive OHA instead of BAH, individualized by rank, dependents, and actual rent up to a ceiling, plus utility and move-in allowances." },
-        { "q": "What's the mission?", "a": "The 31st Fighter Wing flies the F-16, the only U.S. F-16 fighter wing in the Mediterranean, as a NATO airpower presence in southern Europe." },
-        { "q": "What's the tour like?", "a": "Immersive. You live in the Italian community at the foot of the Alps, with Venice, the Dolomites, and the rest of Europe within easy reach. The trade is the learning curve of living on the local economy." }
+        {
+          "a": "No. Aviano has no U.S. government accompanied family housing, so every family rents off base on the Italian economy, with OHA and allowances covering the cost.",
+          "q": "Is there housing on base?"
+        },
+        {
+          "a": "No. Overseas you receive OHA instead of BAH, individualized by rank, dependents, and actual rent up to a ceiling, plus utility and move-in allowances.",
+          "q": "Do I get BAH here?"
+        },
+        {
+          "a": "The 31st Fighter Wing flies the F-16, the only U.S. F-16 fighter wing in the Mediterranean, as a NATO airpower presence in southern Europe.",
+          "q": "What's the mission?"
+        },
+        {
+          "a": "Immersive. You live in the Italian community at the foot of the Alps, with Venice, the Dolomites, and the rest of Europe within easy reach. The trade is the learning curve of living on the local economy.",
+          "q": "What's the tour like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Venice", "category": "Day trip", "blurb": "The canal city, about an hour and a half south.", "maps_query": "Venice, Italy" },
-        { "name": "The Dolomites", "category": "Outdoors", "blurb": "Dramatic alpine peaks for hiking and skiing, just to the north.", "maps_query": "Dolomites, Italy" },
-        { "name": "Pordenone", "category": "In town", "blurb": "The nearest Italian city, with a historic center, markets, and dining.", "maps_query": "Pordenone, Italy" },
-        { "name": "Lake Barcis", "category": "Outdoors", "blurb": "A turquoise mountain lake in the Valcellina, close to the base.", "maps_query": "Lago di Barcis, Italy" }
-      ]
+        {
+          "name": "Venice",
+          "blurb": "The canal city, about an hour and a half south.",
+          "category": "Day trip",
+          "maps_query": "Venice, Italy"
+        },
+        {
+          "name": "The Dolomites",
+          "blurb": "Dramatic alpine peaks for hiking and skiing, just to the north.",
+          "category": "Outdoors",
+          "maps_query": "Dolomites, Italy"
+        },
+        {
+          "name": "Pordenone",
+          "blurb": "The nearest Italian city, with a historic center, markets, and dining.",
+          "category": "In town",
+          "maps_query": "Pordenone, Italy"
+        },
+        {
+          "name": "Lake Barcis",
+          "blurb": "A turquoise mountain lake in the Valcellina, close to the base.",
+          "category": "Outdoors",
+          "maps_query": "Lago di Barcis, Italy"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

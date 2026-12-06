@@ -13,7 +13,6 @@
     "lng": -117.6836,
     "label": "China Lake, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,204 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 620 military, 4,166 civilians, 1,734 contractors.",
         "Branch": "U.S. Navy",
         "Location": "China Lake, CA",
-        "Housing allowance area": "CA021",
-        "Size": "The official directory says it 620 military, 4,166 civilians, 1,734 contractors."
+        "Housing allowance area": "CA021"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Weapons Station China Lake: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-weapons-station-china-lake",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Weapons Station China Lake: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The China Lake main gate is reached from State Highway 178, State Highway 14 and Highway 395. After you check in you are told how to get your China Lake badge; keep it as safe as your driver's license, and always carry your vehicle registration, insurance and license.",
+        "The Pass and ID office is in Building 1487. The directory gives no visitor pass rules; confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, NAWS China Lake check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at China Lake is for active-duty military families: the directory describes 192 homes (82 enlisted three-bedroom, 66 enlisted four-bedroom, 18 officer three-bedroom, 6 officer four-bedroom) handled through the Family Housing and Unaccompanied Housing Office, Building 01395, Hussey St. Its contact list names Liberty Military Housing, 1409 Kearsarge Ave, as the property manager.",
+        "Contact the housing office as soon as you have orders to get on the waiting list: send DD Form 1746 with your PCS orders (with the detaching endorsement) and your Page 2. Your control date is your date of detachment from your last duty station, so make sure it is stamped on your orders.",
+        "Single enlisted members live in on-base unaccompanied housing: 192 renovated beds, each unit with a full kitchen, living room and laundry."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake/housing/government-housing",
+        "label": "Military OneSource installation directory, NAWS China Lake government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Health and Dental Clinic, Building 01403, Blandy Ave.: routine outpatient care for all eligible beneficiaries, active duty, retirees and their families",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)",
+        "Beyond the clinic": "Patients whose care is beyond the clinic are referred elsewhere; Ridgecrest has an acute care regional hospital"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake/health/health-care",
+        "label": "Military OneSource installation directory, NAWS China Lake health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake/housing/housing",
+          "label": "Military OneSource installation directory, NAWS China Lake housing (Ridgecrest)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building 00019, Blandy Ave",
+        "Commissary": "Commissary, Building 02023, E Inyokern Rd"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Teens": "1318 Teen Center for ages 13 to 18 of active-duty, DoD and contractor families, free with registration",
+        "Request care": "Enroll through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system; military families have first priority.",
+        "School Age Care": "Movin' On Up, grades K to 6: before and after school with a daily homework club",
+        "Child Development Center": "Building 02688, Nimitz Ave.: ages 6 weeks to 5 years, DoD certified and NAEYC accredited; the directory says it was the first nationally accredited center in the Defense Department"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NAWS China Lake child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Fleet and Family Support Center, Building 2308, 610 Blandy Avenue",
+        "School liaison": "School Liaison, 1 Administration Circle",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building 01403"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets are allowed in family housing (some dog breeds, and cats) but not in transient or temporary housing. Owners are responsible for their care and control, and all dogs four months or older must be licensed by Kern County. California quarantines only birds arriving from outside the country."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAWS China Lake shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-weapons-station-china-lake/housing/government-housing",
+          "label": "Military OneSource installation directory, NAWS China Lake government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Liberty Miltary Housing: 951-468-8672",
+        "School liaison": "School Liaison: 760-939-7135",
+        "Visitor center": "China Lake Quarterdeck: 760-939-2303",
+        "Clinic or hospital": "Branch Medical Clinic: 760-939-8000",
+        "Family support center": "Fleet and Family Support Center: 760-939-4545",
+        "ID card office (DEERS / RAPIDS)": "China Lake Pass and ID Office/ CAC Office: 760-939-3315"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-weapons-station-china-lake/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +229,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA021",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA021"
       }
     },
     {
@@ -68,16 +247,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "China Lake"
+        "city": "China Lake",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

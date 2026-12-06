@@ -13,7 +13,6 @@
     "lng": -111.1785,
     "label": "Malmstrom AFB, MT"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,221 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it more than 3,268 military; ~7,119 people incl. families.",
         "Branch": "U.S. Air Force",
         "Location": "Malmstrom AFB, MT",
-        "Housing allowance area": "MT175",
-        "Size": "The official directory says it more than 3,268 military; ~7,119 people incl. families."
+        "Housing allowance area": "MT175"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Malmstrom Air Force Base: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/malmstrom-air-force-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Malmstrom Air Force Base: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From Great Falls International Airport, take I-15 North to the 10th Ave South exit, head east across Great Falls, and take 57th St N about a mile to the Malmstrom AFB gate. The directory lists the Visitor Control Center at Bldg 192, 6220 Goddard Dr.",
+        "The directory gives no visitor pass rules. If you arrive after duty hours, on a weekend or holiday, the 24-hour arrival point is Malmstrom Inns; call ahead so the inn can prepare a late arrival package. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/malmstrom-air-force-base",
+        "label": "Military OneSource installation directory, Malmstrom AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Malmstrom AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base family housing is privatized: Malmstrom AFB Homes (www.malmstromafbhomes.com) shares Bldg 130, 6945 Goddard Dr, with the Housing Management Office. Military family housing allows two pets per family.",
+        "The Unaccompanied Housing Office is in Bldg 640, 30 76th St North. Temporary accommodations on base are limited: members on PCS or TDY orders can reserve at Malmstrom Inns as soon as they have orders, and Priority 1 guests may stay up to 30 days, depending on availability."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Malmstrom AFB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Malmstrom AFB shipping pets"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "341st Medical Group, 7300 N. Perimeter Rd.: family health, pediatrics, flight and missile medicine, optometry and physical therapy, with limited radiology and laboratory; no emergency room or inpatient care",
+        "Emergencies": "Call 911 or go to an emergency room in Great Falls (the directory names the East Campus of Benefits Healthcare and the Great Falls emergency room)",
+        "Who is seen": "Active-duty members and TRICARE Prime enrollees; pharmacy, lab and radiology serve all eligible beneficiaries; dental care is for active duty only",
+        "Specialty care": "Usually referred to the Great Falls medical community; some specialties mean referral to other Montana cities or other states",
+        "TRICARE region": "West (the directory and tricare.mil both put Malmstrom / Montana in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/health/health-care",
+        "label": "Military OneSource installation directory, Malmstrom AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES Main Exchange, 7200 Perimeter Road, Malmstrom AFB, MT 59402",
+        "Commissary": "Commissary, Bldg 1320, 7228 4th Ave North, Malmstrom AFB, MT 59402"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Activity Center, Bldg 1145, 7317 Goddard Dr",
+        "Family Child Care": "Licensed providers offering daily, night, weekend and unusual-hours care for ages 2 weeks to 12 years, with Extended Duty Care, Missile Care and Child Care for PCS programs",
+        "Child Development Center": "Bldg 4100, 6201 Maple St: NAEYC accredited, infant (6 weeks), pre-toddler, toddler and pre-school rooms up to age 5; places go by MilitaryChildCare.com waitlist priority"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Malmstrom AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 21 77th St North, Suite 149A",
+        "EFMP enrollment": "SNAIC - EFMP Enrollment, 341st Medical Group, 7300 N Perimeter Road",
+        "EFMP family support": "Military and Family Readiness Center, Bldg 1145, 7317 Goddard Drive",
+        "Give Parents a Break": "The Air and Space Forces Aid Society funds up to 4 hours a month per child for eligible active-duty families, including those with a child with special needs"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Malmstrom AFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "To live on base, each animal must be registered with the private housing owner. Cats, dogs and fish are approved; wild or exotic animals are not (including ferrets, wolf hybrids, pot-bellied pigs, rodents other than hamsters and guinea pigs, and reptiles). Dogs of breeds deemed aggressive or potentially aggressive may not be kept. Two pets per family in military family housing.",
+        "Malmstrom AFB has no veterinary clinic and no kennels; use vets and kennels in the Great Falls area (kennels require Bordetella, DA2PP-L+CV and rabies vaccinations). Montana has no quarantine if you have a health certificate and current vaccinations. Malmstrom Inns has a few pet units that fill quickly; bring current rabies certificates."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Malmstrom AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/malmstrom-air-force-base/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Malmstrom AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Management Office: 406-731-3056",
+        "School liaison": "School Liaison: 406-217-1173",
+        "Visitor center": "Visitor Control Center: 406-731-4489",
+        "Clinic or hospital": "Malmstrom Medical Group: 406-731-4633",
+        "Family support center": "Military and Family Readiness Center: 406-731-4900",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight (Customer Service): 406-731-4153"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=malmstrom-air-force-base/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +246,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MT175",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MT175"
       }
     },
     {
@@ -68,16 +264,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MT",
-        "city": "Malmstrom AFB"
+        "city": "Malmstrom AFB",
+        "state": "MT"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

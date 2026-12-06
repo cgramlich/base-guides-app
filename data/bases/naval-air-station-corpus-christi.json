@@ -13,7 +13,6 @@
     "lng": -97.2692,
     "label": "Corpus Christi, TX"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,219 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it Active Duty 2,836.",
         "Branch": "U.S. Navy",
         "Location": "Corpus Christi, TX",
-        "Housing allowance area": "TX275",
-        "Size": "The official directory says it Active Duty 2,836."
+        "Housing allowance area": "TX275"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Corpus Christi: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-corpus-christi",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Corpus Christi: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From Texas Highway 358 (South Padre Island Drive), take the NAS Drive exit, marked with NAS-CCAD signs, just before the causeway to Padre Island, and follow NAS Drive to the South Gate entrance. The pass and tag office is on the right just before the main gate entrance.",
+        "If you are unsure where to check in, ask gate security for the quarterdeck. The directory gives no visitor pass rules; confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-corpus-christi",
+        "label": "Military OneSource installation directory, NAS Corpus Christi in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NAS Corpus Christi check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at NAS Corpus Christi was privatized in 2002. Landmark/Faulkner USA developed the South Texas project and South Texas Military Housing manages it: 272 homes from two-bedroom townhouses to four-bedroom single-family homes for pay grades E-1 to O-5, plus senior officer homes. All officers and enlisted members with family members are eligible; Exceptional Family Member families may get priority.",
+        "Apply with DD Form 1746, a copy of your orders and your Page 2 (NAVPERS 1070/602), in person, by fax, email or mail; advance applications are accepted. The Navy Housing and South Texas Military Housing offices share the Housing Welcome Center, Building 3600, at Dimmit and E Streets, and your orders tell you to check in there.",
+        "New residents sign a one-year lease. Rent equals your BAH at the with-dependents rate, and you pay gas and electricity use above the utility allowance built into the rent. Every arriving member checks in at the Navy Lodge, 9604 Ocean Drive, even if told it is full."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/housing/government-housing",
+        "label": "Military OneSource installation directory, NAS Corpus Christi government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/housing/housing",
+          "label": "Military OneSource installation directory, NAS Corpus Christi housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NAS Corpus Christi check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Navy Medicine Readiness and Training Command Corpus Christi (Naval Health Clinic), Building H-100, 10651 E Street: outpatient care, with branch clinics in Kingsville and Fort Worth",
+        "Services": "Primary and specialty care, pediatrics, family medicine, laboratory, radiology, physical therapy, pharmacy and immunizations; inpatient care at a local hospital through a sharing agreement",
+        "Emergency": "No emergency room; emergencies go to the nearest civilian hospital",
+        "Appointments": "No walk-in appointments; TRICARE Prime enrollees have priority, others are seen as space allows",
+        "TRICARE region": "West (tricare.mil lists Texas in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/health/health-care",
+        "label": "Military OneSource installation directory, NAS Corpus Christi health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange - Corpus Christi, Building 1744, 651 Lexington Boulevard",
+        "Commissary": "Commissary, 10801 D Street (DeCA: Building 337)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/corpus-christi-nas",
+          "label": "DeCA, Corpus Christi NAS commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Register at MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system; the directory says that is how enrollment begins here.",
+        "School Age Care": "Youth Activities Center, Building 1756, 9th Street: before and after school for kindergarten to 12 years, holiday and summer camps",
+        "Child Development Homes": "Certified providers in government quarters or private homes; used for referrals when the CDC is full",
+        "Child Development Center": "Building 1782, 9th and E Street: nationally accredited (NAEYC), ages 6 weeks to 5 years, full-time care and drop-in care when space allows (reserve up to 30 days ahead)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NAS Corpus Christi child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Families with an EFMP member may be housed on a priority basis; include a physician's note with the housing application for an accessible home",
+        "School liaison": "School Liaison, Building H-100, 5th deck",
+        "EFMP enrollment": "Navy Medicine Readiness and Training Command Corpus Christi, Building H-100, 10651 E Street",
+        "EFMP family support": "Fleet and Family Support Center, Building H-100, 4th deck"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/housing/government-housing",
+          "label": "Military OneSource installation directory, NAS Corpus Christi government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets on base must be licensed, microchipped and registered with the base veterinarian; tags are issued only after a rabies shot. Untagged animals are turned over to Corpus Christi Animal Control. Wolf hybrids, ferrets and other semi-domesticated or wild animals are not allowed on base.",
+        "The Army Veterinarian Clinic is in Building H-110, Skyray, by appointment only (military working dogs come first). There is no kennel on the base."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-corpus-christi/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS Corpus Christi shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Welcome Center: 361-961-1702",
+        "School liaison": "School Liaison: 361-961-2625",
+        "Clinic or hospital": "Navy Medicine Readiness and Training Command Corpus Christi (NMRTCCC): 361-961-6000",
+        "Family support center": "Fleet and Family Support Center: 361-961-2372",
+        "ID card office (DEERS / RAPIDS)": "Personal Support Detachment (PSD): 361-961-3848"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-corpus-christi/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +244,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA TX275",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX275"
       }
     },
     {
@@ -68,16 +262,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TX",
-        "city": "Corpus Christi"
+        "city": "Corpus Christi",
+        "state": "TX"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

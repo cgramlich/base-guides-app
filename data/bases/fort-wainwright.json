@@ -4,10 +4,15 @@
   "name": "Fort Wainwright",
   "short_name": "Wainwright",
   "branch": "U.S. Army",
-  "states": ["AK"],
-  "region": "OCONUS",
+  "states": [
+    "AK"
+  ],
   "tagline": "The Army's Arctic post in interior Alaska, home of cold-weather and airborne soldiers near Fairbanks.",
-  "coords": { "lat": 64.83, "lng": -147.64, "label": "Fairbanks, AK" },
+  "coords": {
+    "lat": 64.83,
+    "lng": -147.64,
+    "label": "Fairbanks, AK"
+  },
   "tz": "America/Anchorage",
   "last_full_review": "2026-06-25",
   "_note": "Army Arctic post (Fairbanks, interior Alaska). Region flagged OCONUS for browse UX, but Alaska is a BAH/RentCast/SchoolDigger state -> KEEPS full CONUS template (BAH MHA AK405 Fairbanks; realestate + schools_live feeds work). Home of 11th Airborne Division elements (Arctic Angels). Extreme cold/dark winters. Medical: Bassett Army Community Hospital. Facts verified from official sources (home.army.mil/wainwright, Bassett ACH, DeCA/AAFES, Wikipedia for corroborated headline facts). Alaska is TRICARE West. Medium-confidence flags: base coords (approx), off-base ZIP 99701 (Fairbanks).",
@@ -18,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Fairbanks, AK (interior Alaska)",
-        "Major unit": "Elements of the 11th Airborne Division (the 'Arctic Angels')",
-        "Mission": "Arctic and cold-weather operations and training",
-        "Climate": "Subarctic: long, very cold winters and short, warm summers",
-        "Note": "A true Alaska tour; remote and extreme but adventurous"
+        "Major units": "1984th US Army Hospital (Reserve), 1st Battalion, 25th Aviation Regiment, Arctic Aviation Command, Meddac-Alaska, 1st Battalion, 52nd Aviation Regiment, 28th Military Police Detachment",
+        "Directory address": "Intersection of Richardson & New Steese Highways, Fairbanks AK 99703"
       },
-      "source": { "label": "Fort Wainwright (official)", "url": "https://home.army.mil/wainwright/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: installation page (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: major units (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "mission",
@@ -35,27 +46,45 @@
         "Fort Wainwright is the Army's interior-Alaska post, home to elements of the 11th Airborne Division, the 'Arctic Angels,' who specialize in Arctic and cold-weather operations. It's built for training and fighting in some of the harshest conditions on earth.",
         "Right next to Fairbanks, it offers a true Alaska experience: dramatic seasons, the northern lights, and wide-open wilderness, balanced against long, dark, very cold winters that shape daily life."
       ],
-      "source": { "label": "Fort Wainwright (official)", "url": "https://home.army.mil/wainwright/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/wainwright/",
+        "label": "Fort Wainwright (official) (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "wainwright_decision",
       "title": "An Alaska Tour: Embrace the Extremes",
       "type": "killer",
       "data": {
-        "subtitle": "Fairbanks is remote and brutally cold in winter, which shapes everything. On-post housing is popular for the convenience; the real key is preparing for the climate.",
         "intro": [
           "Interior Alaska is an adventure, but winter is no joke: deep cold, long darkness, and the need for engine block heaters and serious gear. Many families choose on-post housing for the short commute and easier winters.",
           "Off post, Fairbanks and North Pole offer more housing options, and the cost of living is moderate, though goods and travel can be pricey given the remoteness."
         ],
+        "subtitle": "Fairbanks is remote and brutally cold in winter, which shapes everything. On-post housing is popular for the convenience; the real key is preparing for the climate.",
         "recommendations": [
-          { "who": "Easiest winters", "advice": "On-post housing keeps the commute short and life simpler through the deep cold; it's a popular choice." },
-          { "who": "Off-post options", "advice": "Fairbanks and nearby North Pole offer more housing, schools, and amenities a short drive out." },
-          { "who": "Prepare for the cold", "advice": "Budget for cold-weather gear, plug-in vehicles (block heaters), and higher heating costs; this is the biggest adjustment." },
-          { "who": "Lean into Alaska", "advice": "Northern lights, fishing, and the outdoors are incredible; embracing them is what makes the tour." }
+          {
+            "who": "Easiest winters",
+            "advice": "On-post housing keeps the commute short and life simpler through the deep cold; it's a popular choice."
+          },
+          {
+            "who": "Off-post options",
+            "advice": "Fairbanks and nearby North Pole offer more housing, schools, and amenities a short drive out."
+          },
+          {
+            "who": "Prepare for the cold",
+            "advice": "Budget for cold-weather gear, plug-in vehicles (block heaters), and higher heating costs; this is the biggest adjustment."
+          },
+          {
+            "who": "Lean into Alaska",
+            "advice": "Northern lights, fishing, and the outdoors are incredible; embracing them is what makes the tour."
+          }
         ]
       },
-      "source": { "label": "Fort Wainwright (official)", "url": "https://home.army.mil/wainwright/" },
+      "source": {
+        "url": "https://home.army.mil/wainwright/",
+        "label": "Fort Wainwright (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -63,22 +92,38 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Fort Wainwright site before you go."
+        "The welcome and visitors center contact is Visitor Center (Main Gate), Main Gate, Fort Wainwright, AK 99703 (907-361-6144)."
       ],
-      "source": { "label": "Fort Wainwright (official)", "url": "https://home.army.mil/wainwright/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: contacts, welcome center (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "Fort Wainwright has privatized on-post family housing across several neighborhoods, popular for the convenience through Alaska's harsh winters.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "NHC at Fort Wainwright currently has more than 1,800 privatized housing units located on post.",
+        "Housing office: Housing Services Office, 3401 Santiago Avenue, Building 3401 Santiago Avenue, First Floor, Fort Wainwright, AK 99703 (907-353-1190).",
+        "Housing referral or privatized housing office: North Haven Communities Privatized Housing, 3401 Santiago Avenue, Building 3401, Santiago Avenue (1st Floor), 4268 Neely (Community Office), Fort Wainwright, AK 99703 (907-318-6542)."
       ],
-      "source": { "label": "Fort Wainwright (official)", "url": "https://home.army.mil/wainwright/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/housing/government-housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: government housing (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: contacts, housing office (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: contacts, housing referral and privatization (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "bah",
@@ -89,72 +134,111 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA AK405 (Fairbanks)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AK405 (Fairbanks)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "99701", "label": "Fairbanks, AK" }
+      "data": {
+        "zip": "99701",
+        "label": "Fairbanks, AK"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools, including campuses serving the post. Fairbanks North Star Borough School District serves Fort Wainwright, Fairbanks, and North Pole.",
-        "Your assigned schools depend on your address, so confirm the campus for any neighborhood you are considering."
+        "There are no DoD schools on Fort Wainwright.",
+        "All public schools that military children attend are in the Fairbanks North Star Borough School District.",
+        "There are 21 elementary schools, 4 middle schools and 4 high schools and or Jr./Sr. high school."
       ],
-      "source": { "label": "Fairbanks North Star Borough School District (official)", "url": "https://www.k12northstar.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: education (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "AK", "city": "Fairbanks" }
+      "data": {
+        "city": "Fairbanks",
+        "state": "AK"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Bassett Army Community Hospital",
         "Care": "A full Army hospital on post with primary, specialty, emergency, and inpatient services for the interior Alaska military community",
+        "Hospital": "Bassett Army Community Hospital",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Bassett Army Community Hospital (official)", "url": "https://bassett.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: installation page (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: major units (read 2026-12-04)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Wainwright Commissary (DeCA)",
-        "Exchange": "Fort Wainwright Exchange (AAFES / PX)"
+        "Exchange": "Fort Wainwright Exchange (AAFES / PX)",
+        "Commissary": "Fort Wainwright Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Wainwright: government housing (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. In Fairbanks, many families take on-post housing for easier winters, but here's the framework if you're weighing the local market."],
+        "buy": [
+          "You expect to be here three or more years and want to settle in Fairbanks.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "You're comfortable maintaining a home through extreme winters.",
+          "You've found a place and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "You prefer on-post housing for the short commute through the deep cold.",
           "You'd rather not own in a remote, smaller market.",
           "Your BAH comfortably covers rent if you go off post."
         ],
-        "buy": [
-          "You expect to be here three or more years and want to settle in Fairbanks.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "You're comfortable maintaining a home through extreme winters.",
-          "You've found a place and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. In Fairbanks, many families take on-post housing for easier winters, but here's the framework if you're weighing the local market."
         ],
         "bottom_line": "There is no universal right answer, and many Wainwright families take on-post housing to simplify Alaska winters. If you buy, weigh maintenance, heating, and a remote resale market. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -163,40 +247,195 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics, and an Alaska move adds climate-specific prep. Start early."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics, and an Alaska move adds climate-specific prep. Start early."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-post lodging before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "On-post housing is popular for easier winters; get on the list early and get the office's read on Fairbanks and North Pole." },
-          { "title": "Winterize and register your vehicle", "text": "Handle Alaska vehicle registration and base access, and prep for the cold: block heater, winter tires, and an emergency kit. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the Fairbanks North Star Borough School District early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Bassett Army Community Hospital." }
+          {
+            "text": "Book on-post lodging before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "On-post housing is popular for easier winters; get on the list early and get the office's read on Fairbanks and North Pole.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle Alaska vehicle registration and base access, and prep for the cold: block heater, winter tires, and an emergency kit. Bring your registration and insurance.",
+            "title": "Winterize and register your vehicle"
+          },
+          {
+            "text": "Contact the Fairbanks North Star Borough School District early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Bassett Army Community Hospital.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Care offered": "The directory says there is one Child Development Center, the Denegee Center, for children 6 weeks to 5 years (full-day care and Strong Beginnings); Family Child Care providers living on post are another option",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center 1": "Child Development Center (CDC) II, 4176 600th Street, Building 4176, Fort Wainwright, AK 99703. Closed for renovation (checked 2026-12-04).",
+        "Child Development Center 2": "Denegee Child Development Center (CDC), 3588 Neely Rd, Bldg. 3588, Fort Wainwright, AK 99703"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-04)"
+        },
+        {
+          "url": "https://wainwright.armymwr.com/programs/Denegee-CDC-3",
+          "label": "US Army MWR, Fort Wainwright: Child Development Center (CDC) (read 2026-12-04)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Officer (SLO), 1045 Gaffney Rd Rm 212, Fort Wainwright, AK 99703",
+        "Before you come": "Fort Wainwright is treated as an overseas tour: every family member must complete Exceptional Family Member screening and command sponsorship before arriving, and the orders must say concurrent travel. EFMP services for families go through Bassett Army Community Hospital",
+        "EFMP enrollment": "Bassett Army Community Hospital - EFMP Enrollment, Building 4076, Neely and 10th Street, Fort Wainwright, AK 99703",
+        "EFMP family support": "Army Community Service (ACS) EFMP, Building 3401 Santiago Ave, Fort Wainwright, AK 99703"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Fort Wainwright family housing (North Haven Communities) allows a total of two dogs and cats in any combination; small caged animals such as birds, fish and guinea pigs are allowed with NHC permission. US Army Alaska requires all pets kept in government quarters to be registered with the veterinary service.",
+        "Off post, landlords decide whether to accept pets, so start your rental search early if you have pets; the Housing Services Office can help find pet-friendly housing. The directory lists Veterinary Services at 3597 Oak Avenue."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/housing/government-housing",
+        "label": "Military OneSource installation directory, Fort Wainwright government housing (pets) (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-wainwright/housing/housing",
+          "label": "Military OneSource installation directory, Fort Wainwright housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Services Office: 907-353-1190",
+        "School liaison": "School Liaison Officer (SLO): 907-353-1043",
+        "Visitor center": "Visitor Center (Main Gate): 907-361-6144",
+        "Clinic or hospital": "Troop Medical Clinic (Kamish Clinic): 907-361-4000",
+        "Family support center": "Army Community Service: 907-353-4227",
+        "ID card office (DEERS / RAPIDS)": "ID Card Section/DEERS: 907-353-2195"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-wainwright/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is Fort Wainwright an overseas tour?", "a": "It's in Alaska, a U.S. state, so it uses stateside pay tools like BAH (not OHA). But it's remote and extreme, so we group it under the OCONUS/Alaska section for browsing." },
-        { "q": "How cold does it get?", "a": "Interior Alaska has long, very cold, dark winters, often well below zero, plus short, bright summers. Cold-weather prep is the biggest adjustment." },
-        { "q": "Where do families live?", "a": "Many take on-post housing for easier winters. Off post, Fairbanks and North Pole offer more options a short drive away." },
-        { "q": "What is the BAH area?", "a": "Fort Wainwright is MHA AK405 (Fairbanks). Because it's a U.S. state, you get BAH; use the calculator above for your grade." }
+        {
+          "a": "It's in Alaska, a U.S. state, so it uses stateside pay tools like BAH (not OHA). But it's remote and extreme, so we group it under the OCONUS/Alaska section for browsing.",
+          "q": "Is Fort Wainwright an overseas tour?"
+        },
+        {
+          "a": "Interior Alaska has long, very cold, dark winters, often well below zero, plus short, bright summers. Cold-weather prep is the biggest adjustment.",
+          "q": "How cold does it get?"
+        },
+        {
+          "a": "Many take on-post housing for easier winters. Off post, Fairbanks and North Pole offer more options a short drive away.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Fort Wainwright is MHA AK405 (Fairbanks). Because it's a U.S. state, you get BAH; use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Chena Hot Springs", "category": "Outdoors", "blurb": "Natural hot springs and a great spot to watch the northern lights, northeast of Fairbanks.", "maps_query": "Chena Hot Springs Resort, AK" },
-        { "name": "Santa Claus House (North Pole)", "category": "Family", "blurb": "A year-round Christmas attraction in nearby North Pole, AK.", "maps_query": "Santa Claus House, North Pole AK" },
-        { "name": "Denali National Park", "category": "Day trip", "blurb": "North America's tallest peak and vast wilderness, a couple of hours south.", "maps_query": "Denali National Park, AK" },
-        { "name": "Museum of the North (UAF)", "category": "Museum", "blurb": "Alaska art, culture, and natural history at the university in Fairbanks.", "maps_query": "University of Alaska Museum of the North, Fairbanks AK" }
-      ]
+        {
+          "name": "Chena Hot Springs",
+          "blurb": "Natural hot springs and a great spot to watch the northern lights, northeast of Fairbanks.",
+          "category": "Outdoors",
+          "maps_query": "Chena Hot Springs Resort, AK"
+        },
+        {
+          "name": "Santa Claus House (North Pole)",
+          "blurb": "A year-round Christmas attraction in nearby North Pole, AK.",
+          "category": "Family",
+          "maps_query": "Santa Claus House, North Pole AK"
+        },
+        {
+          "name": "Denali National Park",
+          "blurb": "North America's tallest peak and vast wilderness, a couple of hours south.",
+          "category": "Day trip",
+          "maps_query": "Denali National Park, AK"
+        },
+        {
+          "name": "Museum of the North (UAF)",
+          "blurb": "Alaska art, culture, and natural history at the university in Fairbanks.",
+          "category": "Museum",
+          "maps_query": "University of Alaska Museum of the North, Fairbanks AK"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

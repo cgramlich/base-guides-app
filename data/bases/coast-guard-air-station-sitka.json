@@ -4,10 +4,15 @@
   "name": "Coast Guard Air Station Sitka",
   "short_name": "Sitka",
   "branch": "U.S. Coast Guard",
-  "states": ["AK"],
-  "region": "OCONUS",
+  "states": [
+    "AK"
+  ],
   "tagline": "The Coast Guard's air station in Southeast Alaska, flying rescue missions over the Inside Passage.",
-  "coords": { "lat": 57.05, "lng": -135.36, "label": "Sitka, AK" },
+  "coords": {
+    "lat": 57.05,
+    "lng": -135.36,
+    "label": "Sitka, AK"
+  },
   "tz": "America/Sitka",
   "last_full_review": "2026-06-25",
   "_note": "Coast Guard Air Station Sitka (Baranof Island, SE Alaska). Region flagged OCONUS for browse UX, but Alaska is a BAH/RentCast/SchoolDigger state -> KEEPS full template (BAH MHA AK401 Sitka; realestate + schools_live work). CG uses same BAH tables. Helicopter SAR over the Inside Passage/Gulf of Alaska. Remote island town (air/ferry only). Medical: CG clinic + local hospital + medevac. Schools: Sitka SD. Facts verified from official sources (uscg.mil, TRICARE, CGX, Wikipedia for corroborated headline facts). Alaska is TRICARE West. Medium-confidence flags: base coords (approx), off-base ZIP 99835 (Sitka).",
@@ -18,14 +23,13 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Coast Guard",
-        "Location": "Sitka, AK (Baranof Island, Southeast Alaska)",
-        "Role": "Coast Guard air station for Southeast Alaska",
-        "Mission": "Helicopter search and rescue over the Inside Passage and Gulf of Alaska",
-        "Access": "Island town reached only by air or ferry",
-        "Setting": "Remote, stunning Southeast Alaska coast"
+        "Coast Guard district": "Arctic District (Pacific Area)"
       },
-      "source": { "label": "Coast Guard Air Station Sitka (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.pacificarea.uscg.mil/Our-Organization/Arctic-District/Arctic-District-Units/Air-Station-Sitka/",
+        "label": "U.S. Coast Guard Pacific Area: Air Station Sitka unit page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +39,10 @@
         "Coast Guard Air Station Sitka flies helicopter search-and-rescue missions over Southeast Alaska's Inside Passage and the Gulf of Alaska, some of the most rugged maritime country in the nation.",
         "It's in Sitka on Baranof Island, a small, beautiful, historic town reachable only by air or ferry, surrounded by mountains, ocean, and rainforest."
       ],
-      "source": { "label": "Coast Guard Air Station Sitka (official)", "url": "https://www.uscg.mil/" },
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Sitka (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,42 +50,63 @@
       "title": "A Remote Island Tour: Embrace Southeast Alaska",
       "type": "killer",
       "data": {
-        "subtitle": "Sitka is small, remote, and gorgeous, with a tiny housing market. Planning for island logistics and the wet climate matters more than picking a neighborhood.",
         "intro": [
           "Sitka is a small island town with a very limited housing market and a wet maritime climate. Coast Guard housing helps a lot given the scarcity; some families also rent in town.",
           "The big adjustments are the isolation (fly or ferry to leave), higher prices for shipped goods, and lots of rain, balanced against world-class outdoors right outside the door."
         ],
+        "subtitle": "Sitka is small, remote, and gorgeous, with a tiny housing market. Planning for island logistics and the wet climate matters more than picking a neighborhood.",
         "recommendations": [
-          { "who": "Lean on CG housing", "advice": "Given the tiny local market, Coast Guard housing is valuable here; coordinate early." },
-          { "who": "In town", "advice": "Sitka itself is the only option; the rental market is small, so start the search early." },
-          { "who": "Plan island logistics", "advice": "No roads out: budget for air/ferry travel and higher prices on shipped goods." },
-          { "who": "Embrace the outdoors", "advice": "Fishing, hiking, and wildlife are extraordinary; an outdoors mindset makes the tour." }
+          {
+            "who": "Lean on CG housing",
+            "advice": "Given the tiny local market, Coast Guard housing is valuable here; coordinate early."
+          },
+          {
+            "who": "In town",
+            "advice": "Sitka itself is the only option; the rental market is small, so start the search early."
+          },
+          {
+            "who": "Plan island logistics",
+            "advice": "No roads out: budget for air/ferry travel and higher prices on shipped goods."
+          },
+          {
+            "who": "Embrace the outdoors",
+            "advice": "Fishing, hiking, and wildlife are extraordinary; an outdoors mindset makes the tour."
+          }
         ]
       },
-      "source": { "label": "Coast Guard Air Station Sitka (official)", "url": "https://www.uscg.mil/" },
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Sitka (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the air station",
       "data": [
-        "Visitors without a DoD/CG ID need to check in at the visitor control point.",
-        "Requirements change, so confirm the current details on the official Coast Guard site before you go."
+        "If family or guests don't have a military ID, ask the air station how visitors get on base before they come."
       ],
-      "source": { "label": "Coast Guard Air Station Sitka (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Sitka (official)"
+      }
     },
     {
       "id": "housing",
-      "title": "On-Base Housing",
+      "title": "Housing",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the Coast Guard housing office",
       "data": [
-        "Coast Guard family housing is important here given Sitka's very limited rental market; some families also rent in town.",
-        "Eligibility and availability vary, so start with the Coast Guard housing office as early as possible for current options and waitlists."
+        "Ask your sponsor and the Coast Guard housing office what housing is open to your family, and whether there is a wait, before you sign a lease."
       ],
-      "source": { "label": "Coast Guard Air Station Sitka (official)", "url": "https://www.uscg.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Air Station Sitka (official)"
+      }
     },
     {
       "id": "bah",
@@ -89,72 +117,93 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA AK401 (Sitka) — Coast Guard uses the same BAH tables", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AK401 (Sitka) — Coast Guard uses the same BAH tables"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "99835", "label": "Sitka, AK" }
+      "data": {
+        "zip": "99835",
+        "label": "Sitka, AK"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools. The Sitka School District serves the community.",
-        "Your assigned schools depend on your address, so confirm the campus for any neighborhood you are considering."
+        "Before you choose a home, ask the school district which school your children would attend."
       ],
-      "source": { "label": "Sitka School District (official)", "url": "https://www.sitkaschools.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.sitkaschools.org/",
+        "label": "Sitka School District (official)"
+      }
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "AK", "city": "Sitka" }
+      "data": {
+        "city": "Sitka",
+        "state": "AK"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
-        "Clinic": "Coast Guard clinic, Air Station Sitka",
-        "Care": "On-base clinic care plus the local Sitka hospital; complex care requires medevac to Anchorage, Seattle, or beyond",
-        "TRICARE region": "West (TriWest)"
+        "What to do": "Ask your sponsor or the air station where your family will get care, and check your TRICARE plan before you move."
       },
-      "source": { "label": "TRICARE", "url": "https://www.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.tricare.mil/",
+        "label": "TRICARE"
+      }
     },
     {
       "id": "shopping",
-      "title": "On-Base Shopping",
+      "title": "Shopping",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
-        "Exchange": "Coast Guard Exchange (CGX) / online",
-        "Commissary": "Limited; most groceries via local Sitka stores (no large DoD commissary)"
+        "What to do": "Ask your sponsor where your family can shop and what is worth bringing with you."
       },
-      "source": { "label": "Coast Guard Exchange", "url": "https://www.shopcgx.com/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.shopcgx.com/",
+        "label": "Coast Guard Exchange"
+      }
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. In tiny, remote Sitka most families use Coast Guard housing or rent, given the very limited market."],
+        "buy": [
+          "You expect a longer tour and want to settle on the island.",
+          "You want to use your VA loan and build equity.",
+          "You're comfortable with island logistics, weather, and a tiny resale market.",
+          "You've found a rare home you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "You prefer CG housing or renting in a very small market.",
           "You'd rather not own where inventory and resale are extremely limited.",
           "Your BAH comfortably covers rent in town."
         ],
-        "buy": [
-          "You expect a longer tour and want to settle on the island.",
-          "You want to use your VA loan and build equity.",
-          "You're comfortable with island logistics, weather, and a tiny resale market.",
-          "You've found a rare home you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. In tiny, remote Sitka most families use Coast Guard housing or rent, given the very limited market."
         ],
         "bottom_line": "There is no universal right answer, but Sitka's tiny, isolated market leads most families to CG housing or renting. Buying is uncommon and carries real resale risk. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -163,15 +212,37 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics, and a remote island move adds shipping and travel planning. Start early."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics, and a remote island move adds shipping and travel planning. Start early."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book lodging before you arrive; options are very limited. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you settle in." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Lock in housing", "text": "CG housing is key here given the tiny market; coordinate as early as possible." },
-          { "title": "Plan your vehicle and travel", "text": "Arrange vehicle shipping/ferry early (no roads into Sitka), and prep for a wet climate. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the Sitka School District early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment; complex care means medevac off the island, so understand the referral process." }
+          {
+            "text": "Book lodging before you arrive; options are very limited. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you settle in.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "CG housing is key here given the tiny market; coordinate as early as possible.",
+            "title": "Lock in housing"
+          },
+          {
+            "text": "Arrange vehicle shipping/ferry early (no roads into Sitka), and prep for a wet climate. Bring your registration and insurance.",
+            "title": "Plan your vehicle and travel"
+          },
+          {
+            "text": "Contact the Sitka School District early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment; complex care means medevac off the island, so understand the referral process.",
+            "title": "Set up healthcare"
+          }
         ]
       }
     },
@@ -179,24 +250,59 @@
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is Sitka an overseas tour?", "a": "It's in Alaska, a U.S. state, so it uses stateside pay tools like BAH (not OHA). We group it under the OCONUS/Alaska section for browsing, but it's remote: a fly-or-ferry-only island town." },
-        { "q": "Do Coast Guard families get BAH?", "a": "Yes, the same BAH tables as the rest of the military. Sitka is MHA AK401." },
-        { "q": "Where do families live?", "a": "Mostly in Coast Guard housing or renting in Sitka, since the local market is tiny." },
-        { "q": "What's it like?", "a": "Remote and rainy but stunning: mountains, ocean, world-class fishing and wildlife, reached only by air or ferry." }
+        {
+          "a": "It's in Alaska, a U.S. state, so it uses stateside pay tools like BAH (not OHA). We group it under the OCONUS/Alaska section for browsing, but it's remote: a fly-or-ferry-only island town.",
+          "q": "Is Sitka an overseas tour?"
+        },
+        {
+          "a": "Yes, the same BAH tables as the rest of the military. Sitka is MHA AK401.",
+          "q": "Do Coast Guard families get BAH?"
+        },
+        {
+          "a": "Mostly in Coast Guard housing or renting in Sitka, since the local market is tiny.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Remote and rainy but stunning: mountains, ocean, world-class fishing and wildlife, reached only by air or ferry.",
+          "q": "What's it like?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. The island is remote, so tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Sitka National Historical Park", "category": "Outdoors", "blurb": "Totem-lined rainforest trails and Tlingit and Russian history.", "maps_query": "Sitka National Historical Park, AK" },
-        { "name": "Alaska Raptor Center", "category": "Family", "blurb": "A bald eagle and raptor rehabilitation center in Sitka.", "maps_query": "Alaska Raptor Center, Sitka AK" },
-        { "name": "Mount Edgecumbe / coastal trails", "category": "Outdoors", "blurb": "A volcano view and hiking around the Sitka Sound.", "maps_query": "Mount Edgecumbe, Sitka AK" },
-        { "name": "Fishing the Inside Passage", "category": "Outdoors", "blurb": "World-class salmon and halibut fishing right offshore.", "maps_query": "Sitka fishing charters, AK" }
-      ]
+        {
+          "name": "Sitka National Historical Park",
+          "blurb": "Totem-lined rainforest trails and Tlingit and Russian history.",
+          "category": "Outdoors",
+          "maps_query": "Sitka National Historical Park, AK"
+        },
+        {
+          "name": "Alaska Raptor Center",
+          "blurb": "A bald eagle and raptor rehabilitation center in Sitka.",
+          "category": "Family",
+          "maps_query": "Alaska Raptor Center, Sitka AK"
+        },
+        {
+          "name": "Mount Edgecumbe / coastal trails",
+          "blurb": "A volcano view and hiking around the Sitka Sound.",
+          "category": "Outdoors",
+          "maps_query": "Mount Edgecumbe, Sitka AK"
+        },
+        {
+          "name": "Fishing the Inside Passage",
+          "blurb": "World-class salmon and halibut fishing right offshore.",
+          "category": "Outdoors",
+          "maps_query": "Sitka fishing charters, AK"
+        }
+      ],
+      "note": "Live nearby places via Google Places. The island is remote, so tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

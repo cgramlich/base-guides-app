@@ -13,10 +13,8 @@
     "lng": -84.3375,
     "label": "Sault Ste. Marie, MI"
   },
-  "coords_source": "approximate point on the installation, from public maps",
-  "guide_kind": "sourced",
-  "_note": "Written on 2026-11-21 by scripts/guides/write_pass2_guides.py from the official pages named in each section (second missed-bases check).",
   "last_full_review": "2026-11-21",
+  "_note": "Written on 2026-11-21 by scripts/guides/write_pass2_guides.py from the official pages named in each section (second missed-bases check).",
   "sections": [
     {
       "id": "quick_facts",
@@ -25,12 +23,12 @@
       "data": {
         "Branch": "U.S. Coast Guard",
         "Location": "Sault Ste. Marie, Michigan (Upper Peninsula)",
-        "Housing allowance area": "MI145 (Sault Ste. Marie)",
-        "Coast Guard housing": "59 homes, duplex style and single family"
+        "Coast Guard housing": "59 homes, duplex style and single family",
+        "Housing allowance area": "MI145 (Sault Ste. Marie)"
       },
       "source": {
-        "label": "Sector Northern Great Lakes, Services (Coast Guard Atlantic Area), read through search results",
-        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Great-Lakes-District/Units/Sector-Northern-Great-Lakes/Services/"
+        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Great-Lakes-District/Units/Sector-Northern-Great-Lakes/Services/",
+        "label": "Sector Northern Great Lakes, Services (Coast Guard Atlantic Area), read through search results"
       },
       "verified": "2026-11-21"
     },
@@ -43,10 +41,51 @@
         "In the Coast Guard, assignment to government housing is generally mandatory when a home is available. Ask the housing office for a release before you rent in town."
       ],
       "source": {
-        "label": "Sector Northern Great Lakes, Housing (Coast Guard Atlantic Area), read through search results",
-        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Great-Lakes-District/Units/Sector-Northern-Great-Lakes/Services/Housing/"
+        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Great-Lakes-District/Units/Sector-Northern-Great-Lakes/Services/Housing/",
+        "label": "Sector Northern Great Lakes, Housing (Coast Guard Atlantic Area), read through search results"
       },
       "verified": "2026-11-21"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Coast Guard Exchange": "CGX Sault Ste. Marie, 337 E. Water Street, Sault Ste. Marie, MI 49783"
+      },
+      "source": {
+        "url": "https://www.shopcgx.com/pages/locations",
+        "label": "Coast Guard Exchange (CGX), store locations"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "prose",
+      "data": [
+        "MilitaryChildCare.com (https://militarychildcare.com) lists nine Coast Guard child development centers: the Coast Guard Academy, Base Borinquen, Base Cape Cod, Base National Capital Region, Base San Juan, Base Alameda, Base Kodiak, Training Center Cape May and Training Center Petaluma. None of them is at Sector Northern Great Lakes.",
+        "For care off base, Coast Guard members on active duty, and reservists on active-duty orders of 180 days or more, can request Military Child Care in Your Neighborhood (MCCYN) fee assistance, which pays part of the cost of an approved community provider. Request it through MilitaryChildCare.com (https://militarychildcare.com)."
+      ],
+      "source": {
+        "url": "https://public.militarychildcare.csd.disa.mil/mcc-central/mcchome/coast-guard-child-care",
+        "label": "MilitaryChildCare.com (Department of Defense), Coast Guard Child Care"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "prose",
+      "data": [
+        "The Coast Guard Special Needs Program contact list (February 9, 2026) assigns Michigan to the Family Resource Specialist of the Health, Safety and Work-Life Regional Practice detachment Cleveland, 1240 East Ninth Street, Cleveland, Ohio.",
+        "Ask that office about enrolling a family member with special needs before your move."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Portals/10/CG-1/cg111/docs/pdf/Special%20Needs%20Contact%209%20Feb%202026.pdf",
+        "label": "Coast Guard Workforce and Family Services (CG-WFS), Special Needs Program points of contact (list dated February 9, 2026)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -58,8 +97,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MI145 (Sault Ste. Marie, MI)",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MI145 (Sault Ste. Marie, MI)"
       }
     },
     {
@@ -76,9 +115,11 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MI",
-        "city": "Sault Ste. Marie"
+        "city": "Sault Ste. Marie",
+        "state": "MI"
       }
     }
-  ]
+  ],
+  "guide_kind": "sourced",
+  "coords_source": "approximate point on the installation, from public maps"
 }

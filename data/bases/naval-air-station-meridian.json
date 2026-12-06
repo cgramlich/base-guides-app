@@ -13,7 +13,6 @@
     "lng": -88.5509,
     "label": "Meridian, MS"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,203 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it total population served approximately 3,000.",
         "Branch": "U.S. Navy",
         "Location": "Meridian, MS",
-        "Housing allowance area": "MS171",
-        "Size": "The official directory says it total population served approximately 3,000."
+        "Housing allowance area": "MS171"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Meridian: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-meridian",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Meridian: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "At NAS Meridian's main gate, passes are issued at the Pass and Tag Office; see its posted hours. Meridian Regional Airport is about 20 miles from the main gate.",
+        "The directory gives no other visitor rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-meridian",
+        "label": "Military OneSource installation directory, NAS Meridian in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing is privatized: Balfour Beatty Communities runs NAS Meridian Homes, 163 family homes for all eligible enlisted and officer personnel with families. On arrival, check in with the Housing Service Center, 718 Gill Street, inside NAS Meridian Homes; the Balfour Beatty office is next door at 716 Gill Street. ADA-accessible homes are available, with priority for Exceptional Family Member families.",
+        "Single members: permanent-party unaccompanied housing has 57 beds in Building 208, and students live in dorms. Single Sailors and Marines who draw BAH may also rent in NAS Meridian Homes and share with a roommate.",
+        "There is no temporary lodging on NAS Meridian any more: the Navy Gateway Inns & Suites closed on March 31, 2019. Ask your command about lodging."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/housing/housing",
+        "label": "Military OneSource installation directory, NAS Meridian housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/housing/government-housing",
+          "label": "Military OneSource installation directory, NAS Meridian government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NAS Meridian check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Navy Branch Health Clinic (Navy Medicine Readiness and Training Unit Meridian, part of Naval Hospital Pensacola), Building 367, 1801 Fuller Road",
+        "Dental": "General and specialty dental care for active duty; for family members, emergency care only, so enroll in the family member dental plan",
+        "Services": "A limited set of services, including aviation medical sick call, medical care for family members, substance abuse rehabilitation, and health promotion and wellness",
+        "TRICARE region": "East (tricare.mil lists Mississippi in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/health/health-care",
+        "label": "Military OneSource installation directory, NAS Meridian health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-meridian/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, 214 Highley Road, Meridian, MS 39309",
+        "Commissary": "Commissary, 431 Allen Road, Meridian, MS 39309"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-meridian/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-meridian/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "2395 Brown Road: before and after school for children in kindergarten and up, plus summer day camp; accredited and affiliated with Boys and Girls Clubs of America",
+        "Family Child Care": "Inactive on this installation (the directory says so)",
+        "Child Development Center": "256 Allen Road: accredited (NAEYC), full-time and hourly care for children 6 weeks to kindergarten, with inclusion support from Kids Included Together"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NAS Meridian child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-meridian/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "NAS Meridian Homes has ADA homes, with priority for Exceptional Family Member families",
+        "School liaison": "School Liaison, 255 Rosenbaum Ave, Suite 239",
+        "EFMP enrollment": "Navy Branch Health Clinic, Building 367, 1801 Fuller Road"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-meridian/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-meridian/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/housing/housing",
+          "label": "Military OneSource installation directory, NAS Meridian housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Base housing allows two pets: dogs, cats, birds and fish only, with no exotic, wild or farm animals. These dog breeds are not permitted: Akita, American Bulldog, Chow, Doberman, Pit Bull (American and English Staffordshire Bull Terriers), Presa Canario, Rottweiler and wolf hybrids.",
+        "Dogs and cats in Lauderdale County and Meridian need a rabies shot by 12 weeks and must wear the current rabies tag. NAS Meridian has no veterinary clinic on base, and pets are not allowed in the bachelor quarters."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/housing/housing",
+        "label": "Military OneSource installation directory, NAS Meridian housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-meridian/moving/shipping-pets",
+          "label": "Military OneSource installation directory, NAS Meridian shipping pets"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Family Housing Office: 601-679-2520",
+        "School liaison": "School Liaison: 601-679-2473",
+        "Clinic or hospital": "Navy Branch Health Clinic, Navy Air Station, Meridian: 601-679-2210",
+        "Family support center": "Fleet and Family Support Center: 601-679-2360",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 601-679-2302"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-meridian/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +228,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MS171",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MS171"
       }
     },
     {
@@ -68,16 +246,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MS",
-        "city": "Meridian"
+        "city": "Meridian",
+        "state": "MS"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

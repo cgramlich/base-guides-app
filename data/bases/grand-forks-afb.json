@@ -13,7 +13,6 @@
     "lng": -97.3953,
     "label": "Grand Forks AFB, ND"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,222 @@
         "Housing allowance area": "ND190"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Grand Forks AFB: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From I-29, take Exit 141 and head west on US-2 for 12.4 miles; exit toward Emerado/Grand Forks Air Base/Mekinock, continue 1.1 miles, and turn left onto the Avenue of Flags to the Main Gate.",
+        "The directory lists the Visitors Control Center at the Commercial Gate, 1 Steen Blvd. Instructions for requesting base access for visitors and contractors, registering weapons and getting a restricted area badge are on the base's Virtual Visitor Control Center (www.grandforks.af.mil/Contact/Grand-Forks-Virtual-Visitor-Center/). Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/grand-forks-afb",
+        "label": "Military OneSource installation directory, Grand Forks AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Grand Forks AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at Grand Forks AFB is privatized: Balfour Beatty Communities owns and manages 548 homes on base (Grand Forks AFB Homes, www.grandforksafbhomes.com), in duplexes, fourplexes and single homes. As soon as you have orders, contact the Military Housing Office (Bldg 119, 514 Louisiana St) and Grand Forks AFB Homes to request an advance housing application. DoD civilians and retirees may apply when space is available.",
+        "Unaccompanied members E-1 to E-3, and E-4 with less than three years of service, are assigned a room in one of the four dorms if eligible; contact the dormitory management office.",
+        "Grand Forks AFB no longer has an on-base temporary lodging facility: book lodging off base before you arrive, with help from your sponsor, the Military Housing Office or the Relocation Assistance Program at the Military and Family Readiness Center."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb/housing/housing",
+        "label": "Military OneSource installation directory, Grand Forks AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/grand-forks-afb",
+          "label": "Military OneSource installation directory, Grand Forks AFB in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Grand Forks AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "319th Medical Group clinic, Bldg. 109, 1599 Jones Street: routine care by appointment for active-duty and retired members and their dependents (active duty first; those not in TRICARE Prime seen when space allows); no emergency room or acute care clinic",
+        "Services": "Family health and military medicine, flight medicine, pediatrics, public health, laboratory and radiology, immunizations, optometry, pharmacy, physical therapy, family advocacy and case management; dental and mental health for active duty only",
+        "Emergencies": "Call 911 or go to the Altru Hospital Emergency Department in Grand Forks; the clinic runs 24-hour ambulance service on base",
+        "TRICARE region": "West (tricare.mil lists North Dakota in the West Region)",
+        "Before a civilian admission": "Family members and retirees should contact the TRICARE office before a civilian hospital stay or outpatient surgery; a non-availability statement may be needed"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb/health/health-care",
+        "label": "Military OneSource installation directory, Grand Forks AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Base Exchange (AAFES), Bldg 105, 550 Holzapple St, Grand Forks AFB, ND 58205",
+        "Commissary": "Commissary, Bldg 241, 380 Warrior Dr, Grand Forks AFB, ND 58205"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Priority": "Direct care staff first, then single and dual military parents",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care Program at the Youth Center, Bldg. 121, 1707 J Street (Council on Accreditation accredited)",
+        "Family Child Care": "Licensed in-home care for ages 2 weeks to 12 years; providers set their own rates and hours",
+        "Child Development Center": "Bldg 168, 1683 J. St.: ages 6 weeks to 5 years, NAEYC accredited; the directory says the CDC typically has a waitlist, so start as soon as you get orders"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Grand Forks AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/grand-forks-afb",
+          "label": "Military OneSource installation directory, Grand Forks AFB in-depth overview"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program Manager, Bldg. 207, 575 Holzapple",
+        "EFMP enrollment": "EFMP Medical: Screening and Enrollment, 319th Medical Group, Bldg. 109, 1599 Jones Street",
+        "EFMP respite care": "Department of the Air Force EFMP Respite Care gives up to 40 hours of care a month for the EFMP child and siblings up to age 13",
+        "EFMP family support": "Military & Family Readiness Center, Bldg. 207, 575 Holzapple Street",
+        "Child care inclusion": "An Inclusion Action Team reviews child care for children with special needs"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Grand Forks AFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Grand Forks AFB Homes welcomes pets, including large dogs, with at most two per home. These dog breeds are not permitted on the installation: Akita, Pit bull (American, American Staffordshire Bull Terrier, English Staffordshire Bull Terrier), Chow Chow, Mastiff, Alaskan Malamute, Presa Canario and wolf hybrids. Pets must be leashed outside a fenced area and have shelter, water and food when outdoors, adapted to the climate.",
+        "There are no quarantine requirements for pets at Grand Forks AFB (horses have a quarantine period). The directory lists no veterinary clinic on base. Ticks and mosquitoes are a problem in warm months, so protect your pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/grand-forks-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Grand Forks AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/grand-forks-afb",
+          "label": "Military OneSource installation directory, Grand Forks AFB in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Housing Office (MHO): 701-747-3035",
+        "School liaison": "School Liaison Program Manager: 701-747-4506",
+        "Visitor center": "Visitors Control Center, Commercial Gate: 701-747-5177",
+        "Clinic or hospital": "319th Medical Group clinic: 701-747-5601",
+        "Family support center": "Military and Family Readiness Center: 701-747-3241",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing (Military Personnel Section): 701-747-3165"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=grand-forks-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +252,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA ND190",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ND190"
       }
     },
     {
@@ -67,16 +270,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "ND",
-        "city": "Grand Forks AFB"
+        "city": "Grand Forks AFB",
+        "state": "ND"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

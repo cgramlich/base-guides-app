@@ -13,7 +13,6 @@
     "lng": -115.0959,
     "label": "Las Vegas, NV"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "NV212"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-6th-medical-recruiting-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-6th-medical-recruiting-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, 6th Medical Recruiting Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,68 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory calls the 6th Medical Recruiting Battalion the most geographically dispersed unit in the command: its area covers all or part of Texas, New Mexico, Colorado, Nebraska, Wyoming, Montana, Arizona, Utah, Nevada, California, Idaho, Oregon, Washington, Alaska and Hawaii, and many centers are more than 50 miles from an installation.",
+        "For housing, contact the battalion's Soldier and Family Assistance program manager, the nearest installation housing office, or the U.S. Army Recruiting lease housing program."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-6th-medical-recruiting-battalion/housing/housing",
+        "label": "Military OneSource installation directory, 6th Medical Recruiting Battalion housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-6th-medical-recruiting-battalion",
+          "label": "Military OneSource installation directory, 6th Medical Recruiting Battalion in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE help": "The battalion's Soldier and Family Assistance program manager is its TRICARE Beneficiary Counseling Assistance Coordinator: in-processing and annual briefings, enrollment, regional transfers, claims and benefits",
+        "Military clinics the directory names": "US Army Health Clinic Yuma Proving Ground, Naval Medical Center San Diego, TRICARE Outpatient Clinic Chula Vista and Naval Hospital Bremerton, among others, as the nearest for some centers"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-6th-medical-recruiting-battalion/health/health-care",
+        "label": "Military OneSource installation directory, 6th Medical Recruiting Battalion health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-6th-medical-recruiting-battalion",
+          "label": "Military OneSource installation directory, 6th Medical Recruiting Battalion in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Child care": "Recruiting families can get referrals and reduced rates in the local community through Child Care Aware of America, which also offers six hours of free respite care per month through the Army Respite Care Program",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-6th-medical-recruiting-battalion/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, 6th Medical Recruiting Battalion child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +109,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NV212",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NV212"
       }
     },
     {
@@ -67,16 +127,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NV",
-        "city": "Las Vegas"
+        "city": "Las Vegas",
+        "state": "NV"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -75.3772,
     "label": "Tobyhanna, PA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,201 @@
         "Housing allowance area": "PA254"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Tobyhanna Army Depot: installation page (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Tobyhanna Army Depot is a secure installation, not open to the public. Visitors must have an official purpose, coordinate with a depot point of contact before the visit and be escorted at all times. Everyone needs a DoD Common Access Card, a REAL ID-compliant license or ID, or another federally accepted ID such as a passport or military ID.",
+        "The Visitor Control Center, Building 606, is on the right just before the Main Entrance; it also handles ID and CAC cards. Military ID holders may go straight to the Main Entrance; new visitors stop and register at the Visitor Control Center, and precleared visitors park in the main lot and enter through the Law Enforcement Branch Building. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/tobyhanna-army-depot",
+        "label": "Military OneSource installation directory, Tobyhanna Army Depot in-depth overview (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says new military family housing on Tobyhanna is under construction; floor plans and applications are at thecadencecommunities.com. The Military Housing Office (Building 337) helps families find homes and apartments in the local community and handles off-post problems such as landlord disputes.",
+        "Barracks rooms are available for permanent party E-5 and below who draw BAH without dependents: private furnished rooms with their own bathroom. Transient barracks have shared-bath and open-bay rooms.",
+        "MWR has six vacation homes (two or three bedrooms) and 16 business suites on the depot, with priority for PCS and TDY travelers; book as early as possible."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot/housing/housing",
+        "label": "Military OneSource installation directory, Tobyhanna Army Depot housing (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot/housing/government-housing",
+          "label": "Military OneSource installation directory, Tobyhanna Army Depot government housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Tobyhanna Army Depot temporary housing (read 2026-12-04)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Emergencies": "Dial 911; the depot fire department provides emergency medical services around the clock",
+        "On the depot": "No military treatment facility. The U.S. Army Health Clinic treats and prevents work-related injuries for the civilian workforce and active-duty members attached to the depot",
+        "Primary care": "Active-duty members and families use a TRICARE primary care provider in the community",
+        "TRICARE region": "East (tricare.mil lists Pennsylvania in the East Region)",
+        "Nearest hospitals": "St. Luke's Hospital - Monroe Campus (19 miles, the closest emergency room), Geisinger Community Medical Center, Scranton (22 miles), Lehigh Valley Hospital - Pocono (24 miles)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot/health/health-care",
+        "label": "Military OneSource installation directory, Tobyhanna Army Depot health care (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Post Exchange, 11 Hap Arnold Blvd., Tobyhanna, PA 18466",
+        "Commissary": "Tobyhanna Commissary (DeCA), 816 General Lemnitzer St., Tobyhanna, PA 18466"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s) (read 2026-12-04)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/tobyhanna",
+          "label": "DeCA, Tobyhanna commissary store page (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Child, Youth & School Services Central Enrollment (Parent Central Services), Building 335",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Services": "Before and after school care, school holiday and snow day care, an evening program and summer camp, with a computer lab and homework center",
+        "Child and Youth Services": "Programs for children 6 weeks through 12th grade in two facilities built in 2008: Child Development Center, Family Child Care, School Age Services, Middle School and Teen and School Liaison Services"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Tobyhanna Army Depot child care (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-04)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP": "Exceptional Family Member Program, 11 Hap Arnold Blvd, Building 338",
+        "School liaison": "School Liaison, 11 Hap Arnold Boulevard, Building 335"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Dogs on the depot must be under the direct control of the owner, best on a leash. Monroe County licenses all dogs 3 months or older through the county treasurer.",
+        "Residents of the new on-post homes need Cadence Communities' written approval before moving an animal in (including emotional support and service animals) and must sign an animal addendum. Cats and dogs must be vaccinated, registered, licensed and microchipped within 30 days, and registered with the West Point Veterinary Treatment Facility within five days of move-in.",
+        "There are no boarding kennels on the depot. The MWR vacation homes accept pets up to 20 pounds."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Tobyhanna Army Depot shipping pets (read 2026-12-04)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/tobyhanna-army-depot/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Tobyhanna Army Depot temporary housing (read 2026-12-04)"
+        }
+      ],
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 570-615-7888",
+        "School liaison": "School Liaison: 570-615-6559",
+        "Visitor center": "Visitor Control Center: 570-615-7550",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 570-615-7409"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=tobyhanna-army-depot/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-12-04)"
+      },
+      "verified": "2026-12-04"
     },
     {
       "id": "bah",
@@ -49,8 +231,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA PA254",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA PA254"
       }
     },
     {
@@ -67,16 +249,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "PA",
-        "city": "Tobyhanna"
+        "city": "Tobyhanna",
+        "state": "PA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

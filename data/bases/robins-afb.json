@@ -13,7 +13,6 @@
     "lng": -83.5784,
     "label": "Robins AFB, GA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,230 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it workforce 21,506 incl. 4,976 military members.",
         "Branch": "U.S. Air Force",
         "Location": "Robins AFB, GA",
-        "Housing allowance area": "GA076",
-        "Size": "The official directory says it workforce 21,506 incl. 4,976 military members."
+        "Housing allowance area": "GA076"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/robins-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/robins-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Robins AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/robins-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Robins AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From I-75, take exit 146 to the Georgia Highway 247 Connector (Centerville/Watson Boulevard) east about 5.8 miles to the main gate, Gate 3 (Watson Gate), which the directory says is open 24 hours. The Visitors Gate/Welcome Center is at Gate 3, Highway 247 and Watson Blvd.",
+        "Military members report to their unit Commander Support Staff during duty hours, or after hours to the 24-hour arrival point, the Lodging Office in Building 557. Commercial vehicles are searched at Gate 7. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/robins-afb",
+        "label": "Military OneSource installation directory, Robins AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/robins-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Robins AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Robins AFB housing is fully privatized and managed by Hunt Military Communities (https://www.robinsfamilyhousing.com/), with homes both on base and off base (Huntington Village, 75 Martin Luther King Boulevard, Warner Robins). The Military Housing Office is in Building 1555, 775 Macon St.; once you have orders, use the Housing Early Assistance Tool on www.housing.af.mil.",
+        "The Dormitory Management Office is in Building 780, 775 Macon Street. Temporary lodging is Pine Oaks Lodging (front desk in building 557, across from the Horizon's Event Center on Club Drive): reservations up to 30 days when space allows, and a list of local hotels when it is full."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/robins-afb/housing/housing",
+        "label": "Military OneSource installation directory, Robins AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/robins-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Robins AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "78th Medical Group, Building 700, 655 7th Street: medical care for service members and families, with family health and flight medicine; no emergency room and no urgent care",
+        "Emergencies": "Dial 911 or go to the nearest emergency room, such as Houston Healthcare, 1601 Watson Boulevard, Warner Robins; Houston County Medical Center provides ambulance service. Notify your primary care manager within 24 hours of an emergency visit",
+        "TRICARE region": "East (tricare.mil lists Georgia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/robins-afb/health/health-care",
+        "label": "Military OneSource installation directory, Robins AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange Main Store/Food Court, Building 982, 982 Macon Street, Robins AFB, GA 31098",
+        "Commissary": "Commissary, Building 923, 923 Macon Street, Robins AFB, GA 31098"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Center, Building 1021, 720 Hawkinsville Street",
+        "Family Child Care": "Licensed providers in on- and off-base housing for ages six weeks to twelve years",
+        "Give Parents a Break": "Monthly, for families under stress or in crisis, with a voucher",
+        "Child Development Centers": "CDC East (Building 943) and CDC West (Building 946), 745 Tenth Street: ages 6 weeks to 5 years, full-day care, hourly care, part-day preschool and before-and-after school care; for active duty, DoD civilians and contractors assigned to Robins"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/robins-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Robins AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Schools": "Houston County schools register all new students at a Central Registration office, including students with special needs; under a 2017 Georgia law a child of a service member living on base may request any school in the system when space allows",
+        "School liaison": "School Liaison, Building 794, 725 Ninth Street",
+        "EFMP enrollment": "EFMP Medical/Enrollment, 78th Medical Group, Building 700, Room H-1078/1079, 655 Seventh Street",
+        "EFMP family support": "Military and Family Readiness Center, Building 794, Suite 120, 725 Ninth Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/robins-afb",
+          "label": "Military OneSource installation directory, Robins AFB in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Robins AFB Veterinarian Services is in Building 703, 655 Seventh Street. Georgia has no pet quarantine period (check customs rules if you come from overseas).",
+        "Pine Oaks Lodging allows pets only in its designated Pet Temporary Lodging Facility rooms; for any other room you must board your pet. There are many kennels in the Warner Robins community."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=59",
+        "label": "Military OneSource installation directory, contacts: Veterinary Services"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/robins-afb/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Robins AFB shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/robins-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Robins AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Housing Office (on-base privatized housing): 478-926-3776",
+        "School liaison": "School Liaison: 478-327-5524",
+        "Visitor center": "Robins AFB Visitors Gate/Welcome Center: 478-926-4208",
+        "Clinic or hospital": "78th Medical Group appointments: 478-327-7850",
+        "Family support center": "Military and Family Readiness Center: 478-926-1256",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight (MPF): 478-327-5666"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=robins-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +255,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA GA076",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA GA076"
       }
     },
     {
@@ -68,16 +273,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "GA",
-        "city": "Robins AFB"
+        "city": "Robins AFB",
+        "state": "GA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

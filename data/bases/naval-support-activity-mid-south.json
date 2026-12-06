@@ -13,7 +13,6 @@
     "lng": -89.8744,
     "label": "Millington, TN"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,217 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it more than 6,500 personnel, civilians and contractors.",
         "Branch": "U.S. Navy",
         "Location": "Millington, TN",
-        "Housing allowance area": "TN268",
-        "Size": "The official directory says it more than 6,500 personnel, civilians and contractors."
+        "Housing allowance area": "TN268"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Mid-South: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-mid-south",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Mid-South: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The front gate is on Navy Road at the NSA Mid-South Visitor Center, and the directory says it is open 24 hours a day, 7 days a week; it is the only gate open around the clock.",
+        "Hand carry your original orders with stamped endorsements, your flight itinerary, family medical and school records, and lodging receipts. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-mid-south",
+        "label": "Military OneSource installation directory, NSA Mid-South in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, NSA Mid-South check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "All family housing on NSA Mid-South is privatized: about 281 homes on base, three of them for families with special-needs members. Contact the NSA Mid-South Family Housing office, Building S456, 7666 Tarawa Ave., about availability. Generators are not provided for families whose medical equipment needs power.",
+        "All single Sailors E-4 and below must live on base, in single-occupancy rooms (unaccompanied housing, Building S-454, 5722 Integrity Drive). Temporary lodging: the Navy Lodge on Navy Road, the Navy Inns (Building 452) and the Midway RV park."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/housing/housing",
+        "label": "Military OneSource installation directory, NSA Mid-South housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSA Mid-South temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Navy Medicine Readiness and Training Unit (Branch Health Clinic), Building S-771, 5722 Integrity Drive: primary care for active-duty personnel",
+        "Dental": "Exams, cleanings, fillings, bridges and root canals, for active duty only",
+        "Pharmacy": "At the Navy Exchange, for active duty, family members and retirees",
+        "TRICARE region": "East (tricare.mil lists Tennessee in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/health/health-care",
+        "label": "Military OneSource installation directory, NSA Mid-South health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building S-752, Tarawa Ave (with the furniture center, package store and garden center)",
+        "Commissary": "Commissary, Building S-782, 5722 Integrity Drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "Navy Youth Center, Building 936, Savitz Road, next to Capehart Housing: year-round programs for grades K to 6",
+        "Request care": "The waiting list is kept on MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system.",
+        "Child Development Homes": "Not available at present, the directory says",
+        "Child Development Center": "Building 943, 5920 Savitz: NAEYC accredited, full-time weekly care and a preschool program for children 6 weeks to 5 years; active duty, activated reserves and DoD employees are eligible"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NSA Mid-South child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Three base homes are set aside for families with special-needs members",
+        "EFMP liaison": "Exceptional Family Member Liaison, Building 456, 7666 Tarawa Ave",
+        "School liaison": "School Liaison, Building 456, 5722 Integrity Dr.",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building S-771, 5722 Integrity Drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/housing/housing",
+          "label": "Military OneSource installation directory, NSA Mid-South housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Navy housing allows two pets. These dogs are not allowed: Pit Bulls, Rottweilers, Bull Terriers, American and English Staffordshire Terriers, wolf hybrids, Chow Chows, Doberman Pinschers, Presa Canarios, Akitas, Mastiffs, Great Danes and Alaskan Malamutes.",
+        "Veterinary Services is in Building S-937, 5907 Savitz. There are no local quarantine rules on or off the installation."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/housing/housing",
+        "label": "Military OneSource installation directory, NSA Mid-South housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-mid-south/moving/shipping-pets",
+          "label": "Military OneSource installation directory, NSA Mid-South shipping pets"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 901-874-5624",
+        "School liaison": "School Liason: 901-874-5343",
+        "Clinic or hospital": "Navy Medicine Readiness Training Unit/Branch Health Clinic: 901-874-6100",
+        "Family support center": "Fleet and Family Support Center: 901-874-5075",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Issue Office: 901-874-6419"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-mid-south/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +242,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA TN268",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TN268"
       }
     },
     {
@@ -68,16 +260,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TN",
-        "city": "Millington"
+        "city": "Millington",
+        "state": "TN"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

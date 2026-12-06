@@ -13,7 +13,6 @@
     "lng": -119.1211,
     "label": "Point Mugu, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,213 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it more than ~19,000 active duty, civilians, reservists, contractors.",
         "Branch": "U.S. Navy",
         "Location": "Point Mugu, CA",
-        "Housing allowance area": "CA025",
-        "Size": "The official directory says it more than ~19,000 active duty, civilians, reservists, contractors."
+        "Housing allowance area": "CA025"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Base Ventura County - Point Mugu/Port  Hueneme: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-base-ventura-county-point-mugu-port-hueneme",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Base Ventura County - Point Mugu/Port  Hueneme: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Naval Base Ventura County is two bases about 10 miles apart. At Port Hueneme, Knott Gate is open 24/7 (the directory recommends it after hours), and the Visitor Pass and Welcome Center is next to Knott Gate and the Seabee Museum. At Point Mugu, the North Mugu Road Gate (Gate 2) is open 24/7, and the Visitor Pass and Welcome Center is next to the Archive Center.",
+        "New personnel report to the Quarterdeck in Building 1 on Point Mugu, or use the number on their orders. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-base-ventura-county-point-mugu-port-hueneme",
+        "label": "Military OneSource installation directory, Naval Base Ventura County in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Naval Base Ventura County check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing is privatized and managed through the base Housing Service Center; the directory names Liberty as the housing partner. Homes are on Point Mugu, on Port Hueneme and in a complex in Camarillo, about 20 to 25 minutes from the bases. All officers and enlisted members assigned to the area with their family members may apply; waiting lists are kept by bedroom category within each grade.",
+        "Apply in person, by email, fax or mail with DD Form 1746, your orders to NBVC, your Page 2, proof of detachment and DD Form 2780 (Lautenberg Amendment). Confirm an advance application within 30 days of reporting, and update it every six months until you are housed. You list one housing area; you have 30 days to change it and keep your control date. Raise any exceptional family member needs when you apply.",
+        "The Housing Welcome Center is at Port Hueneme, Building 1169, 1000 23rd Avenue. Single members live in unaccompanied housing (barracks) on both Point Mugu and Port Hueneme, with utilities and laundry included."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme/housing/government-housing",
+        "label": "Military OneSource installation directory, Naval Base Ventura County government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme/housing/housing",
+          "label": "Military OneSource installation directory, Naval Base Ventura County housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-base-ventura-county-point-mugu-port-hueneme",
+          "label": "Military OneSource installation directory, Naval Base Ventura County in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Naval Branch Health Clinic Port Hueneme, Building 1402, 162 First Street; Naval Branch Health Clinic Point Mugu, Building 5, for active-duty patients only",
+        "Dental": "The Point Mugu and Port Hueneme dental clinics serve active duty only; families use local dentists",
+        "Hospital": "No Navy hospital in the area; three community hospitals accept TRICARE",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme/health/health-care",
+        "label": "Military OneSource installation directory, Naval Base Ventura County health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "Commissary, Building 1512, 130 23rd Avenue, Suite 1, Port Hueneme",
+        "Exchange (Point Mugu)": "Navy Exchange, Building 16, 353 Mugu Road, Point Mugu",
+        "Exchange (Port Hueneme)": "Navy Exchange, Building 1512, 103 23rd Avenue, Port Hueneme"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "School age": "Youth Activity Center, Building 1439, 34 Avenue, Port Hueneme",
+        "Request care": "Enroll through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Home-based care, full time, part time or drop-in, by independent certified providers",
+        "Child Development Centers": "Port Hueneme, Buildings 1391 and 1487, 34th Street; Point Mugu, Building 173, 4th Street: NAEYC accredited, full-time care for children 6 weeks to 5 years; children of single active-duty and dual active-duty parents have priority"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Naval Base Ventura County child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Tell the housing office about exceptional family member needs when you apply; they can move you up the waiting list",
+        "School liaison": "School Liaison, in the housing office, Building 1169, Port Hueneme",
+        "EFMP enrollment": "Naval Branch Health Clinic Port Hueneme, Building 1402, 162 First Street",
+        "EFMP family support": "Building 1169, 1000 23rd Avenue, Port Hueneme"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme/housing/housing",
+          "label": "Military OneSource installation directory, Naval Base Ventura County housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets must be licensed with Ventura County Animal Services. The NBVC Veterinary Clinic is in Building 19, Port Hueneme; its hours vary with the mission, so contact it first."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-ventura-county-point-mugu-port-hueneme/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Naval Base Ventura County shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office and Housing Referral: 805-982-4321",
+        "School liaison": "School Liaison: 805-982-3832",
+        "Clinic or hospital": "Naval Branch Health Clinic - Port Hueneme: 805-982-6320",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 805-982-5367"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-ventura-county-point-mugu-port-hueneme/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +238,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA025",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA025"
       }
     },
     {
@@ -68,16 +256,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Point Mugu"
+        "city": "Point Mugu",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

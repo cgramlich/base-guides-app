@@ -13,7 +13,6 @@
     "lng": -81.1507,
     "label": "Savannah, GA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "GA077"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield",
+        "label": "Military OneSource installation directory (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,202 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing on Hunter Army Airfield is privatized: Hunter AAF Homes, managed by Balfour Beatty Communities (Family Housing Office, 1 Gannam Avenue, Bldg NG001; hunteraafhomes.com). There are five neighborhoods with 2- to 4-bedroom single homes, duplexes, townhomes and apartments. Most homes are for active-duty Army families assigned to Hunter, mostly E-1 to E-6; some are rented to retirees, DoD civilians and the public. Rent equals the soldier's BAH.",
+        "Apply online or at the leasing office and bring your ID, LES, orders and DEERS form or children's birth certificates. On PCS orders your eligibility date is the day you cleared your old station if you apply within 30 days of arrival. Without a vacancy you go on a weekly-updated waiting list by grade and bedrooms; married soldiers live off post until a home is available. A set number of adaptable and wheelchair-accessible homes exist, but EFMP families get no priority.",
+        "All soldiers in-process at the Marne Reception Center on Fort Stewart. Single soldiers E-1 to E-4 get a shared barracks room there during in-processing. Before renting or buying off post, every soldier must process through the Housing Service Office (Housing Referral Office, 162 Leonard Neil St, Bldg 1287). Temporary lodging on Hunter is the IHG Army Hotels Holiday Inn Express, Building 6007."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/housing/housing",
+        "label": "Military OneSource installation directory, Hunter Army Airfield housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/housing/government-housing",
+          "label": "Military OneSource installation directory, Hunter Army Airfield government housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Hunter Army Airfield check-in procedures (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Hunter Army Airfield temporary housing (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Tuttle Army Health Clinic, 230 Duncan Drive, Bldg. 1440, Hunter Army Airfield: outpatient, family practice and pediatric clinics for active duty, their families, and retirees and their families; referrals to specialty clinics",
+        "Dental": "Active-duty dental care depends on the unit; family members use the TRICARE dental plan, with only limited backup care at the military dental clinic",
+        "Hospital": "Winn Army Community Hospital, 1061 Harmon Avenue, Fort Stewart, for care Tuttle does not offer",
+        "TRICARE region": "East (tricare.mil lists Georgia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/health/health-care",
+        "label": "Military OneSource installation directory, Hunter Army Airfield health care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2026-12-03)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES, 130 Haley Avenue, Bldg 6020, Hunter Army Airfield",
+        "Shoppette": "Express Shoppette, Duncan Drive, Bldg. 931",
+        "Commissary": "Hunter AAF Commissary (DeCA), 89 Haley Avenue, Bldg. 6025, Savannah, GA 31409"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/hunter-aaf",
+          "label": "DeCA, Hunter AAF commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Children need current immunizations, a health exam and completed health and registration forms; bring proof of income (LES or spouse's pay stub)",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Center": "304 N Perimeter Rd., Bldg. 6054: before and after school, weekend activities, summer care and camps for ages 5 to 12",
+        "Child Development Center": "The Hunter Army Airfield CDC offers care for children 6 weeks to 5 years of working parents who need care regularly"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Hunter Army Airfield child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "A set number of adaptable and wheelchair-accessible homes; no housing priority for EFMP families, and no generators provided for medical equipment",
+        "EFMP family support": "EFMP Family Support, Army Community Service, 171 Haley Ave, Bldg. 1286"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/housing/housing",
+          "label": "Military OneSource installation directory, Hunter Army Airfield housing (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Family housing allows two pets at no extra charge. Restricted breeds: Akitas, boxers, chows, Dobermans, pit bulls, Rottweilers, American Staffordshire terriers, English Staffordshire bull terriers, wolf hybrids and any breed with dominant aggressive traits. Exotic pets such as snakes, rodents and reptiles are not allowed.",
+        "All pets living on post must be registered with the Veterinary Treatment Facility (free), be current on vaccinations and be microchipped. The VTF, 110 Flying Fortress Road, Bldg. 1030, sees privately owned pets by appointment only and offers no emergency care. Chatham County requires rabies vaccination and a yearly license for dogs and cats. There is no pet boarding on Hunter; Fort Stewart has boarding."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Hunter Army Airfield shipping pets (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/housing/housing",
+          "label": "Military OneSource installation directory, Hunter Army Airfield housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office (Hunter Homes), leasing: 912-459-2133",
+        "Visitor center": "Visitor Control Center (VCC-HAAF), Bldg. 1400, Montgomery St., Hunter Army Airfield: 571-801-6993",
+        "Clinic or hospital": "Winn Army Community Hospital (WACH): 571-802-0394",
+        "Family support center": "Army Community Service: 571-801-7494",
+        "Soldier in-processing": "Marne Reception Center, Fort Stewart (staff duty, open 24/7): 571-801-0626. Soldiers whose orders say Hunter Army Airfield sign in here too, unless told otherwise: all initial in-processing is at Fort Stewart.",
+        "ID card office (DEERS / RAPIDS)": "DEERS & I.D. Cards: 571-801-7491"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "more_sources": [
+        {
+          "url": "https://home.army.mil/stewart/contact/hunter-directory",
+          "label": "Fort Stewart and Hunter Army Airfield (U.S. Army), Hunter directory: visitor control center, housing, Army Community Service, ID cards (read 2026-11-29)"
+        },
+        {
+          "url": "https://home.army.mil/stewart/about/Garrison/DES/visitor-information",
+          "label": "Fort Stewart and Hunter Army Airfield (U.S. Army), Gates and Visitors Information (read 2026-11-29)"
+        },
+        {
+          "url": "https://home.army.mil/stewart/about/Garrison/DHR/MPD/marne-reception-center/mrc-faqs",
+          "label": "Fort Stewart (U.S. Army), Marne Reception Center frequently asked questions (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/hunter-army-airfield/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Hunter Army Airfield: check-in procedures (read 2026-11-29)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hunter-army-airfield/program-service=49",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Hunter Army Airfield contacts: hospitals and clinics (read 2026-11-29)"
+        }
+      ],
+      "verified": "2026-11-29"
     },
     {
       "id": "bah",
@@ -49,8 +243,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA GA077",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA GA077"
       }
     },
     {
@@ -67,17 +261,18 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "GA",
-        "city": "Savannah"
+        "city": "Savannah",
+        "state": "GA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ],
+  "guide_kind": "data",
   "coords_source": "installations.militaryonesource.mil Hunter Army Airfield overview (read 2026-11-23): Hunter Army Airfield is located in Savannah, GA; OpenStreetMap aerodrome relation 4843744 Hunter Army Airfield, 525 East Dutchtown Road, Savannah 31409"
 }

@@ -4,9 +4,15 @@
   "name": "Naval Base Kitsap",
   "short_name": "Kitsap",
   "branch": "U.S. Navy",
-  "states": ["WA"],
+  "states": [
+    "WA"
+  ],
   "tagline": "The Navy's Pacific Northwest hub: ballistic-missile submarines at Bangor and Puget Sound Naval Shipyard at Bremerton, across the Kitsap Peninsula.",
-  "coords": { "lat": 47.56, "lng": -122.65, "label": "Bremerton / Silverdale, WA" },
+  "coords": {
+    "lat": 47.56,
+    "lng": -122.65,
+    "label": "Bremerton / Silverdale, WA"
+  },
   "tz": "America/Los_Angeles",
   "last_full_review": "2026-11-12",
   "_note": "Navy base (Kitsap Peninsula, WA; Bremerton + Bangor, merged 2004). Facts verified from official sources (cnrnw.cnic.navy.mil, Naval Hospital Bremerton, DeCA/NEX, Wikipedia for corroborated headline facts). BAH MHA WA306 (Bremerton) via the bah_rates single source of truth. Housing partner not named pending confirmation (start with the housing office). Washington is TRICARE West. Medium-confidence flags: base coords (approx), representative off-base ZIP 98311 (Bremerton/Silverdale). Rechecked 2026-11-12 (research/kitsap-facts.md): Poulsbo is North Kitsap SD; Hunt runs 1,733 homes (MOS), 41 at Bremerton; Naval Hospital Bremerton has no ER or L&D; Nimitz left 3/7/26; nonresident members keep home plates; gates matched to map, hours unverified.",
@@ -16,14 +22,17 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Navy",
-        "Location": "Kitsap Peninsula, WA (Bremerton + Bangor)",
-        "Submarines": "Trident ballistic-missile submarine homeport (West Coast)",
-        "Shipyard": "Puget Sound Naval Shipyard (one of the Navy's nuclear shipyards)",
         "Also": "Puget Sound Naval Shipyard & Intermediate Maintenance Facility at Bremerton; Naval Undersea Warfare Center at Keyport",
-        "Region": "Commander, Navy Region Northwest"
+        "Branch": "U.S. Navy",
+        "Region": "Commander, Navy Region Northwest",
+        "Location": "Kitsap Peninsula, WA (Bremerton + Bangor)",
+        "Shipyard": "Puget Sound Naval Shipyard (one of the Navy's nuclear shipyards)",
+        "Submarines": "Trident ballistic-missile submarine homeport (West Coast)"
       },
-      "source": { "label": "Military OneSource, Naval Base Kitsap overview", "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-base-kitsap" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-base-kitsap",
+        "label": "Military OneSource, Naval Base Kitsap overview"
+      },
       "verified": "2026-11-12"
     },
     {
@@ -34,7 +43,10 @@
         "Naval Base Kitsap spans Bangor, Bremerton, Keyport, Manchester and Jackson Park on the Kitsap Peninsula. Bangor works with the submarine community, including the West Coast's Ohio-class submarines, and Bremerton with the ship community.",
         "Bremerton is home to Puget Sound Naval Shipyard. The Navy plans to homeport up to eight Columbia-class submarines at Bangor, with the first expected in 2032. USS Nimitz left Bremerton for the last time on March 7, 2026."
       ],
-      "source": { "label": "Stars and Stripes, May 27, 2026", "url": "https://www.stripes.com/branches/navy/2026-05-27/columbia-class-subs-homeport-naval-base-kitsap-21798111.html" },
+      "source": {
+        "url": "https://www.stripes.com/branches/navy/2026-05-27/columbia-class-subs-homeport-naval-base-kitsap-21798111.html",
+        "label": "Stars and Stripes, May 27, 2026"
+      },
       "verified": "2026-11-12"
     },
     {
@@ -42,19 +54,34 @@
       "title": "Bremerton or Bangor? Puget Sound Living",
       "type": "killer",
       "data": {
-        "subtitle": "Kitsap's two main sites, Bangor near Silverdale and the Bremerton shipyard, are about 20 minutes apart, so the site you report to shapes where you live. Then the school district behind the address matters most.",
         "intro": [
           "Bangor, near Silverdale, works with the submarine community; Bremerton is the shipyard side. Most base family housing is at Bangor and The Landings, and the Housing Service Center is at Bangor Plaza. Families who live south of Bremerton (Port Orchard, Gig Harbor) drive through Gorst, where WSDOT expects travel times to more than double within 10 years.",
           "School districts differ more than taxes do: class of 2025 graduation runs from 72.8% in the Bremerton district to 95.0% on Bainbridge Island (state 82.6%), and a Bremerton mailing address can be in the Central Kitsap district. Washington has no personal income tax, and sales tax is 9.2% or 9.3% everywhere nearby."
         ],
+        "subtitle": "Kitsap's two main sites, Bangor near Silverdale and the Bremerton shipyard, are about 20 minutes apart, so the site you report to shapes where you live. Then the school district behind the address matters most.",
         "recommendations": [
-          { "who": "Shipyard / Bremerton side", "advice": "Bremerton is about 4 minutes from the shipyard's Naval Avenue Gate and has the lowest typical home value of the nearby towns ($479,232, Zillow, September 2026), but the Bremerton School District's class of 2025 graduated 72.8%; some Bremerton addresses are in Central Kitsap's district (84.5%). Port Orchard (South Kitsap, 84.8%) is about 15 minutes away, through Gorst." },
-          { "who": "Submarine / Bangor side", "advice": "Silverdale (Central Kitsap schools, 84.5%) is about 8 minutes from the Trident Main Gate and Poulsbo (North Kitsap schools, 89.8%) about 12. Typical home values are $601,583 and $663,190." },
-          { "who": "Commuting to Seattle", "advice": "The state ferry takes about 60 minutes from Bremerton and 35 from Bainbridge Island to Seattle ($11.35 walk-on). Kitsap Transit's Bremerton fast ferry takes 30 minutes but was due to cut weekday round trips from 20 to 13 in September 2026, so check its current schedule." },
-          { "who": "On-base option", "advice": "Hunt Military Communities runs the homes. Military OneSource counts 1,038 at Bangor, 632 at The Landings (formerly Jackson Park) in Bremerton and 41 on the Bremerton base itself. Families in EFMP categories 4 and 5 get wait-list priority." }
+          {
+            "who": "Shipyard / Bremerton side",
+            "advice": "Bremerton is about 4 minutes from the shipyard's Naval Avenue Gate and has the lowest typical home value of the nearby towns ($479,232, Zillow, September 2026), but the Bremerton School District's class of 2025 graduated 72.8%; some Bremerton addresses are in Central Kitsap's district (84.5%). Port Orchard (South Kitsap, 84.8%) is about 15 minutes away, through Gorst."
+          },
+          {
+            "who": "Submarine / Bangor side",
+            "advice": "Silverdale (Central Kitsap schools, 84.5%) is about 8 minutes from the Trident Main Gate and Poulsbo (North Kitsap schools, 89.8%) about 12. Typical home values are $601,583 and $663,190."
+          },
+          {
+            "who": "Commuting to Seattle",
+            "advice": "The state ferry takes about 60 minutes from Bremerton and 35 from Bainbridge Island to Seattle ($11.35 walk-on). Kitsap Transit's Bremerton fast ferry takes 30 minutes but was due to cut weekday round trips from 20 to 13 in September 2026, so check its current schedule."
+          },
+          {
+            "who": "On-base option",
+            "advice": "Hunt Military Communities runs the homes. Military OneSource counts 1,038 at Bangor, 632 at The Landings (formerly Jackson Park) in Bremerton and 41 on the Bremerton base itself. Families in EFMP categories 4 and 5 get wait-list priority."
+          }
         ]
       },
-      "source": { "label": "WA OSPI Report Card, graduation 2024-25", "url": "https://data.wa.gov/d/isxb-523t" },
+      "source": {
+        "url": "https://data.wa.gov/education/Report-Card-Graduation-2024-25/isxb-523t",
+        "label": "WA OSPI Report Card, graduation 2024-25 (Data.WA, read 2026-11-23)"
+      },
       "verified": "2026-11-12"
     },
     {
@@ -65,7 +92,10 @@
         "The Bangor Visitor Control Center is at the Trident Main Gate, 1035 Trident Boulevard (360-396-4665), open weekdays 7 a.m. to 3:20 p.m. and closed weekends and holidays, so plan guest visits ahead. Bremerton has its own visitor center; base operator 360-476-3636.",
         "Family members over 10 need a dependent ID card. We couldn't confirm gate hours from an official page, so check with your sponsor or the base before you go."
       ],
-      "source": { "label": "Military OneSource, NB Kitsap motor vehicles", "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/transportation/motor-vehicles" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/transportation/motor-vehicles",
+        "label": "Military OneSource, NB Kitsap motor vehicles"
+      },
       "verified": "2026-11-12"
     },
     {
@@ -76,7 +106,10 @@
         "Hunt Military Communities runs the privatized family housing. Military OneSource counts 1,733 homes: 1,038 at Bangor, 632 at The Landings (formerly Jackson Park, near Naval Hospital Bremerton), 41 at Bremerton and 22 at Keyport (Hunt's own site says 1,100). Your control date is the first thing that sets your wait list place, families in EFMP categories 4 and 5 get priority, and we found no published wait times.",
         "Housing Service Center: Bangor Plaza, 2720 Ohio Street, Silverdale, 360-396-4399, weekdays 7:30 a.m. to 4 p.m. Single E-4 and below with under four years of service live in unaccompanied housing."
       ],
-      "source": { "label": "Military OneSource, NB Kitsap housing", "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/housing/housing" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/housing/housing",
+        "label": "Military OneSource, NB Kitsap housing"
+      },
       "verified": "2026-11-12"
     },
     {
@@ -88,14 +121,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA WA306 (Bremerton)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA WA306 (Bremerton)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "98311", "label": "Bremerton, WA" }
+      "data": {
+        "zip": "98311",
+        "label": "Bremerton, WA"
+      }
     },
     {
       "id": "schools",
@@ -105,25 +144,34 @@
         "There are no DoD schools here. Bangor housing feeds Central Kitsap or North Kitsap schools, The Landings feeds Bremerton or Central Kitsap, and Keyport feeds North Kitsap; Poulsbo and Kingston are North Kitsap. Class of 2025 four-year graduation: Bainbridge Island 95.0%, North Kitsap 89.8%, Peninsula (Gig Harbor) 88.7%, South Kitsap 84.8%, Central Kitsap 84.5%, Bremerton 72.8%; state 82.6%.",
         "A Bremerton mailing address can be in the Central Kitsap district, so confirm the district for any address. School Liaison: 360-340-2824."
       ],
-      "source": { "label": "Military OneSource, NB Kitsap education", "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/education/education" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/education/education",
+        "label": "Military OneSource, NB Kitsap education"
+      },
       "verified": "2026-11-12"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "WA", "city": "Silverdale" }
+      "data": {
+        "city": "Silverdale",
+        "state": "WA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Naval Hospital Bremerton",
         "Care": "Outpatient care and an urgent care clinic (8 a.m. to 4 p.m. daily as of July 2025; call 360-475-4000 to check); no emergency room since 2013 or 2014 and no labor and delivery since spring 2022. It relies on St. Michael Medical Center in Silverdale, which has an ER, for deliveries; branch clinic at Bangor for active duty.",
+        "Hospital": "Naval Hospital Bremerton",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Gig Harbor Now, December 23, 2025", "url": "https://www.gigharbornow.org/?p=48477" },
+      "source": {
+        "url": "https://www.gigharbornow.org/?p=48477",
+        "label": "Gig Harbor Now, December 23, 2025"
+      },
       "verified": "2026-11-12"
     },
     {
@@ -131,29 +179,42 @@
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Commissaries at Bangor (2604 Ohio Street) and Bremerton (120 S. Dewey Street), both open 9 a.m. to 7 p.m. daily",
-        "Exchange": "Navy Exchange (NEX) Kitsap"
+        "Exchange": "Navy Exchange (NEX) Kitsap",
+        "Commissary": "Commissaries at Bangor (2604 Ohio Street) and Bremerton (120 S. Dewey Street), both open 9 a.m. to 7 p.m. daily"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-kitsap/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Base Kitsap: contacts, commissary (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Base Kitsap: check in procedures (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The Kitsap market fits your budget for a home you like.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or you expect to be at sea often.",
           "You want time to learn the peninsula before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The Kitsap market fits your budget for a home you like.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. The Bremerton metro (Kitsap County) typical home value is about 20% below the Seattle metro's ($579,111 against $720,147, Zillow, September 2026), and Kitsap had the tightest supply in the NWMLS area in October 2026. Run your BAH against the rent and home prices above, weigh your tour length and your commute through Gorst, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,42 +223,210 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book Navy Gateway Inns or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on the Bremerton and Bangor sides before you sign anything." },
-          { "title": "Sort your vehicle and base access", "text": "If Washington isn't your legal residence, you can keep your home-state registration, and so can a spouse whose car is registered to you or jointly. If you register in Washington, you may be exempt from excise and regional transit taxes as a registered owner who certifies a home of record elsewhere (Form 420044 and your LES); 2009 and newer cars must meet California emission standards. Buying a car here after 90 days means Washington sales or use tax. Every car used on base must be registered with base Pass and ID." },
-          { "title": "Enroll the kids in school", "text": "Bangor housing feeds Central Kitsap or North Kitsap schools; The Landings feeds Bremerton or Central Kitsap; Keyport feeds North Kitsap. Off base, confirm the district for the exact address. School Liaison: 360-340-2824." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment. Naval Hospital Bremerton has no emergency room and no labor and delivery, so know where St. Michael Medical Center in Silverdale and the nearest civilian ER are." }
+          {
+            "text": "Book Navy Gateway Inns or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your command and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on the Bremerton and Bangor sides before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "If Washington isn't your legal residence, you can keep your home-state registration, and so can a spouse whose car is registered to you or jointly. If you register in Washington, you may be exempt from excise and regional transit taxes as a registered owner who certifies a home of record elsewhere (Form 420044 and your LES); 2009 and newer cars must meet California emission standards. Buying a car here after 90 days means Washington sales or use tax. Every car used on base must be registered with base Pass and ID.",
+            "title": "Sort your vehicle and base access"
+          },
+          {
+            "text": "Bangor housing feeds Central Kitsap or North Kitsap schools; The Landings feeds Bremerton or Central Kitsap; Keyport feeds North Kitsap. Off base, confirm the district for the exact address. School Liaison: 360-340-2824.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment. Naval Hospital Bremerton has no emergency room and no labor and delivery, so know where St. Michael Medical Center in Silverdale and the nearest civilian ER are.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care 1": "School Age Care - Bangor, 2903 Ohio Street, Building 2903, Silverdale, WA 98315",
+        "School Age Care 2": "School Age Care (Jackson Park) - Bremerton, 6180 Snoqualmie Pass Blvd, Bremerton, WA 98312",
+        "About the programs": "The CDCs care for children 6 weeks to 5 years, and after-school care serves ages 5 to 12. More than 100 Child Development Homes in the region, certified by Navy Child Development, care for children up to 12 years, some with part-time, hourly, evening, weekend and deployment care",
+        "Child Development Center 1": "Child Development Center (Jackson Park) - Bremerton, 2564 Cascade Pass blvd, Jackson Park Housing, Bremerton, WA 98312",
+        "Child Development Center 2": "Naval Base Kitsap Bangor, 2902 Ohio Street, Building 2902, Silverdale, WA 98315",
+        "Child Development Center 3": "Naval Base Kitsap Bremerton Infant & Toddler Center, 1141 U. St., Bremerton, WA 98314"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-kitsap/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Naval Base Kitsap child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 2572 Cascades Pass Blvd, Bremerton, WA 98312",
+        "EFMP enrollment": "Naval Hospital Bremerton - EFMP Enrollment, Commanding Officer, HPO 1 Boone Road, Code 015, Bremerton, WA 98312-1898",
+        "EFMP family support": "Exceptional Family Member Program Liaison, Fleet and Family Support Center, 2901 Barbel St, Silverdale, WA"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-kitsap/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-kitsap/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-kitsap/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets are permitted in privatized (PPV) housing with certain limits: register every pet with the community manager and sign a pet addendum before the pet moves in. One small housing area is a pet-free zone. Unaccompanied housing does not accept pets; the Navy Lodge does, with restrictions.",
+        "Pet licenses come from the Kitsap County Humane Society, and some cities have their own licensing. The NBK Veterinary Treatment Facility is at 1004 Tautog Circle, Silverdale."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Naval Base Kitsap shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/housing/housing",
+          "label": "Military OneSource installation directory, Naval Base Kitsap housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/housing/government-housing",
+          "label": "Military OneSource installation directory, Naval Base Kitsap government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-base-kitsap/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Naval Base Kitsap temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-base-kitsap/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Naval Base Kitsap Bangor: 360-396-4399",
+        "School liaison": "School Liaison: 360-340-2824",
+        "Clinic or hospital": "Naval Hospital Bremerton: 360-475-4000",
+        "Family support center": "Fleet and Family Support Center (Blue): 360-396-4115"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-base-kitsap/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's at Naval Base Kitsap?", "a": "Bangor, near Silverdale, works with the submarine community; Bremerton is home to Puget Sound Naval Shipyard; Keyport has the Naval Undersea Warfare Center. Military OneSource counts 15,293 active duty." },
-        { "q": "Bremerton or Bangor?", "a": "Your site decides it: the two main gates are about 20 minutes apart with no traffic. Most base family housing is at Bangor and The Landings, and families living south of Bremerton drive through Gorst, one of the busiest routes in Kitsap County." },
-        { "q": "Where do families live?", "a": "Near Bangor: Silverdale (Central Kitsap schools) and Poulsbo and Kingston (North Kitsap schools). Near the shipyard: Bremerton and Port Orchard (South Kitsap). Bainbridge Island has the highest graduation rate (95.0%) and the highest prices." },
-        { "q": "What is the BAH area?", "a": "Naval Base Kitsap is MHA WA306 (Bremerton). Use the calculator above for your grade." },
-        { "q": "Does Washington tax my military pay?", "a": "No. Washington has no personal income tax today; a 9.9% tax on income over $1 million starts in 2028. Sales tax is 9.2% in Bremerton, Silverdale and Bainbridge Island and 9.3% in Port Orchard and Poulsbo." },
-        { "q": "Is there an emergency room at Naval Hospital Bremerton?", "a": "No. It has an urgent care clinic (8 a.m. to 4 p.m. daily as of July 2025) and hasn't delivered babies since spring 2022. St. Michael Medical Center in Silverdale has an emergency department, and freestanding ERs opened in 2025 in East Bremerton, Bremerton and Port Orchard. In an emergency, call 911." }
+        {
+          "a": "Bangor, near Silverdale, works with the submarine community; Bremerton is home to Puget Sound Naval Shipyard; Keyport has the Naval Undersea Warfare Center. Military OneSource counts 15,293 active duty.",
+          "q": "What's at Naval Base Kitsap?"
+        },
+        {
+          "a": "Your site decides it: the two main gates are about 20 minutes apart with no traffic. Most base family housing is at Bangor and The Landings, and families living south of Bremerton drive through Gorst, one of the busiest routes in Kitsap County.",
+          "q": "Bremerton or Bangor?"
+        },
+        {
+          "a": "Near Bangor: Silverdale (Central Kitsap schools) and Poulsbo and Kingston (North Kitsap schools). Near the shipyard: Bremerton and Port Orchard (South Kitsap). Bainbridge Island has the highest graduation rate (95.0%) and the highest prices.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Naval Base Kitsap is MHA WA306 (Bremerton). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        },
+        {
+          "a": "No. Washington has no personal income tax today; a 9.9% tax on income over $1 million starts in 2028. Sales tax is 9.2% in Bremerton, Silverdale and Bainbridge Island and 9.3% in Port Orchard and Poulsbo.",
+          "q": "Does Washington tax my military pay?"
+        },
+        {
+          "a": "No. It has an urgent care clinic (8 a.m. to 4 p.m. daily as of July 2025) and hasn't delivered babies since spring 2022. St. Michael Medical Center in Silverdale has an emergency department, and freestanding ERs opened in 2025 in East Bremerton, Bremerton and Port Orchard. In an emergency, call 911.",
+          "q": "Is there an emergency room at Naval Hospital Bremerton?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Seattle (by ferry)", "category": "Day trip", "blurb": "Downtown Seattle is a scenic ferry ride from Bremerton or Bainbridge Island.", "maps_query": "Seattle Waterfront, Seattle WA" },
-        { "name": "Olympic National Park", "category": "Outdoors", "blurb": "Rainforests, mountains, and coast on the peninsula to the west.", "maps_query": "Olympic National Park, WA" },
-        { "name": "Poulsbo (Little Norway)", "category": "Food & shopping", "blurb": "A charming Scandinavian-themed waterfront town near Bangor.", "maps_query": "Poulsbo, WA" },
-        { "name": "Puget Sound Navy Museum", "category": "Museum", "blurb": "Naval and shipyard history on the Bremerton waterfront.", "maps_query": "Puget Sound Navy Museum, Bremerton WA" }
-      ]
+        {
+          "name": "Seattle (by ferry)",
+          "blurb": "Downtown Seattle is a scenic ferry ride from Bremerton or Bainbridge Island.",
+          "category": "Day trip",
+          "maps_query": "Seattle Waterfront, Seattle WA"
+        },
+        {
+          "name": "Olympic National Park",
+          "blurb": "Rainforests, mountains, and coast on the peninsula to the west.",
+          "category": "Outdoors",
+          "maps_query": "Olympic National Park, WA"
+        },
+        {
+          "name": "Poulsbo (Little Norway)",
+          "blurb": "A charming Scandinavian-themed waterfront town near Bangor.",
+          "category": "Food & shopping",
+          "maps_query": "Poulsbo, WA"
+        },
+        {
+          "name": "Puget Sound Navy Museum",
+          "blurb": "Naval and shipyard history on the Bremerton waterfront.",
+          "category": "Museum",
+          "maps_query": "Puget Sound Navy Museum, Bremerton WA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

@@ -4,10 +4,15 @@
   "name": "Incirlik Air Base",
   "short_name": "Incirlik",
   "branch": "U.S. Air Force",
-  "states": ["Turkey"],
-  "region": "OCONUS",
+  "states": [
+    "Turkey"
+  ],
   "tagline": "A strategic U.S. and NATO air base in southern Turkey, currently a restricted, unaccompanied tour.",
-  "coords": { "lat": 37.00, "lng": 35.43, "label": "Adana, Turkey" },
+  "coords": {
+    "lat": 37,
+    "lng": 35.43,
+    "label": "Adana, Turkey"
+  },
   "tz": "Europe/Istanbul",
   "last_full_review": "2026-06-26",
   "_note": "True OCONUS (Turkey). 39th Air Base Wing; strategic US/NATO base near Adana. RESTRICTED/UNACCOMPANIED: command-sponsored dependents were ordered to depart in 2016 and the tour has been unaccompanied/restricted since -> unaccompanied pattern: no family housing/OHA/DoDEA/BAH/RentCast/SchoolDigger/rent-buy framed as normal. ACCURACY NOTE: accompanied status could change; guide tells users to confirm current status with the gaining command. Personnel live in on-base quarters. Facts verified from official sources (incirlik.af.mil, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx); current accompanied-status is policy-dependent and may change.",
@@ -17,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Air Force (on a Turkish/NATO base)",
-        "Location": "Near Adana, southern Turkey",
-        "Major unit": "39th Air Base Wing",
-        "Role": "Strategic U.S. and NATO air operations and logistics",
-        "Tour type": "Currently restricted / unaccompanied (confirm current status)",
-        "Note": "Command-sponsored dependents were ordered to depart in 2016"
+        "Branch": "U.S. Air Force",
+        "Major units": "Explosive Ordnance Disposal (EOD), 39th ABW Civil Engineer Squadron, 39th Mission Support Group, 39th Air Base Wing, 39th Communications Squadron (39 CS), 39th Comptroller Squadron (39 CPTS)",
+        "Directory address": "Bldg 833 Incirlik Turkey 09824"
       },
-      "source": { "label": "Incirlik AB (official)", "url": "https://www.incirlik.af.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/incirlik-ab",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Incirlik AB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/incirlik-ab/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Incirlik AB: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Incirlik Air Base, home of the 39th Air Base Wing, is a strategic U.S. and NATO air base in southern Turkey near Adana, long important for regional operations and logistics.",
         "Since 2016, command-sponsored dependents have not been authorized, making it a restricted, unaccompanied tour. Policy can change, so confirm the current accompanied status with your gaining command before you plan."
       ],
-      "source": { "label": "Incirlik AB (official)", "url": "https://www.incirlik.af.mil/" },
+      "source": {
+        "url": "https://www.incirlik.af.mil/",
+        "label": "Incirlik AB (official)"
+      },
       "verified": "2026-06-26"
     },
     {
@@ -43,115 +57,253 @@
       "title": "A Restricted, Unaccompanied Tour",
       "type": "killer",
       "data": {
-        "subtitle": "As of now, Incirlik is a restricted, unaccompanied tour: families do not relocate here, and personnel live on base. The most important step is confirming the current status, which is policy-dependent.",
         "intro": [
           "Command-sponsored dependents were ordered to depart in 2016, and the tour has been unaccompanied/restricted since. So there's no family housing, OHA, BAH, or DoDEA school in the usual sense.",
           "Because this status is policy-dependent and could change, the first thing to do is confirm the current accompanied status and any movement restrictions with your gaining command."
         ],
+        "subtitle": "As of now, Incirlik is a restricted, unaccompanied tour: families do not relocate here, and personnel live on base. The most important step is confirming the current status, which is policy-dependent.",
         "recommendations": [
-          { "who": "Confirm current status first", "advice": "Accompanied status at Incirlik is policy-driven; verify with your gaining command before making any family plans." },
-          { "who": "Expect on-base quarters", "advice": "Personnel live in on-base quarters; plan for an unaccompanied tour." },
-          { "who": "Plan the family separation", "advice": "Sort out where your family lives during the tour and your finances and communication plan early." },
-          { "who": "Confirm your allowances", "advice": "Unaccompanied/restricted tours have their own pay and allowance rules; verify everything with finance." }
+          {
+            "who": "Confirm current status first",
+            "advice": "Accompanied status at Incirlik is policy-driven; verify with your gaining command before making any family plans."
+          },
+          {
+            "who": "Expect on-base quarters",
+            "advice": "Personnel live in on-base quarters; plan for an unaccompanied tour."
+          },
+          {
+            "who": "Plan the family separation",
+            "advice": "Sort out where your family lives during the tour and your finances and communication plan early."
+          },
+          {
+            "who": "Confirm your allowances",
+            "advice": "Unaccompanied/restricted tours have their own pay and allowance rules; verify everything with finance."
+          }
         ]
       },
-      "source": { "label": "Incirlik AB (official)", "url": "https://www.incirlik.af.mil/" },
+      "source": {
+        "url": "https://www.incirlik.af.mil/",
+        "label": "Incirlik AB (official)"
+      },
       "verified": "2026-06-26"
     },
     {
       "id": "gates",
       "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Incirlik is a Turkish/NATO base hosting U.S. forces, with a heightened security posture and access controlled by both U.S. and host-nation rules.",
-        "Requirements and any movement restrictions change with conditions, so coordinate everything through your command before you travel."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Incirlik AB (official)", "url": "https://www.incirlik.af.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://www.incirlik.af.mil/",
+        "label": "Incirlik AB (official)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing (On-Base Quarters)",
       "type": "prose",
       "data": [
-        "As an unaccompanied/restricted tour, personnel live in on-base quarters; there is no command-sponsored family housing.",
-        "Your unit handles your quarters assignment on arrival; confirm current arrangements and any policy changes through your sponsor and the base."
+        "Housing office: Incirlik Housing Office, 833 E Street, Incirlik Air Base, Incirlik Turkey 09824 (011-90-322-316-6232)."
       ],
-      "source": { "label": "Incirlik AB (official)", "url": "https://www.incirlik.af.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=incirlik-ab/program-service=8",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Incirlik AB: contacts, housing office (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": [
-        "Because Incirlik is currently a restricted, unaccompanied tour, dependents do not relocate here. (A DoDEA school operated here when the base was accompanied; confirm the current status with your command.)",
-        "If you have school-age children, they remain at your designated location during the tour; coordinate schooling there."
+        "Before you move, ask your sponsor and the installation which schools your children can attend."
       ],
-      "source": { "label": "Incirlik AB (official)", "url": "https://www.incirlik.af.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://www.incirlik.af.mil/",
+        "label": "Incirlik AB (official)"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "On-base medical clinic (39th Medical Group)",
-        "Care": "Primary and urgent care for the assigned population; complex cases are referred/evacuated (e.g., to Landstuhl)",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "Family Practice Clinic, 39 MDG Bldg 865, Unit 7095 Box 185, Incirlik Turkey 09824 (011-90-322-316-6666)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "Incirlik AB (official)", "url": "https://www.incirlik.af.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=incirlik-ab/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Incirlik AB: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Incirlik Commissary (DeCA)",
-        "Exchange": "Incirlik Exchange (AAFES / BX)"
+        "Exchange": "Incirlik Exchange (AAFES / BX)",
+        "Commissary": "Incirlik Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/incirlik-ab",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Incirlik AB: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (Remote/Restricted Tour)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["A restricted, unaccompanied tour has its own checklist. Confirm the current status first, then focus on on-base in-processing and the home front."],
+        "intro": [
+          "A restricted, unaccompanied tour has its own checklist. Confirm the current status first, then focus on on-base in-processing and the home front."
+        ],
         "steps": [
-          { "title": "Confirm current accompanied status", "text": "Incirlik's status is policy-dependent; verify with your gaining command before making any family plans." },
-          { "title": "Coordinate travel with your command", "text": "Travel and reporting are tightly coordinated under a heightened security posture; confirm your itinerary and entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, update DEERS, and get the required ID and logistics cards." },
-          { "title": "Get your quarters set up", "text": "Coordinate your on-base quarters with your unit; this is your home for the tour." },
-          { "title": "Square away the home front", "text": "Confirm where your family lives during the tour, sort finances, allotments, powers of attorney, and a communication plan." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program; complex care is referred or evacuated, so understand the process." }
+          {
+            "text": "Incirlik's status is policy-dependent; verify with your gaining command before making any family plans.",
+            "title": "Confirm current accompanied status"
+          },
+          {
+            "text": "Travel and reporting are tightly coordinated under a heightened security posture; confirm your itinerary and entitlements.",
+            "title": "Coordinate travel with your command"
+          },
+          {
+            "text": "Report to your unit and finance, update DEERS, and get the required ID and logistics cards.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Coordinate your on-base quarters with your unit; this is your home for the tour.",
+            "title": "Get your quarters set up"
+          },
+          {
+            "text": "Confirm where your family lives during the tour, sort finances, allotments, powers of attorney, and a communication plan.",
+            "title": "Square away the home front"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program; complex care is referred or evacuated, so understand the process.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Turkiye's Ministry of Agriculture and Forestry requires a dog or cat entering the country to have a readable ISO microchip (or a clearly legible tattoo) and a rabies vaccination given after the microchip. A rabies antibody test, at a laboratory approved by the European Union for rabies, on a blood sample taken at least 30 days after the last rabies vaccination, must show at least 0.5 IU/ml, and the pet may enter no earlier than 3 months after that blood sample. The pet also needs a veterinary health certificate issued by the exporting country's authority and a pet passport or identity document. A traveler may bring at most two animals, each with its own documents.",
+        "On Incirlik, the 39th Air Base Wing pet policy lets residents of single-occupancy homes keep up to two pets, after notifying 39 CES Housing Management; residents of double-occupancy homes and dormitories may not keep pets. The directory lists Veterinary Services at 912 B Street, Incirlik Air Base."
+      ],
+      "source": {
+        "url": "https://vskn.tarimorman.gov.tr/trabzon/Duyuru/14/Turkiye-%E2%80%98ye-Kedi-Kopek-Girisi-Icin-Gerekli-Sartlar",
+        "label": "Turkish Ministry of Agriculture and Forestry, Trabzon veterinary border control: conditions for bringing cats and dogs into Turkiye (2025-05-16)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/incirlik-ab/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Incirlik temporary housing (39th ABW pet policy)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=incirlik-ab/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Incirlik Housing Office: 011-90-322-316-6232",
+        "School liaison": "School Liaison: 011-90-322-316-6646",
+        "Clinic or hospital": "Family Practice Clinic: 011-90-322-316-6666",
+        "Family support center": "Military and Family Readiness Center: 011-90-322-316-6755",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing-Military Personnel Flight (Customer Service): 011-90-322-316-6771"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=incirlik-ab/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Can my family come to Incirlik?", "a": "Currently no. Command-sponsored dependents were ordered to depart in 2016 and the tour has been unaccompanied/restricted since. This is policy-dependent, so confirm the current status with your gaining command." },
-        { "q": "Do I get BAH or OHA?", "a": "As an unaccompanied/restricted tour, the usual family housing allowances don't apply the same way. Confirm your specific pay and allowances (and any continued BAH for family back home) with finance." },
-        { "q": "Where do I live?", "a": "In on-base quarters. The unit handles your assignment when you arrive." },
-        { "q": "Could the status change?", "a": "Yes. Accompanied status is policy-driven and has changed before, so always verify the current situation with your command." }
+        {
+          "a": "Currently no. Command-sponsored dependents were ordered to depart in 2016 and the tour has been unaccompanied/restricted since. This is policy-dependent, so confirm the current status with your gaining command.",
+          "q": "Can my family come to Incirlik?"
+        },
+        {
+          "a": "As an unaccompanied/restricted tour, the usual family housing allowances don't apply the same way. Confirm your specific pay and allowances (and any continued BAH for family back home) with finance.",
+          "q": "Do I get BAH or OHA?"
+        },
+        {
+          "a": "In on-base quarters. The unit handles your assignment when you arrive.",
+          "q": "Where do I live?"
+        },
+        {
+          "a": "Yes. Accompanied status is policy-driven and has changed before, so always verify the current situation with your command.",
+          "q": "Could the status change?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "On-Base & Around",
       "type": "places_live",
-      "note": "Off-base movement may be restricted by the security posture; this is area context, not travel guidance.",
       "picks": [
-        { "name": "Base MWR & community", "category": "Morale", "blurb": "On-base recreation and morale programs anchor the tour.", "maps_query": "Incirlik Air Base" },
-        { "name": "Adana", "category": "In town", "blurb": "The nearby southern Turkish city (access subject to force-protection rules).", "maps_query": "Adana, Turkey" },
-        { "name": "Mediterranean coast", "category": "Nature", "blurb": "Turkey's southern Mediterranean shoreline lies to the south.", "maps_query": "Mediterranean coast, Adana Turkey" },
-        { "name": "Regional history", "category": "History", "blurb": "Southern Turkey is rich in ancient sites (access permitting).", "maps_query": "Adana region historic sites, Turkey" }
-      ]
+        {
+          "name": "Base MWR & community",
+          "blurb": "On-base recreation and morale programs anchor the tour.",
+          "category": "Morale",
+          "maps_query": "Incirlik Air Base"
+        },
+        {
+          "name": "Adana",
+          "blurb": "The nearby southern Turkish city (access subject to force-protection rules).",
+          "category": "In town",
+          "maps_query": "Adana, Turkey"
+        },
+        {
+          "name": "Mediterranean coast",
+          "blurb": "Turkey's southern Mediterranean shoreline lies to the south.",
+          "category": "Nature",
+          "maps_query": "Mediterranean coast, Adana Turkey"
+        },
+        {
+          "name": "Regional history",
+          "blurb": "Southern Turkey is rich in ancient sites (access permitting).",
+          "category": "History",
+          "maps_query": "Adana region historic sites, Turkey"
+        }
+      ],
+      "note": "Off-base movement may be restricted by the security posture; this is area context, not travel guidance."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

@@ -13,7 +13,6 @@
     "lng": -80.4225,
     "label": "Miami, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "FL061"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-miami-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-miami-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Miami Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,135 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The battalion covers South Florida and Puerto Rico, and the directory says the cost of living is high in both and advises arriving with savings for deposits. Soldiers in the Miami area can use the USAG Miami Housing Office (9301 NW 33rd Street, B1011, Doral); soldiers in Puerto Rico, the housing office at Fort Buchanan. Both can also use the Leased Government Housing program.",
+        "The battalion's own facilities office is BN S-4 Facilities, USA Recruiting Battalion Miami, 8200 NW 41st, Suite 125, Doral, FL 33166."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-miami-battalion",
+        "label": "Military OneSource installation directory, Miami Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Florida": "Military treatment facilities: the SOUTHCOM clinic in Doral and Patrick AFB",
+        "Puerto Rico": "Military treatment facility: Fort Buchanan",
+        "TRICARE region": "Florida: East (tricare.mil lists Florida in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-miami-battalion",
+        "label": "Military OneSource installation directory, Miami Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Florida": "Nearest exchange: Homestead Air Reserve Base (the directory says so)",
+        "Puerto Rico exchange": "AAFES, South Terminal Road, Fort Buchanan, PR 00934",
+        "Puerto Rico commissary": "DeCA Commissary, South Terminal Road, Bldg. 689, Fort Buchanan, PR"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-miami-battalion",
+        "label": "Military OneSource installation directory, Miami Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Puerto Rico": "Child Development Center/School Age Services, Constitution Ave, Bldg 136, Fort Buchanan",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Puerto Rico EFMP": "EFMP enrollment (medical), Davis St., Bldg 228, and EFMP family support at Army Community Service, Building 225 Davis St., Fort Buchanan (Guaynabo, PR)",
+        "Miami school liaison": "School Liaison Officer, USAG Miami, Suite E2111"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 305-437-2000",
+        "School liaison": "School Liaison: 305-437-2633",
+        "Visitor center": "Military Personnel Division in-processing, Fort Buchanan, PR: 787-707-3938",
+        "Family support center": "Soldier & Family Assistance Program Manager (SFAPM): 305-403-8411",
+        "ID card office (DEERS / RAPIDS)": "ID DEERS Office: 305-437-0900"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-miami-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +176,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL061",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL061"
       }
     },
     {
@@ -67,16 +194,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Miami"
+        "city": "Miami",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

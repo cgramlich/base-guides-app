@@ -13,7 +13,6 @@
     "lng": -76.2678,
     "label": "Chesapeake, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,211 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 793 active duty military.",
         "Branch": "U.S. Navy",
         "Location": "Chesapeake, VA",
-        "Housing allowance area": "VA298",
-        "Size": "The official directory says it 793 active duty military."
+        "Housing allowance area": "VA298"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Hampton Roads Northwest Annex: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-hampton-roads-northwest-annex",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Hampton Roads Northwest Annex: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "If you are reporting to a command, go straight on Relay Rd. to the main gate; security personnel will direct you. There is no quarterdeck at Northwest Annex: check in with your gaining command, or call the NSA Hampton Roads command duty officer after hours.",
+        "There is no base transportation; taxis and ride services are available outside the gate. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-hampton-roads-northwest-annex",
+        "label": "Military OneSource installation directory, NSA Hampton Roads Northwest Annex in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Northwest Annex check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Hampton Roads military families and eligible single members with dependents may live in privatized (public-private venture) housing around the region, managed with Liberty Military Housing. Every member reporting to Hampton Roads, married or single, must report to the Regional Housing Office (Navy Housing Service Center, Building SDA 337, 7924 14th Street, Norfolk) before signing a lease or rental agreement.",
+        "With PCS orders, send a copy of your orders, your Page 2 and DD Form 1746 to the Regional Housing Office; a spouse applying needs a specific power of attorney. Waits depend on rank, application date and bedroom entitlement.",
+        "Single members: E-4 over 4 years may live in town on BAH; single enlisted members with at least six months left may move into the region's privatized barracks on a six-month lease. Northwest Annex has Combined Bachelor Housing in Building 351, 1311 NW Blvd., and a 33-room Navy Inn."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex/housing/government-housing",
+        "label": "Military OneSource installation directory, Northwest Annex government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex/housing/housing",
+          "label": "Military OneSource installation directory, Northwest Annex housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Northwest Annex Branch Health Clinic, 1317 Ballahack Rd., Suite 100, Chesapeake; dental for the annex is covered by the Boone Clinic",
+        "Emergency": "Branch clinics cannot handle life-threatening emergencies. Naval Medical Center Portsmouth has the only military emergency room on the south side of Hampton Roads; otherwise go to the nearest civilian hospital",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex/health/health-care",
+        "label": "Military OneSource installation directory, Northwest Annex health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "The directory lists no commissary at the annex",
+        "Exchange and shoppette": "Navy Exchange - Northwest, Building 396, 1315 Ballahack Road (the directory lists it as the shoppette too)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Center": "Before and after school care, and summer, spring and winter camps",
+        "Child Development Center": "Building 383, 4504 Relay Rd.: full and part day care for children 6 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Northwest Annex child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP liaison": "Fleet and Family Support Center Northwest, Building 374, 4504 Relay Road (between the chapel and the CDC)",
+        "School liaison": "NSA School Liaison, Building 272, 1099 Holcomb Road, Portsmouth",
+        "EFMP enrollment": "Naval Branch Health Clinic, 1317 Ballahack Road, Suite 100"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Government housing allows at most two pets, dogs or cats. Chows, Doberman Pinschers, Presa Canarios, Pit Bulls, Rottweilers, wolf hybrids and their mixes are not permitted, nor barnyard or exotic pets; homes without a fenced back yard need the housing office's permission first.",
+        "Hampton Roads cities require a dog license with a current rabies certificate. The nearest military veterinary clinic listed is Norfolk Branch Veterinary Services, Building U-239, 1100 Tower Street, Norfolk."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex/housing/government-housing",
+        "label": "Military OneSource installation directory, Northwest Annex government housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-hampton-roads-northwest-annex/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Northwest Annex shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Navy Housing Service Center: 757-445-2832",
+        "School liaison": "School Liaison: 757-421-8770",
+        "Clinic or hospital": "Medical Clinic - Northwest: 757-953-6250",
+        "Family support center": "Fleet and Family Support Center - Northwest Annex: 757-421-8770",
+        "ID card office (DEERS / RAPIDS)": "Personnel Support (PSD): Oceana - CAC Card: 757-433-2184"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-hampton-roads-northwest-annex/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +236,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA298",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA298"
       }
     },
     {
@@ -68,16 +254,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Chesapeake"
+        "city": "Chesapeake",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

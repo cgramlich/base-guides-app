@@ -13,7 +13,6 @@
     "lng": -121.2047,
     "label": "Rancho Cordova, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "CA034"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-us-army-recruiting-battalion-northern-california"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-us-army-recruiting-battalion-northern-california",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Northern California: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,74 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says all of the battalion's recruiting stations are in high-cost areas and the Family Leased Housing program is highly recommended. Do not sign a rental agreement before you have in-processed at the battalion. There is no temporary lodging; ask the nearest military installation about temporary lodging, or use local hotels."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-us-army-recruiting-battalion-northern-california",
+        "label": "Military OneSource installation directory, Northern California Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usard-us-army-recruiting-battalion-northern-california/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Northern California Recruiting Battalion temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "West (tricare.mil lists California and Nevada in the West Region)",
+        "Military clinics the directory lists": "David Grant Medical Center, 101 Bodin Circle, Travis AFB, CA; 9th Medical Group, Beale AFB, CA; Naval Branch Health Clinic, NAS Fallon, NV"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-us-army-recruiting-battalion-northern-california/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP overseas screening": "Army Overseas Screening - EFMP, Presidio of Monterey Army Health Clinic, 473 Cabrillo Street, Bldg. 422, Presidio of Monterey, CA"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-us-army-recruiting-battalion-northern-california/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Clinic or hospital": "David Grant Medical Center, Travis AFB, central appointments: 707-423-3000",
+        "Family support center": "Soldier and Family Assistance (SFA) Program Manager: 916-853-1358"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-us-army-recruiting-battalion-northern-california/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +115,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA034",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA034"
       }
     },
     {
@@ -67,16 +133,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Rancho Cordova"
+        "city": "Rancho Cordova",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

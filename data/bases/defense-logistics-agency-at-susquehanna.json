@@ -13,7 +13,6 @@
     "lng": -76.8544,
     "label": "New Cumberland, PA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,169 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 5,632 DoD employees and contractors; 54 military.",
         "Branch": "Defense Logistics Agency",
         "Location": "New Cumberland, PA",
-        "Housing allowance area": "PA247",
-        "Size": "The official directory says it 5,632 DoD employees and contractors; 54 military."
+        "Housing allowance area": "PA247"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Defense Logistics Agency at Susquehanna: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-logistics-agency-at-susquehanna",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Defense Logistics Agency at Susquehanna: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Gate 3, off Old Depot Road, is the main entrance and the directory says it is open 24 hours, 7 days a week. All visitors, employees and military must enter at Gate 3, and identification is required. All trucks use the Truck Gate, Gate 4, on Old York Road.",
+        "At the front gate (Post 3, Employee Gate), contact the point of contact assigned as your sponsor; there is no taxi service on the installation. The directory lists the Visitor Center at 2021 Mission Drive and Pass and ID at 2001 Mission Drive, New Cumberland. ID card applicants need two original, unexpired identity documents from the DoD list. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-logistics-agency-at-susquehanna",
+        "label": "Military OneSource installation directory, Defense Logistics Agency at Susquehanna in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-logistics-agency-at-susquehanna/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-logistics-agency-at-susquehanna/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Defense Logistics Agency at Susquehanna check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no housing on the installation and it no longer has a housing office. There is no temporary lodging either; several hotels within three miles offer a military or government discount and long-term stays, and accept pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna/housing/housing",
+        "label": "Military OneSource installation directory, Defense Logistics Agency at Susquehanna housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Defense Logistics Agency at Susquehanna temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Fillmore U.S. Army Health Clinic, Building 400, G Ave.: military sick call by appointment, and occupational health for federal civilian employees",
+        "Dental": "None on the installation; the nearest military dental facility is at Carlisle Barracks",
+        "Emergencies": "The base fire department ambulance takes military members and their dependents to an area hospital",
+        "TRICARE region": "East (tricare.mil lists Pennsylvania in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna/health/health-care",
+        "label": "Military OneSource installation directory, Defense Logistics Agency at Susquehanna health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "The directory's commissary contact for Susquehanna is the Carlisle Barracks commissary, 851 Sumner Road, Carlisle, PA 17013"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=defense-logistics-agency-at-susquehanna/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Same building: kindergarten through 5th grade, with in-service and holiday care",
+        "Child Development Center": "Building 255, 5255 J Avenue, on the installation: ages 6 weeks through 5 years (not in kindergarten), for active duty, DoD civilians and contractors working there; space available, with a waiting list"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Defense Logistics Agency at Susquehanna child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-logistics-agency-at-susquehanna/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-logistics-agency-at-susquehanna/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Most kennels require a current shot record and your driver's license; consult kennels in the Harrisburg area. The directory lists no veterinary clinic on the installation."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-logistics-agency-at-susquehanna/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Defense Logistics Agency at Susquehanna shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Visitor center": "Visitor Center: 717-770-5653",
+        "Family support center": "Family Services Center: 717-770-4624",
+        "ID card office (DEERS / RAPIDS)": "Pass and ID: 717-770-4910"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=defense-logistics-agency-at-susquehanna/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +194,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA PA247",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA PA247"
       }
     },
     {
@@ -68,16 +212,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "PA",
-        "city": "New Cumberland"
+        "city": "New Cumberland",
+        "state": "PA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

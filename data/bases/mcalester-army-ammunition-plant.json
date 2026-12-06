@@ -13,7 +13,6 @@
     "lng": -95.7867,
     "label": "McAlester, OK"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,190 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 1,768 personnel and one active-duty member.",
         "Branch": "U.S. Army",
         "Location": "McAlester, OK",
-        "Housing allowance area": "ZZ670",
-        "Size": "The official directory says it 1,768 personnel and one active-duty member."
+        "Housing allowance area": "ZZ670"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant",
+        "label": "MilitaryINSTALLATIONS (Defense Department), McAlester Army Ammunition Plant: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/mcalester-army-ammunition-plant",
+          "label": "MilitaryINSTALLATIONS (Defense Department), McAlester Army Ammunition Plant: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The front gate is open 24/7. Report to the Pass and Tag Office at the front gate (Building 31); visitors park in the lot on the northeast side of Building 31 before going through the gate. Bring a REAL ID driver's license or military ID. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, McAlester AAP check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/mcalester-army-ammunition-plant",
+          "label": "Military OneSource installation directory, McAlester AAP in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says McAlester Army Ammunition Plant has no housing units on the installation. The Housing Office is at 1 C Tree Road, Building 419. For temporary stays, MWR rents a limited number of cabins on the plant, and there are motels in McAlester, about 8 miles north."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant/housing/housing",
+        "label": "Military OneSource installation directory, McAlester AAP housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant/housing/government-housing",
+          "label": "Military OneSource installation directory, McAlester AAP government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant/housing/temporary-housing",
+          "label": "Military OneSource installation directory, McAlester AAP temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcalester-army-ammunition-plant/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On the plant": "Occupational clinic: limited outpatient care for active-duty members on work orders at MCAAP, and occupational health and first aid for civilian employees",
+        "Parent clinic": "The clinic is under Reynolds Army Health Clinic, Fort Sill, Lawton, Oklahoma",
+        "TRICARE region": "West (tricare.mil lists Oklahoma in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant/health/health-care",
+        "label": "Military OneSource installation directory, McAlester AAP health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Army and Air Force Exchange Service (AAFES), 1 C Tree Road, Bldg. 3, McAlester, OK 74501 (the directory lists no commissary)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcalester-army-ammunition-plant/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Who may use it": "Active duty, DoD civilians, reservists on duty, DoD contractor employees and others as space allows",
+        "School Age Care": "Bldg. 560: before and after school program",
+        "Family Child Care": "No FCC homes on the plant at this time",
+        "Child Development Center": "MCAAP CYS, 1 C Tree Road, Bldg. 559: full-day care for children 6 weeks to 5 years; part-time and hourly care as space allows; NAEYC accredited since 1993"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, McAlester AAP child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcalester-army-ammunition-plant/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcalester-army-ammunition-plant/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 1 C Tree Road, Bldg. 559",
+        "EFMP family support": "EFMP Family Support, Army Community Service, 1 C Tree Rd, Building 31"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcalester-army-ammunition-plant/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcalester-army-ammunition-plant/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets may not run loose anywhere on the plant and must be leashed. There is no pet boarding on McAlester AAP. Oklahoma has no quarantine for pets arriving, but a pet that bites a person is quarantined for 10 days."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcalester-army-ammunition-plant/moving/shipping-pets",
+        "label": "Military OneSource installation directory, McAlester AAP shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Government Housing: 918-420-6480",
+        "School liaison": "School Liaison: 918-420-6274",
+        "Family support center": "Family Center: 918-420-6271",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 918-420-6375"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcalester-army-ammunition-plant/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +215,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA ZZ670",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ZZ670"
       }
     },
     {
@@ -68,16 +233,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OK",
-        "city": "McAlester"
+        "city": "McAlester",
+        "state": "OK"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

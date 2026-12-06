@@ -13,7 +13,6 @@
     "lng": -94.7693,
     "label": "Galveston, TX"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,119 @@
         "Housing allowance area": "TX282"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/ucsg-galveston"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/ucsg-galveston",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USCG Base Galveston: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Base Galveston's area housing office is the New Orleans Housing Branch at Base New Orleans. Its page says it runs 38 Coast Guard-owned homes across the Florida Panhandle, Texas and Louisiana and provides leased housing for qualified members, and it lists a Galveston housing assistant among its staff."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-New-Orleans/Personnel-Support/Housing/",
+        "label": "Coast Guard Base New Orleans, Personnel Support, Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "West (tricare.mil lists Texas in the West Region)",
+        "Health, Safety and Work-Life": "The directory says Base Galveston's Health, Safety and Work-Life department is not on Galveston Island but in the Sector Houston/Galveston building at Ellington Field, 13411 Hillard St., Houston, TX 77034."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/ucsg-galveston",
+        "label": "Military OneSource installation directory, USCG Base Galveston, installation details"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in? (last updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "prose",
+      "data": [
+        "MilitaryChildCare.com (https://militarychildcare.com) lists nine Coast Guard child development centers: the Coast Guard Academy, Base Borinquen, Base Cape Cod, Base National Capital Region, Base San Juan, Base Alameda, Base Kodiak, Training Center Cape May and Training Center Petaluma. None of them is at Base Galveston.",
+        "For care off base, Coast Guard members on active duty, and reservists on active-duty orders of 180 days or more, can request Military Child Care in Your Neighborhood (MCCYN) fee assistance, which pays part of the cost of an approved community provider. Request it through MilitaryChildCare.com (https://militarychildcare.com)."
+      ],
+      "source": {
+        "url": "https://public.militarychildcare.csd.disa.mil/mcc-central/mcchome/coast-guard-child-care",
+        "label": "MilitaryChildCare.com (Department of Defense), Coast Guard Child Care"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "prose",
+      "data": [
+        "The Coast Guard Special Needs Program contact list (February 9, 2026) assigns Texas to the Family Resource Specialist of the Health, Safety and Work-Life Regional Practice detachment New Orleans, 1790 Saturn Blvd, Admin Building 1, New Orleans.",
+        "On that list the Family Resource Specialist post for this area is vacant. Ask your command or the regional practice who covers it now.",
+        "Ask that office about enrolling a family member with special needs before your move."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Portals/10/CG-1/cg111/docs/pdf/Special%20Needs%20Contact%209%20Feb%202026.pdf",
+        "label": "Coast Guard Workforce and Family Services (CG-WFS), Special Needs Program points of contact (list dated February 9, 2026)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Galveston housing assistant (Base New Orleans housing branch)": "(210) 275-5089"
+      },
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-New-Orleans/Personnel-Support/Housing/",
+        "label": "Coast Guard Base New Orleans, Housing (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory gives no gate or visitor pass rules for Base Galveston. It says newcomers check in, during and after duty hours, at the Base Galveston Administration and Command Building, the northernmost building at Base Galveston on Galveston Island; after hours, call the Base Officer of the Day. Your sponsor or the Officer of the Day is the check-in contact. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/ucsg-galveston/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, USCG Base Galveston check-in procedures"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "CGX Galveston (Coast Guard Exchange), 3000 Fort Point Road, Galveston, TX 77550"
+      },
+      "source": {
+        "url": "https://www.shopcgx.com/pages/locations",
+        "label": "Coast Guard Exchange (CGX), store locations"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +149,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA TX282",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX282"
       }
     },
     {
@@ -67,16 +167,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TX",
-        "city": "Galveston"
+        "city": "Galveston",
+        "state": "TX"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

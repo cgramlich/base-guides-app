@@ -4,10 +4,15 @@
   "name": "Schofield Barracks",
   "short_name": "Schofield",
   "branch": "U.S. Army",
-  "states": ["HI"],
-  "region": "OCONUS",
+  "states": [
+    "HI"
+  ],
   "tagline": "Home of the 25th Infantry Division, the 'Tropic Lightning' division, in the heart of Oahu.",
-  "coords": { "lat": 21.49, "lng": -158.06, "label": "Wahiawa, HI (central Oahu)" },
+  "coords": {
+    "lat": 21.49,
+    "lng": -158.06,
+    "label": "Wahiawa, HI (central Oahu)"
+  },
   "tz": "Pacific/Honolulu",
   "last_full_review": "2026-11-10",
   "_note": "Army Hawaii (USAG Hawaii), central Oahu. Marked OCONUS (Hawaii PCS is an overseas-style move) but BAH-rated: MHA HI408 (Honolulu County). Facts verified from official sources (home.army.mil/hawaii, islandpalmcommunities.com, tripler.tricare.mil, DeCA/AAFES, Wikipedia for corroborated headline facts). Housing via Island Palm Communities (a Centinel community since Lendlease sold its military housing business; re-verified 2026-11-10). No DoDEA in Hawaii (Hawaii State DOE). Medium-confidence flags: base coords (approx), representative off-base ZIP 96789 (Mililani).",
@@ -17,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Army (USAG Hawaii)",
-        "Location": "Central Oahu, HI (near Wahiawa)",
-        "Signature unit": "25th Infantry Division (Tropic Lightning)",
-        "Also part of": "U.S. Army Garrison Hawaii (with Wheeler, Fort Shafter)",
-        "Established": "1908; largest Army installation in Hawaii",
-        "Region": "Hawaii (OCONUS PCS, BAH-rated)"
+        "Branch": "U.S. Army",
+        "Major units": "8th Theater Sustainment Command, Intelligence and Security Command, 25th Infantry Division, U.S. Army Pacific",
+        "Directory address": "310 Brannon Ave, Bldg 690, Wahiawa HI 96786-3730"
       },
-      "source": { "label": "U.S. Army Garrison Hawaii (official)", "url": "https://home.army.mil/hawaii/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/schofield-barracks-fort-shafter",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Hawaii: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/schofield-barracks-fort-shafter/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Hawaii: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,27 +46,58 @@
         "Schofield Barracks, established in 1908 next to Wahiawa, is the largest Army post in Hawaii and the place where the 25th Infantry Division, the 'Tropic Lightning' division, was formed in 1941. It sits on the central plateau of Oahu.",
         "It is part of U.S. Army Garrison Hawaii, headquartered at neighboring Wheeler Army Airfield, which also includes Fort Shafter (the Army's Pacific headquarters) and several smaller posts across the island."
       ],
-      "source": { "label": "National Archives (2021); army.mil 25th ID history; Move With Aloha (Feb 2026)", "url": "https://home.army.mil/hawaii/about" },
+      "source": {
+        "url": "https://home.army.mil/hawaii/about",
+        "label": "National Archives (2021); army.mil 25th ID history; Move With Aloha (Feb 2026)"
+      },
       "verified": "2026-11-10"
+    },
+    {
+      "id": "pohakuloa",
+      "title": "Pohakuloa Training Area",
+      "type": "prose",
+      "data": [
+        "The Army also has the Pohakuloa Training Area in Hawaii County, on the Island of Hawaii. The Defense Department's Base Structure Report (data as of 30 September 2014) lists it with 131,805 acres and names Hilo as the nearest city. MilSpo Living has a short guide to it."
+      ],
+      "source": {
+        "url": "https://webarchive.library.unt.edu/web/20170214183754id_/http://www.acq.osd.mil/eie/Downloads/BSI/Base%20Structure%20Report%20FY15.pdf",
+        "label": "DoD Base Structure Report, Fiscal Year 2015 Baseline, data as of 30 September 2014 (copy archived by UNT Libraries; the original acq.osd.mil address no longer answers)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "island_decision",
       "title": "An Island Assignment: Central Oahu Army Life",
       "type": "killer",
       "data": {
-        "subtitle": "Hawaii is paradise and a logistical puzzle. BAH is high but the cost of living is higher, and from Schofield's central-Oahu perch the commute and climate trade-offs differ from the town-side bases.",
         "intro": [
           "A Hawaii tour is a true OCONUS-style move even though it's a U.S. state: household goods ship by sea, you usually bring one vehicle at government expense, and imported goods cost more. On-base housing is often the best value against high island rents.",
           "Schofield sits on the cooler, wetter central plateau: Wheeler averages 42.5 inches of rain a year, against 24.7 at the Honolulu airport. Wahiawa is about 9 minutes from the middle of the post and Mililani about 11 to 12 with no traffic, while Pearl Harbor's Nimitz Gate is about 28 and Tripler about 31. In Hawaii your street address also sets your children's school, with no school choice, so pick the neighborhood with the school in mind."
         ],
+        "subtitle": "Hawaii is paradise and a logistical puzzle. BAH is high but the cost of living is higher, and from Schofield's central-Oahu perch the commute and climate trade-offs differ from the town-side bases.",
         "recommendations": [
-          { "who": "Best value: on base", "advice": "Island Palm Communities, a Centinel community formed in partnership with the Army, runs the Army's Oahu housing. Rent is set from your BAH (some homes carry a special rate) with utilities included. Report to the Army housing office soon after you arrive, even if you plan to live off post: the Army's guide allows 7 workdays, and Military OneSource says five days." },
-          { "who": "Close and family-friendly", "advice": "Wahiawa (about 9 minutes) and Mililani (about 11 to 12) are the closest towns. Mililani addresses are in the Mililani school complex; for a Wahiawa address, confirm the assigned school." },
-          { "who": "Plan the logistics early", "advice": "Arrange your one-vehicle shipment, expect a sea shipment for household goods, and budget for a higher cost of living than the BAH suggests." },
-          { "who": "Know your gate", "advice": "Lyman, McNair, Wheeler's Kunia Gate and Helemano's main gate are open 24 hours; Foote, Macomb and Wheeler's Kawamura Gate keep shorter hours, and Funston is closed." }
+          {
+            "who": "Best value: on base",
+            "advice": "Island Palm Communities, a Centinel community formed in partnership with the Army, runs the Army's Oahu housing. Rent is set from your BAH (some homes carry a special rate) with utilities included. Report to the Army housing office soon after you arrive, even if you plan to live off post: the Army's guide allows 7 workdays, and Military OneSource says five days."
+          },
+          {
+            "who": "Close and family-friendly",
+            "advice": "Wahiawa (about 9 minutes) and Mililani (about 11 to 12) are the closest towns. Mililani addresses are in the Mililani school complex; for a Wahiawa address, confirm the assigned school."
+          },
+          {
+            "who": "Plan the logistics early",
+            "advice": "Arrange your one-vehicle shipment, expect a sea shipment for household goods, and budget for a higher cost of living than the BAH suggests."
+          },
+          {
+            "who": "Know your gate",
+            "advice": "Lyman, McNair, Wheeler's Kunia Gate and Helemano's main gate are open 24 hours; Foote, Macomb and Wheeler's Kawamura Gate keep shorter hours, and Funston is closed."
+          }
         ]
       },
-      "source": { "label": "USAG Hawaii School Information Handbook (Jan 27, 2026); State of Hawaii Data Book 2024", "url": "https://home.army.mil/hawaii/" },
+      "source": {
+        "url": "https://home.army.mil/hawaii/",
+        "label": "USAG Hawaii School Information Handbook (Jan 27, 2026); State of Hawaii Data Book 2024"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -66,7 +108,10 @@
         "Open 24 hours: Lyman (the visitor gate), McNair, Wheeler's Kunia Gate and Helemano's main gate. Foote opens weekdays 5 a.m. to 9 p.m. and weekends 9 a.m. to 5 p.m.; Wheeler's Kawamura Gate weekdays 5 a.m. to 9 p.m.; Macomb weekdays 5 a.m. to 1 p.m. plus outbound only 4 to 6 p.m.; Funston is closed. McNair is inbound only from 5 to 6:30 a.m. on weekdays.",
         "Visitors need a REAL ID-compliant ID and a sponsor with a DoD ID. The Lyman Gate Visitor Control Center ((808) 787-0941) is open 24 hours for extended passes; one-day passes come from any Vehicle Processing Center, and visitors can get a pass online at pass.aie.army.mil. Hours change, so confirm on the official site before you go."
       ],
-      "source": { "label": "USAG Hawaii visitor information (official)", "url": "https://home.army.mil/hawaii/about/visitor-information" },
+      "source": {
+        "url": "https://home.army.mil/hawaii/about/visitor-information",
+        "label": "USAG Hawaii visitor information (official)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -77,7 +122,10 @@
         "On-post family housing across the Army's Oahu installations is Island Palm Communities, a Centinel community formed in partnership with the Army; Island Palm says it has more than 7,800 homes at Schofield, Wheeler, Fort Shafter, Tripler, Helemano, Aliamanu and Red Hill. Rent is set from your BAH (some homes carry a special rate), utilities are included, and each family may have up to two pets (some breeds are restricted).",
         "Report to the Army Housing Division (Bldg. 556, 344 Heard Ave, (808) 787-7700) soon after you arrive, even if you plan to live off post (the Army's guide allows 7 workdays; Military OneSource says five days). An undated Military OneSource page says enlisted waits run from immediate to one month and officers' up to 60 days; off post, expect to pay the first month's rent plus a deposit of one month's rent, and to pay utilities yourself."
       ],
-      "source": { "label": "Island Palm Communities; USAG Hawaii housing (official)", "url": "https://www.islandpalmcommunities.com/about-us" },
+      "source": {
+        "url": "https://www.islandpalmcommunities.com/about-us",
+        "label": "Island Palm Communities; USAG Hawaii housing (official)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -89,14 +137,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA HI408 (Honolulu County)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA HI408 (Honolulu County)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "96789", "label": "Mililani, HI" }
+      "data": {
+        "zip": "96789",
+        "label": "Mililani, HI"
+      }
     },
     {
       "id": "schools",
@@ -107,26 +161,35 @@
         "On Schofield and Wheeler, children attend Daniel K. Inouye, Solomon or Wheeler Elementary (by address) and Wheeler Middle; at Helemano, Helemano or Wahiawa Elementary and Wahiawa Middle. All go on to Leilehua High. In 2025-26 Leilehua High's students were 58% proficient in language arts and 24% in math, with an 89% graduation rate (class of 2025); Mililani High's were 66% and 48%, with 96%.",
         "School Liaison Office: Bldg. 1283, 241 Hewitt St, (808) 787-5644, USAGHI_SchoolLiaison@army.mil. The school bus costs $72 a quarter, round trip."
       ],
-      "source": { "label": "Hawaii DOE military families; 2025-26 Strive HI reports (official)", "url": "https://hawaiipublicschools.org/enrolling-in-school/military-families/" },
+      "source": {
+        "url": "https://hawaiipublicschools.org/enrolling-in-school/military-families/",
+        "label": "Hawaii DOE military families; 2025-26 Strive HI reports (official)"
+      },
       "verified": "2026-11-10"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "HI", "city": "Mililani" }
+      "data": {
+        "city": "Mililani",
+        "state": "HI"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Tripler Army Medical Center (serves all services in Hawaii)",
-        "On base": "Desmond T. Doss Health Clinic (urgent care; no emergency room)",
         "Care": "Tripler is the major inpatient and specialty hospital for the Pacific region",
+        "On base": "Desmond T. Doss Health Clinic (urgent care; no emergency room)",
+        "Hospital": "Tripler Army Medical Center (serves all services in Hawaii)",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Desmond T. Doss Health Clinic (official)", "url": "https://desmond-doss.tricare.mil/Health-Services/Urgent-Emergency-Care" },
+      "source": {
+        "url": "https://desmond-doss.tricare.mil/Health-Services/Urgent-Emergency-Care",
+        "label": "Desmond T. Doss Health Clinic (official)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -134,29 +197,42 @@
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Schofield Barracks Commissary (DeCA)",
-        "Exchange": "Schofield Barracks Exchange (AAFES / PX)"
+        "Exchange": "Schofield Barracks Exchange (AAFES / PX)",
+        "Commissary": "Schofield Barracks Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/schofield-barracks-fort-shafter",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Hawaii: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. In Hawaii it leans toward renting or living on base for most families, because home prices are among the highest in the country and tours are usually a fixed length."],
+        "buy": [
+          "You expect a long tour or plan to return to or retire in Hawaii.",
+          "You can carry Hawaii's high prices and want to build equity with your VA loan.",
+          "You're comfortable potentially renting it out at island rates later.",
+          "You've found a home and commute you're confident about."
+        ],
         "rent": [
           "Your tour is a standard length and your orders feel fixed.",
           "Island home prices are out of reach for your budget, which is common.",
           "On-base housing offers a strong value against high island rents.",
           "You'd rather not manage a high-priced home from afar after you leave."
         ],
-        "buy": [
-          "You expect a long tour or plan to return to or retire in Hawaii.",
-          "You can carry Hawaii's high prices and want to build equity with your VA loan.",
-          "You're comfortable potentially renting it out at island rates later.",
-          "You've found a home and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. In Hawaii it leans toward renting or living on base for most families, because home prices are among the highest in the country and tours are usually a fixed length."
         ],
         "bottom_line": "There is no universal right answer, but high prices and fixed tours make on-base or renting the common choice in Hawaii. Run your BAH against the rent and home prices above, factor the higher cost of living, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -165,40 +241,199 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An island PCS has extra logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "An island PCS has extra logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Allowance (TLA) for OCONUS-style moves; confirm the current rules." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Get on the housing list early", "text": "Report to the Army housing office (808-787-7700) soon after you arrive, even if you will live off post (the Army's guide allows 7 workdays; Military OneSource says five days), and apply with Island Palm Communities." },
-          { "title": "Sort your vehicle and shipment", "text": "Track your sea shipment of household goods and your one shipped vehicle; arrange interim transportation and Hawaii registration." },
-          { "title": "Enroll the kids in school", "text": "Hawaii uses one statewide system; confirm your assigned school by address and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Tripler Army Medical Center or the Desmond T. Doss Health Clinic." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Allowance (TLA) for OCONUS-style moves; confirm the current rules.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Report to the Army housing office (808-787-7700) soon after you arrive, even if you will live off post (the Army's guide allows 7 workdays; Military OneSource says five days), and apply with Island Palm Communities.",
+            "title": "Get on the housing list early"
+          },
+          {
+            "text": "Track your sea shipment of household goods and your one shipped vehicle; arrange interim transportation and Hawaii registration.",
+            "title": "Sort your vehicle and shipment"
+          },
+          {
+            "text": "Hawaii uses one statewide system; confirm your assigned school by address and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Tripler Army Medical Center or the Desmond T. Doss Health Clinic.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Schofield Barracks School Age Center, 1885 Lyman Road, Building 1280, Schofield Barracks, HI 96857",
+        "About the programs": "Child and Youth Services offers full-day, part-day and hourly care at the Child Development Centers and Family Child Care homes, and before and after school care and summer camps at four School Age Centers",
+        "Child Development Center 1": "Fort Shafter Child Development Center, 462 Hase Drive, Building 900, Honolulu, HI 96819",
+        "Child Development Center 2": "Aliamanu Military Reservation Child Development Center, 114 Kauhini Road, Building 1783, Honolulu, HI 96818",
+        "Child Development Center 3": "Helemano Military Reservation Child Development Center, 327 Kuapale Road, Building 30, Wahiawa, HI 96786"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=schofield-barracks-fort-shafter/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/schofield-barracks-fort-shafter/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/schofield-barracks-fort-shafter/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, USAG Hawaii child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 241 Hewitt Street, Building 1283, Schofield Barracks, HI 96857",
+        "EFMP enrollment": "Tripler Army Medical Center - EFMP Enrollment, 1 Jarrett White Road, Honolulu, HI 96859-5000",
+        "EFMP family support": "EFMP Family Support, 310 Brannon Road, Bldg 690, Schofield Barracks, HI 96857"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=schofield-barracks-fort-shafter/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=schofield-barracks-fort-shafter/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=schofield-barracks-fort-shafter/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "To live in government housing, register every pet with both Island Palm Communities and the installation veterinary clinic (Veterinary Treatment Facility, 936 Duck Road), with proof of current rabies vaccination. Households are limited to two pets. Pit bulls and any pit bull mix, Rottweilers, Doberman Pinschers, Chows, wolf hybrids and dogs that show dominant or aggressive behavior are prohibited.",
+        "Hawaii has its own quarantine rules: check the Hawaii Department of Agriculture before you ship a pet. The Inn at Schofield is pet friendly, and the U.S. Army Garrison Hawaii MWR Pet Kennel boards cats and dogs."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/schofield-barracks-fort-shafter/moving/shipping-pets",
+        "label": "Military OneSource installation directory, USAG Hawaii shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/schofield-barracks-fort-shafter/housing/housing",
+          "label": "Military OneSource installation directory, USAG Hawaii housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/schofield-barracks-fort-shafter/housing/temporary-housing",
+          "label": "Military OneSource installation directory, USAG Hawaii temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=schofield-barracks-fort-shafter/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Island Palm Communities Hawaii: 808-275-3700",
+        "School liaison": "School Liaison: 808-787-5644",
+        "Clinic or hospital": "Tripler Army Medical Center: 808-433-6661",
+        "Family support center": "Army Community Service: 808-787-4227",
+        "ID card office (DEERS / RAPIDS)": "ID Cards/DEERS/CAC Soldiers Support Center: 808-787-1079"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=schofield-barracks-fort-shafter/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's based at Schofield?", "a": "The 25th Infantry Division (Tropic Lightning), formed at Schofield in 1941. Schofield is the largest Army post in Hawaii and part of U.S. Army Garrison Hawaii, headquartered at Wheeler Army Airfield, which also includes Fort Shafter." },
-        { "q": "Is Hawaii an OCONUS move?", "a": "Yes. A PCS here works like an overseas move (sea shipment, one vehicle, island allowances), though you still receive BAH set by Honolulu County rather than OHA." },
-        { "q": "Where do families live?", "a": "On post with Island Palm Communities (rent set from your BAH, utilities included), or off post in Wahiawa (about 9 minutes) or Mililani (about 11 to 12). Your address sets your children's school, and geographic exceptions are rarely granted." },
-        { "q": "What is the BAH area?", "a": "Schofield is MHA HI408 (Honolulu County). Use the calculator above for your grade." }
+        {
+          "a": "The 25th Infantry Division (Tropic Lightning), formed at Schofield in 1941. Schofield is the largest Army post in Hawaii and part of U.S. Army Garrison Hawaii, headquartered at Wheeler Army Airfield, which also includes Fort Shafter.",
+          "q": "What's based at Schofield?"
+        },
+        {
+          "a": "Yes. A PCS here works like an overseas move (sea shipment, one vehicle, island allowances), though you still receive BAH set by Honolulu County rather than OHA.",
+          "q": "Is Hawaii an OCONUS move?"
+        },
+        {
+          "a": "On post with Island Palm Communities (rent set from your BAH, utilities included), or off post in Wahiawa (about 9 minutes) or Mililani (about 11 to 12). Your address sets your children's school, and geographic exceptions are rarely granted.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Schofield is MHA HI408 (Honolulu County). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Dole Plantation", "category": "Family", "blurb": "A famous pineapple plantation with a giant maze and train, just north of Schofield.", "maps_query": "Dole Plantation, Wahiawa HI" },
-        { "name": "North Shore (Haleiwa)", "category": "Outdoors", "blurb": "Oahu's legendary surf coast and laid-back town, a short drive north.", "maps_query": "Haleiwa, HI" },
-        { "name": "Waimea Valley", "category": "Outdoors", "blurb": "A lush botanical valley with a waterfall on the North Shore.", "maps_query": "Waimea Valley, Haleiwa HI" },
-        { "name": "Kukaniloko Birthing Stones", "category": "History", "blurb": "A sacred Hawaiian cultural site on the central plateau near Wahiawa.", "maps_query": "Kukaniloko Birthing Stones State Monument, HI" }
-      ]
+        {
+          "name": "Dole Plantation",
+          "blurb": "A famous pineapple plantation with a giant maze and train, just north of Schofield.",
+          "category": "Family",
+          "maps_query": "Dole Plantation, Wahiawa HI"
+        },
+        {
+          "name": "North Shore (Haleiwa)",
+          "blurb": "Oahu's legendary surf coast and laid-back town, a short drive north.",
+          "category": "Outdoors",
+          "maps_query": "Haleiwa, HI"
+        },
+        {
+          "name": "Waimea Valley",
+          "blurb": "A lush botanical valley with a waterfall on the North Shore.",
+          "category": "Outdoors",
+          "maps_query": "Waimea Valley, Haleiwa HI"
+        },
+        {
+          "name": "Kukaniloko Birthing Stones",
+          "blurb": "A sacred Hawaiian cultural site on the central plateau near Wahiawa.",
+          "category": "History",
+          "maps_query": "Kukaniloko Birthing Stones State Monument, HI"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

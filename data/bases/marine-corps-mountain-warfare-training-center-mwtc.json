@@ -13,7 +13,6 @@
     "lng": -119.2748,
     "label": "Bridgeport, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it approximately 250 active duty Marines and Sailors.",
         "Branch": "U.S. Marine Corps",
         "Location": "Bridgeport, CA",
-        "Housing allowance area": "CA393",
-        "Size": "The official directory says it approximately 250 active duty Marines and Sailors."
+        "Housing allowance area": "CA393"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-mountain-warfare-training-center-mwtc"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-mountain-warfare-training-center-mwtc",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Mountain Warfare Training Center (MWTC): installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/marine-corps-mountain-warfare-training-center-mwtc",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Marine Corps Mountain Warfare Training Center (MWTC): in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,121 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing is privatized: the directory lists Liberty Military Housing as the housing partner, with its office at 600 Davenport Court, Coleville, CA, in the family housing area north of the training center.",
+        "Single Marines live in the Bachelor Enlisted Quarters; the BEQ manager is at 2002 Toiyabe Street on the main side.",
+        "Temporary lodging is the Pathfinder Inn transient quarters, 5016 Sierra St. Members on PCS orders have priority. Pets are allowed there only with the temporary quarters manager's prior permission."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-mountain-warfare-training-center-mwtc/program-service=7",
+        "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-mountain-warfare-training-center-mwtc/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-mountain-warfare-training-center-mwtc/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MWTC temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Branch Clinic of Naval Hospital Twentynine Palms, Building 3005, 3005 Sierra St., Bridgeport, CA",
+        "Dental": "No dental services on base",
+        "Services": "Routine care only, for active-duty members and family members",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)",
+        "Nearest hospital": "In Gardnerville or Carson City, Nevada"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/marine-corps-mountain-warfare-training-center-mwtc",
+        "label": "Military OneSource installation directory, MWTC in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-mountain-warfare-training-center-mwtc/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary": "Bridgeport MCMWTC Commissary (DeCA), 1003 Champagne Ave, Coleville, CA",
+        "Exchange 1": "Exchange, 4044 Toiyabe Street, main side, Bridgeport, CA",
+        "Exchange 2": "Coleville Housing Exchange, 1004 Champagne Dr., Coleville, CA",
+        "Bigger stores": "The overview names Gardnerville, NV, about 30 miles north, and Carson City as the nearest major shopping"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-mountain-warfare-training-center-mwtc/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/bridgeport-mcmwtc",
+          "label": "DeCA, Bridgeport MCMWTC commissary store page"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/marine-corps-mountain-warfare-training-center-mwtc",
+          "label": "Military OneSource installation directory, MWTC in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Care Center": "1001 Champagne Ave., Coleville, CA: the directory lists it for both child development and school age care"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-mountain-warfare-training-center-mwtc/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Liberty Military Housing: 530-495-2607",
+        "School liaison": "School Liaison: 530-495-2186",
+        "Clinic or hospital": "Branch Clinic, Naval Hospital, MCWTC Bridgeport, CA: 760-932-1617"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=marine-corps-mountain-warfare-training-center-mwtc/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +169,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA393",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA393"
       }
     },
     {
@@ -68,16 +187,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Bridgeport"
+        "city": "Bridgeport",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

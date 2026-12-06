@@ -13,7 +13,6 @@
     "lng": -77.4566,
     "label": "Richmond, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it more than 4,000 (fewer than 100 military), across 18 locations.",
         "Branch": "Defense Logistics Agency",
         "Location": "Richmond, VA",
-        "Housing allowance area": "VA301",
-        "Size": "The official directory says it more than 4,000 (fewer than 100 military), across 18 locations."
+        "Housing allowance area": "VA301"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Defense Supply Center Richmond: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-supply-center-richmond",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Defense Supply Center Richmond: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,134 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover shopping. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Only people with DoD identification badges and registered vehicles may use the East Gate on Jefferson Davis Highway (U.S. Route 1/301); GPS for 'Defense Supply Center Richmond' takes you there. Everyone else uses the North Gate: from I-95 take Exit 67 to Route 150 (Chippenham Parkway), then the Strathmore Road exit, turn left at the stop sign and keep right to the North Gate (for GPS, enter Strathmore Road and G Road, North Chesterfield).",
+        "The Visitor Center is Building 210, outside the North Gate off Strathmore Road. Military personnel report to the Military Personnel Officer in Building 46; civilians report to the Human Resources Office in Building 46. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/defense-supply-center-richmond",
+        "label": "Military OneSource installation directory, Defense Supply Center Richmond in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Defense Supply Center Richmond check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no government housing and no temporary housing at Defense Supply Center Richmond. The nearest privatized military housing is The Villages at Fort Lee, Hunt Military Communities (Fort Lee Family Housing, 1510 Sisisky Boulevard), about 20 miles south: homes for all ranks, assigned by rank and family size, first come, first served, with wait times that vary; apply with a copy of your orders. Rent equals your BAH.",
+        "The Housing Referral Office helps with off-base rentals and landlord problems; Chesterfield County alone has 25 communities. For lodging, the directory points to the Holiday Inn Express on Fort Lee (Building 12015, 2301 Mahone Ave.) and hotels nearby."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond/housing/government-housing",
+        "label": "Military OneSource installation directory, Defense Supply Center Richmond government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond/housing/housing",
+          "label": "Military OneSource installation directory, Defense Supply Center Richmond housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-richmond/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Defense Supply Center Richmond check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)",
+        "On the installation": "An Occupational Health Clinic serves government employees",
+        "Nearest military clinic": "Kenner Army Health Clinic, 700 24th Street, Fort Lee (listed as Fort Gregg-Adams on the directory's card): primary care for service members, families and retirees; specialty and inpatient care through nearby military facilities and civilian partners"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond/health/health-care",
+        "label": "Military OneSource installation directory, Defense Supply Center Richmond health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-richmond/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Who may use it": "Dependents of active duty, reservists on duty and DoD civilians; contractors, other federal employees and retirees when space allows",
+        "School-age care": "Arranged in contracted, accredited off-site centers; tour a center, then contact the DSCR Child and Youth Services coordinator",
+        "Child Development Center": "Bettye Ackerman-Cobb Child Development Center, Building 100, 6090 Strathmore Rd.: ages 6 weeks through preschool (5 years), NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Defense Supply Center Richmond child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-richmond/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "In Chesterfield County, any dog four months or older must have a license, which needs a current rabies vaccination certificate; Hanover County and Richmond also license pets. The directory lists no veterinary clinic on the installation."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/defense-supply-center-richmond/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Defense Supply Center Richmond shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Fort Lee Family Housing (Hunt): 855-587-5862",
+        "Clinic or hospital": "Kenner Army Health Clinic: 804-734-9000"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=defense-supply-center-richmond/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +182,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA301",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA301"
       }
     },
     {
@@ -68,16 +200,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Richmond"
+        "city": "Richmond",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,10 +4,15 @@
   "name": "Camp Humphreys",
   "short_name": "Humphreys",
   "branch": "U.S. Army",
-  "states": ["South Korea"],
-  "region": "OCONUS",
+  "states": [
+    "South Korea"
+  ],
   "tagline": "The hub of U.S. Forces Korea, home of Eighth Army and the 2nd Infantry Division, in Pyeongtaek.",
-  "coords": { "lat": 36.96, "lng": 127.03, "label": "Pyeongtaek, South Korea" },
+  "coords": {
+    "lat": 36.96,
+    "lng": 127.03,
+    "label": "Pyeongtaek, South Korea"
+  },
   "tz": "Asia/Seoul",
   "last_full_review": "2026-06-25",
   "_note": "OCONUS (South Korea). US-only feeds intentionally omitted (overseas uses OHA, not BAH; no RentCast or SchoolDigger). Weather via the Open-Meteo global fallback. Facts verified from official sources (home.army.mil/humphreys, 8tharmy.korea.army.mil, dodea.edu/pacific, TRICARE Overseas, Wikipedia for corroborated headline facts). Command sponsorship is central to a Korea tour. Medium-confidence flags: base coords (approx).",
@@ -17,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Army (USAG Humphreys)",
-        "Location": "Pyeongtaek, South Korea",
-        "Major commands": "Eighth Army HQ; 2nd Infantry Division; hub of U.S. Forces Korea",
-        "Airfield": "The Army's most active airfield in the Pacific",
-        "Schools": "DoDEA (four schools on post)",
-        "Region": "OCONUS (overseas tour; OHA, not BAH)"
+        "Branch": "U.S. Army",
+        "Major units": "USARPAC, 2 ID, USACIDC",
+        "Directory address": "Maude Hall APO South Korea 96271"
       },
-      "source": { "label": "USAG Humphreys (official)", "url": "https://home.army.mil/humphreys/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: major units (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -35,27 +46,45 @@
         "Camp Humphreys is the hub of U.S. Forces Korea and the largest U.S. overseas Army installation, in Pyeongtaek south of Seoul. It is the headquarters of Eighth Army and home to the 2nd Infantry Division and the Army's most active airfield in the Pacific.",
         "A massive build-out consolidated forces here from older posts like Yongsan, so the installation is modern and largely self-contained, with its own hospital, DoDEA schools, and extensive housing."
       ],
-      "source": { "label": "USAG Humphreys (official)", "url": "https://home.army.mil/humphreys/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/humphreys/",
+        "label": "USAG Humphreys (official) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "korea_decision",
       "title": "Command Sponsorship: The Decision That Shapes a Korea Tour",
       "type": "killer",
       "data": {
-        "subtitle": "In Korea the first question is whether your tour is accompanied (command-sponsored) or not. It determines whether your family comes at government expense and whether you get housing, schools, and full benefits here.",
         "intro": [
           "Korea assignments come in accompanied and unaccompanied versions. Command sponsorship is what brings your family over at government expense and unlocks on-post housing, DoDEA schools, and the commissary. Confirm it early, before you make any plans, through your gaining command.",
           "If you're command-sponsored, the next call is on-post versus off-post. About 40 percent of command-sponsored families live on post, often in mid- and high-rise towers; others live off post in Pyeongtaek and Anjeong-ri with OHA covering rent up to a ceiling."
         ],
+        "subtitle": "In Korea the first question is whether your tour is accompanied (command-sponsored) or not. It determines whether your family comes at government expense and whether you get housing, schools, and full benefits here.",
         "recommendations": [
-          { "who": "Confirm sponsorship first", "advice": "Nothing else matters until command sponsorship is approved; work it through your unit's personnel office (MPD/S1) as early as possible." },
-          { "who": "On-post living", "advice": "On-post towers and homes put you steps from work, schools, and amenities, and demand is high, so get on the list early." },
-          { "who": "Off-post living", "advice": "Pyeongtaek and Anjeong-ri offer apartments on the local economy; OHA offsets rent and utilities up to a ceiling set by your rank and dependents." },
-          { "who": "Make the most of it", "advice": "Seoul, fast trains, and cheap regional flights make Korea a launchpad for travel across Asia." }
+          {
+            "who": "Confirm sponsorship first",
+            "advice": "Nothing else matters until command sponsorship is approved; work it through your unit's personnel office (MPD/S1) as early as possible."
+          },
+          {
+            "who": "On-post living",
+            "advice": "On-post towers and homes put you steps from work, schools, and amenities, and demand is high, so get on the list early."
+          },
+          {
+            "who": "Off-post living",
+            "advice": "Pyeongtaek and Anjeong-ri offer apartments on the local economy; OHA offsets rent and utilities up to a ceiling set by your rank and dependents."
+          },
+          {
+            "who": "Make the most of it",
+            "advice": "Seoul, fast trains, and cheap regional flights make Korea a launchpad for travel across Asia."
+          }
         ]
       },
-      "source": { "label": "Eighth Army newcomers (official)", "url": "https://8tharmy.korea.army.mil/site/newcomers/housing.asp" },
+      "source": {
+        "url": "https://8tharmy.korea.army.mil/site/newcomers/housing.asp",
+        "label": "Eighth Army newcomers (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -66,96 +95,271 @@
         "Access and in-processing are handled through the garrison, and overseas access rules differ from stateside posts. You will need status documents under the U.S.-Korea SOFA.",
         "Confirm the current visitor and access requirements on the official USAG Humphreys site before you arrive."
       ],
-      "source": { "label": "USAG Humphreys (official)", "url": "https://home.army.mil/humphreys/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys/base-essentials/check-in-procedures",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: check in procedures (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/camp-humphreys-usag-humphreys",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: in-depth overview (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
       "title": "Housing & OHA",
       "type": "prose",
       "data": [
-        "Command-sponsored families choose between on-post government housing (apartments, townhomes, and single-family homes, generally two to five bedrooms) and off-post rentals on the Korean economy. About 40 percent of command-sponsored families live on post.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH for those living off post. It is individualized by rank, dependents, and actual rent up to a ceiling, so there is no single rate to quote. The Housing Office assigns on-post housing and helps with off-post rentals."
+        "Personnel on an unaccompanied tour who elect to bring their dependents at their own expense will not be automatically entitled to an off-post overseas housing allowance, are not eligible for on-post family housing and will risk paying living expenses out of pocket.",
+        "Service members with command-sponsored dependents will be assigned Army Family Housing units first, if available.",
+        "When occupancy rate is under 95%, on-post housing is mandatory."
       ],
-      "source": { "label": "USAG Humphreys housing (official)", "url": "https://home.army.mil/humphreys/about/garrison/directorate-public-works/housing-division" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: housing (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "schools",
+      "title": "Schools",
+      "type": "prose",
       "data": [
         "At present there are two elementary schools, a middle school, a high school and a Sure Start program, located on USAG Humphreys.",
         "Children of Active Duty members and Command Sponsored DOD Civilians attend USAG Humphreys Schools."
       ],
-      "type": "prose",
-      "title": "Schools",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys/education/education",
-        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: education (read 2026-11-23)"
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: education (read 2026-12-03)"
       },
-      "verified": "2026-11-23"
+      "verified": "2026-12-03"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Brian D. Allgood Army Community Hospital (BDAACH)",
-        "Care": "Full Army hospital on post: inpatient, emergency, and specialty care",
-        "Coverage": "TRICARE Overseas",
-        "Note": "Some specialty care may be referred to host-nation or other military facilities"
+        "Hospital": "Brian D. Allgood Army Community Hospital, Bldg 3030, Bldg. 3031, Indianhead Ave., APO, AP 96271",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "Brian D. Allgood Army Community Hospital (official)", "url": "https://humphreys.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-humphreys-usag-humphreys/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: contacts, hospitals and clinics (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Camp Humphreys Commissary (DeCA)",
-        "Exchange": "Camp Humphreys Exchange (AAFES / PX), one of the largest overseas"
+        "Exchange": "Camp Humphreys Exchange (AAFES / PX), one of the largest overseas",
+        "Commissary": "Camp Humphreys Commissary (DeCA)"
       },
-      "source": { "label": "USAG Humphreys (official)", "url": "https://home.army.mil/humphreys/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/camp-humphreys-usag-humphreys",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Humphreys: in-depth overview (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."],
+        "intro": [
+          "An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining command before you plan anything." },
-          { "title": "Get no-fee passports and SOFA documents", "text": "Apply for no-fee passports for family members and the status documents that let you live in-country under the SOFA. Tourist passports are separate." },
-          { "title": "Line up lodging and a sponsor", "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA)." },
-          { "title": "Plan household goods and your vehicle", "text": "Overseas shipments go by sea with weight limits, and there are rules on shipping a vehicle. Confirm what you can bring and the timelines." },
-          { "title": "Register the kids with DoDEA", "text": "Children attend DoDEA schools here; start registration early and bring records and immunizations." },
-          { "title": "Set up TRICARE Overseas", "text": "Enroll in TRICARE Overseas and get a primary care manager at the on-post hospital or clinic." }
+          {
+            "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining command before you plan anything.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Apply for no-fee passports for family members and the status documents that let you live in-country under the SOFA. Tourist passports are separate.",
+            "title": "Get no-fee passports and SOFA documents"
+          },
+          {
+            "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA).",
+            "title": "Line up lodging and a sponsor"
+          },
+          {
+            "text": "Overseas shipments go by sea with weight limits, and there are rules on shipping a vehicle. Confirm what you can bring and the timelines.",
+            "title": "Plan household goods and your vehicle"
+          },
+          {
+            "text": "Children attend DoDEA schools here; start registration early and bring records and immunizations.",
+            "title": "Register the kids with DoDEA"
+          },
+          {
+            "text": "Enroll in TRICARE Overseas and get a primary care manager at the on-post hospital or clinic.",
+            "title": "Set up TRICARE Overseas"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "CPT Jennifer M. Moreno School Age Center, CPT Jennifer M. Moreno School Age Center, Tropic Lighting Ave., Bldg. 5230, Unit #15228, APO, AP 96271-5228",
+        "Child Development Center": "COL Dean Hess Child Development Center, COL Dean Hess Child Development Center, Taro Avenue, Bldg. 5410, APO, AP 96271-5228"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-humphreys-usag-humphreys/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-humphreys-usag-humphreys/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Officer (SLO), USAG Humphreys School Liaison Office for Community Schools, Maude Hall Bldg 6400, APO, AP 96271",
+        "EFMP family support": "EFMP Family Support, USAG Humphreys Army Community Service, Humphreys Hub Bldg 501/Maude Hall Bldg.6400, Unit# 15228, APO, AP 96271"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-humphreys-usag-humphreys/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-humphreys-usag-humphreys/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Korea's Animal and Plant Quarantine Agency sets the entry rules. Every dog and cat needs an ISO microchip (ISO 11784 and 11785; for any other chip, bring your own scanner). A dog or cat 90 days or older from a country that is not rabies-free also needs a rabies antibody test with a result of at least 0.5 IU/ml, done by an approved laboratory within 24 months, and a health certificate from the exporting country's government agency showing the microchip number and the test result. A pet without these documents may be held in quarantine at the owner's expense, and a pet with no health certificate is sent back.",
+        "USFK Regulation 40-5 requires every pet to be registered at the installation veterinary treatment facility within 10 days of arriving in Korea. Not all housing areas allow pets, so confirm your housing before you ship a pet; families assigned to pet-restricted areas have had to rehome their pets or ship them back. At customs, show your orders and pet documents to request the SOFA import tax waiver.",
+        "In a non-combatant evacuation, at most two pets (domestic cats and dogs only) are authorized, and transport is not guaranteed. The lodge has a limited number of pet rooms for cats and dogs of 75 pounds or less, at most two per room; arrange them in advance. The directory lists the USAG Humphreys Veterinary Treatment Facility, Bldg S-555."
+      ],
+      "source": {
+        "url": "https://www.apqa.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
+        "label": "Korea Animal and Plant Quarantine Agency (APQA), bringing cats and dogs to the Republic of Korea (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Camp Humphreys shipping pets (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-humphreys-usag-humphreys/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Camp Humphreys temporary housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-humphreys-usag-humphreys/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "USAG Humphreys Housing Division: +82-0503-357-2647",
+        "School liaison": "School Liaison Officer (SLO): +82-0503-357-2241",
+        "Clinic or hospital": "Brian D. Allgood Army Community Community Hospital: +82-0503-337-1411",
+        "Family support center": "Army Community Service: +82-0503-357-2363",
+        "ID card office (DEERS / RAPIDS)": "DEERS/ID/CAC Processing: +82-0503-357-2102"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-humphreys-usag-humphreys/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is command sponsorship and why does it matter?", "a": "It's official approval for your family to accompany you at government expense. It unlocks on-post housing, DoDEA schools, the commissary, and family travel. Without it, a Korea tour is typically unaccompanied. Confirm it early." },
-        { "q": "Do I get BAH here?", "a": "No. Overseas you receive OHA (for off-post rentals) instead of BAH, individualized by rank, dependents, and your actual rent up to a ceiling. On-post housing is government-provided." },
-        { "q": "Where do families live?", "a": "About 40 percent of command-sponsored families live on post, often in towers; others rent off post in Pyeongtaek and Anjeong-ri with OHA." },
-        { "q": "Can I bring pets?", "a": "Usually yes, but Korea has import and documentation requirements, and on-post housing has pet policies. Start the process early; rules and timelines are strict." }
+        {
+          "a": "It's official approval for your family to accompany you at government expense. It unlocks on-post housing, DoDEA schools, the commissary, and family travel. Without it, a Korea tour is typically unaccompanied. Confirm it early.",
+          "q": "What is command sponsorship and why does it matter?"
+        },
+        {
+          "a": "No. Overseas you receive OHA (for off-post rentals) instead of BAH, individualized by rank, dependents, and your actual rent up to a ceiling. On-post housing is government-provided.",
+          "q": "Do I get BAH here?"
+        },
+        {
+          "a": "About 40 percent of command-sponsored families live on post, often in towers; others rent off post in Pyeongtaek and Anjeong-ri with OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Usually yes, but Korea has import and documentation requirements, and on-post housing has pet policies. Start the process early; rules and timelines are strict.",
+          "q": "Can I bring pets?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Seoul (Gyeongbokgung Palace)", "category": "Day trip", "blurb": "Korea's capital, with grand palaces, food, and shopping, about an hour north by car or train.", "maps_query": "Gyeongbokgung Palace, Seoul South Korea" },
-        { "name": "Everland", "category": "Family", "blurb": "Korea's largest theme park, in nearby Yongin.", "maps_query": "Everland, Yongin South Korea" },
-        { "name": "Korean Folk Village", "category": "History", "blurb": "A living-history village showcasing traditional Korean life, in Yongin.", "maps_query": "Korean Folk Village, Yongin South Korea" },
-        { "name": "Anjeong-ri", "category": "Food & shopping", "blurb": "The lively district just outside Camp Humphreys, full of restaurants and shops.", "maps_query": "Anjeong-ri, Pyeongtaek South Korea" }
-      ]
+        {
+          "name": "Seoul (Gyeongbokgung Palace)",
+          "blurb": "Korea's capital, with grand palaces, food, and shopping, about an hour north by car or train.",
+          "category": "Day trip",
+          "maps_query": "Gyeongbokgung Palace, Seoul South Korea"
+        },
+        {
+          "name": "Everland",
+          "blurb": "Korea's largest theme park, in nearby Yongin.",
+          "category": "Family",
+          "maps_query": "Everland, Yongin South Korea"
+        },
+        {
+          "name": "Korean Folk Village",
+          "blurb": "A living-history village showcasing traditional Korean life, in Yongin.",
+          "category": "History",
+          "maps_query": "Korean Folk Village, Yongin South Korea"
+        },
+        {
+          "name": "Anjeong-ri",
+          "blurb": "The lively district just outside Camp Humphreys, full of restaurants and shops.",
+          "category": "Food & shopping",
+          "maps_query": "Anjeong-ri, Pyeongtaek South Korea"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

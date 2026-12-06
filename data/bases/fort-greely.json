@@ -13,7 +13,6 @@
     "lng": -145.7161,
     "label": "Fort Greely, AK"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,213 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 407 full-time military; total base population 1,342.",
         "Branch": "U.S. Army",
         "Location": "Fort Greely, AK",
-        "Housing allowance area": "AK405",
-        "Size": "The official directory says it 407 full-time military; total base population 1,342."
+        "Housing allowance area": "AK405"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/fort-greely"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-greely",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Greely: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-greely",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG Alaska, Greely: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The Visitors Center is at the main entrance, Building 556, Big Delta Avenue. The directory says Fort Greely is a missile defense site with a high level of security: depending on your status you may need a sponsor or the right ID to get on post. The Visitors Center also issues CAC and DoD ID cards.",
+        "Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-greely",
+        "label": "Military OneSource installation directory, Fort Greely in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "All soldiers must process through the Housing Services Office in Building 661. Those eligible who want to live on post are then put in touch with North Haven Communities, the partner that owns and runs the housing (community office at 954 Denali Loop, fg.nhcalaska.com).",
+        "Homes are 8-plexes, 4-plexes, duplexes and single-family homes with two to four bedrooms, all with garages and appliances. Electric, heat, lawn care, snow removal on common areas and 24-hour emergency maintenance are included. Homes depend on availability and eligibility.",
+        "Temporary lodging is the Family and MWR Recreational Lodging, Building 801, with 20 pet-friendly rooms, for soldiers, retirees, DoD civilians and contractors."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-greely/housing/housing",
+        "label": "Military OneSource installation directory, Fort Greely housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-greely/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Greely temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Medical Home Health Clinic, Building 655, across from the Chapel: basic medical care for soldiers, family members and retirees (retirees until age 65, because the post is remote)",
+        "Emergencies": "On post, 911 goes to post emergency dispatch; off post around Delta Junction it goes to Fairbanks dispatch",
+        "TRICARE region": "West (tricare.mil lists Alaska in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-greely/health/health-care",
+        "label": "Military OneSource installation directory, Fort Greely health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "The directory lists the Army and Air Force Exchange Service as a tenant but gives no exchange card",
+        "Commissary": "Fort Greely Commissary (DeCA), Bldg. 601 First Street, Fort Greely, AK 99731"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/fort-greely-commissary",
+          "label": "DeCA, Fort Greely commissary store page"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-greely",
+          "label": "Military OneSource installation directory, Fort Greely in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Parent Central Services at the CDC front desk, Building 847; bring shot records, a physical assessment and a current LES or pay stub",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Youth Center": "Building 653, grades 6 to 12",
+        "School Age Center": "Building 847, kindergarten to 5th grade; accredited by the Council on Accreditation",
+        "Child Development Center": "Building 847, Big Delta Ave.: full-day, part-day and hourly care; accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-greely/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Fort Greely child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 661, Arctic Ave, Fort Greely",
+        "EFMP enrollment": "The directory's EFMP card is on Fort Wainwright: Exceptional Family Member Program, 4076 Neely Rd, Fort Wainwright, AK"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "On-post housing allows at most two pets per household (one cat and one dog, two dogs or two cats). Pets are not allowed in the barracks, and animals such as snakes, rabbits, reptiles and spiders are not allowed in housing.",
+        "These breeds and their mixes are not allowed in Fort Greely housing: American Pit Bull Terrier, Staffordshire Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Rottweiler, Doberman Pinscher, Chow Chow, Presa Canario, Cane Corso, Neapolitan Mastiff, and wolves or wolf hybrids. Pets must be leashed outside the home or a fenced yard.",
+        "Driving up through Canada, dogs and cats need a rabies vaccination certificate and a health certificate signed by a veterinarian. The directory lists no veterinary clinic on Fort Greely."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-greely/housing/housing",
+        "label": "Military OneSource installation directory, Fort Greely housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-greely",
+          "label": "Military OneSource installation directory, Fort Greely in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison: 907-873-4200",
+        "Visitor center": "Visitors Center: 907-873-3663",
+        "Clinic or hospital": "Medical Home Health Clinic: 907-873-4975",
+        "Family support center": "Army Community Service: 907-873-3785",
+        "ID card office (DEERS / RAPIDS)": "Common Access Card (CAC) & DoD ID Card Services: 907-873-3663"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-greely/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +238,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA AK405",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AK405"
       }
     },
     {
@@ -68,16 +256,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "AK",
-        "city": "Fort Greely"
+        "city": "Fort Greely",
+        "state": "AK"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

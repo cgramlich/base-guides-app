@@ -13,7 +13,6 @@
     "lng": -117.8278,
     "label": "Edwards AFB, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,234 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says the 412th Test Wing \"provides support to 11,500 military members, federal civilians and contract employees assigned to the 484-square-mile installation.\"",
         "Branch": "U.S. Air Force",
         "Location": "Edwards AFB, CA",
-        "Housing allowance area": "CA457",
-        "Size": "The official directory says it support to 11,500 military members, federal civilians and contract employees."
+        "Housing allowance area": "CA457"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Edwards AFB: installation page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/edwards-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Edwards AFB: in-depth overview (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Welcome/Visitor Control Center at the Security Forces Control Center, Bldg. 1004, West Gate, Rosamond Blvd. It gives no visitor pass rules for Edwards AFB.",
+        "If you arrive after duty hours, your 24-hour arrival point is the High Desert Inn (Base Lodging Office), Building 5602, Honts Drive. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Edwards AFB check-in procedures (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base housing at Edwards AFB is privatized: Mayroad owns, maintains and manages it, and you live there by signing a lease with Mayroad (www.themayroad.com), which also takes applications.",
+        "Everyone arriving who will not live in the dormitories must check in with the Military Housing Office, 1365 Fitz-Gerald Blvd., even if you do not plan to live on base. It helps with off-base referrals, lease reviews, inspections and landlord mediation; before you move you can reach it through the Housing Early Assistance Tool (HEAT) at www.housing.af.mil. Dormitories are run by the Consolidated Dormitory Management Office, Bldg 2511, 141 W. Popson Ave.",
+        "Temporary lodging is the High Desert Inn, Building 5602, open around the clock: active duty on PCS orders have first priority, and fully equipped two- and three-bedroom family units (TLFs) are available. If it is full you get a certificate of non-availability for off-base lodging."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/housing/housing",
+        "label": "Military OneSource installation directory, Edwards AFB housing (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Edwards AFB temporary housing (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "412th Medical Group, Bldg 5525, 30 Nightingale Rd.: primary and special preventive care by appointment; no emergency room, intensive care or obstetrics",
+        "Dental": "Comprehensive care for active-duty members; family members get emergency relief of acute pain only and use the TRICARE Dental Program",
+        "Emergencies": "Dial 911; the base ambulance service runs paramedic crews around the clock. The nearest emergency room is Antelope Valley Hospital, 1600 West Ave. J, Lancaster, about 30 minutes from the main base",
+        "Urgent care": "TRICARE Prime family members may use network urgent care without a referral; active-duty members need authorization first",
+        "Who is seen": "Beneficiaries enrolled with the 412th Medical Group; other ID card holders on a space-available basis",
+        "TRICARE region": "West (the directory and tricare.mil both put Edwards / California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/health/health-care",
+        "label": "Military OneSource installation directory, Edwards AFB health care (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2026-11-24)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES exchange, Bldg 6001, 240 W. Fitzgerald (next to the commissary), Edwards, CA 93524",
+        "Commissary": "Commissary, Bldg. 6000, 312 Fitzgerald Blvd, Edwards, CA 93524"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Priority": "Single and dual military and DoD civilians; children of active duty, DoD civilians and contractors are eligible",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Kindergarten to 12, before and after school, with transport to and from the base schools: K-2nd grade at the Youth Center Annex, Bldg 6459, 1208 W. Fitzgerald; 3rd-6th grade at the Main Youth Center, Bldg. 5210, 24 Lathrop Drive; full days on school holidays and summer camp",
+        "Family Child Care": "Licensed in-home providers; the program office is in Bldg 6457, 1305 W. Fitzgerald Blvd.",
+        "Child Development Center": "Bldg 6457, 1305 W. Fitzgerald: ages 6 weeks to 5 (not yet in kindergarten), full-day care, hourly care and part-day enrichment for ages 3 to 5; NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Edwards AFB child care (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-11-24)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg 3000, 5 N. Seller Ave",
+        "EFMP enrollment": "EFMP Enrollment, Bldg 5522, 30 Nightingale Road",
+        "Temporary lodging": "The High Desert Inn has one room modified for guests with special needs, with a wheelchair ramp at the building entrance",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support (Referral), Bldg 5620, 90 Farrell Drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Edwards AFB temporary housing (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "A household living on Edwards may keep at most two animals, and every animal must be registered within 10 working days of arrival by showing a current rabies certificate or scheduling vaccinations at the Edwards Veterinary Treatment Facility (Edwards AFB Veterinary Clinic, Bldg 7207, 900 Kincheloe Street). Ask Mayroad for its pet policy if you will live in privatized housing.",
+        "Dogs and cats are not allowed in the dormitories, pets may not be left unattended in vehicles, and breeding or abandoning animals on Edwards is prohibited. The High Desert Inn takes pets only in its designated pet-friendly TLFs (two pets, a third with advance approval) and needs current shot records at check-in."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/edwards-afb",
+        "label": "Military OneSource installation directory, Edwards AFB in-depth overview (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Edwards AFB shipping pets (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/edwards-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Edwards AFB temporary housing (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Military Housing Office: 661-277-4506",
+        "School liaison": "School Liaison: 661-277-2456",
+        "Visitor center": "Welcome/Visitor Control Center: 661-275-9771",
+        "Clinic or hospital": "412 Medical Group: 661-277-7118",
+        "Family support center": "Military and Family Readiness Center: 661-277-0723",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC: 661-277-4281"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=edwards-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
     },
     {
       "id": "bah",
@@ -50,8 +259,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA457",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA457"
       }
     },
     {
@@ -68,16 +277,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Edwards AFB"
+        "city": "Edwards AFB",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

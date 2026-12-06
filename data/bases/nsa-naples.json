@@ -4,10 +4,15 @@
   "name": "NSA Naples",
   "short_name": "Naples",
   "branch": "U.S. Navy",
-  "states": ["Italy"],
-  "region": "OCONUS",
+  "states": [
+    "Italy"
+  ],
   "tagline": "The Navy's hub in the Mediterranean, supporting the U.S. Sixth Fleet from the Bay of Naples in southern Italy.",
-  "coords": { "lat": 40.89, "lng": 14.29, "label": "Naples, Italy" },
+  "coords": {
+    "lat": 40.89,
+    "lng": 14.29,
+    "label": "Naples, Italy"
+  },
   "tz": "Europe/Rome",
   "last_full_review": "2026-06-25",
   "_note": "True OCONUS (Italy). OHA housing, DoDEA Europe schools, command-sponsorship/SOFA notes, no BAH/RentCast/SchoolDigger/rent-buy sections (US-only feeds). Naval Support Activity Naples supports U.S. Sixth Fleet / Navy in the Med. Two sites: Capodichino (near the airport, HQ) and the Support Site at Gricignano (housing, commissary, hospital, DoDEA schools). Medical: U.S. Naval Hospital Naples (Support Site). Facts verified from official sources (cnic.navy.mil NSA Naples, USNH Naples, DeCA/NEX, DoDEA Europe, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Navy",
-        "Location": "Naples, Italy (Campania, southern Italy)",
-        "Role": "The Navy's primary hub in the Mediterranean",
-        "Supports": "U.S. Sixth Fleet and U.S. naval forces across the Med",
-        "Two sites": "Capodichino (HQ, near the airport) and the Support Site at Gricignano (housing, schools, hospital)",
-        "Tour type": "Accompanied (command-sponsored) for most"
+        "Major units": "Defense Media Activity (DMA), Allied Joint Force Command Naples, NAVFAC Europe Africa Central, Commander Task Force Six Three, Task Force Six Three, Naval Support Activity Naples",
+        "Directory address": "Localita Boscariello Gricignano di Aversa Italy 81030"
       },
-      "source": { "label": "NSA Naples (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Naval Support Activity Naples is the Navy's primary hub in the Mediterranean, supporting the U.S. Sixth Fleet and American naval forces across the region. It operates from two main sites: Capodichino, the headquarters area near the Naples airport, and the Support Site at Gricignano, which holds much of the housing, the commissary, the hospital, and the schools.",
         "Set on the Bay of Naples in southern Italy, it's a vibrant, chaotic, and beautiful posting, with Rome, the Amalfi Coast, and the rest of Europe within reach."
       ],
-      "source": { "label": "NSA Naples (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html",
+        "label": "NSA Naples (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,42 +57,75 @@
       "title": "An Italy Tour: Support Site vs. Living on the Economy",
       "type": "killer",
       "data": {
-        "subtitle": "Naples is a beloved but intense overseas tour. The main choice is housing at the Support Site versus renting 'on the economy' in the Italian community, each with real trade-offs.",
         "intro": [
           "Most families come command-sponsored and choose between government housing (much of it at the Support Site in Gricignano) and renting on the Italian economy with the Overseas Housing Allowance (OHA).",
           "The Support Site is the simplest, most American option with schools and services on site. Living on the economy means a richer Italian experience and often more space, balanced against an Italian lease, the language, and Naples-area traffic."
         ],
+        "subtitle": "Naples is a beloved but intense overseas tour. The main choice is housing at the Support Site versus renting 'on the economy' in the Italian community, each with real trade-offs.",
         "recommendations": [
-          { "who": "Easiest transition", "advice": "Government housing at the Support Site (Gricignano) puts you near schools, the commissary, and the hospital, ideal for a first overseas tour." },
-          { "who": "Full immersion", "advice": "Renting on the economy in the surrounding towns offers the real Italian experience, with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns government housing and must approve economy rentals, and helps with leases, utilities, and OHA, so start there before signing anything." },
-          { "who": "Embrace the location", "advice": "Rome, Pompeii, the Amalfi Coast, and the rest of Europe are within reach; lean into the travel." }
+          {
+            "who": "Easiest transition",
+            "advice": "Government housing at the Support Site (Gricignano) puts you near schools, the commissary, and the hospital, ideal for a first overseas tour."
+          },
+          {
+            "who": "Full immersion",
+            "advice": "Renting on the economy in the surrounding towns offers the real Italian experience, with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns government housing and must approve economy rentals, and helps with leases, utilities, and OHA, so start there before signing anything."
+          },
+          {
+            "who": "Embrace the location",
+            "advice": "Rome, Pompeii, the Amalfi Coast, and the rest of Europe are within reach; lean into the travel."
+          }
         ]
       },
-      "source": { "label": "NSA Naples (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html",
+        "label": "NSA Naples (official, CNIC)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access follows U.S. and host-nation (SOFA) rules. Visitors without a DoD ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements for overseas installations can be stricter and change with force-protection levels, so confirm the current details on the official NSA Naples site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "NSA Naples (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html",
+        "label": "NSA Naples (official, CNIC)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing (Government & OHA)",
       "type": "prose",
       "data": [
-        "Much of the government family housing is at the Support Site in Gricignano, and many families instead live on the Italian economy in the surrounding towns, receiving the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns government housing and must approve economy rentals; it also helps with leases, utilities, and OHA paperwork. Start there as soon as you have orders."
+        "All enlisted and officer service members accompanied by dependents are eligible for government housing.",
+        "Apartments are configured as two-, three-, or four-bedroom units with two bathrooms.",
+        "Housing office: Housing Assignments Office (Government Quarters), NSA Naples Support Site, Via Contrada Boscariello, BLDG. 2072, next to Village Forum, Gricignano di Aversa Italy 81030 (011-39-081-811-4930).",
+        "Housing referral or privatized housing office: Support Site Showing/Referral Government Quarters Services Housing, Support Site Gricignano (Off base), Contrada Boscariello, Gricignano di Aversa Italy 81030 (011-39-081-811-4466)."
       ],
-      "source": { "label": "NSA Naples (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnreurafcent/installations/nsa_naples.html" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
@@ -88,70 +135,251 @@
         "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools at the Support Site (Gricignano), serving students from elementary through high school.",
         "Confirm current schools, boundaries, and registration through DoDEA Europe and the command, and bring records and immunizations when you register."
       ],
-      "source": { "label": "DoDEA Europe (official)", "url": "https://www.dodea.edu/europe" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "U.S. Naval Hospital Naples (Support Site, Gricignano)",
-        "Care": "A military hospital with primary and specialty outpatient care and some inpatient services; complex care via host-nation and regional referral",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "Branch Medical Clinic, NSA Capodichino, Viale Fulco Ruffo di Calabria, BLDG. 457, across from the Mini Mart, Naples Italy 80144 (011-39-081-568-4786)",
+        "Hospital": "US Naval Hospital, Ospedale Marina USA, US Naval Support Activity Naples, Italy, Via Contrada Boscariello, Gricignano di Aversa Italy 81030 (011-39-081-811-6000)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "U.S. Naval Hospital Naples (official)", "url": "https://naples.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "NSA Naples Commissary (DeCA, Support Site)",
-        "Exchange": "Navy Exchange (NEX) Naples"
+        "Exchange": "Navy Exchange (NEX) Naples",
+        "Commissary": "NSA Naples Commissary (DeCA, Support Site)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/housing/temporary-housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: temporary housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Naples: education (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS to Italy has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."],
+        "intro": [
+          "An overseas PCS to Italy has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose Support Site housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Handle SOFA, license, and vehicle", "text": "Get your SOFA driver's license, register or ship a vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA Naples schools (Support Site) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at U.S. Naval Hospital Naples and host-nation providers." }
+          {
+            "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your command and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose Support Site housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Get your SOFA driver's license, register or ship a vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport.",
+            "title": "Handle SOFA, license, and vehicle"
+          },
+          {
+            "text": "Register with the DoDEA Naples schools (Support Site) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at U.S. Naval Hospital Naples and host-nation providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care, NSA Support Site, Via Contrada Boscariello, BLDG. 2072, Gricignano di Aversa Italy 81030",
+        "About the programs": "Child Development Centers at the Support Site and Capodichino care for infants through preschoolers; School Age Care runs before and after school; the Teen Center serves ages 13 to 18",
+        "Child Development Center 1": "Child Development Center (CDC) Support Site, NSA Support Site, Via Contrada Boscariello, BLDG. 2065, Gricignano di Aversa Italy 81030",
+        "Child Development Center 2": "Child Development Center (CDC) Capodichino, NSA Capodichino, Viale Fulco Ruffo di Calabria, BLDG. 458, Naples Italy 80144"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NSA Naples child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, NSA Support Site, Via Contrada Boscariello, Bldg. 2072, Gricignano di Aversa Italy 81030",
+        "EFMP enrollment": "US Naval Hospital - EFMP Enrollment, U.S. Naval Hospital Naples, Italy, Ospedale Marina USA, Via Contrada Boscariello, Gricignano di Aversa (CE) Italy 81030",
+        "EFMP family support": "EFMP Case Manager - EFMP Family Support, NSA Support Site, Fleet and Family Support Center, BLDG. 2072/B, Via Contrada Boscariello, Gricignano Di Aversa, Italy Italy 81030"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Register your pets at the NSA Naples Veterinary Clinic (Support Site, Building 2088) within 30 days of arrival, with proof of vaccinations, microchip and weight, and register them off base with the Italian government within 90 days. Every pet must be microchipped to travel to Italy.",
+        "Government quarters allow two indoor, microchipped, spayed or neutered pets (cats or dogs); tell the housing office and your sponsor what pets you have. Pit bulls (American or English Staffordshire bull terrier), Rottweilers, Doberman Pinschers and wolf hybrids, and mixes of these, are not allowed in government housing. Most landlords on the local economy allow pets. The Navy Lodge at the Support Site has a few pet-friendly rooms and no kennel.",
+        "The directory advises against bringing an old pet or one that needs special treatment or long-term medication: no special diagnostic facilities are available.",
+        "Italy is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSA Naples shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-naples/housing/housing",
+          "label": "Military OneSource installation directory, NSA Naples housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+          "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Assignments Office (Government Quarters): 011-39-081-811-4930",
+        "School liaison": "School Liaison: 011-39-081-811-6549",
+        "Clinic or hospital": "US Naval Hospital: 011-39-081-811-6000",
+        "Family support center": "Fleet and Family Support Center: 011-39-081-811-6372",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 011-39-081-568-4930"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-naples/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Naples?", "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in government housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables." },
-        { "q": "Where do families live?", "a": "Either in government housing (much of it at the Support Site in Gricignano) or on the Italian economy in the surrounding towns using OHA." },
-        { "q": "What about schools and the hospital?", "a": "DoDEA schools and U.S. Naval Hospital Naples are both at the Support Site (Gricignano), along with the commissary." },
-        { "q": "Is it a good tour for travel?", "a": "Excellent. Rome, Pompeii, the Amalfi Coast, and the rest of Europe are all within reach." }
+        {
+          "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in government housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables.",
+          "q": "Do I get BAH at Naples?"
+        },
+        {
+          "a": "Either in government housing (much of it at the Support Site in Gricignano) or on the Italian economy in the surrounding towns using OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "DoDEA schools and U.S. Naval Hospital Naples are both at the Support Site (Gricignano), along with the commissary.",
+          "q": "What about schools and the hospital?"
+        },
+        {
+          "a": "Excellent. Rome, Pompeii, the Amalfi Coast, and the rest of Europe are all within reach.",
+          "q": "Is it a good tour for travel?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Pompeii & Mount Vesuvius", "category": "History", "blurb": "The ancient Roman city buried by Vesuvius, near Naples.", "maps_query": "Pompeii Archaeological Park, Italy" },
-        { "name": "Amalfi Coast", "category": "Day trip", "blurb": "Cliffside towns and turquoise water south of Naples.", "maps_query": "Amalfi Coast, Italy" },
-        { "name": "Historic Naples (Spaccanapoli)", "category": "In town", "blurb": "The old city's streets, pizza, and museums in the home of pizza.", "maps_query": "Spaccanapoli, Naples Italy" },
-        { "name": "Capri & the islands", "category": "Day trip", "blurb": "Ferries to Capri, Ischia, and Procida in the Bay of Naples.", "maps_query": "Capri, Italy" }
-      ]
+        {
+          "name": "Pompeii & Mount Vesuvius",
+          "blurb": "The ancient Roman city buried by Vesuvius, near Naples.",
+          "category": "History",
+          "maps_query": "Pompeii Archaeological Park, Italy"
+        },
+        {
+          "name": "Amalfi Coast",
+          "blurb": "Cliffside towns and turquoise water south of Naples.",
+          "category": "Day trip",
+          "maps_query": "Amalfi Coast, Italy"
+        },
+        {
+          "name": "Historic Naples (Spaccanapoli)",
+          "blurb": "The old city's streets, pizza, and museums in the home of pizza.",
+          "category": "In town",
+          "maps_query": "Spaccanapoli, Naples Italy"
+        },
+        {
+          "name": "Capri & the islands",
+          "blurb": "Ferries to Capri, Ischia, and Procida in the Bay of Naples.",
+          "category": "Day trip",
+          "maps_query": "Capri, Italy"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

@@ -13,7 +13,6 @@
     "lng": -74.1668,
     "label": "Colts Neck, NJ"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,209 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it over 2,000 military, DoD civilians and families.",
         "Branch": "U.S. Navy",
         "Location": "Colts Neck, NJ",
-        "Housing allowance area": "NJ200",
-        "Size": "The official directory says it over 2,000 military, DoD civilians and families."
+        "Housing allowance area": "NJ200"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Weapons Station Earle: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-weapons-station-earle",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Weapons Station Earle: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "During normal working hours, report to the NWS Earle Administration Department, Building C-2. After hours, ask the front gate security detachment to contact the command duty officer. Personnel reporting to ships homeported at Earle go to the Leonardo waterfront gate and are directed to their ship.",
+        "The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, NWS Earle check-in procedures"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at NWS Earle is privatized and managed by Balfour Beatty Communities: 79 junior officer and enlisted townhomes with two to four bedrooms, and seven three-bedroom homes for O-4 and O-5. Active-duty members with dependents assigned to Earle, or to a command within an hour's commute, are eligible; single Sailors, geographic bachelors and DoD civilians may also rent, and active-duty roommates are allowed.",
+        "Apply with DD Form 1746, a copy of your PCS orders and a current Record of Emergency Data, to the Family Housing Welcome Center, Building C-55, 201 Highway 34 South, where Balfour Beatty also has its office. A verified Exceptional Family Member application goes on the wait list directly under the freeze zone.",
+        "Barracks space is limited: 24 rooms (44 beds) for single E-1 to E-4 permanently assigned to Earle or its tenants. Temporary lodging is Deer Run Lodging on the station: a 22-room hotel and 10 furnished townhomes."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/housing/housing",
+        "label": "Military OneSource installation directory, NWS Earle housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/housing/government-housing",
+          "label": "Military OneSource installation directory, NWS Earle government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NWS Earle temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "NWS Earle Branch Medical Clinic, Building C-3, 201 Highway 34 South: a general medical and dental outpatient clinic, accredited by the Joint Commission; routine care for active duty, dependents and retirees ages 21 to 65",
+        "Dental": "For active duty only",
+        "Pharmacy": "No pharmacy for dependents on the installation",
+        "Emergency": "The clinic is not an emergency room; Jersey Shore Medical Center in Neptune and Monmouth Medical Center are each about 12 miles away",
+        "TRICARE region": "East (tricare.mil lists New Jersey in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/health/health-care",
+        "label": "Military OneSource installation directory, NWS Earle health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "NWS Colts Neck Exchange, Building C-29, 201 Highway 34 South",
+        "Commissary": "The directory lists no commissary at NWS Earle"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Activities Center, Building C-62: grades K to 6, ages 5 to 12",
+        "Child Development Homes": "No home-based program at NWS Earle at present, the directory says",
+        "Child Development Center": "Building C-60, 201 Highway 34: DoD certified and NAEYC accredited, full-time spaces for children 6 weeks to 5 years and hourly care when space allows; dual-military and single military families have priority"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NWS Earle child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Child care": "The CDC will make an effort to care for children with special needs, including chronic medical conditions",
+        "Family support": "Fleet and Family Support Center, Building C-59",
+        "School liaison": "School Liaison, Building C-2",
+        "EFMP enrollment": "Naval Branch Health Clinic, Building C-3, 201 Highway 34 South"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NWS Earle child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Family housing allows at most two pets per home; a fish tank or bird cage counts as one. Pit Bulls, and breeds commonly called Pit Bulls (American Staffordshire Terrier, American Bulldog, American Pit Bull Terrier), are not permitted, nor are exotic pets; some other breeds need proof of personal liability insurance.",
+        "Pets must be licensed and vaccinated against rabies; register them with the Security Department, Building C-1, when you arrive. The nearest military veterinary clinics listed are at Fort Dix, NJ and West Point, NY. Deer Run Lodging takes pets only in its two pet-friendly townhomes, besides service animals."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/housing/government-housing",
+        "label": "Military OneSource installation directory, NWS Earle government housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-earle/moving/shipping-pets",
+          "label": "Military OneSource installation directory, NWS Earle shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office: 732-866-2177",
+        "School liaison": "School Liaison: 732-866-2472",
+        "Clinic or hospital": "Medical Clinic - Branch Health Clinic Earle: 732-866-2300",
+        "Family support center": "Fleet and Family Support Center: 732-866-2115",
+        "ID card office (DEERS / RAPIDS)": "Naval Operational Support Center (NOSC): 732-866-7288"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-earle/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +234,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NJ200",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NJ200"
       }
     },
     {
@@ -68,16 +252,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NJ",
-        "city": "Colts Neck"
+        "city": "Colts Neck",
+        "state": "NJ"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -73.7175,
     "label": "Watervliet, NY"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "NY215"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-albany-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-albany-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Albany Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,54 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates, on-base housing or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "EFMP": "Families with an EFMP member should ask the battalion's Soldier and Family Assistance Program Manager which medical care is available at the assigned station",
+        "Emergencies": "Call 911 or go to the closest hospital or military treatment facility",
+        "TRICARE region": "East (tricare.mil lists New York, Massachusetts, Vermont and Connecticut in the East Region)",
+        "US Family Health Plan": "Most recruiting families moving to the battalion can choose the US Family Health Plan; by ZIP code: Martin's Point (Maine, New Hampshire, Vermont, upstate and western New York), Brighton Marine (Massachusetts and Rhode Island) or Saint Vincent Catholic Medical Centers (western Connecticut, the lower Hudson Valley and New York City)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-albany-battalion/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Albany Recruiting Battalion child care and family pages"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usard-albany-battalion/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Albany Recruiting Battalion check-in procedures"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Fee assistance": "The directory points families to Child Care Aware of America's fee assistance: a monthly subsidy toward community child care, based on total family income and the provider's rate, with a provider registered with Child Care Aware"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-albany-battalion/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Albany Recruiting Battalion child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +95,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NY215",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NY215"
       }
     },
     {
@@ -67,16 +113,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NY",
-        "city": "Watervliet"
+        "city": "Watervliet",
+        "state": "NY"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -70.7338,
     "label": "Kittery, ME"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "NH194"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-new-england-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-new-england-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, New England Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,30 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates, on-base housing or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Families can enroll in the TRICARE family dental program (United Concordia), separate from the active duty dental program",
+        "TRICARE": "Most soldiers and families are in TRICARE Prime. Almost all of the Maine and New Hampshire companies and small parts of Massachusetts and Rhode Island are remote, so members there enroll in TRICARE Prime Remote",
+        "TRICARE region": "East (tricare.mil lists the New England states in the East Region)",
+        "US Family Health Plan": "Family members may choose the US Family Health Plan instead: Martin's Point in Maine and New Hampshire, Brighton Marine in Massachusetts"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-new-england-battalion",
+        "label": "Military OneSource installation directory, New England Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +71,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NH194",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NH194"
       }
     },
     {
@@ -67,16 +89,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "ME",
-        "city": "Kittery"
+        "city": "Kittery",
+        "state": "ME"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

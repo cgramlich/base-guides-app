@@ -13,7 +13,6 @@
     "lng": -131.625,
     "label": "Ketchikan, AK"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "AK400"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/ucsg-ketchikan"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/ucsg-ketchikan",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USCG Base Ketchikan: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,108 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Base Ketchikan's Housing Branch manages Coast Guard housing, government-owned and leased, for the Coast Guard's Arctic District, and runs a housing referral program.",
+        "Members with orders to Southeast Alaska must send a housing application to the area housing office once they have orders, and get a release from mandatory assignment to government housing from the Area Housing Officer before signing a lease or buying a home; without it, BAH can be lost.",
+        "The page says housing costs and availability are historically hard in Southeast Alaska: homes and rentals are smaller than in the lower 48 and rent and utilities can cost much more. It asks members to have a lease reviewed by the Arctic District legal assistance office first, free of charge."
+      ],
+      "source": {
+        "url": "https://dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Ketchikan/Personnel-Support/Housing",
+        "label": "Coast Guard Base Ketchikan, Personnel Support, Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Base Ketchikan Health Services Clinic, 1300 Stedman Street, Ketchikan, AK 99901",
+        "Who it serves": "Primary medical and dental care for active-duty Coast Guard and DoD personnel; family members over age 8 and retirees on a space-available basis",
+        "Family doctors": "The clinic page says civilian network providers fill the primary care role for families and names PeaceHealth Medical Group",
+        "Specialty care": "When local providers cannot give the care needed, the Coast Guard can help with travel to obtain health care",
+        "TRICARE region": "West (the clinic page; tricare.mil lists Alaska in the West Region)"
+      },
+      "source": {
+        "url": "https://dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Ketchikan/Health-Services",
+        "label": "Coast Guard Base Ketchikan, Health Services Clinic"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in? (last updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "prose",
+      "data": [
+        "MilitaryChildCare.com (https://militarychildcare.com) lists nine Coast Guard child development centers: the Coast Guard Academy, Base Borinquen, Base Cape Cod, Base National Capital Region, Base San Juan, Base Alameda, Base Kodiak, Training Center Cape May and Training Center Petaluma. None of them is at Base Ketchikan.",
+        "For care off base, Coast Guard members on active duty, and reservists on active-duty orders of 180 days or more, can request Military Child Care in Your Neighborhood (MCCYN) fee assistance, which pays part of the cost of an approved community provider. Request it through MilitaryChildCare.com (https://militarychildcare.com)."
+      ],
+      "source": {
+        "url": "https://public.militarychildcare.csd.disa.mil/mcc-central/mcchome/coast-guard-child-care",
+        "label": "MilitaryChildCare.com (Department of Defense), Coast Guard Child Care"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "prose",
+      "data": [
+        "The Coast Guard Special Needs Program contact list (February 9, 2026) assigns Alaska outside Kodiak Island to the Family Resource Specialist of the Health, Safety and Work-Life Regional Practice detachment Juneau, 709 W 9th Street, Juneau, Alaska.",
+        "Ask that office about enrolling a family member with special needs before your move."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Portals/10/CG-1/cg111/docs/pdf/Special%20Needs%20Contact%209%20Feb%202026.pdf",
+        "label": "Coast Guard Workforce and Family Services (CG-WFS), Special Needs Program points of contact (list dated February 9, 2026)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Clinic": "(206) 815-7066 or (907) 228-0320",
+        "Housing office": "(571) 608-6639",
+        "Arctic District legal assistance (lease review)": "(907) 487-5474"
+      },
+      "source": {
+        "url": "https://dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Ketchikan/Personnel-Support/Housing",
+        "label": "Coast Guard Base Ketchikan, Housing and Health Services Clinic pages (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "more_sources": [
+        {
+          "url": "https://dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Ketchikan/Health-Services",
+          "label": "Coast Guard Base Ketchikan, Health Services Clinic"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "CGX Ketchikan (Coast Guard Exchange), 1300 Stedman Street, Ketchikan, AK 99901"
+      },
+      "source": {
+        "url": "https://www.shopcgx.com/pages/locations",
+        "label": "Coast Guard Exchange (CGX), store locations"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +149,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA AK400",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AK400"
       }
     },
     {
@@ -67,16 +167,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "AK",
-        "city": "Ketchikan"
+        "city": "Ketchikan",
+        "state": "AK"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

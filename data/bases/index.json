@@ -1,455 +1,4429 @@
 {
-  "updated": "2026-11-04",
   "bases": [
-    { "slug": "fort-campbell", "name": "Fort Campbell", "branch": "U.S. Army", "state": "KY / TN", "ready": true },
-    { "slug": "jbsa-lackland", "name": "JBSA Lackland", "branch": "U.S. Air Force", "state": "TX", "ready": true, "parent": "joint-base-san-antonio-lackland-randolph-sam-houston" },
-    { "slug": "jbsa-fort-sam-houston", "name": "JBSA Fort Sam Houston", "branch": "U.S. Army", "state": "TX", "ready": true, "parent": "joint-base-san-antonio-lackland-randolph-sam-houston" },
-    { "slug": "jbsa-randolph", "name": "JBSA Randolph", "branch": "U.S. Air Force", "state": "TX", "ready": true, "parent": "joint-base-san-antonio-lackland-randolph-sam-houston" },
-    { "slug": "vicenza-italy", "name": "Vicenza, Italy", "branch": "U.S. Army", "state": "Italy", "region": "OCONUS", "ready": true },
-    { "slug": "naval-station-norfolk", "name": "Naval Station Norfolk", "branch": "U.S. Navy", "state": "VA", "ready": true },
-    { "slug": "joint-base-langley-eustis", "name": "Joint Base Langley-Eustis", "branch": "Air Force / Army", "state": "VA", "ready": true },
-    { "slug": "rock-island-arsenal", "name": "Rock Island Arsenal", "branch": "U.S. Army", "state": "IL / IA", "ready": true },
-    { "slug": "wright-patterson-afb", "name": "Wright-Patterson AFB", "branch": "U.S. Air Force", "state": "OH", "ready": true },
-    { "slug": "joint-base-charleston", "name": "Joint Base Lindsey Graham", "branch": "Air Force / Navy", "state": "SC", "ready": true },
-    { "slug": "nas-kingsville", "name": "NAS Kingsville", "branch": "U.S. Navy", "state": "TX", "ready": true },
-    { "slug": "hill-afb", "name": "Hill AFB", "branch": "U.S. Air Force", "state": "UT", "ready": true },
-    { "slug": "offutt-afb", "name": "Offutt AFB", "branch": "U.S. Air Force", "state": "NE", "ready": true },
-    { "slug": "fort-hunter-liggett", "name": "Fort Hunter Liggett", "branch": "U.S. Army", "state": "CA", "ready": true },
-    { "slug": "fort-huachuca", "name": "Fort Huachuca", "branch": "U.S. Army", "state": "AZ", "ready": true },
-    { "slug": "yuma-proving-ground", "name": "Yuma Proving Ground", "branch": "U.S. Army", "state": "AZ", "ready": true },
-    { "slug": "fort-bragg", "name": "Fort Bragg", "branch": "U.S. Army", "state": "NC", "ready": true },
-    { "slug": "fort-hood", "name": "Fort Hood", "branch": "U.S. Army", "state": "TX", "ready": true },
-    { "slug": "camp-lejeune", "name": "Marine Corps Base Camp Lejeune", "branch": "U.S. Marine Corps", "state": "NC", "ready": true },
-    { "slug": "camp-pendleton", "name": "Marine Corps Base Camp Pendleton", "branch": "U.S. Marine Corps", "state": "CA", "ready": true },
-    { "slug": "naval-base-san-diego", "name": "Naval Base San Diego", "branch": "U.S. Navy", "state": "CA", "ready": true },
-    { "slug": "joint-base-lewis-mcchord", "name": "Joint Base Lewis-McChord", "branch": "Army / Air Force", "state": "WA", "ready": true },
-    { "slug": "fort-bliss", "name": "Fort Bliss", "branch": "U.S. Army", "state": "TX", "ready": true },
-    { "slug": "fort-carson", "name": "Fort Carson", "branch": "U.S. Army", "state": "CO", "ready": true },
-    { "slug": "joint-base-pearl-harbor-hickam", "name": "Joint Base Pearl Harbor-Hickam", "branch": "Navy / Air Force", "state": "HI", "region": "OCONUS", "ready": true },
-    { "slug": "schofield-barracks", "name": "Schofield Barracks", "branch": "U.S. Army", "state": "HI", "region": "OCONUS", "ready": true },
-    { "slug": "camp-humphreys", "name": "Camp Humphreys", "branch": "U.S. Army", "state": "South Korea", "region": "OCONUS", "ready": true },
-    { "slug": "ramstein-air-base", "name": "Ramstein Air Base", "branch": "U.S. Air Force", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "yokota-air-base", "name": "Yokota Air Base", "branch": "U.S. Air Force", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "fort-stewart", "name": "Fort Stewart", "branch": "U.S. Army", "state": "GA", "ready": true },
-    { "slug": "fort-benning", "name": "Fort Benning", "branch": "U.S. Army", "state": "GA", "ready": true },
-    { "slug": "eglin-afb", "name": "Eglin AFB", "branch": "U.S. Air Force", "state": "FL", "ready": true },
-    { "slug": "kadena-air-base", "name": "Kadena Air Base", "branch": "U.S. Air Force", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "naval-station-rota", "name": "Naval Station Rota", "branch": "U.S. Navy", "state": "Spain", "region": "OCONUS", "ready": true },
-    { "slug": "fort-riley", "name": "Fort Riley", "branch": "U.S. Army", "state": "KS", "ready": true },
-    { "slug": "marine-corps-base-quantico", "name": "Marine Corps Base Quantico", "branch": "U.S. Marine Corps", "state": "VA", "ready": true },
-    { "slug": "joint-base-elmendorf-richardson", "name": "Joint Base Elmendorf-Richardson", "branch": "Air Force / Army", "state": "AK", "region": "OCONUS", "ready": true },
-    { "slug": "fleet-activities-yokosuka", "name": "Fleet Activities Yokosuka", "branch": "U.S. Navy", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "aviano-air-base", "name": "Aviano Air Base", "branch": "U.S. Air Force", "state": "Italy", "region": "OCONUS", "ready": true },
-    { "slug": "fort-sill", "name": "Fort Sill", "branch": "U.S. Army", "state": "OK", "ready": true },
-    { "slug": "fort-leonard-wood", "name": "Fort Leonard Wood", "branch": "U.S. Army", "state": "MO", "ready": true },
-    { "slug": "fort-jackson", "name": "Fort Jackson", "branch": "U.S. Army", "state": "SC", "ready": true },
-    { "slug": "fort-drum", "name": "Fort Drum", "branch": "U.S. Army", "state": "NY", "ready": true },
-    { "slug": "nellis-afb", "name": "Nellis AFB", "branch": "U.S. Air Force", "state": "NV", "ready": true },
-    { "slug": "travis-afb", "name": "Travis AFB", "branch": "U.S. Air Force", "state": "CA", "ready": true },
-    { "slug": "naval-base-kitsap", "name": "Naval Base Kitsap", "branch": "U.S. Navy", "state": "WA", "ready": true },
-    { "slug": "fleet-activities-sasebo", "name": "Fleet Activities Sasebo", "branch": "U.S. Navy", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "nas-sigonella", "name": "NAS Sigonella", "branch": "U.S. Navy", "state": "Italy", "region": "OCONUS", "ready": true },
-    { "slug": "osan-air-base", "name": "Osan Air Base", "branch": "U.S. Air Force", "state": "South Korea", "region": "OCONUS", "ready": true },
-    { "slug": "fort-belvoir", "name": "Fort Belvoir", "branch": "U.S. Army", "state": "VA", "ready": true },
-    { "slug": "fort-meade", "name": "Fort Meade", "branch": "U.S. Army", "state": "MD", "ready": true },
-    { "slug": "macdill-afb", "name": "MacDill AFB", "branch": "U.S. Air Force", "state": "FL", "ready": true },
-    { "slug": "scott-afb", "name": "Scott AFB", "branch": "U.S. Air Force", "state": "IL", "ready": true },
-    { "slug": "peterson-sfb", "name": "Peterson SFB", "branch": "U.S. Space Force", "state": "CO", "ready": true },
-    { "slug": "nas-jacksonville", "name": "NAS Jacksonville", "branch": "U.S. Navy", "state": "FL", "ready": true },
-    { "slug": "mcas-cherry-point", "name": "MCAS Cherry Point", "branch": "U.S. Marine Corps", "state": "NC", "ready": true },
-    { "slug": "usag-stuttgart", "name": "USAG Stuttgart", "branch": "U.S. Army", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "camp-foster", "name": "Marine Corps Base Camp Butler (Camp Foster)", "branch": "U.S. Marine Corps", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "andersen-afb", "name": "Andersen AFB", "branch": "U.S. Air Force", "state": "Guam", "region": "OCONUS", "ready": true },
-    { "slug": "fort-irwin", "name": "Fort Irwin", "branch": "U.S. Army", "state": "CA", "ready": true },
-    { "slug": "fort-rucker", "name": "Fort Rucker", "branch": "U.S. Army", "state": "AL", "ready": true },
-    { "slug": "redstone-arsenal", "name": "Redstone Arsenal", "branch": "U.S. Army", "state": "AL", "ready": true },
-    { "slug": "nas-pensacola", "name": "NAS Pensacola", "branch": "U.S. Navy", "state": "FL", "ready": true },
-    { "slug": "nas-whidbey-island", "name": "NAS Whidbey Island", "branch": "U.S. Navy", "state": "WA", "ready": true },
-    { "slug": "naval-base-coronado", "name": "Naval Base Coronado", "branch": "U.S. Navy", "state": "CA", "ready": true },
-    { "slug": "marine-corps-base-hawaii", "name": "Marine Corps Base Hawaii", "branch": "U.S. Marine Corps", "state": "HI", "region": "OCONUS", "ready": true },
-    { "slug": "usag-wiesbaden", "name": "USAG Wiesbaden", "branch": "U.S. Army", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "mcas-iwakuni", "name": "MCAS Iwakuni", "branch": "U.S. Marine Corps", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "usag-daegu", "name": "USAG Daegu", "branch": "U.S. Army", "state": "South Korea", "region": "OCONUS", "ready": true },
-    { "slug": "west-point", "name": "West Point (USMA)", "branch": "U.S. Army", "state": "NY", "ready": true },
-    { "slug": "aberdeen-proving-ground", "name": "Aberdeen Proving Ground", "branch": "U.S. Army", "state": "MD", "ready": true },
-    { "slug": "joint-base-andrews", "name": "Joint Base Andrews", "branch": "Air Force / Navy", "state": "MD", "ready": true },
-    { "slug": "dover-afb", "name": "Dover AFB", "branch": "U.S. Air Force", "state": "DE", "ready": true },
-    { "slug": "keesler-afb", "name": "Keesler AFB", "branch": "U.S. Air Force", "state": "MS", "ready": true },
-    { "slug": "davis-monthan-afb", "name": "Davis-Monthan AFB", "branch": "U.S. Air Force", "state": "AZ", "ready": true },
-    { "slug": "vandenberg-sfb", "name": "Vandenberg SFB", "branch": "U.S. Space Force", "state": "CA", "ready": true },
-    { "slug": "nas-lemoore", "name": "NAS Lemoore", "branch": "U.S. Navy", "state": "CA", "ready": true },
-    { "slug": "naval-station-mayport", "name": "Naval Station Mayport", "branch": "U.S. Navy", "state": "FL", "ready": true },
-    { "slug": "raf-lakenheath", "name": "RAF Lakenheath", "branch": "U.S. Air Force", "state": "England", "region": "OCONUS", "ready": true },
-    { "slug": "presidio-of-monterey", "name": "Presidio of Monterey", "branch": "U.S. Army", "state": "CA", "ready": true },
-    { "slug": "fort-wainwright", "name": "Fort Wainwright", "branch": "U.S. Army", "state": "AK", "region": "OCONUS", "ready": true },
-    { "slug": "nas-oceana", "name": "NAS Oceana", "branch": "U.S. Navy", "state": "VA", "ready": true },
-    { "slug": "naval-station-great-lakes", "name": "Naval Station Great Lakes", "branch": "U.S. Navy", "state": "IL", "ready": true },
-    { "slug": "submarine-base-new-london", "name": "Naval Submarine Base New London", "branch": "U.S. Navy", "state": "CT", "ready": true },
-    { "slug": "nas-patuxent-river", "name": "NAS Patuxent River", "branch": "U.S. Navy", "state": "MD", "ready": true },
-    { "slug": "mcrd-parris-island", "name": "MCRD Parris Island", "branch": "U.S. Marine Corps", "state": "SC", "ready": true },
-    { "slug": "mcas-miramar", "name": "MCAS Miramar", "branch": "U.S. Marine Corps", "state": "CA", "ready": true },
-    { "slug": "twentynine-palms", "name": "MCAGCC Twentynine Palms", "branch": "U.S. Marine Corps", "state": "CA", "ready": true },
-    { "slug": "spangdahlem-air-base", "name": "Spangdahlem Air Base", "branch": "U.S. Air Force", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "fort-knox", "name": "Fort Knox", "branch": "U.S. Army", "state": "KY", "ready": true },
-    { "slug": "fort-gordon", "name": "Fort Gordon", "branch": "U.S. Army", "state": "GA", "ready": true },
-    { "slug": "fort-lee", "name": "Fort Lee", "branch": "U.S. Army", "state": "VA", "ready": true },
-    { "slug": "maxwell-afb", "name": "Maxwell AFB", "branch": "U.S. Air Force", "state": "AL", "ready": true },
-    { "slug": "luke-afb", "name": "Luke AFB", "branch": "U.S. Air Force", "state": "AZ", "ready": true },
-    { "slug": "tinker-afb", "name": "Tinker AFB", "branch": "U.S. Air Force", "state": "OK", "ready": true },
-    { "slug": "sheppard-afb", "name": "Sheppard AFB", "branch": "U.S. Air Force", "state": "TX", "ready": true },
-    { "slug": "nsa-naples", "name": "NSA Naples", "branch": "U.S. Navy", "state": "Italy", "region": "OCONUS", "ready": true },
-    { "slug": "misawa-air-base", "name": "Misawa Air Base", "branch": "U.S. Air Force", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "kunsan-air-base", "name": "Kunsan Air Base", "branch": "U.S. Air Force", "state": "South Korea", "region": "OCONUS", "ready": true },
-    { "slug": "fort-polk", "name": "Fort Polk", "branch": "U.S. Army", "state": "LA", "ready": true },
-    { "slug": "barksdale-afb", "name": "Barksdale AFB", "branch": "U.S. Air Force", "state": "LA", "ready": true },
-    { "slug": "whiteman-afb", "name": "Whiteman AFB", "branch": "U.S. Air Force", "state": "MO", "ready": true },
-    { "slug": "minot-afb", "name": "Minot AFB", "branch": "U.S. Air Force", "state": "ND", "ready": true },
-    { "slug": "beale-afb", "name": "Beale AFB", "branch": "U.S. Air Force", "state": "CA", "ready": true },
-    { "slug": "mountain-home-afb", "name": "Mountain Home AFB", "branch": "U.S. Air Force", "state": "ID", "ready": true },
-    { "slug": "patrick-sfb", "name": "Patrick SFB", "branch": "U.S. Space Force", "state": "FL", "ready": true },
-    { "slug": "fort-detrick", "name": "Fort Detrick", "branch": "U.S. Army", "state": "MD", "ready": true },
-    { "slug": "naval-base-guam", "name": "Naval Base Guam", "branch": "U.S. Navy", "state": "Guam", "region": "OCONUS", "ready": true },
-    { "slug": "raf-mildenhall", "name": "RAF Mildenhall", "branch": "U.S. Air Force", "state": "England", "region": "OCONUS", "ready": true },
-    { "slug": "joint-base-mcguire-dix-lakehurst", "name": "Joint Base McGuire-Dix-Lakehurst", "branch": "Air Force / Army / Navy", "state": "NJ", "ready": true },
-    { "slug": "fort-leavenworth", "name": "Fort Leavenworth", "branch": "U.S. Army", "state": "KS", "ready": true },
-    { "slug": "submarine-base-kings-bay", "name": "Naval Submarine Base Kings Bay", "branch": "U.S. Navy", "state": "GA", "ready": true },
-    { "slug": "hurlburt-field", "name": "Hurlburt Field", "branch": "U.S. Air Force", "state": "FL", "ready": true },
-    { "slug": "buckley-sfb", "name": "Buckley SFB", "branch": "U.S. Space Force", "state": "CO", "ready": true },
-    { "slug": "mcrd-san-diego", "name": "MCRD San Diego", "branch": "U.S. Marine Corps", "state": "CA", "ready": true },
-    { "slug": "nas-fallon", "name": "NAS Fallon", "branch": "U.S. Navy", "state": "NV", "ready": true },
-    { "slug": "usag-bavaria", "name": "USAG Bavaria", "branch": "U.S. Army", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "camp-zama", "name": "Camp Zama", "branch": "U.S. Army", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "nsa-bahrain", "name": "NSA Bahrain", "branch": "U.S. Navy", "state": "Bahrain", "region": "OCONUS", "ready": true },
-    { "slug": "uscg-academy", "name": "U.S. Coast Guard Academy", "branch": "U.S. Coast Guard", "state": "CT", "ready": true },
-    { "slug": "tracen-cape-may", "name": "Coast Guard TRACEN Cape May", "branch": "U.S. Coast Guard", "state": "NJ", "ready": true },
-    { "slug": "tracen-petaluma", "name": "Coast Guard TRACEN Petaluma", "branch": "U.S. Coast Guard", "state": "CA", "ready": true },
-    { "slug": "coast-guard-base-kodiak", "name": "Coast Guard Base Kodiak", "branch": "U.S. Coast Guard", "state": "AK", "region": "OCONUS", "ready": true },
-    { "slug": "coast-guard-base-alameda", "name": "Coast Guard Base Alameda", "branch": "U.S. Coast Guard", "state": "CA", "ready": true },
-    { "slug": "coast-guard-base-portsmouth", "name": "Coast Guard Base Portsmouth", "branch": "U.S. Coast Guard", "state": "VA", "ready": true },
-    { "slug": "coast-guard-base-seattle", "name": "Coast Guard Base Seattle", "branch": "U.S. Coast Guard", "state": "WA", "ready": true },
-    { "slug": "coast-guard-base-honolulu", "name": "Coast Guard Base Honolulu", "branch": "U.S. Coast Guard", "state": "HI", "region": "OCONUS", "ready": true },
-    { "slug": "coast-guard-air-station-clearwater", "name": "Coast Guard Air Station Clearwater", "branch": "U.S. Coast Guard", "state": "FL", "ready": true },
-    { "slug": "uscg-headquarters", "name": "U.S. Coast Guard Headquarters", "branch": "U.S. Coast Guard", "state": "DC", "ready": true },
-    { "slug": "coast-guard-air-station-cape-cod", "name": "Coast Guard Air Station Cape Cod", "branch": "U.S. Coast Guard", "state": "MA", "ready": true },
-    { "slug": "coast-guard-base-boston", "name": "Coast Guard Base Boston", "branch": "U.S. Coast Guard", "state": "MA", "ready": true },
-    { "slug": "tracen-yorktown", "name": "Coast Guard TRACEN Yorktown", "branch": "U.S. Coast Guard", "state": "VA", "ready": true },
-    { "slug": "coast-guard-base-los-angeles-long-beach", "name": "Coast Guard Base Los Angeles-Long Beach", "branch": "U.S. Coast Guard", "state": "CA", "ready": true },
-    { "slug": "coast-guard-atc-mobile", "name": "Coast Guard Aviation Training Center Mobile", "branch": "U.S. Coast Guard", "state": "AL", "ready": true },
-    { "slug": "coast-guard-air-station-elizabeth-city", "name": "Coast Guard Air Station Elizabeth City", "branch": "U.S. Coast Guard", "state": "NC", "ready": true },
-    { "slug": "coast-guard-sector-miami", "name": "Coast Guard Sector Miami", "branch": "U.S. Coast Guard", "state": "FL", "ready": true },
-    { "slug": "coast-guard-sector-san-juan", "name": "Coast Guard Sector San Juan", "branch": "U.S. Coast Guard", "state": "Puerto Rico", "region": "OCONUS", "ready": true },
-    { "slug": "coast-guard-sector-juneau", "name": "Coast Guard Sector Juneau", "branch": "U.S. Coast Guard", "state": "AK", "region": "OCONUS", "ready": true },
-    { "slug": "coast-guard-sector-columbia-river", "name": "Coast Guard Sector Columbia River", "branch": "U.S. Coast Guard", "state": "OR", "ready": true },
-    { "slug": "coast-guard-sector-san-diego", "name": "Coast Guard Sector San Diego", "branch": "U.S. Coast Guard", "state": "CA", "ready": true },
-    { "slug": "coast-guard-sector-new-york", "name": "Coast Guard Sector New York", "branch": "U.S. Coast Guard", "state": "NY", "ready": true },
-    { "slug": "coast-guard-sector-houston-galveston", "name": "Coast Guard Sector Houston-Galveston", "branch": "U.S. Coast Guard", "state": "TX", "ready": true },
-    { "slug": "coast-guard-sector-new-orleans", "name": "Coast Guard Sector New Orleans", "branch": "U.S. Coast Guard", "state": "LA", "ready": true },
-    { "slug": "coast-guard-district-9-cleveland", "name": "Coast Guard District 9 (Cleveland)", "branch": "U.S. Coast Guard", "state": "OH", "ready": true },
-    { "slug": "coast-guard-air-station-port-angeles", "name": "Coast Guard Air Station Port Angeles", "branch": "U.S. Coast Guard", "state": "WA", "ready": true },
-    { "slug": "coast-guard-sector-charleston", "name": "Coast Guard Sector Charleston", "branch": "U.S. Coast Guard", "state": "SC", "ready": true },
-    { "slug": "coast-guard-air-station-corpus-christi", "name": "Coast Guard Air Station Corpus Christi", "branch": "U.S. Coast Guard", "state": "TX", "ready": true },
-    { "slug": "coast-guard-sector-anchorage", "name": "Coast Guard Sector Anchorage", "branch": "U.S. Coast Guard", "state": "AK", "region": "OCONUS", "ready": true },
-    { "slug": "coast-guard-sector-northern-new-england", "name": "Coast Guard Sector Northern New England", "branch": "U.S. Coast Guard", "state": "ME", "ready": true },
-    { "slug": "nas-whiting-field", "name": "NAS Whiting Field", "branch": "U.S. Navy", "state": "FL", "ready": true },
-    { "slug": "laughlin-afb", "name": "Laughlin AFB", "branch": "U.S. Air Force", "state": "TX", "ready": true },
-    { "slug": "seymour-johnson-afb", "name": "Seymour Johnson AFB", "branch": "U.S. Air Force", "state": "NC", "ready": true },
-    { "slug": "shaw-afb", "name": "Shaw AFB", "branch": "U.S. Air Force", "state": "SC", "ready": true },
-    { "slug": "ellsworth-afb", "name": "Ellsworth AFB", "branch": "U.S. Air Force", "state": "SD", "ready": true },
-    { "slug": "fe-warren-afb", "name": "F.E. Warren AFB", "branch": "U.S. Air Force", "state": "WY", "ready": true },
-    { "slug": "little-rock-afb", "name": "Little Rock AFB", "branch": "U.S. Air Force", "state": "AR", "ready": true },
-    { "slug": "mcconnell-afb", "name": "McConnell AFB", "branch": "U.S. Air Force", "state": "KS", "ready": true },
-    { "slug": "schriever-sfb", "name": "Schriever SFB", "branch": "U.S. Space Force", "state": "CO", "ready": true },
-    { "slug": "mcas-yuma", "name": "MCAS Yuma", "branch": "U.S. Marine Corps", "state": "AZ", "ready": true },
-    { "slug": "coast-guard-sector-lake-michigan", "name": "Coast Guard Sector Lake Michigan", "branch": "U.S. Coast Guard", "state": "WI", "ready": true },
-    { "slug": "coast-guard-air-station-traverse-city", "name": "Coast Guard Air Station Traverse City", "branch": "U.S. Coast Guard", "state": "MI", "ready": true },
-    { "slug": "coast-guard-sector-delaware-bay", "name": "Coast Guard Sector Delaware Bay", "branch": "U.S. Coast Guard", "state": "PA", "ready": true },
-    { "slug": "coast-guard-sector-long-island-sound", "name": "Coast Guard Sector Long Island Sound", "branch": "U.S. Coast Guard", "state": "CT", "ready": true },
-    { "slug": "coast-guard-sector-maryland-ncr", "name": "Coast Guard Sector Maryland-NCR", "branch": "U.S. Coast Guard", "state": "MD", "ready": true },
-    { "slug": "coast-guard-sector-ohio-valley", "name": "Coast Guard Sector Ohio Valley", "branch": "U.S. Coast Guard", "state": "KY", "ready": true },
-    { "slug": "coast-guard-sector-upper-mississippi", "name": "Coast Guard Sector Upper Mississippi River", "branch": "U.S. Coast Guard", "state": "MO", "ready": true },
-    { "slug": "coast-guard-sector-jacksonville", "name": "Coast Guard Sector Jacksonville", "branch": "U.S. Coast Guard", "state": "FL", "ready": true },
-    { "slug": "rivanna-station", "name": "Rivanna Station", "branch": "U.S. Army", "state": "VA", "ready": true },
-    { "slug": "coast-guard-air-station-sitka", "name": "Coast Guard Air Station Sitka", "branch": "U.S. Coast Guard", "state": "AK", "region": "OCONUS", "ready": true },
-    { "slug": "coast-guard-sector-guam", "name": "Coast Guard Sector Guam", "branch": "U.S. Coast Guard", "state": "Guam", "region": "OCONUS", "ready": true },
-    { "slug": "usag-benelux-chievres", "name": "USAG Benelux (Chièvres / SHAPE)", "branch": "U.S. Army", "state": "Belgium", "region": "OCONUS", "ready": true },
-    { "slug": "nsa-souda-bay", "name": "NSA Souda Bay", "branch": "U.S. Navy", "state": "Greece", "region": "OCONUS", "ready": true },
-    { "slug": "naf-atsugi", "name": "Naval Air Facility Atsugi", "branch": "U.S. Navy", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "torii-station", "name": "Torii Station (Okinawa)", "branch": "U.S. Army", "state": "Japan", "region": "OCONUS", "ready": true },
-    { "slug": "usag-ansbach", "name": "USAG Ansbach", "branch": "U.S. Army", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "usag-baumholder", "name": "USAG Baumholder", "branch": "U.S. Army", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "usag-garmisch", "name": "USAG Garmisch", "branch": "U.S. Army", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "usag-rheinland-pfalz", "name": "USAG Rheinland-Pfalz (Kaiserslautern)", "branch": "U.S. Army", "state": "Germany", "region": "OCONUS", "ready": true },
-    { "slug": "lajes-field", "name": "Lajes Field (Azores)", "branch": "U.S. Air Force", "state": "Portugal", "region": "OCONUS", "ready": true },
-    { "slug": "naval-station-guantanamo-bay", "name": "Naval Station Guantanamo Bay", "branch": "U.S. Navy", "state": "Cuba", "region": "OCONUS", "ready": true },
-    { "slug": "pituffik-space-base", "name": "Pituffik Space Base", "branch": "U.S. Space Force", "state": "Greenland", "region": "OCONUS", "ready": true },
-    { "slug": "nsf-diego-garcia", "name": "Naval Support Facility Diego Garcia", "branch": "U.S. Navy", "state": "British Indian Ocean Territory", "region": "OCONUS", "ready": true },
-    { "slug": "camp-lemonnier", "name": "Camp Lemonnier", "branch": "U.S. Navy", "state": "Djibouti", "region": "OCONUS", "ready": true },
-    { "slug": "incirlik-ab", "name": "Incirlik Air Base", "branch": "U.S. Air Force", "state": "Turkey", "region": "OCONUS", "ready": true },
-    { "slug": "al-udeid-ab", "name": "Al Udeid Air Base", "branch": "U.S. Air Force", "state": "Qatar", "region": "OCONUS", "ready": true },
-    { "slug": "al-dhafra-ab", "name": "Al Dhafra Air Base", "branch": "U.S. Air Force", "state": "UAE", "region": "OCONUS", "ready": true },
-    { "slug":  "101-arw", "name":  "101 ARW", "branch":  "National Guard", "state":  "ME", "ready":  true },
-    { "slug":  "102iw", "name":  "102IW", "branch":  "National Guard", "state":  "MA", "ready":  true },
-    { "slug":  "103-aw", "name":  "103 AW", "branch":  "National Guard", "state":  "CT", "ready":  true },
-    { "slug":  "104-fw", "name":  "104 FW", "branch":  "National Guard", "state":  "MA", "ready":  true },
-    { "slug":  "105-aw", "name":  "105 AW", "branch":  "National Guard", "state":  "NY", "ready":  true },
-    { "slug":  "106-rqw", "name":  "106 RQW", "branch":  "National Guard", "state":  "NY", "ready":  true },
-    { "slug":  "107-atkw", "name":  "107 ATKW", "branch":  "National Guard", "state":  "NY", "ready":  true },
-    { "slug":  "108-wg", "name":  "108 WG", "branch":  "National Guard", "state":  "NJ", "ready":  true },
-    { "slug":  "109aw", "name":  "109AW", "branch":  "National Guard", "state":  "NY", "ready":  true },
-    { "slug":  "110-atkw", "name":  "110 ATKW", "branch":  "National Guard", "state":  "MI", "ready":  true },
-    { "slug":  "113-wg", "name":  "113 WG", "branch":  "National Guard", "state":  "MD", "ready":  true },
-    { "slug":  "114-fw", "name":  "114 FW", "branch":  "National Guard", "state":  "SD", "ready":  true },
-    { "slug":  "115fw", "name":  "115FW", "branch":  "National Guard", "state":  "WI", "ready":  true },
-    { "slug":  "116-acw", "name":  "116 ACW", "branch":  "National Guard", "state":  "GA", "ready":  true },
-    { "slug":  "117-arw", "name":  "117 ARW", "branch":  "National Guard", "state":  "AL", "ready":  true },
-    { "slug":  "118th-wg", "name":  "118th WG", "branch":  "National Guard", "state":  "TN", "ready":  true },
-    { "slug":  "119-wg", "name":  "119 WG", "branch":  "National Guard", "state":  "ND", "ready":  true },
-    { "slug":  "120-aw", "name":  "120 AW", "branch":  "National Guard", "state":  "MT", "ready":  true },
-    { "slug":  "121arw", "name":  "121ARW", "branch":  "National Guard", "state":  "OH", "ready":  true },
-    { "slug":  "122-fw", "name":  "122 FW", "branch":  "National Guard", "state":  "IN", "ready":  true },
-    { "slug":  "123-aw", "name":  "123 AW", "branch":  "National Guard", "state":  "KY", "ready":  true },
-    { "slug":  "124fw", "name":  "124 FW", "branch":  "National Guard", "state":  "ID", "ready":  true },
-    { "slug":  "125-fw", "name":  "125 FW", "branch":  "National Guard", "state":  "FL", "ready":  true },
-    { "slug":  "126-arw", "name":  "126 ARW", "branch":  "National Guard", "state":  "IL", "ready":  true },
-    { "slug":  "127wg", "name":  "127WG", "branch":  "National Guard", "state":  "MI", "ready":  true },
-    { "slug":  "128-arw", "name":  "128 ARW", "branch":  "National Guard", "state":  "WI", "ready":  true },
-    { "slug":  "129-rqw", "name":  "129 RQW", "branch":  "National Guard", "state":  "CA", "ready":  true },
-    { "slug":  "130aw", "name":  "130AW", "branch":  "National Guard", "state":  "WV", "ready":  true },
-    { "slug":  "131-bw", "name":  "131 BW", "branch":  "National Guard", "state":  "MO", "ready":  true },
-    { "slug":  "132-wg", "name":  "132 WG", "branch":  "National Guard", "state":  "IA", "ready":  true },
-    { "slug":  "133-aw", "name":  "133 AW", "branch":  "National Guard", "state":  "MN", "ready":  true },
-    { "slug":  "134arw", "name":  "134ARW", "branch":  "National Guard", "state":  "TN", "ready":  true },
-    { "slug":  "136-aw", "name":  "136 AW", "branch":  "National Guard", "state":  "TX", "ready":  true },
-    { "slug":  "137-sow", "name":  "137 SOW", "branch":  "National Guard", "state":  "OK", "ready":  true },
-    { "slug":  "138-fw", "name":  "138 FW", "branch":  "National Guard", "state":  "OK", "ready":  true },
-    { "slug":  "139-aw", "name":  "139 AW", "branch":  "National Guard", "state":  "MO", "ready":  true },
-    { "slug":  "140-wg", "name":  "140 WG", "branch":  "National Guard", "state":  "CO", "ready":  true },
-    { "slug":  "141-arw", "name":  "141 ARW", "branch":  "National Guard", "state":  "WA", "ready":  true },
-    { "slug":  "142-fw", "name":  "142 FW", "branch":  "National Guard", "state":  "OR", "ready":  true },
-    { "slug":  "143-aw", "name":  "143 AW", "branch":  "National Guard", "state":  "RI", "ready":  true },
-    { "slug":  "144th-fw", "name":  "144th FW", "branch":  "National Guard", "state":  "CA", "ready":  true },
-    { "slug":  "145-aw", "name":  "145 AW", "branch":  "National Guard", "state":  "NC", "ready":  true },
-    { "slug":  "146-aw", "name":  "146 AW", "branch":  "National Guard", "state":  "CA", "ready":  true },
-    { "slug":  "147-atkw", "name":  "147 ATKW", "branch":  "National Guard", "state":  "TX", "ready":  true },
-    { "slug":  "148-fw", "name":  "148 FW", "branch":  "National Guard", "state":  "MN", "ready":  true },
-    { "slug":  "149-fw", "name":  "149 FW", "branch":  "National Guard", "state":  "TX", "ready":  true },
-    { "slug":  "150-sow", "name":  "150 SOW", "branch":  "National Guard", "state":  "NM", "ready":  true },
-    { "slug":  "151st-arw", "name":  "151st ARW", "branch":  "National Guard", "state":  "UT", "ready":  true },
-    { "slug":  "152-aw", "name":  "152 AW", "branch":  "National Guard", "state":  "NV", "ready":  true },
-    { "slug":  "153-aw", "name":  "153 AW", "branch":  "National Guard", "state":  "WY", "ready":  true },
-    { "slug":  "154-wg", "name":  "154 WG", "branch":  "National Guard", "state":  "HI", "ready":  true },
-    { "slug":  "155-arw", "name":  "155 ARW", "branch":  "National Guard", "state":  "NE", "ready":  true },
-    { "slug":  "157-arw", "name":  "157 ARW", "branch":  "National Guard", "state":  "NH", "ready":  true },
-    { "slug":  "158-fw", "name":  "158 FW", "branch":  "National Guard", "state":  "VT", "ready":  true },
-    { "slug":  "159-fw", "name":  "159 FW", "branch":  "National Guard", "state":  "LA", "ready":  true },
-    { "slug":  "161-arw", "name":  "161 ARW", "branch":  "National Guard", "state":  "AZ", "ready":  true },
-    { "slug":  "162-wing", "name":  "162 Wing", "branch":  "National Guard", "state":  "AZ", "ready":  true },
-    { "slug":  "163-atkw", "name":  "163 ATKW", "branch":  "National Guard", "state":  "CA", "ready":  true },
-    { "slug":  "164-aw", "name":  "164 AW", "branch":  "National Guard", "state":  "TN", "ready":  true },
-    { "slug":  "165-aw", "name":  "165 AW", "branch":  "National Guard", "state":  "GA", "ready":  true },
-    { "slug":  "166th-aw", "name":  "166th AW", "branch":  "National Guard", "state":  "DE", "ready":  true },
-    { "slug":  "167-aw", "name":  "167 AW", "branch":  "National Guard", "state":  "WV", "ready":  true },
-    { "slug":  "168-aw", "name":  "168 AW", "branch":  "National Guard", "state":  "AK", "ready":  true },
-    { "slug":  "169-fw", "name":  "169 FW", "branch":  "National Guard", "state":  "SC", "ready":  true },
-    { "slug":  "171arw", "name":  "171ARW", "branch":  "National Guard", "state":  "PA", "ready":  true },
-    { "slug":  "172-aw", "name":  "172 AW", "branch":  "National Guard", "state":  "MS", "ready":  true },
-    { "slug":  "173-fw", "name":  "173 FW", "branch":  "National Guard", "state":  "OR", "ready":  true },
-    { "slug":  "174-atkw", "name":  "174 ATKW", "branch":  "National Guard", "state":  "NY", "ready":  true },
-    { "slug":  "175-wg", "name":  "175 WG", "branch":  "National Guard", "state":  "MD", "ready":  true },
-    { "slug":  "176wg", "name":  "176WG", "branch":  "National Guard", "state":  "AK", "ready":  true },
-    { "slug":  "177-fw", "name":  "177 FW", "branch":  "National Guard", "state":  "NJ", "ready":  true },
-    { "slug":  "178-wg", "name":  "178 WG", "branch":  "National Guard", "state":  "OH", "ready":  true },
-    { "slug":  "179th-aw", "name":  "179th AW", "branch":  "National Guard", "state":  "OH", "ready":  true },
-    { "slug":  "180-fw", "name":  "180 FW", "branch":  "National Guard", "state":  "OH", "ready":  true },
-    { "slug":  "181-iw", "name":  "181 IW", "branch":  "National Guard", "state":  "IN", "ready":  true },
-    { "slug":  "182-aw", "name":  "182 AW", "branch":  "National Guard", "state":  "IL", "ready":  true },
-    { "slug":  "183-wing", "name":  "183 Wing", "branch":  "National Guard", "state":  "IL", "ready":  true },
-    { "slug":  "184-iw", "name":  "184 IW", "branch":  "National Guard", "state":  "KS", "ready":  true },
-    { "slug":  "185arw", "name":  "185ARW", "branch":  "National Guard", "state":  "IA", "ready":  true },
-    { "slug":  "186-arw", "name":  "186 ARW", "branch":  "National Guard", "state":  "MS", "ready":  true },
-    { "slug":  "187-fw", "name":  "187 FW", "branch":  "National Guard", "state":  "AL", "ready":  true },
-    { "slug":  "188wg", "name":  "188 WG", "branch":  "National Guard", "state":  "AR", "ready":  true },
-    { "slug":  "189-aw", "name":  "189 AW", "branch":  "National Guard", "state":  "AR", "ready":  true },
-    { "slug":  "190-arw", "name":  "190 ARW", "branch":  "National Guard", "state":  "KS", "ready":  true },
-    { "slug":  "192-fw", "name":  "192 FW", "branch":  "National Guard", "state":  "VA", "ready":  true },
-    { "slug":  "193-sow", "name":  "193 SOW", "branch":  "National Guard", "state":  "PA", "ready":  true },
-    { "slug":  "194-wg", "name":  "194 WG", "branch":  "National Guard", "state":  "WA", "ready":  true },
-    { "slug":  "altus-afb", "name":  "Altus AFB", "branch":  "U.S. Air Force", "state":  "OK", "ready":  true },
-    { "slug":  "anniston-army-depot", "name":  "Anniston Army Depot", "branch":  "U.S. Army", "state":  "AL", "ready":  true },
-    { "slug":  "arnold-afb", "name":  "Arnold AFB", "branch":  "U.S. Air Force", "state":  "TN", "ready":  true },
-    { "slug":  "camp-parks", "name":  "Camp Parks", "branch":  "U.S. Army", "state":  "CA", "ready":  true },
-    { "slug":  "cannon-afb", "name":  "Cannon AFB", "branch":  "U.S. Air Force", "state":  "NM", "ready":  true },
-    { "slug":  "carlisle-barracks", "name":  "Carlisle Barracks", "branch":  "U.S. Army", "state":  "PA", "ready":  true },
-    { "slug":  "columbus-afb", "name":  "Columbus AFB", "branch":  "U.S. Air Force", "state":  "MS", "ready":  true },
-    { "slug":  "creech-afb", "name":  "Creech AFB", "branch":  "U.S. Air Force", "state":  "NV", "ready":  true },
-    { "slug":  "defense-distribution-depot-san-joaquin", "name":  "Defense Distribution Depot San Joaquin", "branch":  "Defense Logistics Agency", "state":  "CA", "ready":  true },
-    { "slug":  "defense-logistics-agency-at-susquehanna", "name":  "Defense Logistics Agency at Susquehanna", "branch":  "Defense Logistics Agency", "state":  "PA", "ready":  true },
-    { "slug":  "defense-supply-center-columbus", "name":  "Defense Supply Center Columbus", "branch":  "Defense Logistics Agency", "state":  "OH", "ready":  true },
-    { "slug":  "defense-supply-center-richmond", "name":  "Defense Supply Center Richmond", "branch":  "Defense Logistics Agency", "state":  "VA", "ready":  true },
-    { "slug":  "dla-mcnamara-hqc", "name":  "DLA McNamara HQC", "branch":  "Defense Logistics Agency", "state":  "VA", "ready":  true },
-    { "slug":  "dugway-proving-ground", "name":  "Dugway Proving Ground", "branch":  "U.S. Army", "state":  "UT", "ready":  true },
-    { "slug":  "dyess-afb", "name":  "Dyess AFB", "branch":  "U.S. Air Force", "state":  "TX", "ready":  true },
-    { "slug":  "edwards-afb", "name":  "Edwards AFB", "branch":  "U.S. Air Force", "state":  "CA", "ready":  true },
-    { "slug":  "eielson-afb", "name":  "Eielson AFB", "branch":  "U.S. Air Force", "state":  "AK", "ready":  true },
-    { "slug":  "fairchild-afb", "name":  "Fairchild AFB", "branch":  "U.S. Air Force", "state":  "WA", "ready":  true },
-    { "slug":  "fort-george-g-meade-navy", "name":  "Fort George G. Meade - Navy", "branch":  "U.S. Navy", "state":  "MD", "ready":  false },
-    { "slug":  "fort-greely", "name":  "USAG Alaska, Greely", "branch":  "U.S. Army", "state":  "AK", "ready":  true },
-    { "slug":  "fort-hamilton", "name":  "Fort Hamilton", "branch":  "U.S. Army", "state":  "NY", "ready":  true },
-    { "slug":  "fort-mccoy", "name":  "Fort McCoy", "branch":  "U.S. Army", "state":  "WI", "ready":  true },
-    { "slug":  "fort-myer-joint-base-myer-henderson-hall", "name":  "Fort Myer (Joint Base Myer - Henderson Hall)", "branch":  "U.S. Army", "state":  "VA", "ready":  true },
-    { "slug":  "goodfellow-afb", "name":  "Goodfellow AFB", "branch":  "U.S. Air Force", "state":  "TX", "ready":  true },
-    { "slug":  "grand-forks-afb", "name":  "Grand Forks AFB", "branch":  "U.S. Air Force", "state":  "ND", "ready":  true },
-    { "slug":  "hanscom-afb", "name":  "Hanscom AFB", "branch":  "U.S. Air Force", "state":  "MA", "ready":  true },
-    { "slug":  "hart-dole-inouye-federal-center", "name":  "Hart-Dole-Inouye Federal Center", "branch":  "Defense Logistics Agency", "state":  "MI", "ready":  true },
-    { "slug":  "henderson-hall-joint-base-myer-henderson-hall", "name":  "Henderson Hall (Joint Base Myer - Henderson Hall)", "branch":  "U.S. Marine Corps", "state":  "VA", "ready":  true },
-    { "slug":  "holloman-afb", "name":  "Holloman AFB", "branch":  "U.S. Air Force", "state":  "NM", "ready":  true },
-    { "slug":  "hunter-army-airfield", "name":  "Hunter Army Airfield", "branch":  "U.S. Army", "state":  "GA", "ready":  true },
-    { "slug":  "joint-base-anacostia-bolling", "name":  "Joint Base Anacostia-Bolling", "branch":  "U.S. Air Force", "state":  "DC", "ready":  true },
-    { "slug":  "joint-base-san-antonio-lackland-randolph-sam-houston", "name":  "Joint Base San Antonio (Lackland, Randolph, Sam Houston)", "branch":  "U.S. Air Force", "state":  "TX", "ready":  true, "hub":  true, "parts":  ["jbsa-lackland", "jbsa-randolph", "jbsa-fort-sam-houston"] },
-    { "slug":  "joint-expeditionary-base-little-creek-fort-story", "name":  "Joint Expeditionary Base Little Creek-Fort Story", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "kirtland-air-force-base", "name":  "Kirtland Air Force Base", "branch":  "U.S. Air Force", "state":  "NM", "ready":  true },
-    { "slug":  "los-angeles-afb", "name":  "Los Angeles SFB", "branch":  "U.S. Space Force", "state":  "CA", "ready":  true },
-    { "slug":  "malmstrom-air-force-base", "name":  "Malmstrom Air Force Base", "branch":  "U.S. Air Force", "state":  "MT", "ready":  true },
-    { "slug":  "march-arb", "name":  "March ARB", "branch":  "U.S. Air Force", "state":  "CA", "ready":  true },
-    { "slug":  "marine-corps-logistics-base-albany", "name":  "Marine Corps Logistics Base - Albany", "branch":  "U.S. Marine Corps", "state":  "GA", "ready":  true },
-    { "slug":  "marine-corps-mountain-warfare-training-center-mwtc", "name":  "Marine Corps Mountain Warfare Training Center (MWTC)", "branch":  "U.S. Marine Corps", "state":  "CA", "ready":  true },
-    { "slug":  "mcalester-army-ammunition-plant", "name":  "McAlester Army Ammunition Plant", "branch":  "U.S. Army", "state":  "OK", "ready":  true },
-    { "slug":  "mcas-beaufort", "name":  "MCAS Beaufort", "branch":  "U.S. Marine Corps", "state":  "SC", "ready":  true },
-    { "slug":  "mcas-new-river", "name":  "MCAS New River", "branch":  "U.S. Marine Corps", "state":  "NC", "ready":  true },
-    { "slug":  "mccs-hampton-roads", "name":  "MCCS Hampton Roads", "branch":  "U.S. Marine Corps", "state":  "VA", "ready":  true },
-    { "slug":  "mclb-barstow", "name":  "MCLB Barstow", "branch":  "U.S. Marine Corps", "state":  "CA", "ready":  true },
-    { "slug":  "moody-afb", "name":  "Moody AFB", "branch":  "U.S. Air Force", "state":  "GA", "ready":  true },
-    { "slug":  "natick-soldier-systems-center-nssc", "name":  "Natick Soldier Systems Center (NSSC)", "branch":  "U.S. Army", "state":  "MA", "ready":  true },
-    { "slug":  "naval-air-facility-el-centro", "name":  "Naval Air Facility El Centro", "branch":  "U.S. Navy", "state":  "CA", "ready":  true },
-    { "slug":  "naval-air-station-corpus-christi", "name":  "Naval Air Station Corpus Christi", "branch":  "U.S. Navy", "state":  "TX", "ready":  true },
-    { "slug":  "naval-air-station-joint-reserve-base-fort-worth", "name":  "Naval Air Station Joint Reserve Base Fort Worth", "branch":  "U.S. Navy", "state":  "TX", "ready":  true },
-    { "slug":  "naval-air-station-joint-reserve-base-new-orleans", "name":  "Naval Air Station Joint Reserve Base New Orleans", "branch":  "U.S. Navy", "state":  "LA", "ready":  true },
-    { "slug":  "naval-air-station-key-west", "name":  "Naval Air Station Key West", "branch":  "U.S. Navy", "state":  "FL", "ready":  true },
-    { "slug":  "naval-air-station-meridian", "name":  "Naval Air Station Meridian", "branch":  "U.S. Navy", "state":  "MS", "ready":  true },
-    { "slug":  "naval-air-station-oceana-dam-neck-annex", "name":  "Naval Air Station Oceana Dam Neck Annex", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "naval-air-weapons-station-china-lake", "name":  "Naval Air Weapons Station China Lake", "branch":  "U.S. Navy", "state":  "CA", "ready":  true },
-    { "slug":  "naval-base-point-loma", "name":  "Naval Base Point Loma", "branch":  "U.S. Navy", "state":  "CA", "ready":  true },
-    { "slug":  "naval-base-ventura-county-point-mugu-port-hueneme", "name":  "Naval Base Ventura County - Point Mugu/Port  Hueneme", "branch":  "U.S. Navy", "state":  "CA", "ready":  true },
-    { "slug":  "naval-construction-battalion-center-gulfport", "name":  "Naval Construction Battalion Center Gulfport", "branch":  "U.S. Navy", "state":  "MS", "ready":  true },
-    { "slug":  "naval-medical-center-portsmouth", "name":  "Naval Medical Center Portsmouth", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "naval-station-everett", "name":  "Naval Station Everett", "branch":  "U.S. Navy", "state":  "WA", "ready":  true },
-    { "slug":  "naval-station-newport", "name":  "Naval Station Newport", "branch":  "U.S. Navy", "state":  "RI", "ready":  true },
-    { "slug":  "naval-support-activity-annapolis-u-s-naval-academy", "name":  "Naval Support Activity Annapolis  - U.S. Naval Academy", "branch":  "U.S. Navy", "state":  "MD", "ready":  true },
-    { "slug":  "naval-support-activity-bethesda-home-of-walter-reed-national-military-medical-center", "name":  "Naval Support Activity Bethesda Home of Walter Reed National Military Medical Center", "branch":  "U.S. Navy", "state":  "MD", "ready":  true },
-    { "slug":  "naval-support-activity-crane", "name":  "Naval Support Activity Crane", "branch":  "U.S. Navy", "state":  "IN", "ready":  true },
-    { "slug":  "naval-support-activity-hampton-roads-northwest-annex", "name":  "Naval Support Activity Hampton Roads Northwest Annex", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "naval-support-activity-hampton-roads", "name":  "Naval Support Activity Hampton Roads", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "naval-support-activity-mechanicsburg", "name":  "Naval Support Activity Mechanicsburg", "branch":  "U.S. Navy", "state":  "PA", "ready":  true },
-    { "slug":  "naval-support-activity-mid-south", "name":  "Naval Support Activity Mid-South", "branch":  "U.S. Navy", "state":  "TN", "ready":  true },
-    { "slug":  "naval-support-activity-monterey", "name":  "Naval Support Activity Monterey", "branch":  "U.S. Navy", "state":  "CA", "ready":  true },
-    { "slug":  "naval-support-activity-orlando", "name":  "Naval Support Activity Orlando", "branch":  "U.S. Navy", "state":  "FL", "ready":  true },
-    { "slug":  "naval-support-activity-panama-city", "name":  "Naval Support Activity Panama City", "branch":  "U.S. Navy", "state":  "FL", "ready":  true },
-    { "slug":  "naval-support-activity-philadelphia", "name":  "Naval Support Activity Philadelphia", "branch":  "U.S. Navy", "state":  "PA", "ready":  true },
-    { "slug":  "naval-support-activity-saratoga-springs", "name":  "Naval Support Activity Saratoga Springs", "branch":  "U.S. Navy", "state":  "NY", "ready":  true },
-    { "slug":  "naval-support-activity-south-potomac-nsf-dahlgren", "name":  "Naval Support Activity South Potomac (NSF Dahlgren)", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "naval-support-activity-south-potomac-nsf-indian-head", "name":  "Naval Support Activity South Potomac (NSF Indian Head)", "branch":  "U.S. Navy", "state":  "MD", "ready":  true },
-    { "slug":  "naval-support-activity-washington", "name":  "Naval Support Activity Washington", "branch":  "U.S. Navy", "state":  "DC", "ready":  true },
-    { "slug":  "naval-weapons-station-earle", "name":  "Naval Weapons Station Earle", "branch":  "U.S. Navy", "state":  "NJ", "ready":  true },
-    { "slug":  "naval-weapons-station-seal-beach", "name":  "Naval Weapons Station Seal Beach", "branch":  "U.S. Navy", "state":  "CA", "ready":  true },
-    { "slug":  "naval-weapons-station-yorktown", "name":  "Naval Weapons Station Yorktown", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "newport-news-shipyard", "name":  "Newport News Shipyard", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "norfolk-naval-shipyard", "name":  "Naval Support Activity Portsmouth", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "pentagon-air-force", "name":  "Pentagon - Air Force", "branch":  "U.S. Air Force", "state":  "DC", "ready":  true },
-    { "slug":  "picatinny-arsenal", "name":  "Picatinny Arsenal", "branch":  "U.S. Army", "state":  "NJ", "ready":  true },
-    { "slug":  "pine-bluff-arsenal", "name":  "Pine Bluff Arsenal", "branch":  "U.S. Army", "state":  "AR", "ready":  true },
-    { "slug":  "pope-army-airfield", "name":  "Pope Army Airfield", "branch":  "U.S. Air Force", "state":  "NC", "ready":  true },
-    { "slug":  "portsmouth-naval-shipyard", "name":  "Naval Support Activity Maine", "branch":  "U.S. Navy", "state":  "ME", "ready":  true },
-    { "slug":  "red-river-army-depot", "name":  "Red River Army Depot", "branch":  "U.S. Army", "state":  "TX", "ready":  true },
-    { "slug":  "robins-afb", "name":  "Robins AFB", "branch":  "U.S. Air Force", "state":  "GA", "ready":  true },
-    { "slug":  "stennis-space-center", "name":  "Stennis Space Center", "branch":  "U.S. Navy", "state":  "MS", "ready":  true },
-    { "slug":  "surface-combat-systems-center-wallops-island", "name":  "Surface Combat Systems Center Wallops Island", "branch":  "U.S. Navy", "state":  "VA", "ready":  true },
-    { "slug":  "tobyhanna-army-depot", "name":  "Tobyhanna Army Depot", "branch":  "U.S. Army", "state":  "PA", "ready":  true },
-    { "slug":  "tyndall-afb", "name":  "Tyndall AFB", "branch":  "U.S. Air Force", "state":  "FL", "ready":  true },
-    { "slug":  "u-s-army-garrison-detroit-arsenal", "name":  "Detroit Arsenal", "branch":  "U.S. Army", "state":  "MI", "ready":  true },
-    { "slug":  "u-s-army-garrison-white-sands-missile-range", "name":  "U.S. Army Garrison White Sands Missile Range", "branch":  "U.S. Army", "state":  "NM", "ready":  true },
-    { "slug":  "ucsg-galveston", "name":  "USCG Base Galveston", "branch":  "U.S. Coast Guard", "state":  "TX", "ready":  true },
-    { "slug":  "ucsg-ketchikan", "name":  "USCG Base Ketchikan", "branch":  "U.S. Coast Guard", "state":  "AK", "ready":  true },
-    { "slug":  "ucsg-new-orleans", "name":  "USCG Base New Orleans", "branch":  "U.S. Coast Guard", "state":  "LA", "ready":  true },
-    { "slug":  "us-army-cadet-command-2nd-brigade", "name":  "US Army Cadet Command 2nd Brigade", "branch":  "U.S. Army", "state":  "NJ", "ready":  true },
-    { "slug":  "us-army-cadet-command-3rd-brigade", "name":  "US Army Cadet Command 3rd Brigade", "branch":  "U.S. Army", "state":  "IL", "ready":  true },
-    { "slug":  "us-army-cadet-command-4th-brigade", "name":  "US Army Cadet Command 4th Brigade", "branch":  "U.S. Army", "state":  "NC", "ready":  true },
-    { "slug":  "us-army-cadet-command-5th-brigade", "name":  "US Army Cadet Command 5th Brigade", "branch":  "U.S. Army", "state":  "TX", "ready":  true },
-    { "slug":  "us-army-cadet-command-6th-brigade", "name":  "US Army Cadet Command 6th Brigade", "branch":  "U.S. Army", "state":  "GA", "ready":  true },
-    { "slug":  "us-army-cadet-command-7th-brigade", "name":  "US Army Cadet Command 7th Brigade", "branch":  "U.S. Army", "state":  "KY", "ready":  true },
-    { "slug":  "us-army-cadet-command-8th-brigade", "name":  "US Army Cadet Command 8th Brigade", "branch":  "U.S. Army", "state":  "WA", "ready":  true },
-    { "slug":  "us-army-cadet-command-headquarters", "name":  "US Army Cadet Command Headquarters", "branch":  "U.S. Army", "state":  "KY", "ready":  true },
-    { "slug":  "usaf-academy", "name":  "USAF Academy", "branch":  "U.S. Air Force", "state":  "CO", "ready":  true },
-    { "slug":  "usard-1st-medical-recruiting-battalion", "name":  "USARD, 1st Medical Recruiting Battalion", "branch":  "U.S. Army", "state":  "MD", "ready":  true },
-    { "slug":  "usard-2nd-medical-recruiting-battalion", "name":  "USARD, 2nd Medical Recruiting Battalion", "branch":  "U.S. Army", "state":  "AL", "ready":  true },
-    { "slug":  "usard-3rd-medical-recruiting-battalion", "name":  "USARD, 3rd Medical Recruiting Battalion", "branch":  "U.S. Army", "state":  "KY", "ready":  true },
-    { "slug":  "usard-5th-medical-recruiting-battalion", "name":  "USARD, 5th Medical Recruiting Battalion", "branch":  "U.S. Army", "state":  "TX", "ready":  true },
-    { "slug":  "usard-6th-medical-recruiting-battalion", "name":  "USARD, 6th Medical Recruiting Battalion", "branch":  "U.S. Army", "state":  "NV", "ready":  true },
-    { "slug":  "usard-albany-battalion", "name":  "USARD, Albany Battalion", "branch":  "U.S. Army", "state":  "NY", "ready":  true },
-    { "slug":  "usard-baltimore-battalion", "name":  "USARD, Baltimore Battalion", "branch":  "U.S. Army", "state":  "MD", "ready":  true },
-    { "slug":  "usard-chicago-battalion", "name":  "USARD, Chicago Battalion", "branch":  "U.S. Army", "state":  "IL", "ready":  true },
-    { "slug":  "usard-cleveland-battalion", "name":  "USARD, Cleveland Battalion", "branch":  "U.S. Army", "state":  "OH", "ready":  true },
-    { "slug":  "usard-columbia-recruiting-battalion", "name":  "USARD, Columbia Recruiting Battalion", "branch":  "U.S. Army", "state":  "SC", "ready":  true },
-    { "slug":  "usard-columbus-battalion", "name":  "USARD, Columbus Battalion", "branch":  "U.S. Army", "state":  "OH", "ready":  true },
-    { "slug":  "usard-dallas-battalion", "name":  "USARD, Dallas Battalion", "branch":  "U.S. Army", "state":  "TX", "ready":  true },
-    { "slug":  "usard-denver-battalion", "name":  "USARD, Denver Battalion", "branch":  "U.S. Army", "state":  "CO", "ready":  true },
-    { "slug":  "usard-great-lakes-battalion", "name":  "USARD, Great Lakes Battalion", "branch":  "U.S. Army", "state":  "MI", "ready":  true },
-    { "slug":  "usard-harrisburg-battalion", "name":  "USARD, Harrisburg Battalion", "branch":  "U.S. Army", "state":  "PA", "ready":  true },
-    { "slug":  "usard-houston-battalion", "name":  "USARD, Houston Battalion", "branch":  "U.S. Army", "state":  "TX", "ready":  true },
-    { "slug":  "usard-indianapolis-battalion", "name":  "USARD, Indianapolis Battalion", "branch":  "U.S. Army", "state":  "IN", "ready":  true },
-    { "slug":  "usard-jacksonville-battalion", "name":  "USARD, Jacksonville Battalion", "branch":  "U.S. Army", "state":  "FL", "ready":  true },
-    { "slug":  "usard-kansas-city-battalion", "name":  "USARD, Kansas City Battalion", "branch":  "U.S. Army", "state":  "MO", "ready":  true },
-    { "slug":  "usard-los-angeles-battalion", "name":  "USARD, Los Angeles Battalion", "branch":  "U.S. Army", "state":  "CA", "ready":  true },
-    { "slug":  "usard-miami-battalion", "name":  "USARD, Miami Battalion", "branch":  "U.S. Army", "state":  "FL", "ready":  true },
-    { "slug":  "usard-mid-atlantic-battalion", "name":  "USARD, Mid-Atlantic Battalion", "branch":  "U.S. Army", "state":  "NJ", "ready":  true },
-    { "slug":  "usard-minneapolis-battalion", "name":  "USARD, Minneapolis Battalion", "branch":  "U.S. Army", "state":  "MN", "ready":  true },
-    { "slug":  "usard-montgomery-battalion", "name":  "USARD, Montgomery Battalion", "branch":  "U.S. Army", "state":  "AL", "ready":  true },
-    { "slug":  "usard-nashville-battalion", "name":  "USARD, Nashville Battalion", "branch":  "U.S. Army", "state":  "TN", "ready":  true },
-    { "slug":  "usard-new-england-battalion", "name":  "USARD, New England Battalion", "branch":  "U.S. Army", "state":  "ME", "ready":  true },
-    { "slug":  "usard-new-york-city-battalion", "name":  "USARD, New York City Battalion", "branch":  "U.S. Army", "state":  "NY", "ready":  true },
-    { "slug":  "usard-oklahoma-city-battalion", "name":  "USARD, Oklahoma City Battalion", "branch":  "U.S. Army", "state":  "OK", "ready":  true },
-    { "slug":  "usard-phoenix-battalion", "name":  "USARD, Phoenix Battalion", "branch":  "U.S. Army", "state":  "AZ", "ready":  true },
-    { "slug":  "usard-portland-battalion", "name":  "USARD, Portland Battalion", "branch":  "U.S. Army", "state":  "OR", "ready":  true },
-    { "slug":  "usard-raleigh-battalion", "name":  "USARD, Raleigh Battalion", "branch":  "U.S. Army", "state":  "NC", "ready":  true },
-    { "slug":  "usard-richmond-recruiting-battalion", "name":  "USARD, Richmond Recruiting Battalion", "branch":  "U.S. Army", "state":  "VA", "ready":  true },
-    { "slug":  "usard-salt-lake-city-battalion", "name":  "USARD, Salt Lake City Battalion", "branch":  "U.S. Army", "state":  "UT", "ready":  true },
-    { "slug":  "usard-seattle-battalion", "name":  "USARD, Seattle Battalion", "branch":  "U.S. Army", "state":  "WA", "ready":  true },
-    { "slug":  "usard-southern-california-battalion", "name":  "USARD, Southern California Battalion", "branch":  "U.S. Army", "state":  "CA", "ready":  true },
-    { "slug":  "usard-syracuse-battalion", "name":  "USARD, Syracuse Battalion", "branch":  "U.S. Army", "state":  "NY", "ready":  true },
-    { "slug":  "usard-tampa-battalion", "name":  "USARD, Tampa Battalion", "branch":  "U.S. Army", "state":  "FL", "ready":  true },
-    { "slug":  "usard-us-army-battalion-central-california", "name":  "USARD, Central California", "branch":  "U.S. Army", "state":  "CA", "ready":  true },
-    { "slug":  "usard-us-army-recruiting-battalion-northern-california", "name":  "USARD, Northern California", "branch":  "U.S. Army", "state":  "CA", "ready":  true },
-    { "slug":  "uscg-cleveland", "name":  "USCG Base Cleveland", "branch":  "U.S. Coast Guard", "state":  "OH", "ready":  true },
-    { "slug":  "uscg-miami-beach", "name":  "USCG Miami Beach", "branch":  "U.S. Coast Guard", "state":  "FL", "ready":  true },
-    { "slug":  "ussouthcom-u-s-army-garrison-miami", "name":  "USAG Miami", "branch":  "U.S. Army", "state":  "FL", "ready":  true },
-    { "slug":  "vance-afb", "name":  "Vance AFB", "branch":  "U.S. Air Force", "state":  "OK", "ready":  true },
-    { "slug":  "westover-arb", "name":  "Westover ARB", "branch":  "U.S. Air Force", "state":  "MA", "ready":  true },
-    { "slug":  "pmrf-barking-sands", "name":  "PMRF Barking Sands", "branch":  "U.S. Navy", "state":  "HI", "ready":  true },
-    { "slug":  "fort-buchanan", "name":  "Fort Buchanan", "branch":  "U.S. Army", "state":  "Puerto Rico", "region":  "OCONUS", "ready":  true },
-    { "slug":  "coast-guard-air-station-borinquen", "name":  "Air Station Borinquen", "branch":  "U.S. Coast Guard", "state":  "Puerto Rico", "region":  "OCONUS", "ready":  true },
-    { "slug":  "mcb-camp-blaz", "name":  "Camp Blaz", "branch":  "U.S. Marine Corps", "state":  "Guam", "region":  "OCONUS", "ready":  true },
-    { "slug":  "usag-kwajalein-atoll", "name":  "Kwajalein", "branch":  "U.S. Army", "state":  "Marshall Islands", "region":  "OCONUS", "ready":  true },
-    { "slug":  "raf-alconbury-molesworth", "name":  "RAF Alconbury", "branch":  "U.S. Air Force", "state":  "England", "region":  "OCONUS", "ready":  true },
-    { "slug":  "usag-benelux-brunssum", "name":  "Benelux-Brunssum", "branch":  "U.S. Army / U.S. Air Force", "state":  "Netherlands", "region":  "OCONUS", "ready":  true },
-    { "slug":  "usag-benelux-brussels", "name":  "Benelux-Brussels", "branch":  "U.S. Army", "state":  "Belgium", "region":  "OCONUS", "ready":  true },
-    { "slug":  "raf-croughton", "name":  "RAF Croughton", "branch":  "U.S. Air Force", "state":  "England", "region":  "OCONUS", "ready":  true },
-    { "slug":  "raf-menwith-hill", "name":  "RAF Menwith Hill", "branch":  "U.S. Air Force", "state":  "England", "region":  "OCONUS", "ready":  true },
-    { "slug":  "usag-italy-livorno", "name":  "Livorno (Camp Darby)", "branch":  "U.S. Army", "state":  "Italy", "region":  "OCONUS", "ready":  true },
-    { "slug":  "nsa-naples-gaeta", "name":  "Gaeta", "branch":  "U.S. Navy", "state":  "Italy", "region":  "OCONUS", "ready":  true },
-    { "slug":  "nsa-singapore", "name":  "Singapore", "branch":  "U.S. Navy", "state":  "Singapore", "region":  "OCONUS", "ready":  true },
-    { "slug":  "cfa-chinhae", "name":  "Chinhae", "branch":  "U.S. Navy", "state":  "South Korea", "region":  "OCONUS", "ready":  true },
-    { "slug":  "moron-air-base", "name":  "Moron AB", "branch":  "U.S. Air Force", "state":  "Spain", "region":  "OCONUS", "ready":  true },
-    { "slug":  "coast-guard-sector-humboldt-bay", "name":  "CG Humboldt Bay", "branch":  "U.S. Coast Guard", "state":  "CA", "ready":  true },
-    { "slug":  "coast-guard-sector-northern-great-lakes", "name":  "CG Northern Great Lakes", "branch":  "U.S. Coast Guard", "state":  "MI", "ready":  true },
-    { "slug":  "coast-guard-sector-north-bend", "name":  "CG North Bend", "branch":  "U.S. Coast Guard", "state":  "OR", "ready":  true },
-    { "slug":  "usag-poland", "name":  "USAG Poland", "branch":  "U.S. Army", "state":  "Poland", "region":  "OCONUS", "ready":  true },
-    { "slug": "coast-guard-station-chincoteague", "name": "CG Station Chincoteague", "branch": "U.S. Coast Guard", "state": "VA", "ready": true },
-    { "slug": "coast-guard-cheboygan", "name": "CG Cheboygan", "branch": "U.S. Coast Guard", "state": "MI", "ready": true },
-    { "slug": "coast-guard-station-yaquina-bay", "name": "CG Newport, OR", "branch": "U.S. Coast Guard", "state": "OR", "ready": true },
-    { "slug": "coast-guard-station-chetco-river", "name": "CG Chetco River", "branch": "U.S. Coast Guard", "state": "OR", "ready": true },
-    { "slug": "coast-guard-station-southwest-harbor", "name": "CG Southwest Harbor", "branch": "U.S. Coast Guard", "state": "ME", "ready": true },
-    { "slug": "coast-guard-station-grays-harbor", "name": "CG Grays Harbor", "branch": "U.S. Coast Guard", "state": "WA", "ready": true },
-    { "slug": "coast-guard-station-neah-bay", "name": "CG Neah Bay", "branch": "U.S. Coast Guard", "state": "WA", "ready": true },
-    { "slug": "coast-guard-station-sturgeon-bay", "name": "CG Sturgeon Bay", "branch": "U.S. Coast Guard", "state": "WI", "ready": true },
-    { "slug": "coast-guard-air-station-atlantic-city", "name": "CG Air Station Atlantic City", "branch": "U.S. Coast Guard", "state": "NJ", "ready": true }
+    {
+      "slug": "101-arw",
+      "name": "101 ARW",
+      "branch": "National Guard",
+      "state": "ME",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "102iw",
+      "name": "102IW",
+      "branch": "National Guard",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "103-aw",
+      "name": "103 AW",
+      "branch": "National Guard",
+      "state": "CT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "104-fw",
+      "name": "104 FW",
+      "branch": "National Guard",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "105-aw",
+      "name": "105 AW",
+      "branch": "National Guard",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "106-rqw",
+      "name": "106 RQW",
+      "branch": "National Guard",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "107-atkw",
+      "name": "107 ATKW",
+      "branch": "National Guard",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "108-wg",
+      "name": "108 WG",
+      "branch": "National Guard",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "109aw",
+      "name": "109AW",
+      "branch": "National Guard",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "110-atkw",
+      "name": "110 ATKW",
+      "branch": "National Guard",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "113-wg",
+      "name": "113 WG",
+      "branch": "National Guard",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "114-fw",
+      "name": "114 FW",
+      "branch": "National Guard",
+      "state": "SD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "115fw",
+      "name": "115FW",
+      "branch": "National Guard",
+      "state": "WI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "116-acw",
+      "name": "116 ACW",
+      "branch": "National Guard",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "117-arw",
+      "name": "117 ARW",
+      "branch": "National Guard",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "118th-wg",
+      "name": "118th WG",
+      "branch": "National Guard",
+      "state": "TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "119-wg",
+      "name": "119 WG",
+      "branch": "National Guard",
+      "state": "ND",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "120-aw",
+      "name": "120 AW",
+      "branch": "National Guard",
+      "state": "MT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "121arw",
+      "name": "121ARW",
+      "branch": "National Guard",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "122-fw",
+      "name": "122 FW",
+      "branch": "National Guard",
+      "state": "IN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "123-aw",
+      "name": "123 AW",
+      "branch": "National Guard",
+      "state": "KY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "124fw",
+      "name": "124 FW",
+      "branch": "National Guard",
+      "state": "ID",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "125-fw",
+      "name": "125 FW",
+      "branch": "National Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "126-arw",
+      "name": "126 ARW",
+      "branch": "National Guard",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "127wg",
+      "name": "127WG",
+      "branch": "National Guard",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "128-arw",
+      "name": "128 ARW",
+      "branch": "National Guard",
+      "state": "WI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "129-rqw",
+      "name": "129 RQW",
+      "branch": "National Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "130aw",
+      "name": "130AW",
+      "branch": "National Guard",
+      "state": "WV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "131-bw",
+      "name": "131st Bomb Wing",
+      "branch": "National Guard",
+      "state": "MO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "132-wg",
+      "name": "132 WG",
+      "branch": "National Guard",
+      "state": "IA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "133-aw",
+      "name": "133 AW",
+      "branch": "National Guard",
+      "state": "MN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "134arw",
+      "name": "134ARW",
+      "branch": "National Guard",
+      "state": "TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "136-aw",
+      "name": "136 AW",
+      "branch": "National Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "137-sow",
+      "name": "137 SOW",
+      "branch": "National Guard",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "138-fw",
+      "name": "138 FW",
+      "branch": "National Guard",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "139-aw",
+      "name": "139 AW",
+      "branch": "National Guard",
+      "state": "MO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "140-wg",
+      "name": "140 WG",
+      "branch": "National Guard",
+      "state": "CO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "141-arw",
+      "name": "141 ARW",
+      "branch": "National Guard",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "142-fw",
+      "name": "142 FW",
+      "branch": "National Guard",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "143-aw",
+      "name": "143 AW",
+      "branch": "National Guard",
+      "state": "RI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "144th-fw",
+      "name": "144th FW",
+      "branch": "National Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "145-aw",
+      "name": "145 AW",
+      "branch": "National Guard",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "146-aw",
+      "name": "146 AW",
+      "branch": "National Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "147-atkw",
+      "name": "147 ATKW",
+      "branch": "National Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "148-fw",
+      "name": "148 FW",
+      "branch": "National Guard",
+      "state": "MN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "149-fw",
+      "name": "149 FW",
+      "branch": "National Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "150-sow",
+      "name": "150 SOW",
+      "branch": "National Guard",
+      "state": "NM",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "151st-arw",
+      "name": "151st ARW",
+      "branch": "National Guard",
+      "state": "UT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "152-aw",
+      "name": "152 AW",
+      "branch": "National Guard",
+      "state": "NV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "153-aw",
+      "name": "153 AW",
+      "branch": "National Guard",
+      "state": "WY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "154-wg",
+      "name": "154 WG",
+      "branch": "National Guard",
+      "state": "HI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "155-arw",
+      "name": "155 ARW",
+      "branch": "National Guard",
+      "state": "NE",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "156th-aw",
+      "name": "156th Wing, Puerto Rico Air National Guard (Muniz Air National Guard Base)",
+      "branch": "National Guard",
+      "state": "Puerto Rico",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "157-arw",
+      "name": "157 ARW",
+      "branch": "National Guard",
+      "state": "NH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "158-fw",
+      "name": "158 FW",
+      "branch": "National Guard",
+      "state": "VT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "159-fw",
+      "name": "159 FW",
+      "branch": "National Guard",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "161-arw",
+      "name": "161 ARW",
+      "branch": "National Guard",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "162-wing",
+      "name": "162 Wing",
+      "branch": "National Guard",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "163-atkw",
+      "name": "163 ATKW",
+      "branch": "National Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "164-aw",
+      "name": "164 AW",
+      "branch": "National Guard",
+      "state": "TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "165-aw",
+      "name": "165 AW",
+      "branch": "National Guard",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "166th-aw",
+      "name": "166th AW",
+      "branch": "National Guard",
+      "state": "DE",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "167-aw",
+      "name": "167 AW",
+      "branch": "National Guard",
+      "state": "WV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "168-aw",
+      "name": "168 AW",
+      "branch": "National Guard",
+      "state": "AK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "169-fw",
+      "name": "169 FW",
+      "branch": "National Guard",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "171arw",
+      "name": "171ARW",
+      "branch": "National Guard",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "172-aw",
+      "name": "172 AW",
+      "branch": "National Guard",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "173-fw",
+      "name": "173 FW",
+      "branch": "National Guard",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "174-atkw",
+      "name": "174 ATKW",
+      "branch": "National Guard",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "175-wg",
+      "name": "175 WG",
+      "branch": "National Guard",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "176wg",
+      "name": "176WG",
+      "branch": "National Guard",
+      "state": "AK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "177-fw",
+      "name": "177 FW",
+      "branch": "National Guard",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "178-wg",
+      "name": "178 WG",
+      "branch": "National Guard",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "179th-aw",
+      "name": "179th AW",
+      "branch": "National Guard",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "180-fw",
+      "name": "180 FW",
+      "branch": "National Guard",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "181-iw",
+      "name": "181 IW",
+      "branch": "National Guard",
+      "state": "IN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "182-aw",
+      "name": "182 AW",
+      "branch": "National Guard",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "183-wing",
+      "name": "183 Wing",
+      "branch": "National Guard",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "184-iw",
+      "name": "184 IW",
+      "branch": "National Guard",
+      "state": "KS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "185arw",
+      "name": "185ARW",
+      "branch": "National Guard",
+      "state": "IA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "186-arw",
+      "name": "186 ARW",
+      "branch": "National Guard",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "187-fw",
+      "name": "187 FW",
+      "branch": "National Guard",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "188wg",
+      "name": "188 WG",
+      "branch": "National Guard",
+      "state": "AR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "189-aw",
+      "name": "189 AW",
+      "branch": "National Guard",
+      "state": "AR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "190-arw",
+      "name": "190 ARW",
+      "branch": "National Guard",
+      "state": "KS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "192-fw",
+      "name": "192 FW",
+      "branch": "National Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "193-sow",
+      "name": "193 SOW",
+      "branch": "National Guard",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "194-wg",
+      "name": "194 WG",
+      "branch": "National Guard",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "285th-ces",
+      "name": "285th Civil Engineer Squadron, Virgin Islands Air National Guard",
+      "branch": "National Guard",
+      "state": "U.S. Virgin Islands",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "aberdeen-proving-ground",
+      "name": "Aberdeen Proving Ground",
+      "branch": "U.S. Army",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "afrl-rome",
+      "name": "Air Force Research Laboratory Rome (Rome Research Site)",
+      "branch": "U.S. Air Force",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "al-dhafra-ab",
+      "name": "Al Dhafra Air Base",
+      "branch": "U.S. Air Force",
+      "state": "UAE",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "al-udeid-ab",
+      "name": "Al Udeid Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Qatar",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "ali-al-salem",
+      "name": "Ali Al Salem Air Base, Kuwait",
+      "branch": "U.S. Air Force",
+      "state": "Kuwait",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "altus-afb",
+      "name": "Altus AFB",
+      "branch": "U.S. Air Force",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "andersen-afb",
+      "name": "Andersen AFB",
+      "branch": "U.S. Air Force",
+      "state": "Guam",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "ankara",
+      "name": "Ankara (Office of Defense Cooperation Turkey and 717th Air Base Squadron)",
+      "branch": "U.S. Air Force",
+      "state": "Turkey",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "anniston-army-depot",
+      "name": "Anniston Army Depot",
+      "branch": "U.S. Army",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "arnold-afb",
+      "name": "Arnold AFB",
+      "branch": "U.S. Air Force",
+      "state": "TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "autec",
+      "name": "Atlantic Undersea Test and Evaluation Center (AUTEC), Andros Island",
+      "branch": "U.S. Navy",
+      "state": "The Bahamas",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "aviano-air-base",
+      "name": "Aviano Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Italy",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "avon-park-air-force-range",
+      "name": "Avon Park Air Force Range",
+      "branch": "U.S. Air Force",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "barksdale-afb",
+      "name": "Barksdale AFB",
+      "branch": "U.S. Air Force",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "beale-afb",
+      "name": "Beale AFB",
+      "branch": "U.S. Air Force",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "blount-island-command",
+      "name": "Blount Island Command (Marine Corps Support Facility Blount Island)",
+      "branch": "U.S. Marine Corps",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "blue-grass-army-depot",
+      "name": "Blue Grass Army Depot",
+      "branch": "U.S. Army",
+      "state": "KY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "buckley-sfb",
+      "name": "Buckley SFB",
+      "branch": "U.S. Space Force",
+      "state": "CO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "buechel-air-base",
+      "name": "Buechel Air Base (702nd Munitions Support Squadron)",
+      "branch": "U.S. Air Force",
+      "state": "Germany",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-arifjan",
+      "name": "Camp Arifjan, Kuwait",
+      "branch": "U.S. Army",
+      "state": "Kuwait",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-atterbury",
+      "name": "Camp Atterbury (Indiana National Guard)",
+      "branch": "National Guard",
+      "state": "IN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-beauregard",
+      "name": "Camp Beauregard (Louisiana National Guard)",
+      "branch": "National Guard",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-blanding",
+      "name": "Camp Blanding Joint Training Center (Florida National Guard)",
+      "branch": "National Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-bondsteel",
+      "name": "Camp Bondsteel, Kosovo",
+      "branch": "U.S. Army",
+      "state": "Kosovo",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-bowie",
+      "name": "Camp Bowie Training Center (Texas Army National Guard)",
+      "branch": "National Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-buehring",
+      "name": "Camp Buehring, Kuwait",
+      "branch": "U.S. Army",
+      "state": "Kuwait",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-dodge",
+      "name": "Camp Dodge Joint Maneuver Training Center (Iowa National Guard)",
+      "branch": "National Guard",
+      "state": "IA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-grayling",
+      "name": "Camp Grayling Joint Maneuver Training Center (Michigan National Guard)",
+      "branch": "National Guard",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-hartell",
+      "name": "Camp Hartell (Connecticut National Guard)",
+      "branch": "National Guard",
+      "state": "CT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-humphreys",
+      "name": "Camp Humphreys",
+      "branch": "U.S. Army",
+      "state": "South Korea",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "camp-robinson",
+      "name": "Camp Joseph T. Robinson (Robinson Maneuver Training Center, Arkansas National Guard)",
+      "branch": "National Guard",
+      "state": "AR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-lemonnier",
+      "name": "Camp Lemonnier",
+      "branch": "U.S. Navy",
+      "state": "Djibouti",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "camp-mabry",
+      "name": "Camp Mabry (Texas Military Department)",
+      "branch": "National Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-navajo",
+      "name": "Camp Navajo (Arizona National Guard)",
+      "branch": "National Guard",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "orchard-combat-training-center",
+      "name": "Camp Orchard (Orchard Combat Training Center)",
+      "branch": "National Guard",
+      "state": "ID",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-parks",
+      "name": "Camp Parks",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-ripley",
+      "name": "Camp Ripley Training Center (Minnesota National Guard)",
+      "branch": "National Guard",
+      "state": "MN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-roberts",
+      "name": "Camp Roberts (California Army National Guard)",
+      "branch": "National Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-san-luis-obispo",
+      "name": "Camp San Luis Obispo (California Army National Guard)",
+      "branch": "National Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-santiago",
+      "name": "Camp Santiago Joint Training Center (Puerto Rico National Guard)",
+      "branch": "National Guard",
+      "state": "Puerto Rico",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-shelby",
+      "name": "Camp Shelby Joint Forces Training Center (Mississippi National Guard)",
+      "branch": "National Guard",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-stanley-storage-activity",
+      "name": "Camp Stanley Storage Activity",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-swift",
+      "name": "Camp Swift (Texas Army National Guard)",
+      "branch": "National Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-zama",
+      "name": "Camp Zama",
+      "branch": "U.S. Army",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "canberra",
+      "name": "Canberra (337th Air Support Flight)",
+      "branch": "U.S. Air Force",
+      "state": "Australia",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "cannon-afb",
+      "name": "Cannon AFB",
+      "branch": "U.S. Air Force",
+      "state": "NM",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "carlisle-barracks",
+      "name": "Carlisle Barracks",
+      "branch": "U.S. Army",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "clear-sfs",
+      "name": "Clear Space Force Station",
+      "branch": "U.S. Space Force",
+      "state": "AK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-atlantic-city",
+      "name": "Coast Guard Air Station Atlantic City",
+      "branch": "U.S. Coast Guard",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-barbers-point",
+      "name": "Coast Guard Air Station Barbers Point",
+      "branch": "U.S. Coast Guard",
+      "state": "HI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-borinquen",
+      "name": "Coast Guard Air Station Borinquen",
+      "branch": "U.S. Coast Guard",
+      "state": "Puerto Rico",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-cape-cod",
+      "name": "Coast Guard Air Station Cape Cod",
+      "branch": "U.S. Coast Guard",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-clearwater",
+      "name": "Coast Guard Air Station Clearwater",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-corpus-christi",
+      "name": "Coast Guard Air Station Corpus Christi",
+      "branch": "U.S. Coast Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-elizabeth-city",
+      "name": "Coast Guard Air Station Elizabeth City",
+      "branch": "U.S. Coast Guard",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-miami",
+      "name": "Coast Guard Air Station Miami",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-port-angeles",
+      "name": "Coast Guard Air Station Port Angeles",
+      "branch": "U.S. Coast Guard",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-sacramento",
+      "name": "Coast Guard Air Station Sacramento",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-air-station-sitka",
+      "name": "Coast Guard Air Station Sitka",
+      "branch": "U.S. Coast Guard",
+      "state": "AK",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "coast-guard-air-station-traverse-city",
+      "name": "Coast Guard Air Station Traverse City",
+      "branch": "U.S. Coast Guard",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-atc-mobile",
+      "name": "Coast Guard Aviation Training Center Mobile",
+      "branch": "U.S. Coast Guard",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-base-alameda",
+      "name": "Coast Guard Base Alameda",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-base-boston",
+      "name": "Coast Guard Base Boston",
+      "branch": "U.S. Coast Guard",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-base-honolulu",
+      "name": "Coast Guard Base Honolulu",
+      "branch": "U.S. Coast Guard",
+      "state": "HI",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "coast-guard-base-kodiak",
+      "name": "Coast Guard Base Kodiak",
+      "branch": "U.S. Coast Guard",
+      "state": "AK",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "coast-guard-base-los-angeles-long-beach",
+      "name": "Coast Guard Base Los Angeles-Long Beach",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-base-portsmouth",
+      "name": "Coast Guard Base Portsmouth",
+      "branch": "U.S. Coast Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-base-seattle",
+      "name": "Coast Guard Base Seattle",
+      "branch": "U.S. Coast Guard",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-c5i-service-center",
+      "name": "Coast Guard C5I Service Center",
+      "branch": "U.S. Coast Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-cheboygan",
+      "name": "Coast Guard Cheboygan (Cutter Mackinaw and Station St. Ignace)",
+      "branch": "U.S. Coast Guard",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-district-9-cleveland",
+      "name": "Coast Guard District 9 (Cleveland)",
+      "branch": "U.S. Coast Guard",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-finance-center",
+      "name": "Coast Guard Financial Service Center (Finance Center)",
+      "branch": "U.S. Coast Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-msu-portland",
+      "name": "Coast Guard Marine Safety Unit Portland",
+      "branch": "U.S. Coast Guard",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-msu-valdez",
+      "name": "Coast Guard Marine Safety Unit Valdez",
+      "branch": "U.S. Coast Guard",
+      "state": "AK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-national-maritime-center",
+      "name": "Coast Guard National Maritime Center",
+      "branch": "U.S. Coast Guard",
+      "state": "WV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-national-strike-force-coordination-center",
+      "name": "Coast Guard National Strike Force Coordination Center",
+      "branch": "U.S. Coast Guard",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-national-vessel-documentation-center",
+      "name": "Coast Guard National Vessel Documentation Center",
+      "branch": "U.S. Coast Guard",
+      "state": "WV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-operations-systems-center",
+      "name": "Coast Guard Operations Systems Center",
+      "branch": "U.S. Coast Guard",
+      "state": "WV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-research-and-development-center",
+      "name": "Coast Guard Research and Development Center",
+      "branch": "U.S. Coast Guard",
+      "state": "CT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-charleston",
+      "name": "Coast Guard Sector Charleston",
+      "branch": "U.S. Coast Guard",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-columbia-river",
+      "name": "Coast Guard Sector Columbia River",
+      "branch": "U.S. Coast Guard",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-delaware-bay",
+      "name": "Coast Guard Sector Delaware Bay",
+      "branch": "U.S. Coast Guard",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-guam",
+      "name": "Coast Guard Sector Guam",
+      "branch": "U.S. Coast Guard",
+      "state": "Guam",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "coast-guard-sector-houston-galveston",
+      "name": "Coast Guard Sector Houston-Galveston",
+      "branch": "U.S. Coast Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-jacksonville",
+      "name": "Coast Guard Sector Jacksonville",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-lake-michigan",
+      "name": "Coast Guard Sector Lake Michigan",
+      "branch": "U.S. Coast Guard",
+      "state": "WI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-long-island-sound",
+      "name": "Coast Guard Sector Long Island Sound",
+      "branch": "U.S. Coast Guard",
+      "state": "CT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-maryland-ncr",
+      "name": "Coast Guard Sector Maryland-NCR",
+      "branch": "U.S. Coast Guard",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-miami",
+      "name": "Coast Guard Sector Miami",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-mobile",
+      "name": "Coast Guard Sector Mobile",
+      "branch": "U.S. Coast Guard",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-new-orleans",
+      "name": "Coast Guard Sector New Orleans",
+      "branch": "U.S. Coast Guard",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-new-york",
+      "name": "Coast Guard Sector New York",
+      "branch": "U.S. Coast Guard",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-north-carolina",
+      "name": "Coast Guard Sector North Carolina",
+      "branch": "U.S. Coast Guard",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-northern-great-lakes",
+      "name": "Coast Guard Sector Northern Great Lakes",
+      "branch": "U.S. Coast Guard",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-northern-new-england",
+      "name": "Coast Guard Sector Northern New England",
+      "branch": "U.S. Coast Guard",
+      "state": "ME",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-ohio-valley",
+      "name": "Coast Guard Sector Ohio Valley",
+      "branch": "U.S. Coast Guard",
+      "state": "KY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-san-diego",
+      "name": "Coast Guard Sector San Diego",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-san-francisco",
+      "name": "Coast Guard Sector San Francisco",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-san-juan",
+      "name": "Coast Guard Sector San Juan",
+      "branch": "U.S. Coast Guard",
+      "state": "Puerto Rico",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "coast-guard-sector-juneau",
+      "name": "Coast Guard Sector Southeast Alaska",
+      "branch": "U.S. Coast Guard",
+      "state": "AK",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "coast-guard-sector-southeastern-new-england",
+      "name": "Coast Guard Sector Southeastern New England",
+      "branch": "U.S. Coast Guard",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-upper-mississippi",
+      "name": "Coast Guard Sector Upper Mississippi River",
+      "branch": "U.S. Coast Guard",
+      "state": "MO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-anchorage",
+      "name": "Coast Guard Sector Western Alaska and U.S. Arctic",
+      "branch": "U.S. Coast Guard",
+      "state": "AK",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "coast-guard-sector-humboldt-bay",
+      "name": "Coast Guard Sector/Air Station Humboldt Bay",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-sector-north-bend",
+      "name": "Coast Guard Sector/Air Station North Bend",
+      "branch": "U.S. Coast Guard",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-district-7-miami",
+      "name": "Coast Guard Southeast District (District 7) Headquarters",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-bellingham",
+      "name": "Coast Guard Station Bellingham",
+      "branch": "U.S. Coast Guard",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-castle-hill",
+      "name": "Coast Guard Station Castle Hill",
+      "branch": "U.S. Coast Guard",
+      "state": "RI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-chetco-river",
+      "name": "Coast Guard Station Chetco River (Brookings)",
+      "branch": "U.S. Coast Guard",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-chicago",
+      "name": "Coast Guard Station Chicago",
+      "branch": "U.S. Coast Guard",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-chincoteague",
+      "name": "Coast Guard Station Chincoteague",
+      "branch": "U.S. Coast Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-duluth",
+      "name": "Coast Guard Station Duluth",
+      "branch": "U.S. Coast Guard",
+      "state": "MN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-fort-lauderdale",
+      "name": "Coast Guard Station Fort Lauderdale",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-fort-macon",
+      "name": "Coast Guard Station Fort Macon",
+      "branch": "U.S. Coast Guard",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-grand-haven",
+      "name": "Coast Guard Station Grand Haven",
+      "branch": "U.S. Coast Guard",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-grays-harbor",
+      "name": "Coast Guard Station Grays Harbor (Westport)",
+      "branch": "U.S. Coast Guard",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-hatteras-inlet",
+      "name": "Coast Guard Station Hatteras Inlet",
+      "branch": "U.S. Coast Guard",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-lake-worth-inlet",
+      "name": "Coast Guard Station Lake Worth Inlet",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-maui",
+      "name": "Coast Guard Station Maui",
+      "branch": "U.S. Coast Guard",
+      "state": "HI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-milford-haven",
+      "name": "Coast Guard Station Milford Haven",
+      "branch": "U.S. Coast Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-neah-bay",
+      "name": "Coast Guard Station Neah Bay",
+      "branch": "U.S. Coast Guard",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-noyo-river",
+      "name": "Coast Guard Station Noyo River",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-point-judith",
+      "name": "Coast Guard Station Point Judith",
+      "branch": "U.S. Coast Guard",
+      "state": "RI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-southwest-harbor",
+      "name": "Coast Guard Station Southwest Harbor (Downeast Maine)",
+      "branch": "U.S. Coast Guard",
+      "state": "ME",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-sturgeon-bay",
+      "name": "Coast Guard Station Sturgeon Bay",
+      "branch": "U.S. Coast Guard",
+      "state": "WI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "coast-guard-station-yaquina-bay",
+      "name": "Coast Guard Station Yaquina Bay (Newport)",
+      "branch": "U.S. Coast Guard",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "tracen-cape-may",
+      "name": "Coast Guard TRACEN Cape May",
+      "branch": "U.S. Coast Guard",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "tracen-petaluma",
+      "name": "Coast Guard TRACEN Petaluma",
+      "branch": "U.S. Coast Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "tracen-yorktown",
+      "name": "Coast Guard TRACEN Yorktown",
+      "branch": "U.S. Coast Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "columbus-afb",
+      "name": "Columbus AFB",
+      "branch": "U.S. Air Force",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "cfa-chinhae",
+      "name": "Commander Fleet Activities Chinhae",
+      "branch": "U.S. Navy",
+      "state": "South Korea",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "creech-afb",
+      "name": "Creech AFB",
+      "branch": "U.S. Air Force",
+      "state": "NV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "davis-monthan-afb",
+      "name": "Davis-Monthan AFB",
+      "branch": "U.S. Air Force",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "defense-distribution-depot-san-joaquin",
+      "name": "Defense Distribution Depot San Joaquin",
+      "branch": "Defense Logistics Agency",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "defense-logistics-agency-at-susquehanna",
+      "name": "Defense Logistics Agency at Susquehanna",
+      "branch": "Defense Logistics Agency",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "defense-supply-center-columbus",
+      "name": "Defense Supply Center Columbus",
+      "branch": "Defense Logistics Agency",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "defense-supply-center-richmond",
+      "name": "Defense Supply Center Richmond",
+      "branch": "Defense Logistics Agency",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "u-s-army-garrison-detroit-arsenal",
+      "name": "Detroit Arsenal",
+      "branch": "U.S. Army",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-devens",
+      "name": "Devens Reserve Forces Training Area (Fort Devens)",
+      "branch": "U.S. Army Reserve",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "dla-mcnamara-hqc",
+      "name": "DLA McNamara HQC",
+      "branch": "Defense Logistics Agency",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "dobbins-arb",
+      "name": "Dobbins Air Reserve Base",
+      "branch": "U.S. Air Force Reserve",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "dover-afb",
+      "name": "Dover AFB",
+      "branch": "U.S. Air Force",
+      "state": "DE",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "dugway-proving-ground",
+      "name": "Dugway Proving Ground",
+      "branch": "U.S. Army",
+      "state": "UT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "dyess-afb",
+      "name": "Dyess AFB",
+      "branch": "U.S. Air Force",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "edwards-afb",
+      "name": "Edwards AFB",
+      "branch": "U.S. Air Force",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "eglin-afb",
+      "name": "Eglin AFB",
+      "branch": "U.S. Air Force",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "eielson-afb",
+      "name": "Eielson AFB",
+      "branch": "U.S. Air Force",
+      "state": "AK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "ellsworth-afb",
+      "name": "Ellsworth AFB",
+      "branch": "U.S. Air Force",
+      "state": "SD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fe-warren-afb",
+      "name": "F.E. Warren AFB",
+      "branch": "U.S. Air Force",
+      "state": "WY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fairchild-afb",
+      "name": "Fairchild AFB",
+      "branch": "U.S. Air Force",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fleet-activities-sasebo",
+      "name": "Fleet Activities Sasebo",
+      "branch": "U.S. Navy",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "fleet-activities-yokosuka",
+      "name": "Fleet Activities Yokosuka",
+      "branch": "U.S. Navy",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "fort-a-p-hill",
+      "name": "Fort A.P. Hill",
+      "branch": "U.S. Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-allen",
+      "name": "Fort Allen (Puerto Rico National Guard)",
+      "branch": "National Guard",
+      "state": "Puerto Rico",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-belvoir",
+      "name": "Fort Belvoir",
+      "branch": "U.S. Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-benning",
+      "name": "Fort Benning",
+      "branch": "U.S. Army",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-bliss",
+      "name": "Fort Bliss",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-bragg",
+      "name": "Fort Bragg",
+      "branch": "U.S. Army",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-buchanan",
+      "name": "Fort Buchanan",
+      "branch": "U.S. Army",
+      "state": "Puerto Rico",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-campbell",
+      "name": "Fort Campbell",
+      "branch": "U.S. Army",
+      "state": "KY / TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-carson",
+      "name": "Fort Carson",
+      "branch": "U.S. Army",
+      "state": "CO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-chaffee",
+      "name": "Fort Chaffee Joint Maneuver Training Center (Arkansas National Guard)",
+      "branch": "National Guard",
+      "state": "AR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-des-moines",
+      "name": "Fort Des Moines (Army Reserve)",
+      "branch": "U.S. Army Reserve",
+      "state": "IA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-detrick",
+      "name": "Fort Detrick",
+      "branch": "U.S. Army",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-drum",
+      "name": "Fort Drum",
+      "branch": "U.S. Army",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-george-g-meade-navy",
+      "name": "Fort George G. Meade - Navy",
+      "branch": "U.S. Navy",
+      "state": "MD",
+      "ready": false,
+      "region": null
+    },
+    {
+      "slug": "fort-gordon",
+      "name": "Fort Gordon",
+      "branch": "U.S. Army",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-hamilton",
+      "name": "Fort Hamilton",
+      "branch": "U.S. Army",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-hood",
+      "name": "Fort Hood",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-huachuca",
+      "name": "Fort Huachuca",
+      "branch": "U.S. Army",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-hunter-liggett",
+      "name": "Fort Hunter Liggett",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-indiantown-gap",
+      "name": "Fort Indiantown Gap (Pennsylvania National Guard)",
+      "branch": "National Guard",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-irwin",
+      "name": "Fort Irwin",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-jackson",
+      "name": "Fort Jackson",
+      "branch": "U.S. Army",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-knox",
+      "name": "Fort Knox",
+      "branch": "U.S. Army",
+      "state": "KY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-leavenworth",
+      "name": "Fort Leavenworth",
+      "branch": "U.S. Army",
+      "state": "KS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-lee",
+      "name": "Fort Lee",
+      "branch": "U.S. Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-leonard-wood",
+      "name": "Fort Leonard Wood",
+      "branch": "U.S. Army",
+      "state": "MO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-mccoy",
+      "name": "Fort McCoy",
+      "branch": "U.S. Army",
+      "state": "WI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-meade",
+      "name": "Fort Meade",
+      "branch": "U.S. Army",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-myer-joint-base-myer-henderson-hall",
+      "name": "Fort Myer (Joint Base Myer - Henderson Hall)",
+      "branch": "U.S. Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-pickett",
+      "name": "Fort Pickett (Virginia National Guard)",
+      "branch": "National Guard",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-polk",
+      "name": "Fort Polk",
+      "branch": "U.S. Army",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-riley",
+      "name": "Fort Riley",
+      "branch": "U.S. Army",
+      "state": "KS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-rucker",
+      "name": "Fort Rucker",
+      "branch": "U.S. Army",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-sill",
+      "name": "Fort Sill",
+      "branch": "U.S. Army",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-snelling",
+      "name": "Fort Snelling (Army Reserve)",
+      "branch": "U.S. Army Reserve",
+      "state": "MN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-stewart",
+      "name": "Fort Stewart",
+      "branch": "U.S. Army",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-wainwright",
+      "name": "Fort Wainwright",
+      "branch": "U.S. Army",
+      "state": "AK",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "ghedi-air-base",
+      "name": "Ghedi Air Base (704th Munitions Support Squadron)",
+      "branch": "U.S. Air Force",
+      "state": "Italy",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "goodfellow-afb",
+      "name": "Goodfellow AFB",
+      "branch": "U.S. Air Force",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "grand-forks-afb",
+      "name": "Grand Forks AFB",
+      "branch": "U.S. Air Force",
+      "state": "ND",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "grissom-arb",
+      "name": "Grissom Air Reserve Base",
+      "branch": "U.S. Air Force Reserve",
+      "state": "IN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "hanscom-afb",
+      "name": "Hanscom AFB",
+      "branch": "U.S. Air Force",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "hart-dole-inouye-federal-center",
+      "name": "Hart-Dole-Inouye Federal Center",
+      "branch": "Defense Logistics Agency",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "hawthorne-army-depot",
+      "name": "Hawthorne Army Depot",
+      "branch": "U.S. Army",
+      "state": "NV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "henderson-hall-joint-base-myer-henderson-hall",
+      "name": "Henderson Hall (Joint Base Myer - Henderson Hall)",
+      "branch": "U.S. Marine Corps",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "hill-afb",
+      "name": "Hill AFB",
+      "branch": "U.S. Air Force",
+      "state": "UT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "holloman-afb",
+      "name": "Holloman AFB",
+      "branch": "U.S. Air Force",
+      "state": "NM",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "holston-aap",
+      "name": "Holston Army Ammunition Plant",
+      "branch": "U.S. Army",
+      "state": "TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "homestead-arb",
+      "name": "Homestead Air Reserve Base",
+      "branch": "U.S. Air Force Reserve",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "hunter-army-airfield",
+      "name": "Hunter Army Airfield",
+      "branch": "U.S. Army",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "hurlburt-field",
+      "name": "Hurlburt Field",
+      "branch": "U.S. Air Force",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "incirlik-ab",
+      "name": "Incirlik Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Turkey",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "iowa-aap",
+      "name": "Iowa Army Ammunition Plant",
+      "branch": "U.S. Army",
+      "state": "IA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "izmir-as",
+      "name": "Izmir Air Station (425th Air Base Squadron)",
+      "branch": "U.S. Air Force",
+      "state": "Turkey",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "jbsa-fort-sam-houston",
+      "name": "JBSA Fort Sam Houston",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null,
+      "parent": "joint-base-san-antonio-lackland-randolph-sam-houston"
+    },
+    {
+      "slug": "jbsa-lackland",
+      "name": "JBSA Lackland",
+      "branch": "U.S. Air Force",
+      "state": "TX",
+      "ready": true,
+      "region": null,
+      "parent": "joint-base-san-antonio-lackland-randolph-sam-houston"
+    },
+    {
+      "slug": "jbsa-randolph",
+      "name": "JBSA Randolph",
+      "branch": "U.S. Air Force",
+      "state": "TX",
+      "ready": true,
+      "region": null,
+      "parent": "joint-base-san-antonio-lackland-randolph-sam-houston"
+    },
+    {
+      "slug": "joint-base-anacostia-bolling",
+      "name": "Joint Base Anacostia-Bolling",
+      "branch": "U.S. Air Force",
+      "state": "DC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "joint-base-andrews",
+      "name": "Joint Base Andrews",
+      "branch": "Air Force / Navy",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "joint-base-cape-cod",
+      "name": "Joint Base Cape Cod",
+      "branch": "Joint (Massachusetts National Guard, Coast Guard, Space Force)",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "joint-base-elmendorf-richardson",
+      "name": "Joint Base Elmendorf-Richardson",
+      "branch": "Air Force / Army",
+      "state": "AK",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "joint-base-langley-eustis",
+      "name": "Joint Base Langley-Eustis",
+      "branch": "Air Force / Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "joint-base-lewis-mcchord",
+      "name": "Joint Base Lewis-McChord",
+      "branch": "Army / Air Force",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "joint-base-charleston",
+      "name": "Joint Base Lindsey Graham",
+      "branch": "Air Force / Navy",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "joint-base-mcguire-dix-lakehurst",
+      "name": "Joint Base McGuire-Dix-Lakehurst",
+      "branch": "Air Force / Army / Navy",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "joint-base-pearl-harbor-hickam",
+      "name": "Joint Base Pearl Harbor-Hickam",
+      "branch": "Navy / Air Force",
+      "state": "HI",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "joint-base-san-antonio-lackland-randolph-sam-houston",
+      "name": "Joint Base San Antonio (Lackland, Randolph, Sam Houston)",
+      "branch": "U.S. Air Force",
+      "state": "TX",
+      "ready": true,
+      "region": null,
+      "hub": true,
+      "parts": [
+        "jbsa-lackland",
+        "jbsa-randolph",
+        "jbsa-fort-sam-houston"
+      ]
+    },
+    {
+      "slug": "joint-expeditionary-base-little-creek-fort-story",
+      "name": "Joint Expeditionary Base Little Creek-Fort Story",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "jftb-los-alamitos",
+      "name": "Joint Forces Training Base Los Alamitos (California National Guard)",
+      "branch": "National Guard",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "kadena-air-base",
+      "name": "Kadena Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "kalkar-u-s-air-force-element",
+      "name": "Kalkar - U.S. Air Force Element (Kalkar and Uedem)",
+      "branch": "U.S. Air Force",
+      "state": "Germany",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "keesler-afb",
+      "name": "Keesler AFB",
+      "branch": "U.S. Air Force",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "kirtland-air-force-base",
+      "name": "Kirtland Air Force Base",
+      "branch": "U.S. Air Force",
+      "state": "NM",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "kleine-brogel-air-base",
+      "name": "Kleine Brogel Air Base (701st Munitions Support Squadron)",
+      "branch": "U.S. Air Force",
+      "state": "Belgium",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "kunsan-air-base",
+      "name": "Kunsan Air Base",
+      "branch": "U.S. Air Force",
+      "state": "South Korea",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "lajes-field",
+      "name": "Lajes Field (Azores)",
+      "branch": "U.S. Air Force",
+      "state": "Portugal",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "laughlin-afb",
+      "name": "Laughlin AFB",
+      "branch": "U.S. Air Force",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "letterkenny-army-depot",
+      "name": "Letterkenny Army Depot",
+      "branch": "U.S. Army",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "little-rock-afb",
+      "name": "Little Rock AFB",
+      "branch": "U.S. Air Force",
+      "state": "AR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "los-angeles-afb",
+      "name": "Los Angeles SFB",
+      "branch": "U.S. Space Force",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "luke-afb",
+      "name": "Luke AFB",
+      "branch": "U.S. Air Force",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "macdill-afb",
+      "name": "MacDill AFB",
+      "branch": "U.S. Air Force",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "malmstrom-air-force-base",
+      "name": "Malmstrom Air Force Base",
+      "branch": "U.S. Air Force",
+      "state": "MT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "march-arb",
+      "name": "March ARB",
+      "branch": "U.S. Air Force",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "marine-barracks-washington",
+      "name": "Marine Barracks Washington (8th and I)",
+      "branch": "U.S. Marine Corps",
+      "state": "DC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcb-camp-blaz",
+      "name": "Marine Corps Base Camp Blaz",
+      "branch": "U.S. Marine Corps",
+      "state": "Guam",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-foster",
+      "name": "Marine Corps Base Camp Butler (Camp Foster)",
+      "branch": "U.S. Marine Corps",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "camp-lejeune",
+      "name": "Marine Corps Base Camp Lejeune",
+      "branch": "U.S. Marine Corps",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "camp-pendleton",
+      "name": "Marine Corps Base Camp Pendleton",
+      "branch": "U.S. Marine Corps",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "marine-corps-base-hawaii",
+      "name": "Marine Corps Base Hawaii",
+      "branch": "U.S. Marine Corps",
+      "state": "HI",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "marine-corps-base-quantico",
+      "name": "Marine Corps Base Quantico",
+      "branch": "U.S. Marine Corps",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "marine-corps-logistics-base-albany",
+      "name": "Marine Corps Logistics Base - Albany",
+      "branch": "U.S. Marine Corps",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "marine-corps-mountain-warfare-training-center-mwtc",
+      "name": "Marine Corps Mountain Warfare Training Center (MWTC)",
+      "branch": "U.S. Marine Corps",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcsf-new-orleans",
+      "name": "Marine Corps Support Facility New Orleans (Marine Forces Reserve headquarters)",
+      "branch": "U.S. Marine Corps",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "martindale-army-airfield",
+      "name": "Martindale Army Airfield (Martindale Army Heliport, Texas Army National Guard)",
+      "branch": "National Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "maxwell-afb",
+      "name": "Maxwell AFB",
+      "branch": "U.S. Air Force",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "twentynine-palms",
+      "name": "MCAGCC Twentynine Palms",
+      "branch": "U.S. Marine Corps",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcalester-army-ammunition-plant",
+      "name": "McAlester Army Ammunition Plant",
+      "branch": "U.S. Army",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcas-beaufort",
+      "name": "MCAS Beaufort",
+      "branch": "U.S. Marine Corps",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcas-cherry-point",
+      "name": "MCAS Cherry Point",
+      "branch": "U.S. Marine Corps",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcas-iwakuni",
+      "name": "MCAS Iwakuni",
+      "branch": "U.S. Marine Corps",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "mcas-miramar",
+      "name": "MCAS Miramar",
+      "branch": "U.S. Marine Corps",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcas-new-river",
+      "name": "MCAS New River",
+      "branch": "U.S. Marine Corps",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcas-yuma",
+      "name": "MCAS Yuma",
+      "branch": "U.S. Marine Corps",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcconnell-afb",
+      "name": "McConnell AFB",
+      "branch": "U.S. Air Force",
+      "state": "KS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mccs-hampton-roads",
+      "name": "MCCS Hampton Roads",
+      "branch": "U.S. Marine Corps",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mclb-barstow",
+      "name": "MCLB Barstow",
+      "branch": "U.S. Marine Corps",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcrd-parris-island",
+      "name": "MCRD Parris Island",
+      "branch": "U.S. Marine Corps",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mcrd-san-diego",
+      "name": "MCRD San Diego",
+      "branch": "U.S. Marine Corps",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mot-concord",
+      "name": "Military Ocean Terminal Concord",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mot-sunny-point",
+      "name": "Military Ocean Terminal Sunny Point",
+      "branch": "U.S. Army",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "minot-afb",
+      "name": "Minot AFB",
+      "branch": "U.S. Air Force",
+      "state": "ND",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "misawa-air-base",
+      "name": "Misawa Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "moody-afb",
+      "name": "Moody AFB",
+      "branch": "U.S. Air Force",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "moron-air-base",
+      "name": "Moron Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Spain",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "mountain-home-afb",
+      "name": "Mountain Home AFB",
+      "branch": "U.S. Air Force",
+      "state": "ID",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-fallon",
+      "name": "NAS Fallon",
+      "branch": "U.S. Navy",
+      "state": "NV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-jacksonville",
+      "name": "NAS Jacksonville",
+      "branch": "U.S. Navy",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-kingsville",
+      "name": "NAS Kingsville",
+      "branch": "U.S. Navy",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-lemoore",
+      "name": "NAS Lemoore",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-oceana",
+      "name": "NAS Oceana",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-patuxent-river",
+      "name": "NAS Patuxent River",
+      "branch": "U.S. Navy",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-pensacola",
+      "name": "NAS Pensacola",
+      "branch": "U.S. Navy",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-sigonella",
+      "name": "NAS Sigonella",
+      "branch": "U.S. Navy",
+      "state": "Italy",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "nas-whidbey-island",
+      "name": "NAS Whidbey Island",
+      "branch": "U.S. Navy",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nas-whiting-field",
+      "name": "NAS Whiting Field",
+      "branch": "U.S. Navy",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "natick-soldier-systems-center-nssc",
+      "name": "Natick Soldier Systems Center (NSSC)",
+      "branch": "U.S. Army",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naf-atsugi",
+      "name": "Naval Air Facility Atsugi",
+      "branch": "U.S. Navy",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "naval-air-facility-el-centro",
+      "name": "Naval Air Facility El Centro",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-air-station-corpus-christi",
+      "name": "Naval Air Station Corpus Christi",
+      "branch": "U.S. Navy",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-air-station-joint-reserve-base-fort-worth",
+      "name": "Naval Air Station Joint Reserve Base Fort Worth",
+      "branch": "U.S. Navy",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-air-station-joint-reserve-base-new-orleans",
+      "name": "Naval Air Station Joint Reserve Base New Orleans",
+      "branch": "U.S. Navy",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-air-station-key-west",
+      "name": "Naval Air Station Key West",
+      "branch": "U.S. Navy",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-air-station-meridian",
+      "name": "Naval Air Station Meridian",
+      "branch": "U.S. Navy",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-air-station-oceana-dam-neck-annex",
+      "name": "Naval Air Station Oceana Dam Neck Annex",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-air-weapons-station-china-lake",
+      "name": "Naval Air Weapons Station China Lake",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-base-coronado",
+      "name": "Naval Base Coronado",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-base-guam",
+      "name": "Naval Base Guam",
+      "branch": "U.S. Navy",
+      "state": "Guam",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "naval-base-kitsap",
+      "name": "Naval Base Kitsap",
+      "branch": "U.S. Navy",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-base-point-loma",
+      "name": "Naval Base Point Loma",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-base-san-diego",
+      "name": "Naval Base San Diego",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-base-ventura-county-point-mugu-port-hueneme",
+      "name": "Naval Base Ventura County - Point Mugu/Port  Hueneme",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-construction-battalion-center-gulfport",
+      "name": "Naval Construction Battalion Center Gulfport",
+      "branch": "U.S. Navy",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-medical-center-portsmouth",
+      "name": "Naval Medical Center Portsmouth",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-station-everett",
+      "name": "Naval Station Everett",
+      "branch": "U.S. Navy",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-station-great-lakes",
+      "name": "Naval Station Great Lakes",
+      "branch": "U.S. Navy",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-station-guantanamo-bay",
+      "name": "Naval Station Guantanamo Bay",
+      "branch": "U.S. Navy",
+      "state": "Cuba",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "naval-station-mayport",
+      "name": "Naval Station Mayport",
+      "branch": "U.S. Navy",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-station-newport",
+      "name": "Naval Station Newport",
+      "branch": "U.S. Navy",
+      "state": "RI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-station-norfolk",
+      "name": "Naval Station Norfolk",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-station-rota",
+      "name": "Naval Station Rota",
+      "branch": "U.S. Navy",
+      "state": "Spain",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "submarine-base-kings-bay",
+      "name": "Naval Submarine Base Kings Bay",
+      "branch": "U.S. Navy",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "submarine-base-new-london",
+      "name": "Naval Submarine Base New London",
+      "branch": "U.S. Navy",
+      "state": "CT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-annapolis-u-s-naval-academy",
+      "name": "Naval Support Activity Annapolis  - U.S. Naval Academy",
+      "branch": "U.S. Navy",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-bethesda-home-of-walter-reed-national-military-medical-center",
+      "name": "Naval Support Activity Bethesda Home of Walter Reed National Military Medical Center",
+      "branch": "U.S. Navy",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-crane",
+      "name": "Naval Support Activity Crane",
+      "branch": "U.S. Navy",
+      "state": "IN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-hampton-roads",
+      "name": "Naval Support Activity Hampton Roads",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-hampton-roads-northwest-annex",
+      "name": "Naval Support Activity Hampton Roads Northwest Annex",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "portsmouth-naval-shipyard",
+      "name": "Naval Support Activity Maine",
+      "branch": "U.S. Navy",
+      "state": "ME",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-mechanicsburg",
+      "name": "Naval Support Activity Mechanicsburg",
+      "branch": "U.S. Navy",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-mid-south",
+      "name": "Naval Support Activity Mid-South",
+      "branch": "U.S. Navy",
+      "state": "TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-monterey",
+      "name": "Naval Support Activity Monterey",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-orlando",
+      "name": "Naval Support Activity Orlando",
+      "branch": "U.S. Navy",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-panama-city",
+      "name": "Naval Support Activity Panama City",
+      "branch": "U.S. Navy",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-philadelphia",
+      "name": "Naval Support Activity Philadelphia",
+      "branch": "U.S. Navy",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "norfolk-naval-shipyard",
+      "name": "Naval Support Activity Portsmouth",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-saratoga-springs",
+      "name": "Naval Support Activity Saratoga Springs",
+      "branch": "U.S. Navy",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nsa-singapore",
+      "name": "Naval Support Activity Singapore",
+      "branch": "U.S. Navy",
+      "state": "Singapore",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-south-potomac-nsf-dahlgren",
+      "name": "Naval Support Activity South Potomac (NSF Dahlgren)",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-south-potomac-nsf-indian-head",
+      "name": "Naval Support Activity South Potomac (NSF Indian Head)",
+      "branch": "U.S. Navy",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-stirling",
+      "name": "Naval Support Activity Stirling",
+      "branch": "U.S. Navy",
+      "state": "Australia",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-support-activity-washington",
+      "name": "Naval Support Activity Washington",
+      "branch": "U.S. Navy",
+      "state": "DC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nsf-diego-garcia",
+      "name": "Naval Support Facility Diego Garcia",
+      "branch": "U.S. Navy",
+      "state": "British Indian Ocean Territory",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "nsf-thurmont",
+      "name": "Naval Support Facility Thurmont (Camp David)",
+      "branch": "U.S. Navy",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-weapons-station-earle",
+      "name": "Naval Weapons Station Earle",
+      "branch": "U.S. Navy",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-weapons-station-seal-beach",
+      "name": "Naval Weapons Station Seal Beach",
+      "branch": "U.S. Navy",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "naval-weapons-station-yorktown",
+      "name": "Naval Weapons Station Yorktown",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nellis-afb",
+      "name": "Nellis AFB",
+      "branch": "U.S. Air Force",
+      "state": "NV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "new-boston-sfs",
+      "name": "New Boston Space Force Station",
+      "branch": "U.S. Space Force",
+      "state": "NH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "newport-news-shipyard",
+      "name": "Newport News Shipyard",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nsa-bahrain",
+      "name": "NSA Bahrain",
+      "branch": "U.S. Navy",
+      "state": "Bahrain",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "nsa-naples",
+      "name": "NSA Naples",
+      "branch": "U.S. Navy",
+      "state": "Italy",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "nsa-naples-gaeta",
+      "name": "NSA Naples Department Gaeta",
+      "branch": "U.S. Navy",
+      "state": "Italy",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "nsa-souda-bay",
+      "name": "NSA Souda Bay",
+      "branch": "U.S. Navy",
+      "state": "Greece",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "offutt-afb",
+      "name": "Offutt AFB",
+      "branch": "U.S. Air Force",
+      "state": "NE",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "osan-air-base",
+      "name": "Osan Air Base",
+      "branch": "U.S. Air Force",
+      "state": "South Korea",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "pmrf-barking-sands",
+      "name": "Pacific Missile Range Facility Barking Sands",
+      "branch": "U.S. Navy",
+      "state": "HI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "papa-air-base",
+      "name": "Papa Air Base (Heavy Airlift Wing)",
+      "branch": "U.S. Air Force",
+      "state": "Hungary",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "patrick-sfb",
+      "name": "Patrick SFB",
+      "branch": "U.S. Space Force",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "pentagon-air-force",
+      "name": "Pentagon - Air Force",
+      "branch": "U.S. Air Force",
+      "state": "DC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "peterson-sfb",
+      "name": "Peterson SFB",
+      "branch": "U.S. Space Force",
+      "state": "CO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "picatinny-arsenal",
+      "name": "Picatinny Arsenal",
+      "branch": "U.S. Army",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "pine-bluff-arsenal",
+      "name": "Pine Bluff Arsenal",
+      "branch": "U.S. Army",
+      "state": "AR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "pituffik-space-base",
+      "name": "Pituffik Space Base",
+      "branch": "U.S. Space Force",
+      "state": "Greenland",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "pohakuloa-training-area",
+      "name": "Pohakuloa Training Area",
+      "branch": "U.S. Army",
+      "state": "HI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "pope-army-airfield",
+      "name": "Pope Army Airfield",
+      "branch": "U.S. Air Force",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "presidio-of-monterey",
+      "name": "Presidio of Monterey",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "radford-aap",
+      "name": "Radford Army Ammunition Plant",
+      "branch": "U.S. Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "raf-alconbury-molesworth",
+      "name": "RAF Alconbury and RAF Molesworth",
+      "branch": "U.S. Air Force",
+      "state": "England",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "raf-croughton",
+      "name": "RAF Croughton",
+      "branch": "U.S. Air Force",
+      "state": "England",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "raf-lakenheath",
+      "name": "RAF Lakenheath",
+      "branch": "U.S. Air Force",
+      "state": "England",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "raf-menwith-hill",
+      "name": "RAF Menwith Hill",
+      "branch": "U.S. Air Force",
+      "state": "England",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "raf-mildenhall",
+      "name": "RAF Mildenhall",
+      "branch": "U.S. Air Force",
+      "state": "England",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "ramstein-air-base",
+      "name": "Ramstein Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "red-river-army-depot",
+      "name": "Red River Army Depot",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "redstone-arsenal",
+      "name": "Redstone Arsenal",
+      "branch": "U.S. Army",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "rivanna-station",
+      "name": "Rivanna Station",
+      "branch": "U.S. Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "robins-afb",
+      "name": "Robins AFB",
+      "branch": "U.S. Air Force",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "rock-island-arsenal",
+      "name": "Rock Island Arsenal",
+      "branch": "U.S. Army",
+      "state": "IL / IA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "schofield-barracks",
+      "name": "Schofield Barracks",
+      "branch": "U.S. Army",
+      "state": "HI",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "schriever-sfb",
+      "name": "Schriever SFB",
+      "branch": "U.S. Space Force",
+      "state": "CO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "scott-afb",
+      "name": "Scott AFB",
+      "branch": "U.S. Air Force",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "seymour-johnson-afb",
+      "name": "Seymour Johnson AFB",
+      "branch": "U.S. Air Force",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "shaw-afb",
+      "name": "Shaw AFB",
+      "branch": "U.S. Air Force",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "sheppard-afb",
+      "name": "Sheppard AFB",
+      "branch": "U.S. Air Force",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "sierra-army-depot",
+      "name": "Sierra Army Depot",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "spangdahlem-air-base",
+      "name": "Spangdahlem Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "stavanger",
+      "name": "Stavanger (426th Air Base Squadron)",
+      "branch": "U.S. Air Force",
+      "state": "Norway",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "stennis-space-center",
+      "name": "Stennis Space Center",
+      "branch": "U.S. Navy",
+      "state": "MS",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "surface-combat-systems-center-wallops-island",
+      "name": "Surface Combat Systems Center Wallops Island",
+      "branch": "U.S. Navy",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "tinker-afb",
+      "name": "Tinker AFB",
+      "branch": "U.S. Air Force",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "tobyhanna-army-depot",
+      "name": "Tobyhanna Army Depot",
+      "branch": "U.S. Army",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "tooele-army-depot",
+      "name": "Tooele Army Depot",
+      "branch": "U.S. Army",
+      "state": "UT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "torii-station",
+      "name": "Torii Station (Okinawa)",
+      "branch": "U.S. Army",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "travis-afb",
+      "name": "Travis AFB",
+      "branch": "U.S. Air Force",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "tyndall-afb",
+      "name": "Tyndall AFB",
+      "branch": "U.S. Air Force",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usag-kwajalein-atoll",
+      "name": "U.S. Army Garrison Kwajalein Atoll",
+      "branch": "U.S. Army",
+      "state": "Marshall Islands",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usag-poland",
+      "name": "U.S. Army Garrison Poland (Camp Kosciuszko)",
+      "branch": "U.S. Army",
+      "state": "Poland",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "u-s-army-garrison-white-sands-missile-range",
+      "name": "U.S. Army Garrison White Sands Missile Range",
+      "branch": "U.S. Army",
+      "state": "NM",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usag-yongsan-casey",
+      "name": "U.S. Army Garrison Yongsan-Casey",
+      "branch": "U.S. Army",
+      "state": "South Korea",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "uscg-academy",
+      "name": "U.S. Coast Guard Academy",
+      "branch": "U.S. Coast Guard",
+      "state": "CT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "uscg-headquarters",
+      "name": "U.S. Coast Guard Headquarters",
+      "branch": "U.S. Coast Guard",
+      "state": "DC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-2nd-brigade",
+      "name": "US Army Cadet Command 2nd Brigade",
+      "branch": "U.S. Army",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-3rd-brigade",
+      "name": "US Army Cadet Command 3rd Brigade",
+      "branch": "U.S. Army",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-4th-brigade",
+      "name": "US Army Cadet Command 4th Brigade",
+      "branch": "U.S. Army",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-5th-brigade",
+      "name": "US Army Cadet Command 5th Brigade",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-6th-brigade",
+      "name": "US Army Cadet Command 6th Brigade",
+      "branch": "U.S. Army",
+      "state": "GA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-7th-brigade",
+      "name": "US Army Cadet Command 7th Brigade",
+      "branch": "U.S. Army",
+      "state": "KY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-8th-brigade",
+      "name": "US Army Cadet Command 8th Brigade",
+      "branch": "U.S. Army",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "us-army-cadet-command-headquarters",
+      "name": "US Army Cadet Command Headquarters",
+      "branch": "U.S. Army",
+      "state": "KY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usaf-academy",
+      "name": "USAF Academy",
+      "branch": "U.S. Air Force",
+      "state": "CO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "fort-greely",
+      "name": "USAG Alaska, Greely",
+      "branch": "U.S. Army",
+      "state": "AK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usag-ansbach",
+      "name": "USAG Ansbach",
+      "branch": "U.S. Army",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-baumholder",
+      "name": "USAG Baumholder",
+      "branch": "U.S. Army",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-bavaria",
+      "name": "USAG Bavaria",
+      "branch": "U.S. Army",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-benelux-chievres",
+      "name": "USAG Benelux (Chièvres / SHAPE)",
+      "branch": "U.S. Army",
+      "state": "Belgium",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-benelux-brunssum",
+      "name": "USAG Benelux-Brunssum and NATO Air Base Geilenkirchen",
+      "branch": "U.S. Army / U.S. Air Force",
+      "state": "Netherlands",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usag-benelux-brussels",
+      "name": "USAG Benelux-Brussels",
+      "branch": "U.S. Army",
+      "state": "Belgium",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usag-daegu",
+      "name": "USAG Daegu",
+      "branch": "U.S. Army",
+      "state": "South Korea",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-garmisch",
+      "name": "USAG Garmisch",
+      "branch": "U.S. Army",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-italy-livorno",
+      "name": "USAG Italy, Darby Military Community (Livorno)",
+      "branch": "U.S. Army",
+      "state": "Italy",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "ussouthcom-u-s-army-garrison-miami",
+      "name": "USAG Miami",
+      "branch": "U.S. Army",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usag-rheinland-pfalz",
+      "name": "USAG Rheinland-Pfalz (Kaiserslautern)",
+      "branch": "U.S. Army",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-stuttgart",
+      "name": "USAG Stuttgart",
+      "branch": "U.S. Army",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usag-wiesbaden",
+      "name": "USAG Wiesbaden",
+      "branch": "U.S. Army",
+      "state": "Germany",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "usard-1st-medical-recruiting-battalion",
+      "name": "USARD, 1st Medical Recruiting Battalion",
+      "branch": "U.S. Army",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-2nd-medical-recruiting-battalion",
+      "name": "USARD, 2nd Medical Recruiting Battalion",
+      "branch": "U.S. Army",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-3rd-medical-recruiting-battalion",
+      "name": "USARD, 3rd Medical Recruiting Battalion",
+      "branch": "U.S. Army",
+      "state": "KY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-5th-medical-recruiting-battalion",
+      "name": "USARD, 5th Medical Recruiting Battalion",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-6th-medical-recruiting-battalion",
+      "name": "USARD, 6th Medical Recruiting Battalion",
+      "branch": "U.S. Army",
+      "state": "NV",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-albany-battalion",
+      "name": "USARD, Albany Battalion",
+      "branch": "U.S. Army",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-baltimore-battalion",
+      "name": "USARD, Baltimore Battalion",
+      "branch": "U.S. Army",
+      "state": "MD",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-us-army-battalion-central-california",
+      "name": "USARD, Central California",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-chicago-battalion",
+      "name": "USARD, Chicago Battalion",
+      "branch": "U.S. Army",
+      "state": "IL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-cleveland-battalion",
+      "name": "USARD, Cleveland Battalion",
+      "branch": "U.S. Army",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-columbia-recruiting-battalion",
+      "name": "USARD, Columbia Recruiting Battalion",
+      "branch": "U.S. Army",
+      "state": "SC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-columbus-battalion",
+      "name": "USARD, Columbus Battalion",
+      "branch": "U.S. Army",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-dallas-battalion",
+      "name": "USARD, Dallas Battalion",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-denver-battalion",
+      "name": "USARD, Denver Battalion",
+      "branch": "U.S. Army",
+      "state": "CO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-great-lakes-battalion",
+      "name": "USARD, Great Lakes Battalion",
+      "branch": "U.S. Army",
+      "state": "MI",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-harrisburg-battalion",
+      "name": "USARD, Harrisburg Battalion",
+      "branch": "U.S. Army",
+      "state": "PA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-houston-battalion",
+      "name": "USARD, Houston Battalion",
+      "branch": "U.S. Army",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-indianapolis-battalion",
+      "name": "USARD, Indianapolis Battalion",
+      "branch": "U.S. Army",
+      "state": "IN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-jacksonville-battalion",
+      "name": "USARD, Jacksonville Battalion",
+      "branch": "U.S. Army",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-kansas-city-battalion",
+      "name": "USARD, Kansas City Battalion",
+      "branch": "U.S. Army",
+      "state": "MO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-los-angeles-battalion",
+      "name": "USARD, Los Angeles Battalion",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-miami-battalion",
+      "name": "USARD, Miami Battalion",
+      "branch": "U.S. Army",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-mid-atlantic-battalion",
+      "name": "USARD, Mid-Atlantic Battalion",
+      "branch": "U.S. Army",
+      "state": "NJ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-minneapolis-battalion",
+      "name": "USARD, Minneapolis Battalion",
+      "branch": "U.S. Army",
+      "state": "MN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-montgomery-battalion",
+      "name": "USARD, Montgomery Battalion",
+      "branch": "U.S. Army",
+      "state": "AL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-nashville-battalion",
+      "name": "USARD, Nashville Battalion",
+      "branch": "U.S. Army",
+      "state": "TN",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-new-england-battalion",
+      "name": "USARD, New England Battalion",
+      "branch": "U.S. Army",
+      "state": "ME",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-new-york-city-battalion",
+      "name": "USARD, New York City Battalion",
+      "branch": "U.S. Army",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-us-army-recruiting-battalion-northern-california",
+      "name": "USARD, Northern California",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-oklahoma-city-battalion",
+      "name": "USARD, Oklahoma City Battalion",
+      "branch": "U.S. Army",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-phoenix-battalion",
+      "name": "USARD, Phoenix Battalion",
+      "branch": "U.S. Army",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-portland-battalion",
+      "name": "USARD, Portland Battalion",
+      "branch": "U.S. Army",
+      "state": "OR",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-raleigh-battalion",
+      "name": "USARD, Raleigh Battalion",
+      "branch": "U.S. Army",
+      "state": "NC",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-richmond-recruiting-battalion",
+      "name": "USARD, Richmond Recruiting Battalion",
+      "branch": "U.S. Army",
+      "state": "VA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-salt-lake-city-battalion",
+      "name": "USARD, Salt Lake City Battalion",
+      "branch": "U.S. Army",
+      "state": "UT",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-seattle-battalion",
+      "name": "USARD, Seattle Battalion",
+      "branch": "U.S. Army",
+      "state": "WA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-southern-california-battalion",
+      "name": "USARD, Southern California Battalion",
+      "branch": "U.S. Army",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-syracuse-battalion",
+      "name": "USARD, Syracuse Battalion",
+      "branch": "U.S. Army",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "usard-tampa-battalion",
+      "name": "USARD, Tampa Battalion",
+      "branch": "U.S. Army",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "uscg-cleveland",
+      "name": "USCG Base Cleveland",
+      "branch": "U.S. Coast Guard",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "ucsg-galveston",
+      "name": "USCG Base Galveston",
+      "branch": "U.S. Coast Guard",
+      "state": "TX",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "ucsg-ketchikan",
+      "name": "USCG Base Ketchikan",
+      "branch": "U.S. Coast Guard",
+      "state": "AK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "ucsg-new-orleans",
+      "name": "USCG Base New Orleans",
+      "branch": "U.S. Coast Guard",
+      "state": "LA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "uscg-miami-beach",
+      "name": "USCG Miami Beach",
+      "branch": "U.S. Coast Guard",
+      "state": "FL",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "vance-afb",
+      "name": "Vance AFB",
+      "branch": "U.S. Air Force",
+      "state": "OK",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "vandenberg-sfb",
+      "name": "Vandenberg SFB",
+      "branch": "U.S. Space Force",
+      "state": "CA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "vicenza-italy",
+      "name": "Vicenza, Italy",
+      "branch": "U.S. Army",
+      "state": "Italy",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "volkel-air-base",
+      "name": "Volkel Air Base (703rd Munitions Support Squadron)",
+      "branch": "U.S. Air Force",
+      "state": "Netherlands",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "watervliet-arsenal",
+      "name": "Watervliet Arsenal",
+      "branch": "U.S. Army",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "west-point",
+      "name": "West Point (USMA)",
+      "branch": "U.S. Army",
+      "state": "NY",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "westover-arb",
+      "name": "Westover ARB",
+      "branch": "U.S. Air Force",
+      "state": "MA",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "whiteman-afb",
+      "name": "Whiteman AFB",
+      "branch": "U.S. Air Force",
+      "state": "MO",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "wright-patterson-afb",
+      "name": "Wright-Patterson AFB",
+      "branch": "U.S. Air Force",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "yokota-air-base",
+      "name": "Yokota Air Base",
+      "branch": "U.S. Air Force",
+      "state": "Japan",
+      "ready": true,
+      "region": "OCONUS"
+    },
+    {
+      "slug": "youngstown-ars",
+      "name": "Youngstown Air Reserve Station",
+      "branch": "U.S. Air Force Reserve",
+      "state": "OH",
+      "ready": true,
+      "region": null
+    },
+    {
+      "slug": "yuma-proving-ground",
+      "name": "Yuma Proving Ground",
+      "branch": "U.S. Army",
+      "state": "AZ",
+      "ready": true,
+      "region": null
+    }
   ]
 }

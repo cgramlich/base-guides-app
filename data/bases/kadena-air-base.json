@@ -4,10 +4,15 @@
   "name": "Kadena Air Base",
   "short_name": "Kadena",
   "branch": "U.S. Air Force",
-  "states": ["Japan"],
-  "region": "OCONUS",
+  "states": [
+    "Japan"
+  ],
   "tagline": "The 'Keystone of the Pacific': the Air Force's largest combat wing, on Okinawa.",
-  "coords": { "lat": 26.35, "lng": 127.77, "label": "Okinawa, Japan" },
+  "coords": {
+    "lat": 26.35,
+    "lng": 127.77,
+    "label": "Okinawa, Japan"
+  },
   "tz": "Asia/Tokyo",
   "last_full_review": "2026-06-25",
   "_note": "OCONUS (Okinawa, Japan). US-only feeds intentionally omitted (overseas uses OHA + COLA, not BAH; no RentCast or SchoolDigger). Weather via the Open-Meteo global fallback. Facts verified from official sources (kadena.af.mil, dodea.edu/pacific, TRICARE Overseas, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,13 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Okinawa, Japan",
-        "Host wing": "18th Wing (the Air Force's largest combat wing)",
-        "Command": "Fifth Air Force / Pacific Air Forces",
-        "Community": "Team Kadena, nearly 18,000 Americans",
-        "Region": "OCONUS (overseas tour; OHA and COLA, not BAH)"
+        "Directory address": "Douglas Boulevard, Bldg. 220 (Gate 1) Okinawa City Japan 96368-5134"
       },
-      "source": { "label": "Kadena Air Base (official)", "url": "https://www.kadena.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +39,10 @@
         "Kadena Air Base on Okinawa is known as the 'Keystone of the Pacific.' Its host 18th Wing is the largest combat wing in the Air Force, and the base is a central node for U.S. airpower in the Indo-Pacific.",
         "Okinawa hosts a large, multi-service U.S. presence, and Kadena is the hub of it, with nearly 18,000 Americans in the Team Kadena community."
       ],
-      "source": { "label": "Kadena Air Base (official)", "url": "https://www.kadena.af.mil/" },
+      "source": {
+        "url": "https://www.kadena.af.mil/",
+        "label": "Kadena Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,19 +50,34 @@
       "title": "Island Life on Okinawa: On Base or Off",
       "type": "killer",
       "data": {
-        "subtitle": "Okinawa is a beautiful, dense subtropical island with a strong American community. Command sponsorship and the on-base versus off-base choice define the tour, and OHA plus COLA help with island costs.",
         "intro": [
           "As with any overseas tour, command sponsorship is what brings your family at government expense and unlocks housing, DoDEA schools, and benefits. Confirm it early through your gaining command.",
           "Housing splits between on-base and off-base rentals on the Japanese economy. On-base is convenient and removes the language barrier from daily life; off-base offers a fuller Okinawan experience, with OHA covering rent up to a ceiling. The island is compact, so beaches and dive sites are never far, but expect typhoon season and dense traffic."
         ],
+        "subtitle": "Okinawa is a beautiful, dense subtropical island with a strong American community. Command sponsorship and the on-base versus off-base choice define the tour, and OHA plus COLA help with island costs.",
         "recommendations": [
-          { "who": "Confirm sponsorship first", "advice": "Command sponsorship determines whether your family comes and gets housing, schools, and benefits; sort it through your unit early." },
-          { "who": "On-base living", "advice": "On-base housing is convenient to work, schools, and amenities and is in high demand; get on the list early." },
-          { "who": "Off-base immersion", "advice": "Renting on the local economy offers a fuller island experience; OHA offsets rent and utilities up to a ceiling, and COLA helps with everyday costs." },
-          { "who": "Embrace the island", "advice": "Okinawa's beaches, diving, and culture are a highlight; plan around typhoon season and the island's heavy traffic." }
+          {
+            "who": "Confirm sponsorship first",
+            "advice": "Command sponsorship determines whether your family comes and gets housing, schools, and benefits; sort it through your unit early."
+          },
+          {
+            "who": "On-base living",
+            "advice": "On-base housing is convenient to work, schools, and amenities and is in high demand; get on the list early."
+          },
+          {
+            "who": "Off-base immersion",
+            "advice": "Renting on the local economy offers a fuller island experience; OHA offsets rent and utilities up to a ceiling, and COLA helps with everyday costs."
+          },
+          {
+            "who": "Embrace the island",
+            "advice": "Okinawa's beaches, diving, and culture are a highlight; plan around typhoon season and the island's heavy traffic."
+          }
         ]
       },
-      "source": { "label": "Kadena Air Base (official)", "url": "https://www.kadena.af.mil/" },
+      "source": {
+        "url": "https://www.kadena.af.mil/",
+        "label": "Kadena Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -63,32 +85,44 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Access and in-processing are handled through the installation, and overseas access rules differ from stateside bases. You will need status documents under the U.S.-Japan SOFA.",
-        "Confirm the current visitor and access requirements on the official Kadena site before you arrive."
+        "The welcome and visitors center contact is Schilling Community Center, Bldg 455, Kadena AB, Okinawa City Japan 96368-5134 (011-81-98-961-1387)."
       ],
-      "source": { "label": "Kadena Air Base (official)", "url": "https://www.kadena.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: contacts, welcome center (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "Housing, OHA & COLA",
       "type": "prose",
       "data": [
-        "Families choose between on-base housing and renting on the Okinawan economy. On-base housing is convenient and in high demand, so get on the list early.",
-        "Overseas, the Overseas Housing Allowance (OHA) replaces stateside BAH for off-base rentals, individualized by rank, dependents, and actual rent up to a ceiling. An overseas cost-of-living allowance (COLA) also helps with island costs. The Housing Office assigns on-base housing and helps with off-base rentals."
+        "There are more than 6,928 on-base housing units located on seven bases and camps throughout the island of Okinawa.",
+        "All housing on the island is managed by the War Department Military Family Housing Office located on Kadena Air Base.",
+        "Housing office: Housing Office, Douglas Boulevard, Bldg 217, Okinawa City Japan 96368-5134 (011-81-98-938-1111)."
       ],
-      "source": { "label": "Kadena Air Base (official)", "url": "https://www.kadena.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
+      "title": "Schools",
+      "type": "prose",
       "data": [
         "There are no American \"public\" schools available in Okinawa.",
         "Children of families with orders to Okinawa attend the Department of Defense Dependent Schools (DoDDS) on the various bases at no cost.",
         "There is a SAC at each school, comprised of 50% parents and 50% professional educators (teachers) of the respective schools, to advise the principal on school matters."
       ],
-      "type": "prose",
-      "title": "Schools",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/education/education",
         "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: education (read 2026-11-23)"
@@ -100,62 +134,231 @@
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "18th Medical Group (Kadena)",
-        "Care": "Hospital and clinic care on base; some specialty care referred to other military or host-nation facilities",
-        "Coverage": "TRICARE Overseas"
+        "Clinic": "18th Medical Group, Vincent Avenue, Bldg. 626, Okinawa City Japan 96368-5134 (011-81-98-960-4817)",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "Kadena Air Base (official)", "url": "https://www.kadena.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Kadena Commissary (DeCA)",
-        "Exchange": "Kadena Exchange (AAFES / BX), one of the largest overseas"
+        "Exchange": "Kadena Exchange (AAFES / BX), one of the largest overseas",
+        "Commissary": "Kadena Commissary (DeCA)"
       },
-      "source": { "label": "Kadena Air Base (official)", "url": "https://www.kadena.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/base-essentials/check-in-procedures",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Kadena AB: check in procedures (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."],
+        "intro": [
+          "An overseas PCS has extra steps beyond a stateside move. Start these early, ideally before you leave."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining command." },
-          { "title": "Get no-fee passports and SOFA documents", "text": "Apply for no-fee passports for family members and the U.S.-Japan SOFA documents that let you live in-country. Tourist passports are separate." },
-          { "title": "Line up lodging and a sponsor", "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA)." },
-          { "title": "Plan household goods and your vehicle", "text": "Overseas shipments go by sea with weight limits. Many families buy a local vehicle rather than ship one; confirm the rules and inspections." },
-          { "title": "Register the kids with DoDEA", "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations." },
-          { "title": "Set up TRICARE Overseas", "text": "Enroll in TRICARE Overseas and get a primary care manager at the 18th Medical Group." }
+          {
+            "text": "An accompanied (command-sponsored) tour is what lets your family come at government expense and access housing, schools, and the commissary. Confirm it through your gaining command.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Apply for no-fee passports for family members and the U.S.-Japan SOFA documents that let you live in-country. Tourist passports are separate.",
+            "title": "Get no-fee passports and SOFA documents"
+          },
+          {
+            "text": "Arrange on-base temporary lodging and connect with your unit sponsor before you fly. You can claim Temporary Lodging Allowance (TLA).",
+            "title": "Line up lodging and a sponsor"
+          },
+          {
+            "text": "Overseas shipments go by sea with weight limits. Many families buy a local vehicle rather than ship one; confirm the rules and inspections.",
+            "title": "Plan household goods and your vehicle"
+          },
+          {
+            "text": "Children attend DoDEA Pacific schools; start registration early and bring records and immunizations.",
+            "title": "Register the kids with DoDEA"
+          },
+          {
+            "text": "Enroll in TRICARE Overseas and get a primary care manager at the 18th Medical Group.",
+            "title": "Set up TRICARE Overseas"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Care offered": "Full-day care, hourly care, before and after school care for Universal Pre-K, Give Parents a Break and a summer kindergarten preparation program, for children 6 weeks to 5 years",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Shima No Ko School Age Care, Douglas Blvd., Bldg 4081, Okinawa City Japan 96368-5134; School Age Programs, Fairchild Avenue, Bldg 439, Okinawa City Japan 96368-5134",
+        "Child Development Centers": "Wakaba CDC, McKennon Avenue, Bldg 132, Okinawa City Japan 96368-5134; Niko Niko CDC, Mullen Drive, Bldg. 334, Okinawa City Japan 96368-5134"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program, McKennon Avenue, Bldg. 99, Okinawa City Japan 96368-5134",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, ATTN: EFMP Family Support Program Manager, Bldg. 220, Douglas Boulevard, Kadena AB Japan 96368-5134"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Japan's Animal Quarantine Service sets the rules. Its designated regions are Iceland, Australia, New Zealand, Fiji, Hawaii and Guam; a dog or cat from anywhere else, the US mainland included, needs an ISO microchip, at least two rabies vaccinations after the microchip, a rabies antibody test at a designated laboratory with a result of at least 0.5 IU/ml, and then a wait of at least 180 days after the blood sample before it arrives in Japan.",
+        "Notify the Animal Quarantine Service at your port of entry at least 40 days before arrival. A veterinarian must examine the animal within 10 days before departure, and the certificates must be issued by the government authorities of the exporting country. A dog or cat that does not meet the rules is held in quarantine for up to 180 days, at the owner's expense, or sent back. Dogs may enter only through designated airports and seaports.",
+        "The directory adds for Kadena: pets that meet all the requirements are usually allowed to finish a home quarantine on base, and owners may arrange quarantine quarters with an on-base foster family if the animal has no contact with other animals. All US SOFA personnel on Okinawa must register their pets with the veterinary clinic within 72 business hours of arrival; those living off base also register with their city office.",
+        "On Okinawa a Joint Service Pet Policy covers all military family housing. Not all housing is pet-friendly, and having a pet does not guarantee a particular house. Two pets per household (cats, dogs or one of each) are allowed; in towers, cats may live on any floor but dogs only on the first and second floors. Reptiles, rodents other than hamsters and guinea pigs, ferrets, hedgehogs and farm animals are not allowed. Register dogs and cats with the base veterinary facility within 72 hours of arrival.",
+        "Karing Kennels (18th Force Support Squadron) offers boarding, grooming and adoption and can open after hours for arriving pets; have your sponsor book early. The Shogun Inn has a limited number of pet rooms, first come, first served. The U.S. Army Okinawa Branch Veterinary Activity, a full-service clinic, is in Building 731 on Davis Avenue."
+      ],
+      "source": {
+        "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+        "label": "Japan Animal Quarantine Service (Ministry of Agriculture, Forestry and Fisheries), import of dogs and cats from non-designated regions"
+      },
+      "more_sources": [
+        {
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+          "label": "Japan Animal Quarantine Service, designated regions"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Kadena shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/housing/housing",
+          "label": "Military OneSource installation directory, Okinawa Joint Service Pet Policy (Camp Butler housing page)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 011-81-98-938-1111",
+        "Clinic or hospital": "18th Medical Group: 011-81-98-960-4817",
+        "Family support center": "Military and Family Readiness Center: 011-81-98-961-3366",
+        "ID card office (DEERS / RAPIDS)": "ID and CAC Card Processing: 011-81-611-734-8978"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=kadena-ab/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Kadena?", "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, plus an overseas cost-of-living allowance (COLA). On-base housing is government-provided." },
-        { "q": "On base or off base?", "a": "Both are common. On-base is convenient and removes the language barrier from daily life; off-base offers a fuller Okinawan experience with OHA covering the cost." },
-        { "q": "What's island life like?", "a": "Subtropical and beautiful, with beaches and diving close by, but the island is dense with heavy traffic and a real typhoon season from summer into fall." },
-        { "q": "Can I bring pets?", "a": "Often yes, but Japan has strict import and quarantine requirements and on-base pet policies. Start the process months early." }
+        {
+          "a": "No. Overseas you receive OHA instead of BAH for off-base rentals, plus an overseas cost-of-living allowance (COLA). On-base housing is government-provided.",
+          "q": "Do I get BAH at Kadena?"
+        },
+        {
+          "a": "Both are common. On-base is convenient and removes the language barrier from daily life; off-base offers a fuller Okinawan experience with OHA covering the cost.",
+          "q": "On base or off base?"
+        },
+        {
+          "a": "Subtropical and beautiful, with beaches and diving close by, but the island is dense with heavy traffic and a real typhoon season from summer into fall.",
+          "q": "What's island life like?"
+        },
+        {
+          "a": "Often yes, but Japan has strict import and quarantine requirements and on-base pet policies. Start the process months early.",
+          "q": "Can I bring pets?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Okinawa Churaumi Aquarium", "category": "Family", "blurb": "One of the world's great aquariums, on the island's north end.", "maps_query": "Okinawa Churaumi Aquarium, Japan" },
-        { "name": "Shurijo Castle Park", "category": "History", "blurb": "The historic Ryukyu Kingdom castle site in Naha.", "maps_query": "Shuri Castle, Naha Okinawa" },
-        { "name": "American Village (Mihama)", "category": "Food & shopping", "blurb": "A seaside entertainment and shopping district in Chatan, near Kadena.", "maps_query": "American Village, Chatan Okinawa" },
-        { "name": "Cape Manzamo", "category": "Outdoors", "blurb": "A famous coastal cliff and viewpoint on Okinawa's west coast.", "maps_query": "Cape Manzamo, Okinawa Japan" }
-      ]
+        {
+          "name": "Okinawa Churaumi Aquarium",
+          "blurb": "One of the world's great aquariums, on the island's north end.",
+          "category": "Family",
+          "maps_query": "Okinawa Churaumi Aquarium, Japan"
+        },
+        {
+          "name": "Shurijo Castle Park",
+          "blurb": "The historic Ryukyu Kingdom castle site in Naha.",
+          "category": "History",
+          "maps_query": "Shuri Castle, Naha Okinawa"
+        },
+        {
+          "name": "American Village (Mihama)",
+          "blurb": "A seaside entertainment and shopping district in Chatan, near Kadena.",
+          "category": "Food & shopping",
+          "maps_query": "American Village, Chatan Okinawa"
+        },
+        {
+          "name": "Cape Manzamo",
+          "blurb": "A famous coastal cliff and viewpoint on Okinawa's west coast.",
+          "category": "Outdoors",
+          "maps_query": "Cape Manzamo, Okinawa Japan"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

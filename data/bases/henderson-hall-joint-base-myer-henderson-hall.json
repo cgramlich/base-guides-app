@@ -13,7 +13,6 @@
     "lng": -77.065,
     "label": "Arlington, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,184 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it approximately 2,000 Marines (part of JB Myer-Henderson Hall).",
         "Branch": "U.S. Marine Corps",
         "Location": "Arlington, VA",
-        "Housing allowance area": "DC053",
-        "Size": "The official directory says it approximately 2,000 Marines (part of JB Myer-Henderson Hall)."
+        "Housing allowance area": "DC053"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/henderson-hall-joint-base-myer-henderson-hall"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/henderson-hall-joint-base-myer-henderson-hall",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Henderson Hall (Joint Base Myer - Henderson Hall): installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/henderson-hall-joint-base-myer-henderson-hall",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Henderson Hall (Joint Base Myer - Henderson Hall): in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory's driving directions, from every direction, end at Henderson Hall Gate 1, reached from Southgate Road. Security at the gate directs you to the parking area.",
+        "The directory gives no visitor pass rules for Henderson Hall. Confirm current gate hours and visitor rules on the official Joint Base Myer-Henderson Hall website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/henderson-hall-joint-base-myer-henderson-hall",
+        "label": "Military OneSource installation directory, Henderson Hall in-depth overview (directions)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says there is no family housing at Henderson Hall. Marines stationed here may apply for family housing through the Family Housing Department at Joint Base Anacostia-Bolling (Housing Service Center, 21 MacDill Blvd SE, Washington, DC).",
+        "Henderson Hall also runs a Set-Aside Housing Program for active-duty members: an agreement with a property management company for reduced rents, with application fees, credit checks, income requirements and security deposits waived. Rent is paid by allotment, and you must be able to sign a one-year lease.",
+        "The Housing Referral Office helps with off-base rentals, landlord problems and discrimination complaints. There are no temporary quarters on Henderson Hall; book temporary lodging in the region early, especially from May to August."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/henderson-hall-joint-base-myer-henderson-hall/housing/housing",
+        "label": "Military OneSource installation directory, Henderson Hall housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/henderson-hall-joint-base-myer-henderson-hall/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Henderson Hall temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Limited care at the dental clinic on Fort Myer; most specialty care at the Branch Dental Clinic, Washington Navy Yard",
+        "Services": "Sick call, triage, eye clinic, laboratory, pharmacy, radiology, physical exams, allergy, immunizations and wellness",
+        "Primary care": "Active-duty patients enroll at the DiLorenzo TRICARE Health Clinic, at the Pentagon or in its clinic on Fort Myer",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)",
+        "Hospitals nearby": "Alexander T. Augusta Military Medical Center, 9300 DeWitt Loop, Fort Belvoir, VA; Walter Reed National Military Medical Center, 8901 Rockville Pike, Bethesda, MD",
+        "On Henderson Hall": "No medical facility (the directory says so)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/henderson-hall-joint-base-myer-henderson-hall/health/health-care",
+        "label": "Military OneSource installation directory, health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=henderson-hall-joint-base-myer-henderson-hall/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Marine Corps Exchange, 1555 Southgate Road, Bldg. 26, Arlington, VA 22214-5000",
+        "Commissary": "Fort Myer Commissary (DeCA), 523 Carpenter Road, Building 409, Fort Myer, VA"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=henderson-hall-joint-base-myer-henderson-hall/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/fort-myer",
+          "label": "DeCA, Fort Myer commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Henderson Hall": "Children, Youth and Teens Program, 1555 Southgate Road, Arlington, VA",
+        "School Age Services": "Before and after school and camp programs, in the same building as the CDC",
+        "Child Development Center": "Joint Base Myer-Henderson Hall CDC, 102 Carpenter Road: full-day care, part-day preschool and hourly care for children 6 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/henderson-hall-joint-base-myer-henderson-hall/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Henderson Hall child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=henderson-hall-joint-base-myer-henderson-hall/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Child care": "Child care for a child with special needs is arranged with the child and youth program through the Special Needs Accommodation Process (SNAP)",
+        "School liaison": "School Liaison, 1555 Southgate Rd., Bldg 12, Arlington, VA 22204",
+        "EFMP enrollment": "EFMP / Enrollment, 1555 Southgate Rd, Bldg 12, Arlington, VA 22214-5000",
+        "EFMP family support": "EFMP / Family Support, 1555 Southgate Rd, Bldg 12, Arlington, VA 22214-5000"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=henderson-hall-joint-base-myer-henderson-hall/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=henderson-hall-joint-base-myer-henderson-hall/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=henderson-hall-joint-base-myer-henderson-hall/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/henderson-hall-joint-base-myer-henderson-hall/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Henderson Hall child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison: 703-693-8378",
+        "Clinic or hospital": "Delorenzo Tricare Health Clinic, Pentagon: 703-692-8810",
+        "Family support center": "Marine and Family Programs: 703-614-7204"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=henderson-hall-joint-base-myer-henderson-hall/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +209,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA DC053",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA DC053"
       }
     },
     {
@@ -68,16 +227,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Arlington"
+        "city": "Arlington",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

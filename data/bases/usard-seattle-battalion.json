@@ -13,7 +13,6 @@
     "lng": -122.3006,
     "label": "Seattle, WA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "WA309"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-seattle-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-seattle-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Seattle Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,76 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Housing contact": "The directory's housing card for the battalion is Facilities, 4735 E. Marginal Way S., Seattle, WA 98124"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-seattle-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Care": "The directory says the care each recruiter and family uses varies with the location; not all stations are near a military treatment facility. In-processing includes an individual medical and dental briefing",
+        "TRICARE help": "The battalion's Soldier and Family Assistance Program Manager is also its Beneficiary Counseling and Assistance Coordinator",
+        "TRICARE region": "West (tricare.mil lists Washington in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-seattle-battalion",
+        "label": "Military OneSource installation directory, Seattle Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange - Lewis Main, 5280 41st Division Drive, Bldg P5280, Joint Base Lewis-McChord, WA",
+        "Commissary": "Commissary - Lewis Main, 5275 North 14th St, Joint Base Lewis-McChord, WA 98433"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-seattle-battalion/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-seattle-battalion/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Facilities: 206-764-6973",
+        "Family support center": "Soldier and Family Assistance Program Manager, Seattle Recruiting Battalion: 206-764-6743"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-seattle-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +117,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA WA309",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA WA309"
       }
     },
     {
@@ -67,16 +135,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "WA",
-        "city": "Seattle"
+        "city": "Seattle",
+        "state": "WA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -118.0733,
     "label": "Seal Beach, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,143 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it approximately 300 military and civilian personnel.",
         "Branch": "U.S. Navy",
         "Location": "Seal Beach, CA",
-        "Housing allowance area": "CA037",
-        "Size": "The official directory says it approximately 300 military and civilian personnel."
+        "Housing allowance area": "CA037"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-seal-beach"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-weapons-station-seal-beach",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Weapons Station Seal Beach: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-weapons-station-seal-beach",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Weapons Station Seal Beach: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "If you need a personal or vehicle pass, go first to the station's Pass and ID Office, next to the Main Gate. The directory lists the Welcome/Visitors Center in Building 34, 800 Seal Beach Blvd.",
+        "Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-weapons-station-seal-beach",
+        "label": "Military OneSource installation directory, NWS Seal Beach in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "NWS Seal Beach family housing has 186 homes in total, including 7 officer houses on base. Unaccompanied housing has 36 rooms with 46 beds. The Housing Service Center, Building 34, 800 Seal Beach Blvd., helps with housing, relocation and local information."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-weapons-station-seal-beach",
+        "label": "Military OneSource installation directory, NWS Seal Beach in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "The directory's medical listing for Seal Beach is the 61st Medical Squadron clinic, Building 210, 483 N. Aviation Boulevard, El Segundo (Los Angeles Air Force Base)",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Commissary / shoppette": "Building 33, 800 Seal Beach Blvd."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison (East County), Building 5344, 2625 Le Hardy St., San Diego",
+        "EFMP enrollment": "Building 204, 800 Seal Beach Blvd.",
+        "EFMP family support": "Naval Base San Diego, Buildings 259, 261 and 263, 3005 Corbina Alley (the directory lists the San Diego office)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Service Center: 562-626-7575",
+        "School liaison": "School Liaison Officer: 619-556-9499",
+        "Clinic or hospital": "Clinic 61 MDS: 310-653-2873",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 562-795-2464"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-weapons-station-seal-beach/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +168,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA037",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA037"
       }
     },
     {
@@ -68,16 +186,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Seal Beach"
+        "city": "Seal Beach",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

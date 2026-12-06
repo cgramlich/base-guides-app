@@ -4,9 +4,15 @@
   "name": "NAS Kingsville",
   "short_name": "Kingsville",
   "branch": "U.S. Navy",
-  "states": ["TX"],
+  "states": [
+    "TX"
+  ],
   "tagline": "Where Navy and Marine Corps strike pilots earn their wings, in small-town South Texas.",
-  "coords": { "lat": 27.5072, "lng": -97.8097, "label": "Kingsville, TX" },
+  "coords": {
+    "lat": 27.5072,
+    "lng": -97.8097,
+    "label": "Kingsville, TX"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-06-25",
   "_note": "Navy jet-training base in South Texas (Kleberg County, ~40 mi SW of Corpus Christi). Facts verified from official sources (cnic.navy.mil/nas_kingsville, Navy housing, DeCA/NEX, Wikipedia for corroborated headline facts). BAH MHA TX275 (Corpus Christi) via the bah_rates single source of truth; Kleberg County falls in the Corpus Christi MHA. Limited on-base housing (one PPV neighborhood, Hunter's Cove). Medium-confidence flags: base coords (approx), representative off-base ZIP 78363 (Kingsville).",
@@ -17,14 +23,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Navy",
-        "Location": "Kingsville, TX (South Texas)",
-        "Mission": "Undergraduate jet/strike pilot training",
-        "Host": "Training Air Wing TWO (VT-21, VT-22)",
-        "Aircraft": "T-45C Goshawk",
-        "Trains": "Navy and Marine Corps aviators"
+        "Location": "Naval Air Station Kingsville is located just off Highway 77 and about three miles from downtown Kingsville",
+        "Directory address": "554 McCain Street Ste 214, Building 2740, Naval Air Station Kingsville, Naval Air Station Kingsville TX 78363"
       },
-      "source": { "label": "NAS Kingsville (official)", "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-kingsville",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "NAS Kingsville exists to train strike pilots. Training Air Wing TWO flies the T-45C Goshawk with squadrons VT-21 and VT-22, producing the next generation of Navy and Marine Corps jet aviators.",
         "It is a small base in a small town, so most people here are students earning their wings, instructors, or the maintenance and support team that keeps the training going."
       ],
-      "source": { "label": "NAS Kingsville (official)", "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/" },
+      "source": {
+        "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/",
+        "label": "NAS Kingsville (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,31 +57,49 @@
       "title": "A Small-Town Pilot-Training Base",
       "type": "killer",
       "data": {
-        "subtitle": "Kingsville is a jet-training base in small-town South Texas, with an easygoing, affordable lifestyle and the Gulf Coast within reach. Most people are here to train, instruct, or support.",
         "intro": [
           "Because the base is a training pipeline, your time here is usually defined by the syllabus, whether you are a student, an instructor, or support. The community is tight and the pace is small-town.",
           "On-base family housing is limited to one privatized neighborhood (Hunter's Cove), so many families live in Kingsville itself or commute from the larger Corpus Christi area about 40 minutes to the northeast. Summers are hot, and the cost of living is low."
         ],
+        "subtitle": "Kingsville is a jet-training base in small-town South Texas, with an easygoing, affordable lifestyle and the Gulf Coast within reach. Most people are here to train, instruct, or support.",
         "recommendations": [
-          { "who": "Closest and simplest", "advice": "Kingsville itself puts you minutes from the gate, with the lowest cost of living and the shortest commute." },
-          { "who": "More to do", "advice": "The Corpus Christi area, about 40 minutes northeast, offers more shopping, dining, and Gulf beaches at a longer commute." },
-          { "who": "On-base option", "advice": "Hunter's Cove is the single privatized neighborhood on base; waitlists move seasonally, so check early." },
-          { "who": "Stretch your budget", "advice": "BAH is set by the Corpus Christi area and South Texas housing is inexpensive, so your allowance tends to go far here." }
+          {
+            "who": "Closest and simplest",
+            "advice": "Kingsville itself puts you minutes from the gate, with the lowest cost of living and the shortest commute."
+          },
+          {
+            "who": "More to do",
+            "advice": "The Corpus Christi area, about 40 minutes northeast, offers more shopping, dining, and Gulf beaches at a longer commute."
+          },
+          {
+            "who": "On-base option",
+            "advice": "Hunter's Cove is the single privatized neighborhood on base; waitlists move seasonally, so check early."
+          },
+          {
+            "who": "Stretch your budget",
+            "advice": "BAH is set by the Corpus Christi area and South Texas housing is inexpensive, so your allowance tends to go far here."
+          }
         ]
       },
-      "source": { "label": "NAS Kingsville (official)", "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/" },
+      "source": {
+        "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/",
+        "label": "NAS Kingsville (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official NAS Kingsville site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "NAS Kingsville (official)", "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/",
+        "label": "NAS Kingsville (official)"
+      }
     },
     {
       "id": "housing",
@@ -76,8 +109,17 @@
         "NAS Kingsville does not offer traditional government family housing. The one on-base option is a privatized neighborhood, Hunter's Cove, a few minutes from the base.",
         "Most families live off base in Kingsville or the Corpus Christi area. Start with the Navy Housing office for current options and waitlists."
       ],
-      "source": { "label": "NAS Kingsville housing (official)", "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville/housing/government-housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: government housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-kingsville",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,73 +130,116 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA TX275 (Corpus Christi)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX275 (Corpus Christi)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "78363", "label": "Kingsville, TX" }
+      "data": {
+        "zip": "78363",
+        "label": "Kingsville, TX"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here, so children attend the local civilian public schools, primarily Kingsville ISD, with Santa Gertrudis and Ricardo ISDs also serving parts of the area.",
-        "Families who live toward Corpus Christi fall in those districts instead. Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "The Greater Kingsville Area is comprised of four public Independent School Districts.",
+        "There are no DoDDS schools at NAS Kingsville.",
+        "The Kingsville Independent School District consists of five schools with a student population of about 2,805."
       ],
-      "source": { "label": "Kingsville ISD (official)", "url": "https://www.kisd.us/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "TX", "city": "Kingsville" }
+      "data": {
+        "city": "Kingsville",
+        "state": "TX"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
+        "Care": "Active-duty primary and dental care on base; families and specialty care via TRICARE network (Corpus Christi area)",
         "Clinic": "Branch Health Clinic Kingsville",
         "Parent": "Naval Health Clinic Corpus Christi",
-        "Care": "Active-duty primary and dental care on base; families and specialty care via TRICARE network (Corpus Christi area)",
         "TRICARE region": "West (TriWest)"
       },
-      "source": { "label": "Branch Health Clinic Kingsville (official)", "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Kingsville/About/Tenant-Commands/Branch-Health-Clinic/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville/health/health-care",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: health care (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-kingsville",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: in-depth overview (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "NAS Kingsville Commissary (DeCA)",
-        "Exchange": "NAS Kingsville Navy Exchange (NEX)"
+        "Exchange": "NAS Kingsville Navy Exchange (NEX)",
+        "Commissary": "NAS Kingsville Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Kingsville: government housing (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. South Texas housing is inexpensive, so BAH often stretches far here. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -163,40 +248,176 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "About the programs": "The CDC offers full-day care for children 6 weeks to 5 years old, and hourly care",
+        "Child Development Center": "Child Development Center, 742 Rosendahl St, Kingsville, TX 78363"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-kingsville/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NAS Kingsville child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 746 Rosendahl St. Suite 126 (Bldg 4724), Kingsville, TX 78363",
+        "EFMP enrollment": "EFMP Enrollment, 10651 E Street, Bldg H-100, Corpus Christi, TX 78419 (at NAS Corpus Christi)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-kingsville/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-kingsville/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There is no Army veterinarian and there are no kennels on NAS Kingsville. The nearest military Veterinary Treatment Facility is at NAS Corpus Christi, Building H-110, 10651 E Street.",
+        "Texas requires dogs and cats 12 weeks or older entering the state to be vaccinated against rabies and to travel with the rabies certificate. Dogs and cats must be vaccinated by 4 months of age, get a booster 12 months later and then a yearly vaccination, and wear the rabies tag outside."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-kingsville/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAS Kingsville shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Housing Welcome Center: 361-516-6498",
+        "School liaison": "School Liaison: 361-537-7595",
+        "Clinic or hospital": "Navy Medicine Readiness Training Unit (NMRTU) Kingsville: 361-516-6313",
+        "Family support center": "Fleet and Family Support Center: 361-516-6333",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 361-516-4728"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-kingsville/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What happens at NAS Kingsville?", "a": "It's a Navy jet-training base. Training Air Wing TWO flies the T-45C Goshawk with squadrons VT-21 and VT-22 to train Navy and Marine Corps strike pilots." },
-        { "q": "Is there housing on base?", "a": "There's no traditional government family housing, just one privatized neighborhood (Hunter's Cove). Most families live in Kingsville or the Corpus Christi area." },
-        { "q": "Where do families live?", "a": "Kingsville itself is closest and cheapest; the Corpus Christi area, about 40 minutes northeast, offers more amenities and Gulf beaches with a longer commute." },
-        { "q": "What is the BAH area?", "a": "NAS Kingsville is in the Corpus Christi MHA (TX275). Use the calculator above for your grade." }
+        {
+          "a": "It's a Navy jet-training base. Training Air Wing TWO flies the T-45C Goshawk with squadrons VT-21 and VT-22 to train Navy and Marine Corps strike pilots.",
+          "q": "What happens at NAS Kingsville?"
+        },
+        {
+          "a": "There's no traditional government family housing, just one privatized neighborhood (Hunter's Cove). Most families live in Kingsville or the Corpus Christi area.",
+          "q": "Is there housing on base?"
+        },
+        {
+          "a": "Kingsville itself is closest and cheapest; the Corpus Christi area, about 40 minutes northeast, offers more amenities and Gulf beaches with a longer commute.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "NAS Kingsville is in the Corpus Christi MHA (TX275). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "King Ranch", "category": "Landmark", "blurb": "One of the world's largest ranches, headquartered in Kingsville, with tours and a saddle shop.", "maps_query": "King Ranch, Kingsville TX" },
-        { "name": "Padre Island National Seashore", "category": "Outdoors", "blurb": "The longest stretch of undeveloped barrier island in the world, on the Gulf near Corpus Christi.", "maps_query": "Padre Island National Seashore, TX" },
-        { "name": "USS Lexington Museum", "category": "Museum", "blurb": "A WWII aircraft carrier turned museum on Corpus Christi Bay.", "maps_query": "USS Lexington Museum, Corpus Christi TX" },
-        { "name": "Texas State Aquarium", "category": "Family", "blurb": "A large aquarium on the Corpus Christi waterfront, about 40 minutes from base.", "maps_query": "Texas State Aquarium, Corpus Christi TX" }
-      ]
+        {
+          "name": "King Ranch",
+          "blurb": "One of the world's largest ranches, headquartered in Kingsville, with tours and a saddle shop.",
+          "category": "Landmark",
+          "maps_query": "King Ranch, Kingsville TX"
+        },
+        {
+          "name": "Padre Island National Seashore",
+          "blurb": "The longest stretch of undeveloped barrier island in the world, on the Gulf near Corpus Christi.",
+          "category": "Outdoors",
+          "maps_query": "Padre Island National Seashore, TX"
+        },
+        {
+          "name": "USS Lexington Museum",
+          "blurb": "A WWII aircraft carrier turned museum on Corpus Christi Bay.",
+          "category": "Museum",
+          "maps_query": "USS Lexington Museum, Corpus Christi TX"
+        },
+        {
+          "name": "Texas State Aquarium",
+          "blurb": "A large aquarium on the Corpus Christi waterfront, about 40 minutes from base.",
+          "category": "Family",
+          "maps_query": "Texas State Aquarium, Corpus Christi TX"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

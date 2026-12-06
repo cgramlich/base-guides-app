@@ -13,7 +13,6 @@
     "lng": -121.8733,
     "label": "Monterey, CA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,196 @@
         "Housing allowance area": "CA039"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Monterey: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory's driving directions follow Sloat Avenue to the Naval Postgraduate School (NPS) main gate. NSA Monterey personnel check in at the Administrative Office; NPS students report to Student Services in Herman Hall (basement Room 039), after completing the school's web in-processing before arrival.",
+        "The directory gives no visitor pass rules. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, NSA Monterey check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-monterey",
+          "label": "Military OneSource installation directory, NSA Monterey in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Military family housing on the Monterey Peninsula is privatized: The Parks at Monterey Bay (office at 3301 Monterey Rd, Seaside) runs two communities, La Mesa Village in Monterey and Fort Ord Village in Seaside. Assignments are by pay grade.",
+        "When you get orders, contact the Presidio of Monterey Housing Services Office, Building 4250, 4250 Gen. Jim Moore Blvd. (Ord Military Community), for how to apply; it is the liaison with The Parks and handles off-post problems. EFMP families should contact both the Housing Services Office and The Parks before arrival.",
+        "Single Sailors E-4 and below have priority for the enlisted dormitory on NPS. Combined bachelor quarters and temporary rooms are in the historic Hotel Del Monte, 1 University Circle, Building 220; the Navy Lodge is in La Mesa, 1100 Farragut Road."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/housing/housing",
+        "label": "Military OneSource installation directory, NSA Monterey housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/housing/government-housing",
+          "label": "Military OneSource installation directory, NSA Monterey government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NSA Monterey temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Presidio of Monterey U.S. Army Health Clinic, Building 422, 473 Cabrillo Street",
+        "Dental": "NPS campus, Hermann Hall 4th floor, active duty only",
+        "Hospitals": "Community Hospital of the Monterey Peninsula; Natividad in Salinas, a Level II trauma center",
+        "TRICARE region": "West (tricare.mil lists California in the West Region)",
+        "Family enrollment": "Families enroll with a primary care manager through the VA Gourley Clinic in Marina, under TRICARE West"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/health/health-care",
+        "label": "Military OneSource installation directory, NSA Monterey health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-monterey/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange main store, Building 303, 1650 Lake Del Monte Drive; NEX Mini-Mart, 336 A Leahy Road, La Mesa",
+        "Commissary": "Army Commissary, Ord Military Community, Building 4240, Gigling Road (DeCA: Ord Community, 4240 Gigling Road, Seaside)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-monterey/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/ord-community",
+          "label": "DeCA, Ord Community commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Go to MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system, to request care.",
+        "School Age Care": "Tech Connection, Building 444, 1222 Leahy Rd",
+        "Child Development Center": "La Mesa CDC, Building 439, 2 La Mesa Way: NAEYC accredited and DoD certified, infant (6 weeks to 1 year), pre-toddler and older programs; the directory warns the waitlist can be long, so have a community backup"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, NSA Monterey child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-monterey/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "EFMP families contact the POM Housing Services Office and The Parks at Monterey Bay before arrival",
+        "EFMP referral": "New Parent Support / EFMP referral, Building 55, 1280 Leahy Rd",
+        "Family support": "Fleet and Family Support Center Monterey, Building 57, 1280 Leahy Rd.",
+        "School liaison": "School Liaison, Building 55, 1281 Leahy Road"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-monterey/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-monterey/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/housing/housing",
+          "label": "Military OneSource installation directory, NSA Monterey housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "California and the installation have leash laws. Some Parks at Monterey Bay homes do not allow pets, so check their pet rules before you move; the overview says the on-base communities are more pet friendly than most rentals but may have long waitlists. California has no quarantine for cats or dogs."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-monterey/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSA Monterey shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-monterey",
+          "label": "Military OneSource installation directory, NSA Monterey in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Monterey Bay Military Housing: 831-242-7979",
+        "School liaison": "School Liaison: 831-656-1008",
+        "Clinic or hospital": "Presidio of Monterey U.S. Army Health Clinic: 800-404-4506",
+        "ID card office (DEERS / RAPIDS)": "DEERS/ID Lab Office: 831-656-1860"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-monterey/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +226,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CA039",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CA039"
       }
     },
     {
@@ -67,16 +244,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CA",
-        "city": "Monterey"
+        "city": "Monterey",
+        "state": "CA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

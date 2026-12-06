@@ -13,7 +13,6 @@
     "lng": -81.8531,
     "label": "Cleveland, OH"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,121 @@
         "Housing allowance area": "OH229"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/uscg-cleveland"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/uscg-cleveland",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USCG Base Cleveland: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The Ninth District's unit information sheet, updated in December 2019, said there were no government-owned quarters, barracks or transient housing in Cleveland, that leased housing was sometimes available case by case, and that all members lived on the economy. It said to contact the Base Cleveland housing office as early as possible for help finding housing. Ask that office what has changed since 2019."
+      ],
+      "source": {
+        "url": "https://www.atlanticarea.uscg.mil/Portals/7/Ninth%20District/Documents/D9_Unit_Info_Sheet.pdf",
+        "label": "Ninth Coast Guard District, Welcome Aboard unit information sheet (information updated December 26, 2019)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "TRICARE region": "East (tricare.mil lists Ohio in the East Region)",
+        "Medical care (2019 sheet)": "The 2019 sheet said most family members got care at the Cleveland Clinic or University Hospitals, and that TRICARE Prime Remote was the level of TRICARE available.",
+        "Nearest DoD facility (2019 sheet)": "Wright-Patterson Air Force Base in Dayton (215 miles) or Selfridge Air National Guard Base north of Detroit (197 miles)"
+      },
+      "source": {
+        "url": "https://www.atlanticarea.uscg.mil/Portals/7/Ninth%20District/Documents/D9_Unit_Info_Sheet.pdf",
+        "label": "Ninth Coast Guard District, Welcome Aboard unit information sheet (information updated December 26, 2019)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in? (last updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "prose",
+      "data": [
+        "MilitaryChildCare.com (https://militarychildcare.com) lists nine Coast Guard child development centers: the Coast Guard Academy, Base Borinquen, Base Cape Cod, Base National Capital Region, Base San Juan, Base Alameda, Base Kodiak, Training Center Cape May and Training Center Petaluma. None of them is at Base Cleveland.",
+        "For care off base, Coast Guard members on active duty, and reservists on active-duty orders of 180 days or more, can request Military Child Care in Your Neighborhood (MCCYN) fee assistance, which pays part of the cost of an approved community provider. Request it through MilitaryChildCare.com (https://militarychildcare.com)."
+      ],
+      "source": {
+        "url": "https://public.militarychildcare.csd.disa.mil/mcc-central/mcchome/coast-guard-child-care",
+        "label": "MilitaryChildCare.com (Department of Defense), Coast Guard Child Care"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "prose",
+      "data": [
+        "The Coast Guard Special Needs Program contact list (February 9, 2026) assigns northern Ohio to the Family Resource Specialist of the Health, Safety and Work-Life Regional Practice detachment Cleveland, 1240 East Ninth Street, Cleveland, Ohio.",
+        "Ask that office about enrolling a family member with special needs before your move."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Portals/10/CG-1/cg111/docs/pdf/Special%20Needs%20Contact%209%20Feb%202026.pdf",
+        "label": "Coast Guard Workforce and Family Services (CG-WFS), Special Needs Program points of contact (list dated February 9, 2026)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Base Cleveland housing (2019 sheet)": "(216) 902-6291"
+      },
+      "source": {
+        "url": "https://www.atlanticarea.uscg.mil/Portals/7/Ninth%20District/Documents/D9_Unit_Info_Sheet.pdf",
+        "label": "Ninth Coast Guard District unit information sheet, 2019 (number as listed, checked 2026-11-22)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory gives no gate or visitor pass rules for Base Cleveland. It says newcomers who arrive after hours check in at the Command Center, 20th Floor, and that the check-in contact is your direct supervisor. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/uscg-cleveland/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, USCG Base Cleveland check-in procedures"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange 1": "CGX Cleveland Moorings (Coast Guard Exchange), 1055 East 9th Street, Cleveland, OH 44114",
+        "Exchange 2": "CGX Cleveland Federal Bldg, 1240 East 9th Street, Cleveland, OH 44199",
+        "Exchange 3": "CGX Otto Graham, 13920 West Parkway Road, Cleveland, OH 44135"
+      },
+      "source": {
+        "url": "https://www.shopcgx.com/pages/locations",
+        "label": "Coast Guard Exchange (CGX), store locations"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +151,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OH229",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OH229"
       }
     },
     {
@@ -67,16 +169,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OH",
-        "city": "Cleveland"
+        "city": "Cleveland",
+        "state": "OH"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

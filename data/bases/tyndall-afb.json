@@ -13,7 +13,6 @@
     "lng": -85.5532,
     "label": "Tyndall AFB, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,221 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it active duty 2,274; total population 16,317.",
         "Branch": "U.S. Air Force",
         "Location": "Tyndall AFB, FL",
-        "Housing allowance area": "FL063",
-        "Size": "The official directory says it active duty 2,274; total population 16,317."
+        "Housing allowance area": "FL063"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Tyndall AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/tyndall-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Tyndall AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Welcome/Visitors Control Center at 2580 Hwy 98. It gives no visitor pass rules for Tyndall AFB; it recommends the Air Force Connect app (add the 325th Fighter Wing) for gate closures, road closures and weather events. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/tyndall-afb",
+          "label": "Military OneSource installation directory, Tyndall AFB in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Military family housing at Tyndall AFB is privatized: Tyndall AFB Homes (4700 Sentry Lane) owns and manages it, with two-, three- and four-bedroom homes for active-duty Air Force families; eligible members sign a lease with Tyndall AFB Homes. Start your housing application before your PCS through HEAT (www.homes.mil/HEAT).",
+        "The Military Housing Office is in the Base Support Center, Building 662, Room 128B, 445 Suwannee Avenue. Unaccompanied Housing Management is in Bldg 1052, 450 Louisiana Ave.",
+        "Temporary lodging is the rebuilt Sand Dollar Inn, with a front desk open 24 hours and a limited number of pet-friendly rooms, first come, first served."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb/housing/housing",
+        "label": "Military OneSource installation directory, Tyndall AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Tyndall AFB check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Tyndall AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "325th Medical Group, Bldg 1465, 340 Magnolia Circle: primary care, pediatrics and flight medicine for active-duty members and TRICARE Prime enrollees; no emergency room",
+        "Emergencies": "Dial 911; the Panama City area has two hospitals and urgent care clinics",
+        "TRICARE region": "East (tricare.mil lists Florida in the East Region)",
+        "Family members and retirees": "Not seen in the main Operational Medicine Clinic: they are assigned primary care managers in the local TRICARE network, but may use the clinic's pharmacy, basic laboratory and X-ray"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb/health/health-care",
+        "label": "Military OneSource installation directory, Tyndall AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Tyndall Main Exchange, Building 950, 220 Mall Lane, Suite 2, Tyndall AFB, FL 32403",
+        "Commissary": "Tyndall AFB Commissary, 220 Mall Lane, Suite 1, Tyndall AFB, FL 32403"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Center, Building 3223, 2700 Sabre Drive",
+        "Family Child Care": "DoD-certified providers caring for children two weeks to age 12 in their homes; enroll through MilitaryChildCare.com",
+        "Child Development Center": "Bldg 1500M, 510 Mississippi Road: ages six weeks through five, for active duty, reserve, civilians and contractors"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Tyndall AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Officer, Bldg 1400, Room 120, 325 Checkertail Way",
+        "EFMP enrollment": "SNC - EFMP Enrollment, Warrior Medicine Clinic, Bldg 1465, 1st floor, 340 Magnolia Circle",
+        "EFMP family support": "Military and Family Readiness Center, Building 662, 445 Suwannee Road"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The Tyndall AFB Veterinary Clinic, Building 1407, 300 Iowa Avenue, offers routine wellness exams and official interstate and international health certificates for dogs and cats of active duty, reserve, National Guard, retirees and registered dependents. It does not board pets.",
+        "Bay County requires an annual rabies vaccination for all adult dogs and cats by a licensed veterinarian; keep the signed certificate, and dogs must wear the rabies tag at all times. Book boarding as soon as you know your arrival date; the Sand Dollar Inn's pet-friendly rooms are limited."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Tyndall AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/tyndall-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Tyndall AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Management Office: 850-283-2737",
+        "School liaison": "School Liaison Officer: 850-247-5253",
+        "Visitor center": "Welcome/Visitors Control Center: 850-283-9927",
+        "Clinic or hospital": "325th Medical Group appointments: 850-283-2778",
+        "Family support center": "Military and Family Readiness Center: 850-283-2400",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 850-283-2395"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=tyndall-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +246,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL063",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL063"
       }
     },
     {
@@ -68,16 +264,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Tyndall AFB"
+        "city": "Tyndall AFB",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

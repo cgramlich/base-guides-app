@@ -26,8 +26,8 @@
         "Coast Guard district": "Northeast District (Atlantic Area)"
       },
       "source": {
-        "label": "U.S. Coast Guard Atlantic Area: Sector Long Island Sound unit page (read 2026-11-23)",
-        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Northeast-District/Units/Sector-Long-Island-Sound/"
+        "url": "https://www.atlanticarea.uscg.mil/Our-Organization/Northeast-District/Units/Sector-Long-Island-Sound/",
+        "label": "U.S. Coast Guard Atlantic Area: Sector Long Island Sound unit page (read 2026-11-23)"
       },
       "verified": "2026-11-23"
     },
@@ -40,8 +40,8 @@
         "It's in southwestern Connecticut between New York City and southern New England, a higher-cost coastal region with strong schools and lots of history."
       ],
       "source": {
-        "label": "Coast Guard Sector Long Island Sound (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Long Island Sound (official)"
       },
       "verified": "2026-06-25"
     },
@@ -50,11 +50,11 @@
       "title": "Connecticut Shoreline Living: Pricey but Strong Schools",
       "type": "killer",
       "data": {
-        "subtitle": "Southwestern Connecticut is desirable and expensive, with well-regarded schools. The main choice is which shoreline town fits your commute and budget.",
         "intro": [
           "This part of Connecticut carries higher housing costs and property taxes, but schools are strong. Coast Guard housing is limited, so most families rent or buy.",
           "Where you live mostly comes down to commute and schools across New Haven and the shoreline towns east and west, with Metro-North rail shaping options."
         ],
+        "subtitle": "Southwestern Connecticut is desirable and expensive, with well-regarded schools. The main choice is which shoreline town fits your commute and budget.",
         "recommendations": [
           {
             "who": "Closest to the gate",
@@ -75,38 +75,38 @@
         ]
       },
       "source": {
-        "label": "Coast Guard Sector Long Island Sound (official)",
-        "url": "https://www.uscg.mil/"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Long Island Sound (official)"
       },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "type": "prose",
       "title": "Access",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the sector",
       "data": [
         "If family or guests don't have a military ID, ask the sector how visitors get on base before they come."
       ],
       "source": {
-        "label": "Coast Guard Sector Long Island Sound (official)",
-        "url": "https://www.uscg.mil/"
-      },
-      "advice": true,
-      "confirm_with": "the sector"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Long Island Sound (official)"
+      }
     },
     {
       "id": "housing",
-      "type": "prose",
       "title": "Housing",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the Coast Guard housing office",
       "data": [
         "Ask your sponsor and the Coast Guard housing office what housing is open to your family, and whether there is a wait, before you sign a lease."
       ],
       "source": {
-        "label": "Coast Guard Sector Long Island Sound (official)",
-        "url": "https://www.uscg.mil/"
-      },
-      "advice": true,
-      "confirm_with": "the Coast Guard housing office"
+        "url": "https://www.uscg.mil/",
+        "label": "Coast Guard Sector Long Island Sound (official)"
+      }
     },
     {
       "id": "long_island_housing_sites",
@@ -117,8 +117,8 @@
         "In the Coast Guard, assignment to Coast Guard housing is generally mandatory when a home is available, and BAH starts only after the housing office releases you to rent in town. Ask the sector housing office which site serves your unit."
       ],
       "source": {
-        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)",
-        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/"
+        "url": "https://www.dcms.uscg.mil/PSD/fs/Housing/",
+        "label": "Coast Guard housing map, updated 10/30/2026 (Housing Map Calculator, Coast Guard Personnel Support Division housing page; the PDF is kept at data/sources/uscg/)"
       },
       "verified": "2026-11-24"
     },
@@ -132,8 +132,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA CT051 (New Haven/Fairfield) — Coast Guard uses the same BAH tables",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA CT051 (New Haven/Fairfield) — Coast Guard uses the same BAH tables"
       },
       "verified": "2026-11-23"
     },
@@ -148,59 +148,61 @@
     },
     {
       "id": "schools",
-      "type": "prose",
       "title": "Schools",
+      "type": "prose",
+      "advice": true,
+      "confirm_with": "the school district",
       "data": [
         "Before you choose a home, ask the public school district for that address which schools your children would attend."
       ],
       "source": {
-        "label": "Connecticut State Department of Education (official)",
-        "url": "https://portal.ct.gov/sde"
-      },
-      "advice": true,
-      "confirm_with": "the school district"
+        "url": "https://portal.ct.gov/sde",
+        "label": "Connecticut State Department of Education (official)"
+      }
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "CT",
-        "city": "New Haven"
+        "city": "New Haven",
+        "state": "CT"
       }
     },
     {
       "id": "healthcare",
-      "type": "facts",
       "title": "Healthcare",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
         "What to do": "Ask your sponsor or the sector where your family will get care, and check your TRICARE plan before you move."
       },
       "source": {
-        "label": "TRICARE",
-        "url": "https://www.tricare.mil/"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor and TRICARE"
+        "url": "https://www.tricare.mil/",
+        "label": "TRICARE"
+      }
     },
     {
       "id": "shopping",
-      "type": "facts",
       "title": "Shopping",
+      "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor",
       "data": {
         "What to do": "Ask your sponsor or the sector where the nearest commissary and exchange are."
       },
       "source": {
-        "label": "Coast Guard Exchange",
-        "url": "https://www.shopcgx.com/"
-      },
-      "advice": true,
-      "confirm_with": "your sponsor"
+        "url": "https://www.shopcgx.com/",
+        "label": "Coast Guard Exchange"
+      }
     },
     {
       "id": "rent_buy",
-      "type": "rentbuy",
       "title": "Rent or Buy?",
+      "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
         "buy": [
           "You expect a longer tour or repeat New England assignments.",
@@ -218,14 +220,14 @@
           "Whether to rent or buy is the biggest money decision of most PCS moves, and southwestern Connecticut's high prices and property taxes make renting common."
         ],
         "bottom_line": "There is no universal right answer, but high prices and taxes make renting common in this area. If you buy, weigh property taxes carefully. Run your BAH against the rent and home prices above, and talk to a lender and an agent who work with military families before you commit."
-      },
-      "advice": true,
-      "confirm_with": "the housing office and a lender"
+      }
     },
     {
       "id": "pcs_first_30",
-      "type": "pcs_first30",
       "title": "Your First 30 Days",
+      "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
@@ -256,14 +258,14 @@
             "title": "Set up healthcare"
           }
         ]
-      },
-      "advice": true,
-      "confirm_with": "your command and your sponsor"
+      }
     },
     {
       "id": "faq",
-      "type": "faq",
       "title": "FAQ",
+      "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
           "a": "It's the Coast Guard's hub for Long Island Sound and the Connecticut coast, based at New Haven, handling search and rescue, port security, and law enforcement.",
@@ -281,41 +283,39 @@
           "a": "Yes. Southwestern Connecticut has higher housing costs and property taxes, so renting is common.",
           "q": "Is it expensive?"
         }
-      ],
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office"
+      ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
         {
           "name": "Yale University & downtown New Haven",
-          "category": "In town",
           "blurb": "Historic campus, museums, and the city's famous pizza.",
+          "category": "In town",
           "maps_query": "Yale University, New Haven CT"
         },
         {
           "name": "Hammonasset Beach State Park",
-          "category": "Beach",
           "blurb": "Connecticut's largest shoreline park, in Madison.",
+          "category": "Beach",
           "maps_query": "Hammonasset Beach State Park, CT"
         },
         {
           "name": "Shoreline towns (Branford/Guilford)",
-          "category": "In town",
           "blurb": "Charming New England coastal towns east of New Haven.",
+          "category": "In town",
           "maps_query": "Guilford, CT"
         },
         {
           "name": "New York City",
-          "category": "Day trip",
           "blurb": "The city is reachable by Metro-North along the shoreline.",
+          "category": "Day trip",
           "maps_query": "New York, NY"
         }
-      ]
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

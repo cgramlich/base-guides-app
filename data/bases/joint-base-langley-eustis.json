@@ -4,9 +4,15 @@
   "name": "Joint Base Langley-Eustis",
   "short_name": "Langley-Eustis",
   "branch": "U.S. Air Force / U.S. Army",
-  "states": ["VA"],
+  "states": [
+    "VA"
+  ],
   "tagline": "Two installations, one joint base: F-22s and Air Combat Command at Langley, Army TRADOC and the Transportation Corps at Eustis.",
-  "coords": { "lat": 37.0827, "lng": -76.3604, "label": "Hampton, VA (Langley)" },
+  "coords": {
+    "lat": 37.0827,
+    "lng": -76.3604,
+    "label": "Hampton, VA (Langley)"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-24",
   "_note": "Second Hampton Roads base, but on the PENINSULA (not the Southside like Norfolk). Two installations ~17 miles apart: Langley AFB (Hampton) + Fort Eustis (Newport News). Facts verified from official sources (jble.af.mil, langleyeustis.tricare.mil, langleyfamilyhousing.com, Air Force/Army housing, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA VA297 (Hampton/Newport News) - DIFFERENT from Norfolk's VA298; rates come from the bah_rates single source of truth. Medium-confidence flags: base coords (Langley side, approx), representative off-base ZIP 23666 (Hampton), two housing partners (Hunt at Langley, Balfour Beatty at Eustis).",
@@ -16,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "Air Force + Army (joint base)",
-        "Location": "Hampton & Newport News, VA (Peninsula)",
-        "Host wing": "633d Air Base Wing",
-        "Langley AFB": "1st Fighter Wing (F-22 Raptor), HQ Air Combat Command",
-        "Fort Eustis": "HQ Army TRADOC, Army Transportation Corps",
-        "Layout": "Two installations about 17 miles apart"
+        "Branch": "U.S. Air Force / U.S. Army",
+        "Major units": "192 FW, 1 FW, 363 ISRW, 480 ISRW, 633 ABW, 633 MDG",
+        "Directory address": "11 Nealy Ave, Hampton VA 23665"
       },
-      "source": { "label": "Joint Base Langley-Eustis (official)", "url": "https://www.jble.af.mil/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Langley-Eustis: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Langley-Eustis: major units (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -34,7 +46,10 @@
         "Joint Base Langley-Eustis joins two very different installations under one host wing, the 633d Air Base Wing. Langley Air Force Base in Hampton flies the F-22 Raptor with the 1st Fighter Wing and hosts the headquarters of Air Combat Command.",
         "Fort Eustis, about 17 miles up the Peninsula in Newport News, is the home of Army Training and Doctrine Command (TRADOC) and the Army Transportation Corps, training transportation and aviation-maintenance soldiers. The two halves share support services but operate as distinct posts."
       ],
-      "source": { "label": "Joint Base Langley-Eustis (official)", "url": "https://www.jble.af.mil/" },
+      "source": {
+        "url": "https://www.jble.af.mil/",
+        "label": "Joint Base Langley-Eustis (official)"
+      },
       "verified": "2026-06-24"
     },
     {
@@ -42,31 +57,48 @@
       "title": "Langley or Eustis? Living on the Peninsula",
       "type": "killer",
       "data": {
-        "subtitle": "JBLE is two installations 17 miles apart. Which one you report to, and where you settle on the Peninsula, shapes your whole tour, and it usually keeps you off Hampton Roads' worst tunnel traffic.",
         "intro": [
           "Joint Base Langley-Eustis is unusual: its two halves are not next to each other. Langley AFB sits in Hampton; Fort Eustis is about 17 miles up the Peninsula in Newport News. They share one installation-support wing but feel like two different posts, so step one is simply knowing which side you report to.",
           "The upside of the Peninsula is traffic. Unlike sailors stationed across the water at Norfolk, most JBLE families never cross the notorious Hampton Roads Bridge-Tunnel for the daily commute. The trade is that the Peninsula is its own world: if a spouse works or you have regular business on the Southside (Norfolk, Virginia Beach), that tunnel becomes part of your life."
         ],
+        "subtitle": "JBLE is two installations 17 miles apart. Which one you report to, and where you settle on the Peninsula, shapes your whole tour, and it usually keeps you off Hampton Roads' worst tunnel traffic.",
         "recommendations": [
-          { "who": "Assigned to Langley (Hampton)", "advice": "Hampton keeps the commute short. Poquoson, just east, is a popular family choice known for its schools." },
-          { "who": "Assigned to Fort Eustis (Newport News)", "advice": "Newport News and the upper Peninsula (Yorktown, Williamsburg) put you closer to Eustis and the Historic Triangle." },
-          { "who": "Ties to both ends", "advice": "Central Newport News gives the most flexible commute in either direction along the Peninsula." },
-          { "who": "Avoid the tunnel tax", "advice": "Staying on the Peninsula keeps you off the HRBT for the daily drive. Think hard before committing to a Southside address with a JBLE job." }
+          {
+            "who": "Assigned to Langley (Hampton)",
+            "advice": "Hampton keeps the commute short. Poquoson, just east, is a popular family choice known for its schools."
+          },
+          {
+            "who": "Assigned to Fort Eustis (Newport News)",
+            "advice": "Newport News and the upper Peninsula (Yorktown, Williamsburg) put you closer to Eustis and the Historic Triangle."
+          },
+          {
+            "who": "Ties to both ends",
+            "advice": "Central Newport News gives the most flexible commute in either direction along the Peninsula."
+          },
+          {
+            "who": "Avoid the tunnel tax",
+            "advice": "Staying on the Peninsula keeps you off the HRBT for the daily drive. Think hard before committing to a Southside address with a JBLE job."
+          }
         ]
       },
-      "source": { "label": "Hampton Roads Bridge-Tunnel (background)", "url": "https://en.wikipedia.org/wiki/Hampton_Roads_Bridge%E2%80%93Tunnel" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Hampton_Roads_Bridge%E2%80%93Tunnel",
+        "label": "Hampton Roads Bridge-Tunnel (background) (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "gates",
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Each installation controls its own gates. Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details for Langley or Fort Eustis on the official JBLE site before you go."
+        "The welcome and visitors center contact is LAFB Visitor Center (LaSalle Gate) - Air Force, 11 Nealy Ave, Langley AFB, VA 23665 (757-764-7770)."
       ],
-      "source": { "label": "Joint Base Langley-Eustis (official)", "url": "https://www.jble.af.mil/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Langley-Eustis: contacts, welcome center (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
@@ -76,8 +108,17 @@
         "On-base family housing is privatized, and the partner differs by installation: Langley AFB is managed by Hunt Military Communities (Langley Family Housing), and Fort Eustis is managed by Balfour Beatty Communities.",
         "Eligibility and availability vary by rank and family size, so start with the housing office for your installation and the partner for current options and waitlists."
       ],
-      "source": { "label": "Air Force Housing - JBLE (official)", "url": "https://www.housing.af.mil/Home/Installations/Joint-Base-Langley-Eustis/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Langley-Eustis: housing (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Langley-Eustis: installation page (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "bah",
@@ -88,73 +129,99 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA VA297 (Hampton/Newport News)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA297 (Hampton/Newport News)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "23666", "label": "Hampton, VA" }
+      "data": {
+        "zip": "23666",
+        "label": "Hampton, VA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district on the Peninsula, so children attend the local civilian public schools. The Langley side falls largely in Hampton City Schools; the Fort Eustis side in Newport News Public Schools.",
-        "Nearby Poquoson, York County, and Williamsburg-James City County run their own divisions and are popular with military families. Your assigned schools depend on your address, so confirm the division and campus for any neighborhood you are considering."
+        "There are no DOD schools on either installation."
       ],
-      "source": { "label": "Hampton City Schools (official)", "url": "https://www.hampton.k12.va.us/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Langley-Eustis: education (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "VA", "city": "Hampton" }
+      "data": {
+        "city": "Hampton",
+        "state": "VA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Langley": "633d Medical Group (USAF Hospital Langley)",
-        "Fort Eustis": "McDonald Army Health Center",
-        "Care": "Outpatient + select inpatient; specialty referrals across Hampton Roads",
-        "TRICARE region": "East (Humana Military)"
+        "Clinic": "McDonald Army Community Clinic - Army, 576 Jefferson Ave, Building 576, Fort Eustis, VA 23604 (757-314-7748)",
+        "Hospital": "633 Medical Group (Hospital) - Air Force, 77 Nealy Ave., Langley AFB, VA 23665 (757-764-8255)",
+        "TRICARE region": "East"
       },
-      "source": { "label": "633d Medical Group (official)", "url": "https://langleyeustis.tricare.mil/" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Base Langley-Eustis: contacts, hospitals and clinics (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Commissary (DeCA) at both Langley AFB and Fort Eustis",
-        "Exchange": "Exchange (AAFES) at both installations"
+        "Exchange": "Exchange (AAFES) at both installations",
+        "Commissary": "Commissary (DeCA) at both Langley AFB and Fort Eustis"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-24"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations (read 2026-11-28)"
+      },
+      "verified": "2026-11-28"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. Run your BAH against the rent and home prices above, weigh your tour length and the local market, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -163,40 +230,200 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Two locations": "Langley and Fort Eustis each run their own Child Development Centers",
+        "School Age Care 1": "School Age Services, 925 Madison Avenue, Bulding 925, Fort Eustis, VA 23604",
+        "School Age Care 2": "Bethel Youth Center - Air Force, 2424 Big Bethel Road, Yorktown, VA 23693",
+        "Child Development Center 1": "LAFB - Russ Child Development Center (Children ages 6 weeks - 5 years) - Air Force, 117 Burrell Loop, Building 70, Langley AFB, VA 23665",
+        "Child Development Center 2": "Pershing Child Development Center, 1140 Pershing Avenue, Building 1140, Fort Eustis, VA 23604",
+        "Child Development Center 3": "Madison Child Development Center, Bldg. 926 Madison Avenue, Fort Eustis, VA 23604"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Housing": "Hunt housing works with the EFMP coordinator to find vacant homes that meet a family's needs; there is no priority list, needs are reviewed case by case, and one-story homes are very limited",
+        "School liaison (Langley)": "School Liaison, 45 Nealy Ave, Bldg, 15, A-Wing, Suite 206, Langley, VA 23665",
+        "School liaison (Fort Eustis)": "JBLE-Eustis School Liaison Specialist, 650 Monroe Ave, Suite 126, Fort Eustis, VA 23604",
+        "EFMP medical (Army, Fort Eustis)": "McDonald Army Health Center -Army, 576 Jefferson Avenue, Bulding 576, Fort Eustis, VA 23604",
+        "EFMP medical (Air Force, Langley)": "EFMP - Medical Air Force, 77 Nealy Avenue, Langley AFB, VA 23665",
+        "EFMP family support (Army, Fort Eustis)": "EFMP - Family Support - Army, 650 Monroe Avenue, Building 650, Fort Eustis, VA 23604",
+        "EFMP family support (Air Force, Langley)": "EFMP - Family Support - Air Force, 45 Nealy Ave., Wing B, Suite 100, Langley AFB, VA 23665"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Register your pet within 10 days of moving on base at the Langley AFB veterinary clinic, or within 15 days at the Fort Eustis veterinary clinic, with a current rabies vaccination. Local counties and cities require pet licenses. Virginia has no quarantine period. On-base housing has pet restrictions; ask the housing office.",
+        "Langley and Fort Eustis lodging each have pet-friendly units (two dogs or cats per unit at Langley); Fort Eustis has no kennels on post. The veterinary offices (Langley, 504 North Roma Rd; Fort Eustis, 580 Jefferson Ave) give vaccinations and routine care by appointment, with limited emergency and surgical care. Year-round heartworm and tick prevention is recommended in this area."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-base-langley-eustis/housing/temporary-housing",
+          "label": "Military OneSource installation directory, JBLE temporary housing (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "LAFB Housing Management Office - Air Force: 757-764-5040",
+        "School liaison": "School Liaison: 757-778-5019",
+        "Visitor center": "LAFB Visitor Center (LaSalle Gate) - Air Force: 757-764-7770",
+        "Clinic or hospital": "McDonald Army Community Clinic - Army: 757-314-7748",
+        "Family support center": "Army Community Service - Army: 757-878-3638",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing Center - Army: 757-878-0948"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=joint-base-langley-eustis/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-          {"q": "Are Langley and Eustis in the same place?", "a": "No. Langley AFB is in Hampton and Fort Eustis is about 17 miles up the Peninsula in Newport News. They share one support wing but operate as two posts, so where you live should follow which one you report to."},
-          {"q": "Do I have to deal with the tunnel?", "a": "Usually not for the daily commute. JBLE is on the Peninsula, so most families avoid the Hampton Roads Bridge-Tunnel unless they regularly travel to the Southside."},
-          {"q": "Who runs on-base housing?", "a": "It differs by installation: Hunt Military Communities at Langley and Balfour Beatty Communities at Fort Eustis."},
-          {"q": "What is the BAH area?", "a": "JBLE is MHA VA297 (Hampton/Newport News), which is different from Norfolk's. Use the calculator above for your grade."}
+        {
+          "a": "No. Langley AFB is in Hampton and Fort Eustis is about 17 miles up the Peninsula in Newport News. They share one support wing but operate as two posts, so where you live should follow which one you report to.",
+          "q": "Are Langley and Eustis in the same place?"
+        },
+        {
+          "a": "Usually not for the daily commute. JBLE is on the Peninsula, so most families avoid the Hampton Roads Bridge-Tunnel unless they regularly travel to the Southside.",
+          "q": "Do I have to deal with the tunnel?"
+        },
+        {
+          "a": "It differs by installation: Hunt Military Communities at Langley and Balfour Beatty Communities at Fort Eustis.",
+          "q": "Who runs on-base housing?"
+        },
+        {
+          "a": "JBLE is MHA VA297 (Hampton/Newport News), which is different from Norfolk's. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Virginia Air & Space Science Center", "category": "Museum", "blurb": "The official visitor center for NASA Langley, in downtown Hampton, with aircraft, spacecraft, and an IMAX theater.", "maps_query": "Virginia Air and Space Science Center, Hampton VA" },
-        { "name": "Fort Monroe National Monument", "category": "History", "blurb": "A historic moated fort on the Hampton waterfront, now a national monument with beaches and trails.", "maps_query": "Fort Monroe National Monument, Hampton VA" },
-        { "name": "The Mariners' Museum and Park", "category": "Museum", "blurb": "One of the largest maritime museums in the country, in Newport News, with a large lake and trail park.", "maps_query": "The Mariners' Museum and Park, Newport News VA" },
-        { "name": "Colonial Williamsburg", "category": "Day trip", "blurb": "The famous living-history town, about a half hour up the Peninsula and part of the Historic Triangle with Yorktown and Jamestown.", "maps_query": "Colonial Williamsburg, VA" }
-      ]
+        {
+          "name": "Virginia Air & Space Science Center",
+          "blurb": "The official visitor center for NASA Langley, in downtown Hampton, with aircraft, spacecraft, and an IMAX theater.",
+          "category": "Museum",
+          "maps_query": "Virginia Air and Space Science Center, Hampton VA"
+        },
+        {
+          "name": "Fort Monroe National Monument",
+          "blurb": "A historic moated fort on the Hampton waterfront, now a national monument with beaches and trails.",
+          "category": "History",
+          "maps_query": "Fort Monroe National Monument, Hampton VA"
+        },
+        {
+          "name": "The Mariners' Museum and Park",
+          "blurb": "One of the largest maritime museums in the country, in Newport News, with a large lake and trail park.",
+          "category": "Museum",
+          "maps_query": "The Mariners' Museum and Park, Newport News VA"
+        },
+        {
+          "name": "Colonial Williamsburg",
+          "blurb": "The famous living-history town, about a half hour up the Peninsula and part of the Historic Triangle with Yorktown and Jamestown.",
+          "category": "Day trip",
+          "maps_query": "Colonial Williamsburg, VA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

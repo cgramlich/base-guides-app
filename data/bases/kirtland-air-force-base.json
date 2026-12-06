@@ -13,7 +13,6 @@
     "lng": -106.5209,
     "label": "Kirtland AFB, NM"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,248 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says: \"The base and its various mission partners employs about 23,000 active duty, civilians, contractors, Guard and Reserve personnel.\"",
         "Branch": "U.S. Air Force",
         "Location": "Kirtland AFB, NM",
-        "Housing allowance area": "NM206",
-        "Size": "The official directory says it employs about 23,000 active duty, civilians, contractors, Guard and Reserve."
+        "Housing allowance area": "NM206"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Kirtland Air Force Base: installation page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/kirtland-air-force-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Kirtland Air Force Base: in-depth overview (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Kirtland AFB shares runways with the Albuquerque International Sunport, just west of the base. The directory says the Truman Gate, the Truman Visitor Control Center, the Eubank Gate and the Maxwell Gate are open 24 hours, 7 days a week.",
+        "There is no scheduled military transportation from the airport; the directory discourages Uber and Lyft because drivers may not have base access. If you transport firearms onto the installation, tell gate security at once; residents of base housing, dorms and lodging must register their firearms, and dormitory residents store them in the armory.",
+        "After duty hours, check in at the lodging office (Roadrunner Inn, also called the Kirtland Inn), Building 22018 on A Street, open 24 hours; gate guards can direct you. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/kirtland-air-force-base",
+        "label": "Military OneSource installation directory, Kirtland AFB in-depth overview (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Kirtland AFB check-in procedures (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base family housing is privatized: Kirtland Family Housing (www.kirtlandfamilyhousing.com, office at 1012 Golden Smoke Drive). All active-duty members who receive BAH must meet with the Housing Management Office (Consolidated Support Building 20245, Room 122) before signing any lease in privatized on-base housing.",
+        "Single Airmen E-4 and below arriving after hours stay at the inn until their first duty day, then are assigned to their squadron dormitory (Unaccompanied Housing, Building 20222, 8201 Frost Ave SE).",
+        "Families on PCS may stay up to 30 days in the Roadrunner Inn's temporary lodging facilities, space permitting. Members on official orders must contact the inn before arranging off-base lodging, or off-base reimbursement may be lost."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/kirtland-air-force-base",
+        "label": "Military OneSource installation directory, Kirtland AFB in-depth overview (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Kirtland AFB check-in procedures (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Kirtland AFB temporary housing (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "377th Medical Group, Building 47, 1501 San Pedro SE, Albuquerque: off base, behind the VA hospital, in a joint venture with the Albuquerque VA Medical Center",
+        "Dental": "Active-duty members only; others get emergency care only",
+        "Services": "Family Health Clinic for active-duty family members, retirees and their families; Warfighter Clinic and flight medicine for active duty; main pharmacy (the base exchange pharmacy does refills only)",
+        "Emergencies": "Call 911 or go to the nearest emergency room. The directory warns that the VA emergency room cannot treat children or OB/GYN patients; it names the University of New Mexico Hospital, 2211 Lomas Blvd., among network emergency rooms",
+        "TRICARE region": "West (the directory and tricare.mil both put Kirtland / New Mexico in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base/health/health-care",
+        "label": "Military OneSource installation directory, Kirtland AFB health care (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2026-11-24)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Main Exchange (AAFES), Building 20176, 7901 Gibson Blvd SE",
+        "Shoppette": "West Side Shoppette, Building 972, 2090 Truman St SE",
+        "Commissary": "Commissary, Building 20180, 7801 Gibson Blvd SE"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Waiting list": "The directory says both centers have waiting lists for unborn children through age 2; get on the list through MilitaryChildCare.com early",
+        "School Age Care": "Before and After School Program at the Youth Center, Building 20234, 8001 G Ave",
+        "Family Child Care": "Licensed home-based care for children of all ages, open to anyone with base access",
+        "Child Development Centers": "Gibson CDC, Building 20160, 8101 Gibson Blvd SE (the directory says it is temporarily closed for renovation), and Maxwell CDC, Building 1914, 1450 Maxwell Avenue SE, in the Maxwell housing area; both NAEYC accredited, ages 6 weeks to 5 years, reserved regular care and hourly care"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Kirtland AFB child care (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/kirtland-air-force-base",
+          "label": "Military OneSource installation directory, Kirtland AFB in-depth overview (read 2026-11-24)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Child care": "Care for children with special needs is arranged through an Inclusion Action Team",
+        "Respite care": "Free EFMP respite care for families of children with moderate to severe special needs",
+        "School liaison": "School Liaison, 2000 Wyoming Blvd SE, Suite D-3",
+        "EFMP enrollment": "EFMP - Medical, 377th MDG, Building 47, 1501 San Pedro Drive SE",
+        "EFMP family support": "Military and Family Readiness Center, Building 20245, Suite 126, 1451 4th Street SE"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Kirtland AFB child care (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Vicious dogs, including Pit Bulls, American and English Staffordshire Bull Terriers, Rottweilers (full or mixed breed), wolf hybrids and any breed with aggressive dominant traits, are banned from base housing; check the animal control requirements before you bring pets.",
+        "The Veterinary Treatment Facility is in Building 20168, 950 Pennsylvania Ave SE, behind the Base Exchange. The Roadrunner Inn has pet-friendly temporary lodging units (two pets at most), and pet shot records are required at check-in."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/kirtland-air-force-base",
+        "label": "Military OneSource installation directory, Kirtland AFB in-depth overview (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/kirtland-air-force-base/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Kirtland AFB temporary housing (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Management Office: 505-846-1858",
+        "School liaison": "School Liaison: 505-846-6477",
+        "Visitor center": "Truman Gate Visitors Center: 505-846-7509",
+        "Clinic or hospital": "377th Medical Group appointments: 505-846-3200",
+        "Family support center": "Military and Family Readiness Center: 505-846-0741",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing (Military Personnel Section): 505-846-5459"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=kirtland-air-force-base/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
     },
     {
       "id": "bah",
@@ -50,8 +273,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NM206",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NM206"
       }
     },
     {
@@ -68,16 +291,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NM",
-        "city": "Kirtland AFB"
+        "city": "Kirtland AFB",
+        "state": "NM"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

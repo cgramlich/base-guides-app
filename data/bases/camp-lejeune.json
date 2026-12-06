@@ -4,11 +4,17 @@
   "name": "Marine Corps Base Camp Lejeune",
   "short_name": "Camp Lejeune",
   "branch": "U.S. Marine Corps",
-  "states": ["NC"],
+  "states": [
+    "NC"
+  ],
   "tagline": "The East Coast home of Marine expeditionary forces, on the North Carolina coast at Jacksonville.",
-  "coords": { "lat": 34.6, "lng": -77.34, "label": "Jacksonville, NC" },
+  "coords": {
+    "lat": 34.6,
+    "lng": -77.34,
+    "label": "Jacksonville, NC"
+  },
   "tz": "America/New_York",
-  "last_full_review": "2026-06-25",
+  "last_full_review": "2026-11-23",
   "_note": "First Marine Corps base in the app. Coastal NC (Jacksonville, Onslow County). Facts verified from official sources (lejeune.marines.mil, MilitaryINSTALLATIONS, camplejeunefamilyhousing.com, DeCA/MCX, Wikipedia for corroborated headline facts). BAH MHA NC178 (Camp Lejeune) via the bah_rates single source of truth. Corrected 2026-11-09 from the website-page research (Base Guides/page-builder/research/lejeune-facts.md): there ARE DoD schools (7, pre-K to 12, Lejeune High School); housing is Hunt Military Communities (bought AMCC from Lendlease, Oct 2024) and Liberty Military Housing (Heroes Manor), 5,204 units; 156,000 acres; gate hours from the Provost Marshal page; Onslow reappraisal delayed to tax year 2027. Removed unverified claims (plentiful housing, lowest cost of living, School of Infantry/MARSOC/Combat Service Support Schools wording). Medium-confidence flags: base coords (approx), representative off-base ZIP 28546 (Jacksonville).",
   "sections": [
     {
@@ -17,13 +23,16 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Marine Corps",
-        "Location": "Jacksonville, NC (Onslow County coast)",
         "Known as": "Home of Expeditionary Forces in Readiness",
-        "Major commands": "II Marine Expeditionary Force (II MEF), 2nd Marine Division",
+        "Location": "Jacksonville, NC (Onslow County coast)",
+        "Footprint": "156,000 acres with 11 miles of beach",
         "Also hosts": "2nd Marine Logistics Group and other combat and support commands",
-        "Footprint": "156,000 acres with 11 miles of beach"
+        "Major commands": "II Marine Expeditionary Force (II MEF), 2nd Marine Division"
       },
-      "source": { "label": "MCB Camp Lejeune, About (official)", "url": "https://www.lejeune.marines.mil/About/" },
+      "source": {
+        "url": "https://www.lejeune.marines.mil/About/",
+        "label": "MCB Camp Lejeune, About (official)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -34,7 +43,10 @@
         "Camp Lejeune is the East Coast's home of Marine expeditionary forces. It is home to the II Marine Expeditionary Force (II MEF), the 2nd Marine Division, and the 2nd Marine Logistics Group, the ground, logistics, and command backbone of the Atlantic Marine force.",
         "The base covers 156,000 acres along the New River and the Atlantic, with 11 miles of beach used for amphibious training."
       ],
-      "source": { "label": "MCB Camp Lejeune, About (official)", "url": "https://www.lejeune.marines.mil/About/" },
+      "source": {
+        "url": "https://www.lejeune.marines.mil/About/",
+        "label": "MCB Camp Lejeune, About (official)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -42,19 +54,34 @@
       "title": "On Base or Off? The Camp Lejeune School and Tax Decision",
       "type": "killer",
       "data": {
-        "subtitle": "The first choice here is on base or off. On base, active-duty families' children attend DoD schools from pre-K through high school; off base, your address sets the school system, the county tax and the gate you use.",
         "intro": [
           "Camp Lejeune runs seven DoD schools, ending at Lejeune High School, for families who live on base. Off base, most towns are served by Onslow County Schools, where 9 of 40 graded schools were rated low-performing in 2025-26 and the Class of 2026 graduated at 91.6%. Cape Carteret is in Carteret County and Hampstead in Pender County, each with its own schools.",
           "Property tax is changing too. Onslow's 2026 reappraisal raised residential values about 40% on average, and state law delays using the new values until the 2027 tax year, so check what a home will be assessed at, not just this year's bill."
         ],
+        "subtitle": "The first choice here is on base or off. On base, active-duty families' children attend DoD schools from pre-K through high school; off base, your address sets the school system, the county tax and the gate you use.",
         "recommendations": [
-          { "who": "On base", "advice": "DoD schools pre-K to 12. Waits posted in October 2026 ran from 0 to 1 month in some E-1 to E-5 neighborhoods to 12 to 14 months for some E-6 to E-9 homes." },
-          { "who": "Shortest drive off base", "advice": "Jacksonville is about 13 minutes from Naval Medical Center Camp Lejeune with no traffic; Hubert about 15." },
-          { "who": "The coast", "advice": "Swansboro (Onslow) and Cape Carteret (Carteret) are about 26 to 35 minutes away; Sneads Ferry and Holly Ridge about 42 to 43 via US 17. Check which gate you would use and when it is open." },
-          { "who": "Off-base DoD school seat", "advice": "Active-duty families off base can apply for a DoD school seat if space allows. Applications open April 1 and close October 31 each year. A seat is not guaranteed, you apply again each year, and there is no bus." }
+          {
+            "who": "On base",
+            "advice": "DoD schools pre-K to 12. Waits posted in October 2026 ran from 0 to 1 month in some E-1 to E-5 neighborhoods to 12 to 14 months for some E-6 to E-9 homes."
+          },
+          {
+            "who": "Shortest drive off base",
+            "advice": "Jacksonville is about 13 minutes from Naval Medical Center Camp Lejeune with no traffic; Hubert about 15."
+          },
+          {
+            "who": "The coast",
+            "advice": "Swansboro (Onslow) and Cape Carteret (Carteret) are about 26 to 35 minutes away; Sneads Ferry and Holly Ridge about 42 to 43 via US 17. Check which gate you would use and when it is open."
+          },
+          {
+            "who": "Off-base DoD school seat",
+            "advice": "Active-duty families off base can apply for a DoD school seat if space allows. Applications open April 1 and close October 31 each year. A seat is not guaranteed, you apply again each year, and there is no bus."
+          }
         ]
       },
-      "source": { "label": "Camp Lejeune DoD schools; NC DPI 2025-26; Onslow County revaluation", "url": "https://www.dodea.edu/americas/mid-atlantic/camp-lejeune-schools" },
+      "source": {
+        "url": "https://www.dodea.edu/americas/mid-atlantic/camp-lejeune-schools",
+        "label": "Camp Lejeune DoD schools; NC DPI 2025-26; Onslow County revaluation"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -66,7 +93,10 @@
         "Under current heightened security every adult in the car is checked, and guests 18 and over need a REAL ID or a U.S. passport. The Visitor Center at Wilson Gate (Building TT-13) is open weekdays 5 a.m. to 9 p.m.",
         "Gate hours and visitor requirements change, so confirm the current details on the Provost Marshal's page before you go."
       ],
-      "source": { "label": "MCB Camp Lejeune Provost Marshal's Office (official)", "url": "https://www.lejeune.marines.mil/Sections/Provost-Marshals-Office/" },
+      "source": {
+        "url": "https://www.lejeune.marines.mil/Sections/Provost-Marshals-Office/",
+        "label": "MCB Camp Lejeune Provost Marshal's Office (official)"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -77,7 +107,10 @@
         "On-base family housing is privatized. Hunt Military Communities bought Atlantic Marine Corps Communities in 2024 and runs most neighborhoods, and Liberty Military Housing runs Heroes Manor. Military OneSource counts 5,204 homes across both partners.",
         "Military Housing Office: (910) 450-1628, toll-free 1-866-360-3775, TT-43 Inchon Street, Tarawa Terrace. Waits posted in October 2026 ran from 0 to 1 month to 12 to 14 months depending on rank, neighborhood and bedrooms."
       ],
-      "source": { "label": "Camp Lejeune Military Housing Office (official); Hunt Companies", "url": "https://www.lejeune.marines.mil/Sections/Military-Housing-Office-MHO/" },
+      "source": {
+        "url": "https://www.lejeune.marines.mil/Sections/Military-Housing-Office-MHO/",
+        "label": "Camp Lejeune Military Housing Office (official); Hunt Companies"
+      },
       "verified": "2026-11-09"
     },
     {
@@ -89,14 +122,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA NC178 (Camp Lejeune)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NC178 (Camp Lejeune)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "28546", "label": "Jacksonville, NC" }
+      "data": {
+        "zip": "28546",
+        "label": "Jacksonville, NC"
+      }
     },
     {
       "id": "schools",
@@ -107,55 +146,83 @@
         "Off base, the county sets the school system: Onslow County Schools in most towns (9 of 40 graded schools low-performing in 2025-26; Class of 2026 graduation 91.6%), Carteret County Schools in Cape Carteret, and Pender County Schools in Hampstead. Active-duty families off base can apply for a DoD seat if space allows, with no bus.",
         "Confirm the school for any address with the School Liaison at 910-449-9915."
       ],
-      "source": { "label": "Camp Lejeune Schools (DoDEA); NC DPI 2025-26 results", "url": "https://www.dodea.edu/americas/mid-atlantic/camp-lejeune-schools" },
+      "source": {
+        "url": "https://www.dodea.edu/americas/mid-atlantic/camp-lejeune-schools",
+        "label": "Camp Lejeune Schools (DoDEA); NC DPI 2025-26 results"
+      },
       "verified": "2026-11-09"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "NC", "city": "Jacksonville" }
+      "data": {
+        "city": "Jacksonville",
+        "state": "NC"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Naval Medical Center Camp Lejeune",
         "Care": "Inpatient, outpatient, and specialty care; TRICARE Prime primary care manager for enrolled families",
+        "Hospital": "Naval Medical Center Camp Lejeune",
         "TRICARE region": "East (Humana Military)"
       },
-      "source": { "label": "Naval Medical Center Camp Lejeune (official)", "url": "https://camp-lejeune.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-lejeune/health/health-care",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Camp Lejeune: health care (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Camp Lejeune Commissary (DeCA)",
-        "Exchange": "Marine Corps Exchange (MCX) Camp Lejeune"
+        "Exchange": "Marine Corps Exchange (MCX) Camp Lejeune",
+        "Commissary": "Camp Lejeune Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-lejeune/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Camp Lejeune: check in procedures (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. Buyers in Onslow and Pender should plan for higher assessed values from the 2027 tax year, and coastal buyers should check flood zone and flood history on the seller's disclosure. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -164,41 +231,229 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the base DoD schools if you will live on base, or your county's school system if not, and bring records and immunizations. The School Liaison (910-449-9915) can help." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Naval Medical Center Camp Lejeune or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the base DoD schools if you will live on base, or your county's school system if not, and bring records and immunizations. The School Liaison (910-449-9915) can help.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Naval Medical Center Camp Lejeune or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Care offered": "Full-time care, hourly care, Saturday evening care, special events and special needs care at the Child Development Centers",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Care (SAC) Program, TT 2455H Iwo Jima Blvd, Tarawa Terrace, Camp Lejeune, NC 28543",
+        "Child Development Centers": "The directory lists six: Courthouse Bay Child Development Center; Heroes Manor II Child Development Center; Heroes Manor I Child Development Center; Brewster Child Development Center; Tarawa Terrace II Child Development Center; Tarawa Terrace Child Development Center"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-lejeune/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 780 Brewster Blvd, Camp Lejeune, NC 28547",
+        "EFMP (Marine Corps)": "EFMP, MCCS Lejeune, LCH 4014 D-E, Midway Park, NC 28547 (enrollment and family support)",
+        "EFMP (Navy personnel)": "EFMP Coordinator, Naval Hospital Camp Lejeune, 100 Brewster Blvd, Camp Lejeune, NC 28547"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There are no quarantine requirements for pets at Camp Lejeune and New River. If you will live in government housing, read Marine Corps Installations East-Marine Corps Base Camp Lejeune Order 10570.2A before you move: it sets the Marine Corps policy on the types of dogs allowed in installation housing and other pet rules. A Pet Registration Addendum is part of every family housing application, whether or not you have pets.",
+        "The Inns of the Corps has a limited number of pet-friendly rooms. Boarding is off base; the directory counts 11 small-animal veterinary hospitals and clinics in Onslow County, most of which board pets. The directory lists the base veterinary treatment facility at 2459 Tarawa Terrace (Building TT-2455D)."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/camp-lejeune/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-lejeune/housing/housing",
+          "label": "Military OneSource installation directory, Camp Lejeune housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/camp-lejeune/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Camp Lejeune temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Liberty Military Housing: 910-238-3083",
+        "School liaison": "School Liaison: 910-449-9915",
+        "Visitor center": "Welcome/Visitors Center: 910-451-2197",
+        "Clinic or hospital": "Naval Hospital Camp Lejeune: 910-450-4300",
+        "EFMP (Marine Corps)": "910-451-4394",
+        "EFMP (Navy personnel)": "910-450-4131",
+        "Family support center": "Marine and Family Services: 910-449-9766",
+        "ID card office (DEERS / RAPIDS)": "Identification Card Section: 910-451-2727"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-05)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-12-05)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-05)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center (read 2026-12-05)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2026-12-05)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=26",
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center (read 2026-12-05)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=camp-lejeune/program-service=50",
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing (read 2026-12-05)"
+        }
+      ],
+      "verified": "2026-12-05"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's based at Camp Lejeune?", "a": "It's the home base of II Marine Expeditionary Force, the 2nd Marine Division and the 2nd Marine Logistics Group, plus other combat units and support commands." },
-        { "q": "Are there DoD schools?", "a": "Yes. Seven DoD schools serve families who live on base, from pre-K through grade 12 at Lejeune High School. Off base, your county sets the school system." },
-        { "q": "Which gates are open 24 hours?", "a": "Holcomb (the Main Gate), Wilson, Sneads Ferry, Stone Bay, Camp Johnson and Midway Park. Piney Green and the Triangle Outpost Gate keep weekday hours only." },
-        { "q": "Who runs on-base housing?", "a": "Hunt Military Communities, which bought Atlantic Marine Corps Communities in 2024, and Liberty Military Housing at Heroes Manor. Call the Military Housing Office at (910) 450-1628." },
-        { "q": "What is the BAH area?", "a": "Camp Lejeune is MHA NC178. Use the calculator above for your grade." }
+        {
+          "a": "It's the home base of II Marine Expeditionary Force, the 2nd Marine Division and the 2nd Marine Logistics Group, plus other combat units and support commands.",
+          "q": "What's based at Camp Lejeune?"
+        },
+        {
+          "a": "Yes. Seven DoD schools serve families who live on base, from pre-K through grade 12 at Lejeune High School. Off base, your county sets the school system.",
+          "q": "Are there DoD schools?"
+        },
+        {
+          "a": "Holcomb (the Main Gate), Wilson, Sneads Ferry, Stone Bay, Camp Johnson and Midway Park. Piney Green and the Triangle Outpost Gate keep weekday hours only.",
+          "q": "Which gates are open 24 hours?"
+        },
+        {
+          "a": "Hunt Military Communities, which bought Atlantic Marine Corps Communities in 2024, and Liberty Military Housing at Heroes Manor. Call the Military Housing Office at (910) 450-1628.",
+          "q": "Who runs on-base housing?"
+        },
+        {
+          "a": "Camp Lejeune is MHA NC178. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Onslow Beach", "category": "Outdoors", "blurb": "The base's own Atlantic beach on Camp Lejeune, for military families and guests.", "maps_query": "Onslow Beach, Camp Lejeune NC" },
-        { "name": "Hammocks Beach State Park", "category": "Outdoors", "blurb": "A pristine, ferry-access barrier island beach near Swansboro.", "maps_query": "Hammocks Beach State Park, Swansboro NC" },
-        { "name": "Lejeune Memorial Gardens", "category": "History", "blurb": "A Jacksonville memorial park honoring Marines, including a Vietnam memorial wall.", "maps_query": "Lejeune Memorial Gardens, Jacksonville NC" },
-        { "name": "Wrightsville Beach (Wilmington)", "category": "Day trip", "blurb": "A popular beach town about an hour south, near historic Wilmington.", "maps_query": "Wrightsville Beach, NC" }
-      ]
+        {
+          "name": "Onslow Beach",
+          "blurb": "The base's own Atlantic beach on Camp Lejeune, for military families and guests.",
+          "category": "Outdoors",
+          "maps_query": "Onslow Beach, Camp Lejeune NC"
+        },
+        {
+          "name": "Hammocks Beach State Park",
+          "blurb": "A pristine, ferry-access barrier island beach near Swansboro.",
+          "category": "Outdoors",
+          "maps_query": "Hammocks Beach State Park, Swansboro NC"
+        },
+        {
+          "name": "Lejeune Memorial Gardens",
+          "blurb": "A Jacksonville memorial park honoring Marines, including a Vietnam memorial wall.",
+          "category": "History",
+          "maps_query": "Lejeune Memorial Gardens, Jacksonville NC"
+        },
+        {
+          "name": "Wrightsville Beach (Wilmington)",
+          "blurb": "A popular beach town about an hour south, near historic Wilmington.",
+          "category": "Day trip",
+          "maps_query": "Wrightsville Beach, NC"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

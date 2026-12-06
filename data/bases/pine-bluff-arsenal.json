@@ -13,7 +13,6 @@
     "lng": -92.1322,
     "label": "Pine Bluff, AR"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "ZZ560"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Pine Bluff Arsenal: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,154 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover shopping. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Gate access is restricted. Anyone without a military ID gets a background check, which can take up to ten minutes: during business hours at the Pass and Registration Visitor Center, Building 17-130, just outside the Plainview Gate (reached from W Holland Ave), and after hours at the gate itself. The visitor center issues the badge you need to enter. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/pine-bluff-arsenal",
+        "label": "Military OneSource installation directory, Pine Bluff Arsenal in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pine-bluff-arsenal/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says Pine Bluff Arsenal currently has no housing available; Army Community Service keeps an up-to-date list of apartment complexes in the surrounding communities. The arsenal is small and mostly civilian.",
+        "MWR Recreational Lodging has 26 rooms in three buildings for active-duty members and families, retirees and transients, with extended-stay rooms (30 days minimum) on a case-by-case basis and some pet-friendly rooms."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal/housing/housing",
+        "label": "Military OneSource installation directory, Pine Bluff Arsenal housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal/housing/government-housing",
+          "label": "Military OneSource installation directory, Pine Bluff Arsenal government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Pine Bluff Arsenal temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "U.S. Army Health Clinic, Occupational Health and Industrial Hygiene Services, Bldg 13-020 Sibert Road. The directory describes it both as primary outpatient care for military personnel, their dependents and civilian employees, and as care for civilian employees injured on duty; ask the clinic what care you can get",
+        "Pharmacy and dental": "The post pharmacy mainly serves employees injured on duty; there are no dental services"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal/health/health-care",
+        "label": "Military OneSource installation directory, Pine Bluff Arsenal health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pine-bluff-arsenal/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Who may use it": "Families of active duty, DoD employees, reservists on duty, federal employees and DoD contractors",
+        "Family Child Care": "No FCC homes on the arsenal at this time",
+        "School Age Center": "Same building: before and after school care, school-out days and seasonal camps for kindergarten to 8th grade",
+        "Child Development Center": "16-050 Sibert Rd: children 6 weeks to 5 years, with a Strong Beginnings curriculum for children entering kindergarten; NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Pine Bluff Arsenal child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pine-bluff-arsenal/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 16-050 Sibert Rd",
+        "EFMP enrollment": "EFMP Enrollment, 17-130 Dayton Road",
+        "EFMP family support": "EFMP Family Assistance, ACS/EFMP, 10-020 Kabrich Circle"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pine-bluff-arsenal/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pine-bluff-arsenal/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=pine-bluff-arsenal/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All pets kept on post must have city tags, available through a local veterinary office. There are no boarding kennels on post; Army Community Service refers families to kennels nearby. Pets arriving from overseas need no quarantine if they are healthy and have a veterinarian's certificate of current rabies shots."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/pine-bluff-arsenal/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Pine Bluff Arsenal shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 870-540-3593",
+        "School liaison": "School Liaison: 870-540-3678",
+        "Visitor center": "Pass and Registration Visitor Center: 870-540-3495",
+        "Clinic or hospital": "Health Clinic: 870-540-3409",
+        "Family support center": "Army Community Service: 870-540-3588",
+        "ID card office (DEERS / RAPIDS)": "CAC/Military ID Card Office: 870-540-3030"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=pine-bluff-arsenal/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +195,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA ZZ560",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA ZZ560"
       }
     },
     {
@@ -67,16 +213,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "AR",
-        "city": "Pine Bluff"
+        "city": "Pine Bluff",
+        "state": "AR"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

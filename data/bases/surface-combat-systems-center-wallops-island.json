@@ -13,7 +13,6 @@
     "lng": -75.466,
     "label": "Wallops Island, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,167 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it over 300 military, civilian and contractor personnel.",
         "Branch": "U.S. Navy",
         "Location": "Wallops Island, VA",
-        "Housing allowance area": "MD432",
-        "Size": "The official directory says it over 300 military, civilian and contractor personnel."
+        "Housing allowance area": "MD432"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Surface Combat Systems Center Wallops Island: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/surface-combat-systems-center-wallops-island",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Surface Combat Systems Center Wallops Island: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The SCSC headquarters, Navy Gateway Inn and Suites and Navy family housing are just south of the NASA main gate. From the main road, the Navy gate is about a quarter mile on the right; enter and go to Headquarters Building R-30, where the command duty officer endorses orders for anyone arriving after hours.",
+        "Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/surface-combat-systems-center-wallops-island",
+        "label": "Military OneSource installation directory, SCSC Wallops Island in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, SCSC Wallops Island check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Navy housing at Wallops Island is 14 homes on Skeeter Lane: five three-bedroom and four four-bedroom homes with single-car garages, and five four-bedroom-plus-den homes with two-car garages, all renovated and ADA compliant, with a playground and dog park. The homes are Navy owned, not privatized, so your BAH stops completely while you live there.",
+        "Active-duty members with dependents attached to SCSC are eligible if they have at least six months left from move-in; assignment is by bedroom need and availability. Apply with DD Form 1746 and a copy of your PCS orders to the Family Housing Office, 201 Skeeter Lane. Single members and geographic bachelors check in at the bachelor quarters office (Navy Gateway Inns and Suites, 30 Battle Group Way)."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/housing/housing",
+        "label": "Military OneSource installation directory, SCSC Wallops Island housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/housing/government-housing",
+          "label": "Military OneSource installation directory, SCSC Wallops Island government housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/housing/temporary-housing",
+          "label": "Military OneSource installation directory, SCSC Wallops Island temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On base": "No medical or dental care at SCSC Wallops Island",
+        "Enrollment": "All personnel enroll in TRICARE Prime Remote and choose a civilian primary care manager; dental care is with local civilian dentists",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)",
+        "Military treatment facility": "The servicing facility is the Naval Health Clinic at the Naval Academy in Annapolis; the nearest military treatment facility is in Norfolk, about two and a half hours away"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/health/health-care",
+        "label": "Military OneSource installation directory, SCSC Wallops Island health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/housing/government-housing",
+          "label": "Military OneSource installation directory, SCSC Wallops Island government housing"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "NEX retail store, Building V20, Headquarters Complex: a small Navy Exchange",
+        "Commissary": "The directory lists no commissary at Wallops Island"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=surface-combat-systems-center-wallops-island/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "On base": "No on-base child care program at present, the directory says; local communities have programs",
+        "Request care": "Military families can still search and request care through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system."
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, SCSC Wallops Island child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Military family housing on Wallops Island allows two pets per household: domesticated animals such as dogs, cats and birds; no reptiles or animals not normally kept as household pets. The housing area has a dog park. There are no veterinary services on base and no quarantine requirement."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/housing/government-housing",
+        "label": "Military OneSource installation directory, SCSC Wallops Island government housing (pets)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/surface-combat-systems-center-wallops-island/moving/shipping-pets",
+          "label": "Military OneSource installation directory, SCSC Wallops Island shipping pets"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Family Housing Office: 757-824-5381",
+        "Family support center": "Navy Family Service Center: 757-444-6289"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=surface-combat-systems-center-wallops-island/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +192,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MD432",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MD432"
       }
     },
     {
@@ -68,16 +210,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Wallops Island"
+        "city": "Wallops Island",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

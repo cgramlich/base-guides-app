@@ -13,7 +13,6 @@
     "lng": -106.4571,
     "label": "White Sands Missile Range, NM"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,201 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 5,908 incl. service members, families, civilians, contractors.",
         "Branch": "U.S. Army",
         "Location": "White Sands Missile Range, NM",
-        "Housing allowance area": "NM209",
-        "Size": "The official directory says it 5,908 incl. service members, families, civilians, contractors."
+        "Housing allowance area": "NM209"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range",
+        "label": "MilitaryINSTALLATIONS (Defense Department), U.S. Army Garrison White Sands Missile Range: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/u-s-army-garrison-white-sands-missile-range",
+          "label": "MilitaryINSTALLATIONS (Defense Department), U.S. Army Garrison White Sands Missile Range: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory's directions use two gates: the Las Cruces/Alamogordo Main Post Gate, about 3 miles down Owen Rd. from the Highway 70 exit near mile marker 169 (from Las Cruces) or 172 (from Alamogordo), and the El Paso gate, about 30 miles up War Road (NM-213) from El Paso.",
+        "The directory gives no visitor pass rules. WSMR has no reception center: arriving soldiers report to their unit first. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/u-s-army-garrison-white-sands-missile-range",
+        "label": "Military OneSource installation directory, White Sands Missile Range in-depth overview (directions)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, White Sands Missile Range check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at White Sands Missile Range is privatized and managed by Balfour Beatty Communities (White Sands Homes, 1000 Rock Island Ave; whitesandshomes.com). Contact White Sands Homes before you transfer to be put on the waiting list for your grade and family size; once a home is assigned you get a letter with the address and move-in date for the transportation office.",
+        "The directory lists three- and four-bedroom homes for junior and senior enlisted and for company, field and senior grade officers, plus 170 three-bedroom legacy homes in Water Fall Housing. Single soldiers E-1 to E-5 get a barracks room. The Garrison Housing Office, 102 Headquarters Avenue, oversees all housing and helps with realtors and lease reviews in El Paso and Las Cruces.",
+        "Temporary lodging is the IHG Army Hotels Organ Mountains Inn, Buildings 501 and 502 on Aberdeen Avenue, which has pet-friendly rooms. Most facilities on post are within walking distance of the barracks and housing areas."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range/housing/government-housing",
+        "label": "Military OneSource installation directory, White Sands Missile Range government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range/housing/housing",
+          "label": "Military OneSource installation directory, White Sands Missile Range housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range/housing/temporary-housing",
+          "label": "Military OneSource installation directory, White Sands Missile Range temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "McAfee U.S. Army Health Clinic, 1363 Aberdeen Avenue: primary outpatient care in general medicine, family practice (including pediatrics and well-baby exams), occupational and behavioral health, with laboratory, X-ray, pharmacy and a dental clinic",
+        "Emergencies": "McAfee has no emergency, urgent or inpatient care; ambulance service is available 24/7. Emergency rooms are at William Beaumont Army Medical Center, El Paso, and at Mountain View or Memorial Medical Center, Las Cruces",
+        "TRICARE region": "West (tricare.mil lists New Mexico in the West Region)",
+        "Urgent and specialty care": "Active-duty members need a referral from their primary care manager or the Nurse Advice Line before urgent care; specialty care goes to William Beaumont or the network"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range/health/health-care",
+        "label": "Military OneSource installation directory, White Sands Missile Range health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Post Exchange, Bldg. 260 Rock Island, White Sands Missile Range, NM 88002",
+        "Commissary": "White Sands Commissary (DeCA), 262 Picatinny Avenue, Building 262, White Sands Missile Range, NM 88002"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/white-sands",
+          "label": "DeCA, White Sands commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Pre-request care on MilitaryChildCare.com before you send CYS registration (free) to Parent Central; bring immunization records, two local emergency contacts and pay stubs",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Care in certified homes for ages 4 weeks to 12th grade, including evening, weekend and special needs care after extra provider training",
+        "School Age Center": "Alan A. Nord School Age Center, 1316 Aberdeen Avenue: kindergarten to 5th grade; COA accredited",
+        "Child Development Center": "Thomas J. P. Jones Child Development Center, 272 Picatinny Avenue: full- and part-day care for children 6 weeks to pre-K, hourly care (up to 15 hours a week, reserve 24 hours ahead) and Strong Beginnings Pre-K; NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/u-s-army-garrison-white-sands-missile-range/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, White Sands Missile Range child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 460 Milam",
+        "EFMP enrollment": "McAfee Health Clinic - EFMP Enrollment, 1363 Aberdeen Ave",
+        "EFMP family support": "EFMP Family Support, Army Community Service, 250 Rock Island Avenue"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "White Sands Homes, leasing: 575-674-2463",
+        "School liaison": "School Liaison: 575-678-2708",
+        "Clinic or hospital": "McAfee Health Clinic: 575-674-3500",
+        "Family support center": "Army Community Service: 575-678-6767"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=u-s-army-garrison-white-sands-missile-range/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +226,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NM209",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NM209"
       }
     },
     {
@@ -68,16 +244,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NM",
-        "city": "White Sands Missile Range"
+        "city": "White Sands Missile Range",
+        "state": "NM"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,10 +4,15 @@
   "name": "Spangdahlem Air Base",
   "short_name": "Spangdahlem",
   "branch": "U.S. Air Force",
-  "states": ["Germany"],
-  "region": "OCONUS",
+  "states": [
+    "Germany"
+  ],
   "tagline": "Home of the 52nd Fighter Wing in Germany's scenic Eifel region, near Trier and the Luxembourg border.",
-  "coords": { "lat": 49.97, "lng": 6.69, "label": "Spangdahlem, Germany" },
+  "coords": {
+    "lat": 49.97,
+    "lng": 6.69,
+    "label": "Spangdahlem, Germany"
+  },
   "tz": "Europe/Berlin",
   "last_full_review": "2026-06-25",
   "_note": "True OCONUS (Germany). OHA housing, DoDEA Europe schools, command-sponsorship/SOFA notes, no BAH/RentCast/SchoolDigger/rent-buy sections (US-only feeds). USAF 52nd Fighter Wing (F-16). Eifel region near Bitburg and Trier (Germany's oldest city); Luxembourg close. Medical: 52nd Medical Group clinic; complex care via Landstuhl. Facts verified from official sources (spangdahlem.af.mil, 52 MDG/TRICARE, DeCA/AAFES, DoDEA Europe, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx).",
@@ -18,14 +23,22 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Spangdahlem, Germany (Eifel region, Rhineland-Palatinate)",
-        "Major unit": "52nd Fighter Wing",
-        "Aircraft": "F-16 Fighting Falcon",
-        "Near": "Bitburg and Trier (Germany's oldest city); Luxembourg is close",
-        "Tour type": "Accompanied (command-sponsored) for most"
+        "Mission": "The 52nd Fighter Wing maintains, deploys and employs F-16CM Fighting Falcons in support of NATO and national defense directives",
+        "Aircraft": "F-16CM Fighting Falcon",
+        "Location": "Rheinland-Pfalz, southwest Germany, in the Eifel region, about 20 miles northeast of Trier and near the borders of Belgium, Luxembourg and France",
+        "Host unit": "52nd Fighter Wing"
       },
-      "source": { "label": "Spangdahlem Air Base (official)", "url": "https://www.spangdahlem.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/spangdahlem-ab",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +48,10 @@
         "Spangdahlem Air Base is home to the U.S. Air Force's 52nd Fighter Wing, flying the F-16 Fighting Falcon and providing combat airpower across the European theater.",
         "It sits in Germany's scenic Eifel region near the towns of Bitburg and Trier, the country's oldest city, with Luxembourg just to the west. The countryside setting gives families an authentic German experience with the rest of Europe close at hand."
       ],
-      "source": { "label": "Spangdahlem Air Base (official)", "url": "https://www.spangdahlem.af.mil/" },
+      "source": {
+        "url": "https://www.spangdahlem.af.mil/",
+        "label": "Spangdahlem Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,19 +59,34 @@
       "title": "An Eifel Tour: On-Base vs. Living in a German Village",
       "type": "killer",
       "data": {
-        "subtitle": "A tour in the Eifel is a favorite. The main choice is on-base housing versus renting 'on the economy' in the surrounding German villages, each with real trade-offs.",
         "intro": [
           "Most families come command-sponsored and choose between on-base housing and renting on the German economy with the Overseas Housing Allowance (OHA). The villages around Spangdahlem and Bitburg are popular with American families.",
           "On base is the simplest, most American option with the shortest commute. Living on the economy means an authentic German-village experience, often with more space, balanced against a German lease, the language, and a commute through the countryside."
         ],
+        "subtitle": "A tour in the Eifel is a favorite. The main choice is on-base housing versus renting 'on the economy' in the surrounding German villages, each with real trade-offs.",
         "recommendations": [
-          { "who": "Easiest transition", "advice": "On-base housing keeps you close to work, schools, and services, ideal for a first overseas tour." },
-          { "who": "Full immersion", "advice": "Renting in the surrounding Eifel villages and the Bitburg area offers the real German experience, with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns on-base housing and must approve economy rentals, and helps with leases, utilities, and OHA, so start there before signing anything." },
-          { "who": "Embrace the location", "advice": "Trier, Luxembourg, and the Mosel wine region are close, and the rest of Europe is within easy reach for travel." }
+          {
+            "who": "Easiest transition",
+            "advice": "On-base housing keeps you close to work, schools, and services, ideal for a first overseas tour."
+          },
+          {
+            "who": "Full immersion",
+            "advice": "Renting in the surrounding Eifel villages and the Bitburg area offers the real German experience, with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns on-base housing and must approve economy rentals, and helps with leases, utilities, and OHA, so start there before signing anything."
+          },
+          {
+            "who": "Embrace the location",
+            "advice": "Trier, Luxembourg, and the Mosel wine region are close, and the rest of Europe is within easy reach for travel."
+          }
         ]
       },
-      "source": { "label": "Spangdahlem Air Base (official)", "url": "https://www.spangdahlem.af.mil/" },
+      "source": {
+        "url": "https://www.spangdahlem.af.mil/",
+        "label": "Spangdahlem Air Base (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -63,95 +94,283 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Access follows U.S. and host-nation (SOFA) rules. Visitors without a DoD ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements for overseas installations can be stricter and change with force-protection levels, so confirm the current details on the official Spangdahlem site before you go."
+        "New arrivals report to their squadron's Command Support Staff on the first day, who provide the base and unit in-processing checklists.",
+        "In-processing includes the two-day Newcomers Orientation run by the Military and Family Readiness Center; sign up at DSN 314-452-6422 or +49 06565-61-6422.",
+        "The welcome center is the Eifel Community Center, Building 441, second floor."
       ],
-      "source": { "label": "Spangdahlem Air Base (official)", "url": "https://www.spangdahlem.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/base-essentials/check-in-procedures",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: check-in procedures (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=spangdahlem-ab/program-service=11",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: contacts, welcome center (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "Housing (On-Base & OHA)",
       "type": "prose",
       "data": [
-        "Spangdahlem has on-base family housing, and many families instead live on the German economy in the surrounding villages, receiving the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns on-base housing and must approve economy rentals; it also helps with leases, utilities, and OHA paperwork. Start there as soon as you have orders."
+        "Members may live in government housing, as available, or off base in the community. On-base housing is a mix of townhomes and stairwell apartment-style units.",
+        "If you are not moving into the dorms, contact the Housing Office, Building 454, within two duty days of arrival: DSN 314-452-7133 or +49 6565-61-7133.",
+        "Housing and utility allowances are meant to cover off-base rent and utilities. Deposits can be one to three months of rent, so learn your authorized allowances from the Housing and Finance offices before you sign an agreement.",
+        "European outlets are 220V. The Furnishings Management Office issues each household two transformers for 110V appliances."
       ],
-      "source": { "label": "Spangdahlem Air Base (official)", "url": "https://www.spangdahlem.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: check-in procedures (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/spangdahlem-ab",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
       "title": "Schools (DoDEA)",
       "type": "prose",
       "data": [
-        "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools in the Spangdahlem and Bitburg community, which serve students from elementary through high school.",
-        "Confirm current schools, boundaries, and registration through DoDEA Europe and the base, and bring records and immunizations when you register."
+        "DoDEA Europe operates elementary, middle and high schools at Spangdahlem Air Base, from pre-kindergarten through 12th grade.",
+        "Limited bus service is available for families who live off base in certain areas.",
+        "Registration can start before arrival on the Follett Aspen website and is completed in person with the paperwork and sealed student records. The School Liaison is at DSN 314-452-6942 or +49 06565-61-6942."
       ],
-      "source": { "label": "DoDEA Europe (official)", "url": "https://www.dodea.edu/europe" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "52nd Medical Group (Spangdahlem Clinic)",
-        "Care": "Outpatient primary and specialty care on base; inpatient and complex care via Landstuhl Regional Medical Center and host-nation hospitals",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "52nd Medical Group clinic, Building 550 (06565-61-8333)",
+        "TRICARE": "Active-duty members and command-sponsored family members are enrolled in TRICARE Overseas Prime EurAsia during the Newcomers Orientation",
+        "Services": "Primary medical care, dental care, pediatrics, women's health, flight medicine, mental health, family advocacy, the New Parent Support Program and Educational and Developmental Intervention Services",
+        "Emergency care": "The base clinic has no emergency services; family members are referred to the four local hospitals, especially for emergencies, where Patient Liaison Officers help with language",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)",
+        "Space available": "Retirees, family members who are not command-sponsored, civilians and contractors are seen on a space-available basis only"
       },
-      "source": { "label": "52nd Medical Group (TRICARE)", "url": "https://www.tricare.mil/mtf/Spangdahlem" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/health/health-care",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: health care (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=spangdahlem-ab/program-service=49",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: contacts, hospitals and clinics (read 2026-11-23)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Spangdahlem Commissary (DeCA)",
-        "Exchange": "Spangdahlem Exchange (AAFES / BX)"
+        "Commissary": "Spangdahlem AB Commissary (DeCA), Morning Circle, Building 575, 54529 Spangdahlem Air Base, Germany"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations/spangdahlem-ab",
+        "label": "Defense Commissary Agency (DeCA), Spangdahlem AB store page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=spangdahlem-ab/program-service=3",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Spangdahlem AB: contacts, commissary (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS to Germany has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."],
+        "intro": [
+          "An overseas PCS to Germany has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose on-base housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Handle SOFA, license, and vehicle", "text": "Get your USAFE driver's license, register or ship your vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA Spangdahlem/Bitburg schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at the 52nd Medical Group clinic and host-nation providers." }
+          {
+            "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose on-base housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Get your USAFE driver's license, register or ship your vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport.",
+            "title": "Handle SOFA, license, and vehicle"
+          },
+          {
+            "text": "Register with the DoDEA Spangdahlem/Bitburg schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at the 52nd Medical Group clinic and host-nation providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Licensed Family Child Care homes on and off base",
+        "Child Development Center": "The NAEYC-accredited CDC offers full-time care for children six weeks to five years; the CDC and School Age Program together serve children 6 weeks through 12 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Spangdahlem AB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program, Bldg. 151, Spangdahlem Germany 54529"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=spangdahlem-ab/program-service=12",
+        "label": "Military OneSource installation directory, contacts: School Liaison Program"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The U.S. Army Veterinary Corps runs the Spangdahlem Veterinary Treatment Facility on the base (Veterinary Clinic, Building 559), which can point you to local veterinarians, boarding and grooming. The Saber Pet Lodge, run by the Force Support Squadron, is the only military-affiliated kennel; to use it your pet's current vet records must be on file at the base VTF. Pet-friendly temporary lodging is extremely limited from June through August.",
+        "Germany is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Spangdahlem AB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/spangdahlem-ab/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Spangdahlem AB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=spangdahlem-ab/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+          "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: +49-6565-61-7133",
+        "School liaison": "School Liaison Program: 06-565-61-6942",
+        "Clinic or hospital": "52 FW Medical Clinic: 06-565-61-8333",
+        "Family support center": "Military and Family Readiness Center: +49-6565-61-6422"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=spangdahlem-ab/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Spangdahlem?", "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-base housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables." },
-        { "q": "Where do families live?", "a": "Either in on-base housing or on the German economy in the surrounding Eifel villages and the Bitburg area, using OHA." },
-        { "q": "What about schools?", "a": "Kids attend DoDEA schools in the Spangdahlem and Bitburg community, from elementary through high school." },
-        { "q": "Is it a good tour for travel?", "a": "Excellent. Trier, Luxembourg, and the Mosel wine region are close, and the rest of Europe is within easy reach by car or train." }
+        {
+          "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-base housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables.",
+          "q": "Do I get BAH at Spangdahlem?"
+        },
+        {
+          "a": "Either in on-base housing or on the German economy in the surrounding Eifel villages and the Bitburg area, using OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Kids attend DoDEA schools in the Spangdahlem and Bitburg community, from elementary through high school.",
+          "q": "What about schools?"
+        },
+        {
+          "a": "Excellent. Trier, Luxembourg, and the Mosel wine region are close, and the rest of Europe is within easy reach by car or train.",
+          "q": "Is it a good tour for travel?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Trier", "category": "Day trip", "blurb": "Germany's oldest city, with Roman ruins like the Porta Nigra, nearby.", "maps_query": "Porta Nigra, Trier Germany" },
-        { "name": "Mosel Wine Region", "category": "Outdoors", "blurb": "Steep riverside vineyards and wine villages along the Mosel.", "maps_query": "Mosel Valley, Germany" },
-        { "name": "Luxembourg City", "category": "Day trip", "blurb": "The historic capital of Luxembourg, a short drive west.", "maps_query": "Luxembourg City, Luxembourg" },
-        { "name": "Eifel National Park", "category": "Outdoors", "blurb": "Forests, lakes, and hiking across the volcanic Eifel region.", "maps_query": "Eifel National Park, Germany" }
-      ]
+        {
+          "name": "Trier",
+          "blurb": "Germany's oldest city, with Roman ruins like the Porta Nigra, nearby.",
+          "category": "Day trip",
+          "maps_query": "Porta Nigra, Trier Germany"
+        },
+        {
+          "name": "Mosel Wine Region",
+          "blurb": "Steep riverside vineyards and wine villages along the Mosel.",
+          "category": "Outdoors",
+          "maps_query": "Mosel Valley, Germany"
+        },
+        {
+          "name": "Luxembourg City",
+          "blurb": "The historic capital of Luxembourg, a short drive west.",
+          "category": "Day trip",
+          "maps_query": "Luxembourg City, Luxembourg"
+        },
+        {
+          "name": "Eifel National Park",
+          "blurb": "Forests, lakes, and hiking across the volcanic Eifel region.",
+          "category": "Outdoors",
+          "maps_query": "Eifel National Park, Germany"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

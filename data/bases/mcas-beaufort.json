@@ -13,7 +13,6 @@
     "lng": -80.722,
     "label": "Beaufort, SC"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,198 @@
         "Housing allowance area": "SC258"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort",
+        "label": "MilitaryINSTALLATIONS (Defense Department), MCAS Beaufort: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The directory lists the Visitor's Center and vehicle registration at Building 2077, 859 Geiger Blvd. The directory gives no visitor pass rules for MCAS Beaufort.",
+        "Newcomers arriving after working hours or on a weekend check in with the Air Station Officer of the Day in Building 601. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=11",
+        "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, MCAS Beaufort check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base housing at MCAS Beaufort is privatized (Public Private Venture): Hunt Military Communities runs Tri-Command housing for active-duty families, active-duty bachelors (roommates and geographic bachelors), DoD civilians and military retirees. The Tri-Command office is at 640 Laurel Bay Road.",
+        "To get on the waitlist you must complete BOTH the Military Housing Office application and Hunt's active-duty application. Apply in person at the Military Housing Office, Building 1140 on Geiger Boulevard (same parking lot as the mess hall), or send the application ahead by fax or email.",
+        "Pets in on-base housing must meet Marine Corps Order P11000.22, which restricts breeds. Single service members are placed in the barracks by their S-1 or staff duty officer. Temporary lodging is the Inns of the Corps, 1108 Delalio Ave."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/housing/housing",
+        "label": "Military OneSource installation directory, MCAS Beaufort housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MCAS Beaufort temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Hospital": "Naval Hospital Beaufort, 1 Pinckney Blvd (on Ribaut Road, about halfway between the air station and Parris Island): general medical and surgical care for active duty, retirees and family members",
+        "Clinic on base": "MCAS Beaufort Branch Health Clinic, for active-duty members, with a branch dental clinic for active duty",
+        "Specialty care": "Care the hospital does not offer is referred to another military hospital or to TRICARE network providers",
+        "TRICARE region": "East (tricare.mil lists South Carolina in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/health/health-care",
+        "label": "Military OneSource installation directory, health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "MCX - MCAS Beaufort, 1283 Geiger Boulevard",
+        "Commissary": "Commissary, Building 407, Wake Boulevard, MCRD Parris Island (the directory lists no commissary on the air station)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Registration": "Resource and Referral, Building 564, 205 S. Drayton St, keeps the enrollment registry and waiting lists",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Laurel Bay, Building 1623, 147 E. Althea St: ages 5 to 12, before and after school, school holidays and day camps",
+        "Child Development Center": "Building 1142, Geiger Blvd, MCAS Beaufort: nationally accredited, ages 6 weeks to 5 years, full-day care and hourly care for ages 3 to 5 (reserve hourly care up to 2 weeks ahead)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, MCAS Beaufort child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP": "Enrollment is mandatory for Marines with a family member who has special needs (MCO P1754A). The EFMP office is at Building 202, Room 211, 456 Blvd de France, MCRD Parris Island; it offers a family support group and newsletter",
+        "School liaison": "School Liaison, Building 601, 510 Headquarters Loop, MCAS Beaufort"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/housing/housing",
+        "label": "Military OneSource installation directory, MCAS Beaufort housing (EFMP)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets in on-base housing must meet Marine Corps Order P11000.22, which lists restricted breeds and what every pet needs before move-in; send pet forms through the housing office.",
+        "The nearest military veterinary clinic is at Building 517A, Alaska Street, MCRD Parris Island. The directory says it is short-staffed with no permanent veterinarian, offering prescription refills and limited technician appointments; for health certificates it points to the Fort Stewart or Joint Base Lindsey Graham veterinary clinics.",
+        "There is no pet boarding on MCAS Beaufort, and pets are not allowed in the base's temporary lodging facility; the Inns of the Corps has pet rooms only."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/moving/shipping-pets",
+        "label": "Military OneSource installation directory, MCAS Beaufort shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/mcas-beaufort/housing/temporary-housing",
+          "label": "Military OneSource installation directory, MCAS Beaufort temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 843-228-6000",
+        "School liaison": "School Liaison: 843-228-6128",
+        "Visitor center": "Visitor's Center / Vehicle Registration: 843-228-7750",
+        "Clinic or hospital": "Naval Hospital Beaufort: 843-228-5600",
+        "Family support center": "Marine and Family Services - Personal and Professional Development: 843-228-7353",
+        "ID card office (DEERS / RAPIDS)": "ID / CAC Card Processing: 843-228-7941"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=mcas-beaufort/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +228,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA SC258",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA SC258"
       }
     },
     {
@@ -67,16 +246,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "SC",
-        "city": "Beaufort"
+        "city": "Beaufort",
+        "state": "SC"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

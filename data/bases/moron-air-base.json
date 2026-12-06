@@ -13,10 +13,8 @@
     "lng": -5.616,
     "label": "Moron de la Frontera, near Seville, Spain"
   },
-  "coords_source": "approximate point on the installation, from public maps",
-  "guide_kind": "sourced",
-  "_note": "Written on 2026-11-21 by scripts/guides/write_missed_guides.py from the official pages named in each section. Not in the first installation list; added after the missed-bases check.",
   "last_full_review": "2026-11-21",
+  "_note": "Written on 2026-11-21 by scripts/guides/write_missed_guides.py from the official pages named in each section. Not in the first installation list; added after the missed-bases check.",
   "sections": [
     {
       "id": "quick_facts",
@@ -24,13 +22,13 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force (496th Air Base Squadron)",
+        "Medical": "Aid station for military members only",
         "Location": "Moron de la Frontera, Andalusia, Spain",
-        "Housing allowance": "OHA",
-        "Medical": "Aid station for military members only"
+        "Housing allowance": "OHA"
       },
       "source": {
-        "label": "Military OneSource, Moron AB",
-        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab"
+        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab",
+        "label": "Military OneSource, Moron AB"
       },
       "verified": "2026-11-21"
     },
@@ -42,8 +40,8 @@
         "Families rent in the Spanish community with OHA. The furnishings office lends furniture for 90 days until household goods arrive, and 220-volt appliances, wardrobes and kitchen cabinets for the whole tour."
       ],
       "source": {
-        "label": "Military OneSource, Moron AB housing",
-        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab/housing/housing"
+        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab/housing/housing",
+        "label": "Military OneSource, Moron AB housing"
       },
       "verified": "2026-11-21"
     },
@@ -56,8 +54,8 @@
         "Check your own figures with the official OHA calculator before you sign a lease."
       ],
       "source": {
-        "label": "Defense Travel Management Office, Overseas Housing Allowance",
-        "url": "https://www.travel.dod.mil/Allowances/Overseas-Housing-Allowance/"
+        "url": "https://www.travel.dod.mil/Allowances/Overseas-Housing-Allowance/",
+        "label": "Defense Travel Management Office, Overseas Housing Allowance"
       },
       "verified": "2026-11-21"
     },
@@ -69,8 +67,8 @@
         "The base DoDEA school is elementary/middle only and cannot currently support students with an IEP or other special needs. Families with high-school-age children should contact the School Liaison Program Manager before arrival to weigh the options."
       ],
       "source": {
-        "label": "Military OneSource, Moron AB",
-        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab"
+        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab",
+        "label": "Military OneSource, Moron AB"
       },
       "verified": "2026-11-21"
     },
@@ -82,10 +80,86 @@
         "There is no on-base hospital or pharmacy; the medical aid station supports military members only. Families use local providers who accept TRICARE Overseas, after getting an authorization letter. The base has an arrangement with Santa Angela de la Cruz Viamed Hospital in Seville, and Naval Station Rota's hospital sees families on a space-available basis."
       ],
       "source": {
-        "label": "Military OneSource, Moron AB health care",
-        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab/health/health-care"
+        "url": "https://installations.militaryonesource.mil/military-installation/moron-ab/health/health-care",
+        "label": "Military OneSource, Moron AB health care"
       },
       "verified": "2026-11-21"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "NEX Mart, Building 107 E Avenue, Moron AB",
+        "Commissary": "The directory lists no commissary card for Moron; it lists only the NEX Mart"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=moron-ab/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moron-ab/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Family support": "Military & Family Readiness Coordinator, Bldg 219, APO, AE 09604 (filed under EFMP family support)",
+        "School liaison": "School Liaison Office, Building 106 D Avenue, Moron AB"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=moron-ab/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=moron-ab/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The directory advises contacting the base veterinarian as soon as you know you are bringing a pet, and says AF Inn Hotel Frontera has limited pet-friendly rooms.",
+        "Spain is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+        "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/moron-ab",
+          "label": "Military OneSource installation directory, Moron AB in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Office: 011-34-955-84-8044",
+        "Clinic or hospital": "Medical Aid Station: 011-34-955-84-8069"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=moron-ab/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     }
-  ]
+  ],
+  "guide_kind": "sourced",
+  "coords_source": "approximate point on the installation, from public maps"
 }

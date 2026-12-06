@@ -13,7 +13,6 @@
     "lng": -74.0296,
     "label": "Brooklyn, NY"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,227 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 573 active duty.",
         "Branch": "U.S. Army",
         "Location": "Brooklyn, NY",
-        "Housing allowance area": "NY219",
-        "Size": "The official directory says it 573 active duty."
+        "Housing allowance area": "NY219"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Hamilton: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-hamilton",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Hamilton: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The Main Gate is on Fort Hamilton Parkway at 101st Street, Brooklyn. All incoming military and civilian personnel must first report to the Visitors Control Center on 101st Street and Sterling Drive, next to the main gate; the directory says everyone on the installation needs a visitor pass until they have access.",
+        "Without a car: take the R train to its last stop (95th Street) or the B37, B16 or X27 bus to Fourth Avenue and Shore Road, walk to 101st Street and one block to Fort Hamilton Parkway. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, Fort Hamilton check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-hamilton",
+          "label": "Military OneSource installation directory, Fort Hamilton in-depth overview (directions)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing on Fort Hamilton is privatized and run by Balfour Beatty Communities: historic homes on Colonel's Row, townhouses for officers and senior NCOs, and three- and four-bedroom apartments, with playgrounds, a fitness trail and parking. Balfour Beatty also runs the small Mitchell Complex in Nassau County, Long Island, used mostly by recruiters there.",
+        "The directory says the wait for the apartments is usually short, while townhouses can take several months. Advance applications are not accepted, but if you apply within 30 days of arrival your eligibility date goes back to the day you left your last duty station. Bring your orders, leave form, marriage and birth certificates and any termination of government quarters.",
+        "The Residential Communities Initiative office, 128 Wainwright Drive, helps with off-post rentals and landlord problems; off-post housing in New York City is very expensive. Temporary lodging is the Holiday Inn Express (IHG Army Hotel), 107 Schum Avenue, open 24 hours; the Navy Lodge at Fort Wadsworth, Staten Island, is an alternative."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/housing/government-housing",
+        "label": "Military OneSource installation directory, Fort Hamilton government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/housing/housing",
+          "label": "Military OneSource installation directory, Fort Hamilton housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Hamilton temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "On post": "No military clinic and no emergency room; the Veterans Administration hospital just outside the 7th Avenue gate has an emergency room",
+        "TRICARE region": "East (tricare.mil lists New York in the East Region)",
+        "Dental (active duty)": "The VA Hospital Dental Clinic next to Fort Hamilton is the main dental provider for active duty in the New York City area and Long Island; families are advised to join the TRICARE dental program",
+        "Nearest Army hospital": "Keller Army Hospital, West Point, about a 90-minute drive"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/health/health-care",
+        "label": "Military OneSource installation directory, Fort Hamilton health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Fort Hamilton Post Exchange, 123 Warren Avenue, Brooklyn, NY 11252",
+        "Shoppette": "200 Warren Ave, Brooklyn, NY 11252",
+        "Commissary": "Fort Hamilton Commissary (DeCA), 115 White Avenue, Brooklyn, NY 11252"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/fort-hamilton",
+          "label": "DeCA, Fort Hamilton commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Priority": "Active-duty single parents, then active-duty dual-military parents, then DoD civilians; contractors and retirees as space allows. Fees follow total family income",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care. The CDC has a waiting list, kept there.",
+        "School Age Services": "412 Sterling Drive: before and after school and all day during school breaks",
+        "Child Development Center": "Building 412, Sterling Drive: full-day, part-day, hourly (by reservation) and pre-kindergarten care for children 4 weeks to 5 years"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Fort Hamilton child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Child care": "The CDC can care for children with special needs, and respite care is available on the installation",
+        "School liaison": "School Liaison, 412 Sterling Drive, Room 111",
+        "EFMP enrollment": "The directory's enrollment card is at West Point: EFMP Enrollment, 600 Thayer Road, West Point, NY",
+        "EFMP family support": "EFMP Family Support, Army Community Service, Bldg. 114 White Avenue"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Fort Hamilton child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets in Balfour Beatty housing on post need a rabies vaccination every year; at most two pets are allowed, and the partner's pet policy restricts some breeds (ask the leasing office). Off post, dogs need a license from the county or borough.",
+        "There is no quarantine for cats and dogs coming to New York, but the rabies certificate must be less than a year old and at least 30 days old on arrival; a Lyme vaccine for dogs is encouraged. There is no veterinary clinic and no kennel on Fort Hamilton. The Holiday Inn Express on post takes up to two pets under 80 pounds per room, for a fee."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Fort Hamilton shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-hamilton/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Hamilton temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Residential Communities Initiative (RCI): 718-630-4785",
+        "School liaison": "School Liaison: 718-630-4805",
+        "Visitor center": "Visitors Control Center: 718-630-4848",
+        "Family support center": "Army Community Service (EFMP Family Support card): 718-630-4754",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Division DEERS/ID Section: 718-630-4557"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-hamilton/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +252,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA NY219",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA NY219"
       }
     },
     {
@@ -68,16 +270,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "NY",
-        "city": "Brooklyn"
+        "city": "Brooklyn",
+        "state": "NY"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -99.8387,
     "label": "Abilene, TX"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,220 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it active duty 4,436.",
         "Branch": "U.S. Air Force",
         "Location": "Abilene, TX",
-        "Housing allowance area": "TX270",
-        "Size": "The official directory says it active duty 4,436."
+        "Housing allowance area": "TX270"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Dyess AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/dyess-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Dyess AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The main gate is on Arnold Blvd: from U.S. Highway 277 or 83, take the S. 7th St. exit west to Arnold Blvd and turn south; the gate is on your right. The security guard at the front gate, the 24-hour arrival point, directs you to the Dyess Inn on 5th Street.",
+        "At the front gate, show your military ID card and identification for each family member or passenger. Anyone who needs a visitor's pass may be sent to the Visitors Control Center at the front gate (Building 9265, 1518 East Arnold Boulevard), where you may need your military ID, driver's license, a copy of your orders, vehicle registration and proof of insurance. After hours and on weekends, security forces at Arnold Gate issue visitor passes.",
+        "There is no shuttle or public transportation on base; if you take a taxi or ride service, make sure the driver has base access. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/dyess-afb",
+        "label": "Military OneSource installation directory, Dyess AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Dyess AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base housing is privatized: Dyess Family Homes, owned and managed by Balfour Beatty Communities, has 674 single and duplex homes in seven neighborhoods for accompanied active-duty members of every rank. Off base, about two miles from the Arnold Gate, Quail Hollow Apartments and Townhomes (406 units, Hunt Military Communities) serve accompanied and unaccompanied junior NCOs and company grade officers.",
+        "To get on the waiting list, give the Military Housing Office an Advance Application for Assignment to Housing (DD Form 1746) and a signed Sex Offender Disclosure Form (AF Form 4422); the directory says it now accepts your RIP in place of orders, with orders to follow. Include papers for an upcoming promotion or a new dependent so you are put on the right list.",
+        "The directory says demand for off-base rentals is very high, so get on apartment waiting lists a few months ahead; no housing areas near Dyess are off limits. Temporary lodging is the Dyess Inn, 225 5th St.: reserve as soon as you know you are coming (orders are not required); stays in its 16 temporary lodging facilities are limited to 30 days."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/housing/housing",
+        "label": "Military OneSource installation directory, Dyess AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Dyess AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "7th Medical Group Clinic, 697 Louisiana Drive: an outpatient clinic (no emergency room), the primary place of care for active-duty members and family members enrolled in TRICARE Prime",
+        "Dental": "Active-duty members only; family members use the TRICARE Dental Program (United Concordia)",
+        "Services": "Primary care (flight medicine, family health, pediatrics), pharmacy, laboratory and X-ray, public health, immunizations, a walk-in contraceptive clinic, mental health and optometry for active duty, and physical therapy for active duty at the fitness center",
+        "Emergencies": "Hendrick Medical Center's North and South campuses in Abilene have emergency rooms; active-duty members need authorization for urgent care downtown, other beneficiaries do not",
+        "TRICARE region": "West (tricare.mil lists Texas in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/health/health-care",
+        "label": "Military OneSource installation directory, Dyess AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "AAFES Base Exchange, Bldg 7339, 260 Commissary Road, Dyess AFB, TX 79607",
+        "Commissary": "Commissary, 250 Commissary Road, Dyess AFB, TX 79607"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Priority": "Dual-military and single-parent families get priority; there is a waiting list, so register early. Active duty, DoD civilians and contractors working for Dyess are eligible",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Program at the Youth Center, Bldg 11902, 232 Texas Drive: kindergarten to 12, before and after school, school breaks and full-day summer camps; Council on Accreditation accredited",
+        "Family Child Care": "A limited number of licensed providers on and off base, each setting its own rates",
+        "Child Development Center": "Dyess Child Development Center (Senator Kay Bailey Hutchison CDC), Bldg 8150, 201 Avenue D: NAEYC accredited, full-time care; register under that center's name on MilitaryChildCare.com so you are on the Dyess list"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Dyess AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg 7401, 217 5th Street",
+        "EFMP enrollment": "EFMP Medical (Enrollment), 7th Medical Group, Bldg 9201, Room 2B04, 697 Louisiana Drive",
+        "EFMP family support": "Military and Family Readiness Center, Building 7215, 382 Avenue D"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Base housing allows two pets (dogs, cats or ferrets) per household, and pets must be registered with Dyess Family Homes. The installation pet policy and Dyess Family Homes addendum prohibit pit bulls (American Staffordshire terriers, English bull terriers), Rottweilers, Dobermans, Akitas, Chows and wolf hybrids, or any mix of these, and exotic and farm animals. Quail Hollow also allows two pets, needs the owner's approval and a refundable deposit, and restricts more breeds, including mastiffs, Great Danes, Presa Canarios and Alaskan Malamutes.",
+        "Texas requires an annual rabies vaccination for dogs and cats; pets in Abilene city limits wear a city license, and both Abilene and Dyess enforce a leash law. The directory says the base has no veterinary office and no kennels, and the Dyess Inn has only a few pet rooms (dog or cat, two at most), so reserve early or arrange boarding in town."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/housing/housing",
+        "label": "Military OneSource installation directory, Dyess AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Dyess AFB shipping pets"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/dyess-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Dyess AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison: 325-696-4591",
+        "Visitor center": "Visitors Control Center, Front Gate: 325-696-2432",
+        "Clinic or hospital": "7th Medical Group Clinic: 325-696-4677",
+        "Family support center": "Military and Family Readiness Center: 325-696-5999",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Cards Card Processing: 325-696-4480"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=dyess-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +245,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA TX270",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA TX270"
       }
     },
     {
@@ -68,16 +263,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "TX",
-        "city": "Abilene"
+        "city": "Abilene",
+        "state": "TX"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,9 +4,15 @@
   "name": "Barksdale AFB",
   "short_name": "Barksdale",
   "branch": "U.S. Air Force",
-  "states": ["LA"],
+  "states": [
+    "LA"
+  ],
   "tagline": "Headquarters of Air Force Global Strike Command and home of the B-52, in northwest Louisiana.",
-  "coords": { "lat": 32.50, "lng": -93.66, "label": "Bossier City, LA" },
+  "coords": {
+    "lat": 32.5,
+    "lng": -93.66,
+    "label": "Bossier City, LA"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-06-25",
   "_note": "Air Force bomber base + major command HQ (Bossier City/Shreveport, NW LA; Central time). CONUS full template (BAH MHA LA117 Shreveport/Barksdale AFB; RentCast/SchoolDigger work). HQ Air Force Global Strike Command + 2nd Bomb Wing (B-52H Stratofortress). Medical: 2nd Medical Group clinic. Facts verified from official sources (barksdale.af.mil, 2 MDG/TRICARE, DeCA/AAFES, Wikipedia for corroborated headline facts). Louisiana moved to TRICARE West in 2024. Medium-confidence flags: base coords (approx), off-base ZIP 71111 (Bossier City).",
@@ -17,14 +23,27 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Air Force",
-        "Location": "Bossier City, LA (Shreveport-Bossier metro, northwest Louisiana)",
-        "Major command": "Headquarters, Air Force Global Strike Command",
-        "Major unit": "2nd Bomb Wing",
+        "Setting": "Affordable northwest Louisiana metro",
         "Aircraft": "B-52H Stratofortress",
-        "Setting": "Affordable northwest Louisiana metro"
+        "Location": "Bossier City, LA (Shreveport-Bossier metro, northwest Louisiana)",
+        "Major unit": "2nd Bomb Wing",
+        "Major command": "Headquarters, Air Force Global Strike Command"
       },
-      "source": { "label": "Barksdale AFB (official)", "url": "https://www.barksdale.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/barksdale-air-force-base",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: installation page (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/barksdale-air-force-base/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: education (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/barksdale-air-force-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: in-depth overview (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "mission",
@@ -34,7 +53,10 @@
         "Barksdale Air Force Base is the headquarters of Air Force Global Strike Command, which oversees the Air Force's bomber and intercontinental missile forces, and is home to the 2nd Bomb Wing flying the B-52H Stratofortress.",
         "In the Shreveport-Bossier metro of northwest Louisiana, the base pairs a strategic mission with an affordable, family-friendly cost of living."
       ],
-      "source": { "label": "Barksdale AFB (official)", "url": "https://www.barksdale.af.mil/" },
+      "source": {
+        "url": "https://www.barksdale.af.mil/",
+        "label": "Barksdale AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +64,34 @@
       "title": "Affordable Shreveport-Bossier Living",
       "type": "killer",
       "data": {
-        "subtitle": "The Shreveport-Bossier metro is affordable and convenient. The main choice is which side of the river fits your commute and schools, with on-base housing also available.",
         "intro": [
           "Northwest Louisiana's cost of living is low, so BAH stretches well, and the metro has a full range of amenities. On-base housing is available; many also live off base nearby.",
           "Where you live mostly comes down to commute and schools across Bossier City and Shreveport, with Bossier Parish closest to the gate."
         ],
+        "subtitle": "The Shreveport-Bossier metro is affordable and convenient. The main choice is which side of the river fits your commute and schools, with on-base housing also available.",
         "recommendations": [
-          { "who": "Closest to the gate", "advice": "Bossier City borders the base for the shortest commute, with Bossier Parish schools." },
-          { "who": "More options", "advice": "Shreveport, across the river, adds more housing and amenities a short drive away." },
-          { "who": "On-base option", "advice": "On-base housing is available and convenient; weigh it against the affordable local market." },
-          { "who": "Stretch your budget", "advice": "The metro is affordable, so BAH tends to go far and many families buy." }
+          {
+            "who": "Closest to the gate",
+            "advice": "Bossier City borders the base for the shortest commute, with Bossier Parish schools."
+          },
+          {
+            "who": "More options",
+            "advice": "Shreveport, across the river, adds more housing and amenities a short drive away."
+          },
+          {
+            "who": "On-base option",
+            "advice": "On-base housing is available and convenient; weigh it against the affordable local market."
+          },
+          {
+            "who": "Stretch your budget",
+            "advice": "The metro is affordable, so BAH tends to go far and many families buy."
+          }
         ]
       },
-      "source": { "label": "Barksdale AFB (official)", "url": "https://www.barksdale.af.mil/" },
+      "source": {
+        "url": "https://www.barksdale.af.mil/",
+        "label": "Barksdale AFB (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,11 +99,13 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Barksdale AFB site before you go."
+        "The welcome and visitors center contact is Welcome Center/Gates, 425 Lindbergh Avenue, Barksdale AFB, LA 71110 (318-456-5334)."
       ],
-      "source": { "label": "Barksdale AFB (official)", "url": "https://www.barksdale.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: contacts, welcome center (read 2026-12-03)"
+      },
+      "verified": "2026-12-03"
     },
     {
       "id": "housing",
@@ -76,8 +115,17 @@
         "Barksdale AFB has privatized on-base family housing across several neighborhoods.",
         "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
       ],
-      "source": { "label": "Barksdale AFB (official)", "url": "https://www.barksdale.af.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=8",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: contacts, housing office (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/barksdale-air-force-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: installation page (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "bah",
@@ -88,14 +136,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA LA117 (Shreveport/Barksdale AFB)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA LA117 (Shreveport/Barksdale AFB)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "71111", "label": "Bossier City, LA" }
+      "data": {
+        "zip": "71111",
+        "label": "Bossier City, LA"
+      }
     },
     {
       "id": "schools",
@@ -105,55 +159,82 @@
         "There is no DoDEA district here; children attend the local civilian public schools. Bossier Parish Schools serves the area nearest the base, with Caddo Parish (Shreveport) serving families across the river.",
         "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
       ],
-      "source": { "label": "Bossier Parish Schools (official)", "url": "https://www.bossierschools.org/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/barksdale-air-force-base/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: education (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/barksdale-air-force-base/education/overseas-schools",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: overseas schools (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "LA", "city": "Bossier City" }
+      "data": {
+        "city": "Bossier City",
+        "state": "LA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
-        "Clinic": "2nd Medical Group (Barksdale AFB Clinic)",
-        "Care": "Outpatient primary and some specialty care on base; inpatient, emergency, and complex care via the Shreveport-Bossier network",
-        "TRICARE region": "West (TriWest)"
+        "What to do": "Ask your sponsor or the installation where your family will get care, and check your TRICARE plan before you move."
       },
-      "source": { "label": "Barksdale AFB / 2nd Medical Group (TRICARE)", "url": "https://www.tricare.mil/mtf/Barksdale" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://barksdale.tricare.mil/",
+        "label": "Barksdale AFB, 2nd Medical Group (TRICARE clinic site at its new address, read 2026-11-23)"
+      }
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Barksdale AFB Commissary (DeCA)",
-        "Exchange": "Barksdale AFB Exchange (AAFES / BX)"
+        "Exchange": "Barksdale AFB Exchange (AAFES / BX)",
+        "Commissary": "Barksdale AFB Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/barksdale-air-force-base",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Barksdale Air Force Base: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the affordable Shreveport-Bossier market makes buying a real option for many families."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The affordable metro market fits your budget for a home you like.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the metro before committing.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The affordable metro market fits your budget for a home you like.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the affordable Shreveport-Bossier market makes buying a real option for many families."
         ],
         "bottom_line": "There is no universal right answer, but the affordable Shreveport-Bossier market makes buying worth a look for longer tours. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +243,189 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on Bossier City and Shreveport before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Louisiana vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining district (Bossier or Caddo Parish) early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the 2nd Medical Group clinic or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on Bossier City and Shreveport before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Louisiana vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining district (Bossier or Caddo Parish) early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the 2nd Medical Group clinic or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Ages": "The directory says the two centers each care for over 100 children, 6 weeks to 5 years of age",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center 1": "Child Development Center EAST, 424 Kenney Avenue, Barksdale AFB, LA 71110",
+        "Child Development Center 2": "Child Development Center WEST, 411 Fairchild Avenue, Barksdale AFB, LA 71110"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/barksdale-air-force-base/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care (read 2026-12-03)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison Program Manager, 801 Kenney Ave, Bldg. 4400, 2nd Floor, Ste 2101, Barksdale AFB, LA 71110",
+        "EFMP enrollment": "SNAIC - EFMP Medical, 243 Curtiss Road, Suite 100, Barksdale AFB, LA 71110",
+        "EFMP family support": "Military and Family Readiness Center - EFMP Family Support, 801 Kenny Ave., Suite 1400, Barksdale AFB, LA 71110"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-03)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Base residents must register their animals with veterinary services within 10 working days of arrival, and a household is limited to two animals. Base housing does not allow certain breeds; check with Barksdale Family Housing for the list.",
+        "Louisiana requires every pet to be registered (licensed) and vaccinated against rabies every year. The directory notes that Louisiana has the highest number of heartworm-positive animals in the country, so give heartworm prevention every month, all year.",
+        "There are no kennels on Barksdale AFB. The directory lists the Veterinary Treatment Facility at 480 Rickenbacker Road, Bldg 4125."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/barksdale-air-force-base/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets (read 2026-12-03)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-12-03)"
+        }
+      ],
+      "verified": "2026-12-03"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office (Military): 318-456-4791",
+        "School liaison": "School Liaison Program Manager: 318-456-4098",
+        "Visitor center": "Welcome Center/Gates: 318-456-5334",
+        "Family support center": "Military and Family Readiness Center: 318-456-8400",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight Customer Service Office: 318-456-3710"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=barksdale-air-force-base/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What is Barksdale known for?", "a": "It's the headquarters of Air Force Global Strike Command (which oversees the bomber and ICBM forces) and home to the 2nd Bomb Wing flying the B-52H Stratofortress." },
-        { "q": "Where do families live?", "a": "On-base housing is available; many live off base. Bossier City is closest; Shreveport across the river adds more options." },
-        { "q": "Is it affordable?", "a": "Yes. The Shreveport-Bossier metro is affordable, so BAH stretches well and many families buy." },
-        { "q": "What is the BAH area?", "a": "Barksdale is MHA LA117 (Shreveport/Barksdale AFB). Use the calculator above for your grade." }
+        {
+          "a": "It's the headquarters of Air Force Global Strike Command (which oversees the bomber and ICBM forces) and home to the 2nd Bomb Wing flying the B-52H Stratofortress.",
+          "q": "What is Barksdale known for?"
+        },
+        {
+          "a": "On-base housing is available; many live off base. Bossier City is closest; Shreveport across the river adds more options.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Yes. The Shreveport-Bossier metro is affordable, so BAH stretches well and many families buy.",
+          "q": "Is it affordable?"
+        },
+        {
+          "a": "Barksdale is MHA LA117 (Shreveport/Barksdale AFB). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Louisiana Boardwalk (Bossier City)", "category": "Food & shopping", "blurb": "A riverfront outlet, dining, and entertainment district.", "maps_query": "Louisiana Boardwalk, Bossier City LA" },
-        { "name": "Barksdale Global Power Museum", "category": "Museum", "blurb": "Bomber and air-power history at Barksdale (check current access).", "maps_query": "Barksdale Global Power Museum, LA" },
-        { "name": "Downtown Shreveport", "category": "In town", "blurb": "Riverfront casinos, dining, and the arts district across the river.", "maps_query": "Downtown Shreveport, LA" },
-        { "name": "Caddo Lake / Cypress swamps", "category": "Outdoors", "blurb": "Iconic cypress-and-Spanish-moss bayou scenery east of the metro.", "maps_query": "Caddo Lake, TX" }
-      ]
+        {
+          "name": "Louisiana Boardwalk (Bossier City)",
+          "blurb": "A riverfront outlet, dining, and entertainment district.",
+          "category": "Food & shopping",
+          "maps_query": "Louisiana Boardwalk, Bossier City LA"
+        },
+        {
+          "name": "Barksdale Global Power Museum",
+          "blurb": "Bomber and air-power history at Barksdale (check current access).",
+          "category": "Museum",
+          "maps_query": "Barksdale Global Power Museum, LA"
+        },
+        {
+          "name": "Downtown Shreveport",
+          "blurb": "Riverfront casinos, dining, and the arts district across the river.",
+          "category": "In town",
+          "maps_query": "Downtown Shreveport, LA"
+        },
+        {
+          "name": "Caddo Lake / Cypress swamps",
+          "blurb": "Iconic cypress-and-Spanish-moss bayou scenery east of the metro.",
+          "category": "Outdoors",
+          "maps_query": "Caddo Lake, TX"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

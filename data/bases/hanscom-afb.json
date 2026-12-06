@@ -13,7 +13,6 @@
     "lng": -71.2848,
     "label": "Hanscom AFB, MA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,228 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it serves 125,000 people in a seven-state region.",
         "Branch": "U.S. Air Force",
         "Location": "Hanscom AFB, MA",
-        "Housing allowance area": "MA377",
-        "Size": "The official directory says it serves 125,000 people in a seven-state region."
+        "Housing allowance area": "MA377"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/hanscom-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/hanscom-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Hanscom AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/hanscom-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Hanscom AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "From I-95/128, take Exit 49B (Route 4/225 toward Bedford), use the jughandle about half a mile ahead onto Hartwell Avenue, and follow it about a mile to the Ruiz Gate. The base also has the Sartain Gate (the back gate near the medical clinic).",
+        "Anyone without a DoD ID card must be sponsored onto the base, usually by a supervisor or sponsor. The Visitor's Center on Old Bedford Rd has instructions. The directory notes that the Ruiz Gate closes at night; check the base website for current gate hours. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/hanscom-afb",
+        "label": "Military OneSource installation directory, Hanscom AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at Hanscom is privatized: Hunt Military Communities runs Hanscom Family Housing (www.hanscomfamilyhousing.com, 101 Northbridge Rd.), and DoD civilians and retirees may apply. The Base Housing Office is in Building 1305, 3rd floor, 20 Schilling Cir.",
+        "The Housing Management Office runs the enlisted dorms: single rooms with a shared bath and kitchens, since there is no dining facility at Hanscom. Airmen E-1 to E-4 must live in the dorms unless their First Sergeant or Commander approves otherwise.",
+        "The directory warns that the Boston area is one of the most expensive in the country: off-base rentals and homes are limited and very expensive, base personnel live across six states (most in New Hampshire and Massachusetts), and it takes time to find housing in Bedford and nearby suburbs."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hanscom-afb/housing/housing",
+        "label": "Military OneSource installation directory, Hanscom AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/hanscom-afb",
+          "label": "Military OneSource installation directory, Hanscom AFB in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "66th Medical Squadron Clinic, Building 1900, 90 Vandenberg Drive: an outpatient clinic focused on primary care and preventive medicine, with NO emergency services",
+        "Dental": "Military personnel only",
+        "Services": "Primary care management for active and retired members and their families (TRICARE Prime), pediatrics, optometry, mental health, limited gynecology, radiology and flight medicine; almost all specialty care is referred to the local medical community",
+        "TRICARE region": "East (tricare.mil lists Massachusetts in the East Region)",
+        "Nearest emergency rooms": "Lahey Hospital and Medical Center, and Emerson Hospital"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hanscom-afb/health/health-care",
+        "label": "Military OneSource installation directory, Hanscom AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Base Exchange, Building 1709 B, 100 Eglin Street",
+        "Commissary": "Commissary-Hanscom AFB, Building 1709A, Griffiss Street (DoD ID card holders only; the directory notes there is no commissary at Natick)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Off base": "The directory warns that off-base child care is extremely expensive and hard to find; contact the CDC or Family Child Care before you move",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Child Care, Building 1999, 176 Marrett Street: before and after school care for children at base schools (children at off-base schools may attend if parents provide transport), and summer camp",
+        "Family Child Care": "Certified in-home providers offering full-time, part-time, drop-in, evening and weekend care",
+        "Child Development Center": "DoD certified and NAEYC accredited, ages 6 weeks to 5 years, with full-time care offered by waiting list priority and hourly care when space allows; the directory says it generally has a wait list, and DoD civilians have lower priority than active duty"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hanscom-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Hanscom AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/hanscom-afb",
+          "label": "Military OneSource installation directory, Hanscom AFB in-depth overview"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 1240, 10 Kirtland St.",
+        "EFMP enrollment": "SNIAC - EFMP Enrollment, Hanscom Clinic, Building 1900, 90 Vandenberg Drive",
+        "EFMP family support": "Military and Family Readiness Center, Building 1240, 10 Kirtland Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Hanscom AFB offers no pet boarding; local kennels get busy in summer, so reserve early. Pets do not need quarantine on arrival in the eastern United States.",
+        "The Veterinary Clinic is in Building 1216, 7 Kirtland St, and can answer questions about boarding in the community. The directory warns of ticks and mosquitoes in warm months."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/hanscom-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Hanscom AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/hanscom-afb",
+          "label": "Military OneSource installation directory, Hanscom AFB in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Base Housing Office: 781-225-6399",
+        "School liaison": "School Liaison: 781-225-1482",
+        "Visitor center": "Visitor/Welcome Center: 781-225-5605",
+        "Clinic or hospital": "66th Medical Squadron clinic: 781-225-6789",
+        "Family support center": "Military and Family Readiness Center: 781-225-2765",
+        "ID card office (DEERS / RAPIDS)": "ID Card/CAC Card Processing Section: 781-225-1320"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=hanscom-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +253,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA MA377",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MA377"
       }
     },
     {
@@ -68,16 +271,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "MA",
-        "city": "Hanscom AFB"
+        "city": "Hanscom AFB",
+        "state": "MA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

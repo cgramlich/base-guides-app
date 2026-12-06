@@ -13,7 +13,6 @@
     "lng": -77.4347,
     "label": "Richmond, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "VA301"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-richmond-recruiting-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-richmond-recruiting-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Richmond Recruiting Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,124 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Note": "These are the housing cards the directory lists for the battalion; the directory says there are many installations in the southeastern part of the battalion's area",
+        "Fort Lee": "Housing Services Office, 1401 Barfoot Avenue, Bldg 3400, Suite 101, Fort Lee, VA 23801",
+        "Fort Eustis": "Fort Eustis Family Homes - Army, 126 Madison Avenue, Fort Eustis, VA 23604"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-richmond-recruiting-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-richmond-recruiting-battalion",
+          "label": "Military OneSource installation directory, Richmond Recruiting Battalion in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Soldiers more than 50 miles from a military dental clinic use the TRICARE Active Duty Dental Program",
+        "TRICARE": "All recruiters must enroll in TRICARE Prime or TRICARE Prime Remote; family members may choose Prime, Prime Remote or Select. The Blacksburg, Lynchburg and Bridgeport recruiting companies are Prime Remote locations",
+        "TRICARE region": "East (the directory and tricare.mil list Virginia in the East Region)",
+        "When to change": "Update TRICARE and dental enrollment only after in-processing; you have 90 days from your address change to change your health plan"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-richmond-recruiting-battalion",
+        "label": "Military OneSource installation directory, Richmond Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchanges": "Ft. Gregg-Adams Exchange, Bldg. 1605, Fort Lee, VA; AAFES Post Exchange, Washington Blvd, Building 1386, Ft Eustis, VA",
+        "Commissaries": "Fort Lee Commissary, 400 Shop Rd, Bldg 1600; Fort Eustis Commissary, 1382 Victory Blvd, Building 1382"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-richmond-recruiting-battalion/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-richmond-recruiting-battalion/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Child care": "The directory says child care is not usually available except through civilian sources, and recommends Military OneSource and Child Care Aware of America; Army Child Care Fee Assistance helps offset civilian child care when on-base care is not an option",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Registration on post": "Child and Youth Parent Central Registration, Yorktown Drive, Bldg 10624"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-richmond-recruiting-battalion",
+        "label": "Military OneSource installation directory, Richmond Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-richmond-recruiting-battalion/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "Child and Youth Education Services - School Liaison Specialist, 650 Monroe Avenue, Building 650, Suite 126"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-richmond-recruiting-battalion/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers (school liaison card)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Fort Eustis Family Homes - Army: 757-369-8335",
+        "Family support center": "Soldier & Family Assistance Program Manager: 301-708-9202",
+        "ID card office (DEERS / RAPIDS)": "ID Cards and Defense Enrollment Eligibility Reporting System (DEERS): 804-734-7394"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-richmond-recruiting-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +165,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA VA301",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA VA301"
       }
     },
     {
@@ -67,16 +183,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Richmond"
+        "city": "Richmond",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

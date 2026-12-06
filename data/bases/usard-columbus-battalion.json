@@ -13,7 +13,6 @@
     "lng": -82.864,
     "label": "Columbus, OH"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "OH230"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-columbus-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-columbus-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Columbus Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,77 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Leased housing": "The directory says government family-leased housing may be available for those who qualify",
+        "Housing contact": "Facilities Manager, USARB Columbus, 401 North Yearling Road, Building 11, Section 10, Columbus, OH 43213"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-columbus-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-columbus-battalion",
+          "label": "Military OneSource installation directory, Columbus Recruiting Battalion in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Soldiers on Prime Remote use the United Concordia Active Duty Dental Program; families can buy the TRICARE Dental Program",
+        "TRICARE": "Most of the battalion is in TRICARE Prime Remote with a civilian primary care manager; soldiers assigned to Wright-Patterson Air Force Base are in TRICARE Prime there",
+        "TRICARE region": "East (tricare.mil lists Ohio in the East Region)",
+        "Nearest military treatment facility": "Wright-Patterson AFB"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-columbus-battalion",
+        "label": "Military OneSource installation directory, Columbus Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Nearest exchange": "Wright-Patterson AFB (the directory says so)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-columbus-battalion",
+        "label": "Military OneSource installation directory, Columbus Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Facilities Manager: 614-405-2925",
+        "Family support center": "Soldier and Family Assistance Program Manager: 614-405-8230"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-columbus-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +118,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OH230",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OH230"
       }
     },
     {
@@ -67,16 +136,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OH",
-        "city": "Columbus"
+        "city": "Columbus",
+        "state": "OH"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

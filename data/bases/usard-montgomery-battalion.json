@@ -13,7 +13,6 @@
     "lng": -86.3637,
     "label": "Maxwell AFB, AL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "AL005"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-montgomery-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-montgomery-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Montgomery Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,76 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or healthcare. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Housing office": "The directory's housing card is the Maxwell AFB Housing Office, 300 W Selfridge Street, Building 1036, Maxwell AFB, AL 36112"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-montgomery-battalion/program-service=8",
+        "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Base Exchange, 575 East Selfridge Street, Building 1090, Maxwell AFB",
+        "Commissaries": "Maxwell AFB Commissary, 335 South Kelly Street, Building 1085; Gunter Annex Commissary, 155 North Turner Blvd, Building 811"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-montgomery-battalion/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usard-montgomery-battalion/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Centers": "Maxwell AFB CDC, 302 Twining Street, Building 25; Gunter Annex CDC, 405 Computer Loop Road, Building 895"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-montgomery-battalion/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 334-953-5718",
+        "Family support center": "SFAPM: 334-551-3211",
+        "ID card office (DEERS / RAPIDS)": "Military Personnel Flight: 334-953-6487"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-montgomery-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +117,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA AL005",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA AL005"
       }
     },
     {
@@ -67,16 +135,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "AL",
-        "city": "Maxwell AFB"
+        "city": "Maxwell AFB",
+        "state": "AL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

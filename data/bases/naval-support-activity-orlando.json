@@ -13,7 +13,6 @@
     "lng": -81.1886,
     "label": "Orlando, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 120 active-duty military and 2,200 civil service.",
         "Branch": "U.S. Navy",
         "Location": "Orlando, FL",
-        "Housing allowance area": "FL062",
-        "Size": "The official directory says it 120 active-duty military and 2,200 civil service."
+        "Housing allowance area": "FL062"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-orlando"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-orlando",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Orlando: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-orlando",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Orlando: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,74 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "NSA Orlando has no bachelor officer or bachelor enlisted quarters on site, given its size, and the directory describes no family housing on the installation. Newly reporting personnel use hotels within about 15 miles until they find a home in the community."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-orlando/housing/temporary-housing",
+        "label": "Military OneSource installation directory, NSA Orlando temporary housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Care": "All medical and dental care is from local civilian providers through TRICARE Prime Remote",
+        "On base": "No inpatient medical facility on NSA Orlando, and none at any other military facility in the Orlando area",
+        "TRICARE region": "East (tricare.mil lists Florida in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-orlando",
+        "label": "Military OneSource installation directory, NSA Orlando in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange and commissary": "Orlando McCoy Annex NEX and commissary, Building 7151, 7151 Earhart Drive, near Orlando International Airport, about 20 miles southwest of the base"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-orlando/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-orlando",
+          "label": "Military OneSource installation directory, NSA Orlando in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "ID card office (DEERS / RAPIDS)": "ID / CAC Card Processing, 12217 Science Drive: 407-380-4315"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-orlando/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +122,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL062",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL062"
       }
     },
     {
@@ -68,16 +140,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Orlando"
+        "city": "Orlando",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -1,0 +1,91 @@
+{
+  "slug": "orchard-combat-training-center",
+  "schema_version": "0.1",
+  "name": "Camp Orchard (Orchard Combat Training Center)",
+  "short_name": "Camp Orchard",
+  "branch": "National Guard",
+  "states": [
+    "ID"
+  ],
+  "tagline": "The Idaho National Guard's 173,000-acre training area south of Boise. A short guide that points to our 124 FW guide for Boise.",
+  "coords": {
+    "lat": 43.2374,
+    "lng": -116.1208,
+    "label": "Ada County, ID"
+  },
+  "last_full_review": "2026-11-23",
+  "_note": "Short guide written on 2026-11-23 by scripts/guides/write_short_guides.py (Chris, decision card 2026-11-23 \"Short guides for all three\").",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Name": "The Idaho Military Division now calls it Camp Orchard. Older official pages call it the Orchard Combat Training Center.",
+        "Size": "173,000 acres",
+        "Where": "18 miles south of Boise, inside the Morley Nelson Snake River Birds of Prey National Conservation Area (public land of the Bureau of Land Management)",
+        "Used by": "The Idaho National Guard and the Army Reserve, since 1953",
+        "What it is for": "Training for Armor and Stryker brigade combat teams and other units: firing ranges, about 89,500 acres of maneuver area, three drop zones and a railhead"
+      },
+      "source": {
+        "url": "https://www.imd.idaho.gov/camp-orchard/",
+        "label": "Idaho Military Division, Camp Orchard (page updated 2026-08-19, read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
+    },
+    {
+      "id": "barracks",
+      "title": "Where training units stay",
+      "type": "prose",
+      "data": [
+        "The Camp Orchard page says its Organizational Readiness Training Center gives units that come to train office and barracks space, and that its dining facility seats up to 330 people.",
+        "No official page we read says that families live here, so this page has no housing allowance (BAH), housing or school sections."
+      ],
+      "source": {
+        "url": "https://www.imd.idaho.gov/camp-orchard/",
+        "label": "Idaho Military Division, Camp Orchard (page updated 2026-08-19, read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
+    },
+    {
+      "id": "gowen_field",
+      "title": "Classroom training at Gowen Field",
+      "type": "prose",
+      "data": [
+        "The Idaho Military Division's page on the 204th Regional Training Institute says soldiers take classroom instruction at Gowen Field in Boise before they move out to the Orchard Combat Training Center for field training.",
+        "That page, updated in 2022, gives the center's size as 143,000 acres, and so does the Defense Department's Base Structure Report of 2014. The Camp Orchard page, updated in August 2026, says 173,000 acres. This guide uses the newer figure."
+      ],
+      "source": {
+        "url": "https://www.imd.idaho.gov/rti-facilities-at-gowen-field/",
+        "label": "Idaho Military Division, RTI facilities at Gowen Field (page updated 2022-08-16, read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
+    },
+    {
+      "id": "bsr_listing",
+      "title": "In the Defense Department's list (2014)",
+      "type": "facts",
+      "data": {
+        "Size": "143,000 acres",
+        "Buildings": "96, of which 72 are owned by the state",
+        "Data date": "30 September 2014 (Base Structure Report, Fiscal Year 2015 Baseline). The figures may have changed since.",
+        "Listed as": "Orchard Range TS Boise, Army Guard"
+      },
+      "source": {
+        "url": "https://webarchive.library.unt.edu/web/20170214183754id_/http://www.acq.osd.mil/eie/Downloads/BSI/Base%20Structure%20Report%20FY15.pdf",
+        "label": "DoD Base Structure Report, Fiscal Year 2015 Baseline, data as of 30 September 2014 (copy archived by UNT Libraries; the original acq.osd.mil address no longer answers)"
+      },
+      "verified": "2026-11-23"
+    }
+  ],
+  "_left_out": {
+    "ranges_detail": "The Camp Orchard page lists many range types and impact areas; only the summary is kept.",
+    "gowen_field_guide": "No official page read (the 124th Fighter Wing site answers 403) says the 124th is at Gowen Field, so the pointer names the 124 FW guide as our Boise guide, not as the Gowen Field guide."
+  },
+  "points_to": {
+    "slug": "124fw",
+    "reason": "The Idaho Military Division says Camp Orchard is 18 miles south of Boise. Our guide for the Boise area is the 124 FW guide (the Air National Guard wing at a Boise address in the Defense Department's directory)."
+  },
+  "guide_kind": "short",
+  "coords_source": "approximate point (centre of the training center outline), from public maps (OpenStreetMap, read 2026-11-23); not a survey point"
+}

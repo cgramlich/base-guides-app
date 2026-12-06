@@ -13,7 +13,6 @@
     "lng": -117.6484,
     "label": "Fairchild AFB, WA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,238 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it active duty 3,200; guard 930.",
         "Branch": "U.S. Air Force",
         "Location": "Fairchild AFB, WA",
-        "Housing allowance area": "WA310",
-        "Size": "The official directory says it active duty 3,200; guard 930."
+        "Housing allowance area": "WA310"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fairchild AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fairchild-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fairchild AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Fairchild AFB is 12 miles west of Spokane on Highway 2, about 3 miles past Airway Heights on the left (from I-90, take exit 277, or 277B heading east). The directory lists the Visitor Control Center at Bldg 4203, 302 E. Arnold St.; Spokane Transit bus Route 61 stops at the Visitor Center at the front gate. There is no government-funded transportation on base.",
+        "The directory gives no visitor pass rules. Both lodging front desks (the Fairchild Inn, 300 N. Short Street, and the Survival Inn for Survival School students) are open 24 hours. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/fairchild-afb",
+        "label": "Military OneSource installation directory, Fairchild AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Fairchild AFB check-in procedures"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing at Fairchild is privatized and managed by Balfour Beatty Communities, which handles applications (www.fairchildafbhomes.com; office in Bldg 2190, 210 E. Bong Street).",
+        "Enlisted members E-1 to E-4 with up to three years of service must live in the dormitories; contact Dormitory Management (Bldg 2262, 6 West Bong St.) as soon as you have orders. Before you look for off-base housing you must check with the Housing Referral Office (Bldg 2190, 210 E. Bong Street); the directory warns that Spokane rentals are nearly full.",
+        "Temporary lodging is the Fairchild Inn: book as soon as you have your assignment. Members on PCS orders may stay up to 30 days; ask the lodging manager if you need longer."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/housing/housing",
+        "label": "Military OneSource installation directory, Fairchild AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=42",
+          "label": "Military OneSource installation directory, contacts: Barracks/Single Service Member Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Fairchild AFB check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fairchild AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "92nd Medical Group, Bldg 9000, 701 Hospital Loop: no emergency room and no urgent care",
+        "Services": "Primary care (warfighter clinic, flight medicine, family practice, pediatrics), women's health, optometry, immunizations, laboratory, radiology, pharmacy and a health and wellness center; physical therapy and mental health for active duty only",
+        "Emergencies": "The nearest emergency rooms are Sacred Heart Medical Center and Deaconess Medical Center; active-duty members need authorization for urgent care off base",
+        "Who is seen": "Active-duty members and families enrolled in TRICARE Prime first, then retirees and families in TRICARE Prime; TRICARE Select patients only when space is available",
+        "TRICARE region": "West (the directory and tricare.mil both put Fairchild / Washington in the West Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/health/health-care",
+        "label": "Military OneSource installation directory, Fairchild AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Base Exchange, Bldg 2465, 101 Spaatz Road, Fairchild AFB, WA 99011",
+        "Shoppette": "Shoppette, Bldg 2383, 300 North Sac Blvd.",
+        "Commissary": "Commissary, 105 W. Spaatz Rd., Fairchild AFB, WA 99011"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Who may use it": "Active duty, DoD civilians, reservists and guard members on duty, retirees and DoD contractors; there may be a waiting list",
+        "School Age Care": "School Age Care, Bldg 2310, 200 W. Castle Street",
+        "Family Child Care": "Licensed in-home providers for infants through school age, including evening, weekend, swing and midnight shifts; the Family Child Care Office also arranges free Extended Duty Care, deployment care and Military Spouse Appointment Child Care for those who qualify",
+        "Child Development Center": "The base's one CDC, Bldg 2500, 201 East Fairchild Highway: ages 6 weeks through preschool, nationally accredited; children with special needs may enroll"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Fairchild AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg 2040, 7 W Arnold",
+        "EFMP enrollment": "SNIAC - EFMP Enrollment Clinic, Bldg 9000, 701 Hospital Loop",
+        "EFMP family support": "Military and Family Readiness Center, Bldg. 2365, 4 W. Castle Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=16",
+          "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets kept on base must be registered with the Fairchild Veterinary Treatment Facility within 3 days of moving into housing (free). The base commander requires every pet living on base to have a microchip (within 30 days, if it has none) and a current rabies vaccination. Follow Balfour Beatty's housing rules for pets; on base, pets must be leashed or under control outdoors except in fenced yards.",
+        "Off base, cat and dog licensing is mandatory throughout Spokane County within 30 days, and Washington holds dog owners strictly liable for bites. There is no quarantine for Washington unless you come from overseas.",
+        "The Veterinary Clinic is at Bldg 2424, 402 North Vet Road, and issues health certificates for domestic and international travel. The Fairchild Inn allows dogs and cats in specific TLF units with current rabies records; other pets, or more than two, need lodging management's approval."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Fairchild AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fairchild-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fairchild AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office - General and Off Base Referral: 509-247-3241",
+        "School liaison": "School Liaison: 509-247-2559",
+        "Visitor center": "Visitor Control Center: 509-247-5495",
+        "Clinic or hospital": "Clinic: 509-247-2361",
+        "Family support center": "Military and Family Readiness Center: 509-247-2246",
+        "ID card office (DEERS / RAPIDS)": "MPF Customer Service: 509-247-9292"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fairchild-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +263,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA WA310",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA WA310"
       }
     },
     {
@@ -68,16 +281,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "WA",
-        "city": "Fairchild AFB"
+        "city": "Fairchild AFB",
+        "state": "WA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

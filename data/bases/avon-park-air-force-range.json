@@ -1,0 +1,73 @@
+{
+  "slug": "avon-park-air-force-range",
+  "schema_version": "0.1",
+  "name": "Avon Park Air Force Range",
+  "short_name": "Avon Park AFR",
+  "branch": "U.S. Air Force",
+  "states": [
+    "FL"
+  ],
+  "tagline": "The largest air-to-ground training range east of the Mississippi, in Highlands County, Florida, run by a Moody AFB squadron. A short guide that points to our Moody AFB guide.",
+  "coords": {
+    "lat": 27.6457,
+    "lng": -81.2663,
+    "label": "Highlands County, FL"
+  },
+  "last_full_review": "2026-11-23",
+  "_note": "Short guide written on 2026-11-23 by scripts/guides/write_short_guides.py (Chris, decision card 2026-11-23 \"Short guides for all three\").",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Run by": "598th Range Squadron, listed among the units of Moody Air Force Base, Georgia",
+        "Airfield": "A fully operational runway for uncontrolled airfield operations, under restricted and Military Operating Area airspace",
+        "What it is": "The largest air-to-ground training range east of the Mississippi River",
+        "Outdoor recreation": "A hunting, fishing and camping program for \"DoW personnel and the public\""
+      },
+      "source": {
+        "url": "https://www.moody.af.mil/About-Us/Units/Avon-Park-598th-Range-Squadron/",
+        "label": "Moody AFB, Avon Park (598th Range Squadron) unit page (moody.af.mil, read through Firecrawl on 2026-11-23)"
+      },
+      "verified": "2026-11-23"
+    },
+    {
+      "id": "range_size",
+      "title": "Size",
+      "type": "facts",
+      "data": {
+        "Size": "100,929 acres, all owned by the federal government",
+        "Buildings": "7",
+        "Data date": "30 September 2014 (Base Structure Report, Fiscal Year 2015 Baseline). The figures may have changed since.",
+        "Listed as": "Avon Park AF Range, Air Force Active",
+        "Nearest city": "Avon Park, Florida"
+      },
+      "source": {
+        "url": "https://webarchive.library.unt.edu/web/20170214183754id_/http://www.acq.osd.mil/eie/Downloads/BSI/Base%20Structure%20Report%20FY15.pdf",
+        "label": "DoD Base Structure Report, Fiscal Year 2015 Baseline, data as of 30 September 2014 (copy archived by UNT Libraries; the original acq.osd.mil address no longer answers)"
+      },
+      "verified": "2026-11-23"
+    },
+    {
+      "id": "about_this_guide",
+      "title": "What this short guide covers",
+      "type": "prose",
+      "data": [
+        "The unit page above is the only official page about the range that we could read. Moody's other pages refused automated readers (403) when we checked on 2026-11-23.",
+        "No official page we read says that families live here, so this page has no housing allowance (BAH), housing or school sections."
+      ],
+      "verified": "2026-11-23"
+    }
+  ],
+  "_left_out": {
+    "moody_pages": "moody.af.mil answers 403 to this environment; only the unit page was read (through Firecrawl, by the lead).",
+    "arbuckle_airfield": "The Base Structure Report also lists Arbuckle Airfield near Avon Park; no page read says it is part of the range, so it is left out."
+  },
+  "points_to": {
+    "slug": "moody-afb",
+    "reason": "Moody Air Force Base lists the 598th Range Squadron, which manages the range, among its units. Moody is in south Georgia, about 260 miles from the range in a straight line, so the Moody guide's housing allowance, towns and schools are for the area around Moody, not for the range."
+  },
+  "guide_kind": "short",
+  "coords_source": "approximate point (centre of the range outline), from public maps (OpenStreetMap, read 2026-11-23); not a survey point"
+}

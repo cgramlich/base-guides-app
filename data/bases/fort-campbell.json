@@ -4,9 +4,16 @@
   "name": "Fort Campbell",
   "short_name": "Campbell",
   "branch": "U.S. Army",
-  "states": ["KY", "TN"],
+  "states": [
+    "KY",
+    "TN"
+  ],
   "tagline": "Home of the 101st Airborne Division (Air Assault), 5th Special Forces Group, and 160th SOAR.",
-  "coords": { "lat": 36.5298, "lng": -87.3595, "label": "Clarksville, TN (off-post hub)" },
+  "coords": {
+    "lat": 36.5298,
+    "lng": -87.3595,
+    "label": "Clarksville, TN (off-post hub)"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-11-10",
   "_note": "Killer-content (two-state decision) is drafted/real. Other sections populated from authoritative sources with per-section source + verified date; volatile data (gate hours) links to the official page instead of stating values. Rechecked 2026-11-10: housing is a Centinel community managed by WinnResidential (phone (931) 431-2693); gate hours as of March 16, 2026; two-state table says Kentucky exempts active-duty pay; Zillow September 2026 values; school ratings 2024-25 (TN) and 2025-26 (KY); TRICARE East label not re-verified. Active-duty population left out (not found on an official fact sheet).",
@@ -17,14 +24,20 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Kentucky / Tennessee state line",
-        "Nearest city": "Clarksville, TN",
-        "Acreage": "~106,700 acres",
-        "Known as": "Home of the Screaming Eagles",
-        "Major units": "101st Airborne (Air Assault), 5th SFG, 160th SOAR"
+        "Location": "Fort Campbell is located within portions of four counties: Montgomery County and Stewart County in Tennessee and Christian County and Trigg County in Kentucky",
+        "Directory address": "1501 William C Lee Rd., Fort Campbell KY 42223"
       },
-      "source": { "label": "Fort Campbell history (official)", "url": "https://home.army.mil/campbell/units/history" },
-      "verified": "2026-06-23"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-campbell",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: installation page (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-campbell",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: in-depth overview (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "mission",
@@ -33,38 +46,171 @@
       "data": [
         "Fort Campbell straddles the Kentucky-Tennessee border and is one of the Army's premier power-projection platforms, home to the 101st Airborne Division (Air Assault).",
         "It also hosts significant special-operations forces, including the 5th Special Forces Group and the 160th Special Operations Aviation Regiment (SOAR)."
-      ]
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-campbell",
+        "label": "MilitaryINSTALLATIONS (Military OneSource), Fort Campbell overview (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
     },
     {
       "id": "two_state_decision",
       "title": "Tennessee or Kentucky? The Two-State Decision",
       "type": "killer",
       "data": {
-        "subtitle": "Neither state taxes active-duty pay, so the side of the line you choose matters for a spouse's paycheck, property, sales and car taxes, schools and home prices.",
         "intro": [
           "Fort Campbell sits on the Kentucky-Tennessee state line. The post office address is in Kentucky, while the largest off-post community, Clarksville, is in Tennessee. That geography forces a decision other military families never have to make: which state to live in.",
           "Kentucky does not tax active-duty military pay, even for Kentucky residents, and Tennessee has no tax on earned income, so the income tax question is only about a spouse's wages and other non-military income. Kentucky's 2026 rate is 3.5%, but a spouse who is in Kentucky only to be with the service member and keeps a legal residence in another state isn't taxed by Kentucky either. The bigger differences are property, sales and car taxes, schools and home prices."
         ],
         "table": {
-          "cols": ["Factor", "Tennessee (Clarksville)", "Kentucky (Hopkinsville / Oak Grove)", "Edge"],
+          "cols": [
+            "Factor",
+            "Tennessee (Clarksville)",
+            "Kentucky (Hopkinsville / Oak Grove)",
+            "Edge"
+          ],
           "rows": [
-            ["Tax on active-duty pay", "None", "None (Kentucky exempts it)", "Even"],
-            ["Sales tax", "9.5%; groceries 6.5%", "6%, no local tax", "KY"],
-            ["Property tax (share of value)", "About 0.78% in Clarksville (2026)", "About 0.92% Hopkinsville, 0.95% Oak Grove (2025)", "TN"],
-            ["Annual vehicle tax", "$74 wheel tax; one vehicle a year exempt for nonresident active duty", "About $1.18 to $1.58 per $100 of value (2026); exempt if you are in Kentucky on orders and your LES shows another state. For a spouse's vehicle, ask the county PVA", "Depends"],
-            ["Typical home value (Zillow, Oct 2026)", "About $317,000", "About $187,000 Hopkinsville; $206,000 Oak Grove", "KY"],
-            ["Tax on a spouse's wages", "None", "3.5% unless the spouse is there only on the member's orders and keeps a legal residence elsewhere", "TN"],
-            ["Public schools", "CMCSS: 'Advancing' district; over 70% of schools A or B (2024-25)", "Christian County: 'Yellow', the middle of five levels (2025-26)", "Compare"],
-            ["Drive to Blanchfield hospital (no traffic)", "About 20 min from Clarksville", "Under 10 min from Oak Grove; about 30 from Hopkinsville (map estimates, no gate wait)", "KY"]
+            [
+              "Tax on active-duty pay",
+              "None",
+              "None (Kentucky exempts it)",
+              "Even"
+            ],
+            [
+              "Sales tax",
+              "9.5% (7% state plus 2.5% local); food: 4% state rate plus the 2.5% local rate",
+              "6%, no local tax",
+              "KY"
+            ],
+            [
+              "Property tax (share of value)",
+              "About 0.78% in Clarksville (2026)",
+              "About 0.92% Hopkinsville, 0.95% Oak Grove (2025)",
+              "TN"
+            ],
+            [
+              "Annual vehicle tax",
+              "$74 wheel tax; one vehicle a year exempt for nonresident active duty",
+              "About $1.18 to $1.58 per $100 of value (2026); exempt if you are in Kentucky on orders and your LES shows another state. For a spouse's vehicle, ask the county PVA",
+              "Depends"
+            ],
+            [
+              "Typical home value (Zillow, Oct 2026)",
+              "About $317,000",
+              "About $187,000 Hopkinsville; $206,000 Oak Grove",
+              "KY"
+            ],
+            [
+              "Tax on a spouse's wages",
+              "None",
+              "3.5% unless the spouse is there only on the member's orders and keeps a legal residence elsewhere",
+              "TN"
+            ],
+            [
+              "Public schools",
+              "Clarksville-Montgomery County School System: rated Advancing on the state's 2024-25 report card; look up each school's letter grade there",
+              "Christian County: 'Yellow', the middle of five levels (2025-26)",
+              "Compare"
+            ],
+            [
+              "Drive to Blanchfield hospital (no traffic)",
+              "About 20 min from Clarksville",
+              "Under 10 min from Oak Grove; about 30 from Hopkinsville (map estimates, no gate wait)",
+              "KY"
+            ]
           ]
         },
+        "subtitle": "Neither state taxes active-duty pay, so the side of the line you choose matters for a spouse's paycheck, property, sales and car taxes, schools and home prices.",
         "recommendations": [
-          { "who": "Buyers with school-age kids", "advice": "Look up the zoned schools for each address. In Clarksville, Sango Elementary and Rossview High earned an A in Tennessee's 2024-25 grades; Christian County's schools rated Yellow, the middle of Kentucky's five levels, in 2025-26." },
-          { "who": "Buyers prioritizing dollar-for-dollar home value", "advice": "Look hard at Hopkinsville: its typical home value (about $187,000) is about $130,000 below Clarksville's (about $317,000), though property tax is a higher share of value (about 0.92% inside the city)." },
-          { "who": "Shortest commute / small-town feel", "advice": "Oak Grove: next to the post, and under 10 minutes from Blanchfield by a map estimate with no traffic and no wait at the gate." },
-          { "who": "Renters with kids in school", "advice": "Choose by the zoned school and your spouse's job. Renters skip property tax, so what remains is sales tax (9.5% in Montgomery County, 6% in Kentucky) and Kentucky's 3.5% tax on a spouse's wages unless the spouse keeps a legal residence elsewhere." }
+          {
+            "who": "Buyers with school-age kids",
+            "advice": "Look up the zoned schools for each address on each state's report card. Christian County's schools rated Yellow, the middle of Kentucky's five levels, in 2025-26; check each Clarksville school's letter grade on Tennessee's report card."
+          },
+          {
+            "who": "Buyers prioritizing dollar-for-dollar home value",
+            "advice": "Look hard at Hopkinsville: its typical home value (about $187,000) is about $130,000 below Clarksville's (about $317,000), though property tax is a higher share of value (about 0.92% inside the city)."
+          },
+          {
+            "who": "Shortest commute / small-town feel",
+            "advice": "Oak Grove: next to the post, and under 10 minutes from Blanchfield by a map estimate with no traffic and no wait at the gate."
+          },
+          {
+            "who": "Renters with kids in school",
+            "advice": "Choose by the zoned school and your spouse's job. Renters skip property tax, so what remains is sales tax (9.5% in Montgomery County, 6% in Kentucky) and Kentucky's 3.5% tax on a spouse's wages unless the spouse keeps a legal residence elsewhere."
+          }
         ]
-      }
+      },
+      "source": {
+        "url": "https://revenue.ky.gov/Individual/Pages/Military-Exemptions.aspx",
+        "label": "Kentucky Department of Revenue, Military Exemptions: active duty pay is not taxed (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://apps.legislature.ky.gov/record/25rs/hb1.html",
+          "label": "Kentucky General Assembly, 2025 House Bill 1: income tax rate 3.5 percent from 2026 (read 2026-11-24)"
+        },
+        {
+          "url": "https://revenue.ky.gov/Individual/Pages/Military-Tax-Issues.aspx",
+          "label": "Kentucky Department of Revenue, Military Tax Issues: military spouses (read 2026-11-24)"
+        },
+        {
+          "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+          "label": "Kentucky Department of Revenue, Sales and Use Tax: 6 percent, no local tax (read 2026-11-24)"
+        },
+        {
+          "url": "https://revenue.ky.gov/Property/Motor-Vehicles/Pages/Motor-Vehicle-Property-Tax.aspx",
+          "label": "Kentucky Department of Revenue, Motor Vehicle Property Tax: service members on orders (read 2026-11-24)"
+        },
+        {
+          "url": "https://revenue.ky.gov/News/Publications/Motor%20Vehicle%20Tax%20Rate%20Books/2026%20MOTAX%20Rate%20Book.pdf",
+          "label": "Kentucky Department of Revenue, 2026 Motor Vehicle Property Tax Rates, Christian County: state 45 cents plus local rates, summed by us (read 2026-11-24)"
+        },
+        {
+          "url": "https://revenue.ky.gov/News/Publications/Property%20Tax%20Rate%20Books/2025%20Property%20Tax%20Rate%20Book.pdf",
+          "label": "Kentucky Department of Revenue, 2025 Property Tax Rate Book, Christian County: rates summed by us; no 2026 book is published (read 2026-11-24)"
+        },
+        {
+          "url": "https://montgomerytn.gov/account-budget/tax-rates",
+          "label": "Montgomery County, Tennessee, Tax Rates: local sales tax, total rate, wheel tax (read 2026-11-24)"
+        },
+        {
+          "url": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/single-article-special-tax-rates.html",
+          "label": "Tennessee Department of Revenue, special tax rates: food and food ingredients 4.0 percent (read 2026-11-24)"
+        },
+        {
+          "url": "https://montgomerytn.gov/clerk/military",
+          "label": "Montgomery County Clerk, Military Personnel: wheel tax and the yearly exemption (read 2026-11-24)"
+        },
+        {
+          "url": "https://montgomerytn.gov/assessor/property-tax-and-proration-calculators",
+          "label": "Montgomery County Assessor: 2026 county and city rates, 25 percent residential assessment; the share of value is our sum (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-campbell",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: in-depth overview, the state line, the post office, Clarksville, no Tennessee income tax (read 2026-11-24)"
+        },
+        {
+          "url": "https://www.zillow.com/research/data/",
+          "label": "Zillow Research, home value index, October 2026, as loaded in our database (read 2026-11-24)"
+        },
+        {
+          "url": "https://tdepublicschools.ondemand.sas.com/district/00630",
+          "label": "Tennessee Department of Education, State Report Card, Montgomery County (2024-25): district designation Advancing (read 2026-11-25)"
+        },
+        {
+          "url": "https://reportcard.kyschools.us/kysrc?organization=20252026:115:115000",
+          "label": "Kentucky School Report Card, Christian County, 2025-26 (read 2026-11-20)"
+        },
+        {
+          "url": "https://www.education.ky.gov/AA/Acct/Documents/Accountability_at_a_Glance.pdf",
+          "label": "Kentucky Department of Education, Accountability at a Glance: the five levels (read 2026-11-20)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/",
+          "label": "Drive times: routing estimate on OpenStreetMap data, no traffic and no gate wait, as in the app guide (read 2026-11-10)"
+        }
+      ],
+      "verified": "2026-11-10"
     },
     {
       "id": "gates",
@@ -75,7 +221,10 @@
         "Visitors without a DoD ID need a pass from the Visitor Control Center at Gate 7 (Building 7199, 7199 Glider Road; open 24 hours; 270-956-4488); Fort Campbell's visitor page (last updated October 2025) lists the Gate 4 visitor center as temporarily closed. Everyone needs a REAL ID or another approved federal ID, and drivers need their license, registration and proof of insurance. Passes can be requested up to 10 days ahead at pass.aie.army.mil and last up to 90 days.",
         "IMPORTANT: gate hours change often. Always confirm which gates are open and their current hours on the official garrison page before you travel."
       ],
-      "source": { "label": "Fort Campbell gate hours (official, March 16, 2026)", "url": "https://home.army.mil/campbell/gate-hours" },
+      "source": {
+        "url": "https://home.army.mil/campbell/gate-hours",
+        "label": "Fort Campbell gate hours (official, March 16, 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -87,7 +236,10 @@
         "Homes are available to military families, unaccompanied service members, reservists, DoD employees, retirees, and qualified civilians. Active-duty applicants need orders, an end-of-month LES, DA Form 31 and FC Form 1906; non-active-duty applicants pay a $75 application fee for each adult. Apply through the partner's online application.",
         "Office: 2702 Michigan Avenue, (931) 431-2693, welcomehome@campbellcrossingllc.com; Monday to Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4 p.m. We found no posted wait times, so ask when you apply."
       ],
-      "source": { "label": "Campbell Crossing (about us, apply now)", "url": "https://www.campbellcrossingllc.com/about-us" },
+      "source": {
+        "url": "https://www.campbellcrossingllc.com/about-us",
+        "label": "Campbell Crossing (about us, apply now)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -99,75 +251,113 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD BAH Rate Lookup (MHA KY106, CY2026)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-23"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD BAH Rate Lookup (MHA KY106, CY2026)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "37040", "label": "Clarksville, TN" }
+      "data": {
+        "zip": "37040",
+        "label": "Clarksville, TN"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "Families in on-post housing are eligible for DoDEA schools. The Department of Defense Education Activity operates 6 schools at Fort Campbell serving PK through grade 12.",
-        "Off post, the Tennessee side is served primarily by the Clarksville-Montgomery County School System (CMCSS); the Kentucky side primarily by Christian County Public Schools. Other nearby districts include Stewart and Cheatham (TN) and Todd and Trigg (KY).",
-        "School Liaison Office: (270) 798-9874."
+        "For School year 2025-2026, there are a total of 6 schools: 4 elementary schools, 1 middle school, and 1 high school located on the Fort Campbell installation.",
+        "There are eight elementary schools, two middle schools, and two high schools in Christian County School Systems, grades K-12.",
+        "DoDEA serves only those students residing in government quarters."
       ],
-      "source": { "label": "Fort Campbell off-post schools (official)", "url": "https://home.army.mil/campbell/units/tenants/fort-campbell-schools/off-post-schools" },
-      "verified": "2026-06-23"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-campbell/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: education (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "TN", "city": "Clarksville" }
+      "data": {
+        "city": "Clarksville",
+        "state": "TN"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Blanchfield Army Community Hospital (BACH)",
         "Address": "650 Joel Drive, Fort Campbell, KY 42223",
-        "TRICARE region": "East",
+        "Hospital": "Blanchfield Army Community Hospital (BACH)",
+        "Services": "Primary care, pediatrics, behavioral health, pharmacy, lab, and radiology",
         "Emergency": "24/7 Emergency Center on site",
-        "Services": "Primary care, pediatrics, behavioral health, pharmacy, lab, and radiology"
+        "TRICARE region": "East"
       },
-      "source": { "label": "Blanchfield Army Community Hospital (official)", "url": "https://blanchfield.tricare.mil/" },
-      "verified": "2026-06-23"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-campbell/health/health-care",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: health care (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-campbell",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: installation page (read 2026-11-24)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (page updated January 9, 2026) (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Campbell Commissary (DeCA), 2606 Indiana Ave",
-        "Exchange": "Fort Campbell Main Exchange (AAFES / PX)"
+        "Exchange": "The Exchange, 2840 Bastogne Avenue, Fort Campbell, KY 42223 (270-439-1846)",
+        "Commissary": "Commissary (Defense Commissary Agency DECA), 2606 Indiana Ave., Ft Campbell, KY 42223 (270-984-4070)"
       },
-      "source": { "label": "DeCA Commissary - Fort Campbell", "url": "https://corp.commissaries.com/shopping/store-locations/fort-campbell" },
-      "verified": "2026-06-23"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: contacts, commissary (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=4",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Campbell: contacts, exchanges (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. Run your BAH against the rent and home prices above, weigh your tour length and the local market, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -176,41 +366,190 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Programs": "The directory says Fort Campbell has five full-time child development centers (6 weeks to 5 years), one Strong Beginnings pre-kindergarten center, two school age centers (before and after school care) and one middle school and teen program; Family Child Care serves 4 weeks through 12 years and currently provides hourly care",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School age centers": "Gardner Hills School Age Center, 7402 McAuliffe Way, Fort Campbell, KY 42223; Airborne School Age Center, 1231 Airborne St., Fort Campbell, KY 42223",
+        "Parent Central Services": "2702 Michigan Avenue (registration)",
+        "Centers in the directory": "Watters Child Development Center #1, bldg. # 3071, 35th and Bastogne Ave, Fort Campbell, KY 42223; Eagle Child Development Center, 205 Bastogne Ave., Fort Campbell, KY 42223"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-campbell/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers (read 2026-11-24)"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense) (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "How to start": "All EFMP services (enrollment, updates, disenrollment, overseas screening) must be started through the Army EFMP portal, efmp.army.mil",
+        "School liaison": "School Liaison, 2702 Michigan Avenue, Soldier Support Center, Fort Campbell, KY 42223",
+        "EFMP enrollment": "Blanchfield Army Community Hospital - EFMP Enrollment, Blanchfield Army Community Hospital, 650 Joel Drive, C Building, 3rd Floor, Dermatology Clinic, Fort Campbell, KY 42223",
+        "EFMP family support": "EFMP (ACS) Family Support, 1501 William C Lee Rd., Attn: ACS/EFMP, Fort Campbell, KY 42223"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-11-24)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "If you live on post, dogs and cats must be registered with the veterinary center on post. Off post, pets need not be registered or licensed, but all must wear a rabies tag. No quarantine is required, on or off post.",
+        "Fort Campbell has indoor, climate-controlled dog kennels for all sizes (reservations taken from 30 days before boarding) and a doggie daycare. The Stray Animal Impound Facility, building 5290 on 8th Street, offers adoptions. The directory lists the Veterinary Treatment Facility at 5289 8th Street, between Wickham and Stillwell Ave."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-campbell/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets (read 2026-11-24)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services (read 2026-11-24)"
+        }
+      ],
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Campbell Crossing LLC (On Post Housing) LendLease Community: 931-431-9003",
+        "School liaison": "School Liaison: 270-798-9219",
+        "Clinic or hospital": "Blanchfield Army Community Hospital Fort Campbell: 270-798-8400",
+        "Family support center": "Army Community Service (Family Services Program): 270-798-9322",
+        "ID card office (DEERS / RAPIDS)": "ID Card Section/DEERS: 270-956-1597"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22) (read 2026-11-24)"
+      },
+      "verified": "2026-11-24"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-          {"q": "Should I live in Tennessee or Kentucky?", "a": "Neither state taxes active-duty pay, so it depends on your spouse's job, the schools and your budget. Tennessee has no tax on wages; Kentucky (Hopkinsville or Oak Grove) has lower home values, 6% sales tax and, from Oak Grove, the shortest drive. See the two-state section above."},
-          {"q": "Is there a DoDEA school on post?", "a": "Yes. Families in on-post housing are eligible for the DoDEA schools on Fort Campbell (PK through grade 12). Off post, the Tennessee side is mainly CMCSS and the Kentucky side mainly Christian County."},
-          {"q": "Who runs on-post housing?", "a": "Campbell Crossing, a Centinel Public Partnerships community managed by WinnResidential, with more than 4,450 homes. Office: (931) 431-2693."},
-          {"q": "What is the BAH area?", "a": "Fort Campbell is MHA KY106. Use the BAH calculator above for your grade and dependency status."},
-          {"q": "Does Kentucky tax my military pay?", "a": "No. Kentucky does not tax active-duty military pay, even for Kentucky residents, and Tennessee has no tax on wages. A spouse's Kentucky wages are taxed at 3.5% (2026) unless the spouse is in Kentucky only to be with the service member and keeps a legal residence in another state; local occupational license tax may apply where the spouse works."}
+        {
+          "a": "Neither state taxes active-duty pay, so it depends on your spouse's job, the schools and your budget. Tennessee has no tax on wages; Kentucky (Hopkinsville or Oak Grove) has lower home values, 6% sales tax and, from Oak Grove, the shortest drive. See the two-state section above.",
+          "q": "Should I live in Tennessee or Kentucky?"
+        },
+        {
+          "a": "Yes. Families in on-post housing are eligible for the DoDEA schools on Fort Campbell (PK through grade 12). Off post, the Tennessee side is mainly CMCSS and the Kentucky side mainly Christian County.",
+          "q": "Is there a DoDEA school on post?"
+        },
+        {
+          "a": "Campbell Crossing, a Centinel Public Partnerships community managed by WinnResidential, with more than 4,450 homes. Office: (931) 431-2693.",
+          "q": "Who runs on-post housing?"
+        },
+        {
+          "a": "Fort Campbell is MHA KY106. Use the BAH calculator above for your grade and dependency status.",
+          "q": "What is the BAH area?"
+        },
+        {
+          "a": "No. Kentucky does not tax active-duty military pay, even for Kentucky residents, and Tennessee has no tax on wages. A spouse's Kentucky wages are taxed at 3.5% (2026) unless the spouse is in Kentucky only to be with the service member and keeps a legal residence in another state; local occupational license tax may apply where the spouse works.",
+          "q": "Does Kentucky tax my military pay?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Don F. Pratt Memorial Museum", "category": "On post", "blurb": "The 101st Airborne Division's museum on Fort Campbell, with aircraft, vehicles, and artifacts from WWII through recent deployments.", "maps_query": "Don F. Pratt Memorial Museum, Fort Campbell" },
-        { "name": "Dunbar Cave State Park", "category": "Outdoors", "blurb": "Guided cave tours and a few miles of wooded walking trails just north of downtown Clarksville.", "maps_query": "Dunbar Cave State Park, Clarksville TN" },
-        { "name": "Beachaven Vineyards & Winery", "category": "Winery", "blurb": "A family-run Clarksville winery since 1986, with free tastings and live music in the warmer months.", "maps_query": "Beachaven Vineyards & Winery, Clarksville TN" },
-        { "name": "Downtown Commons", "category": "Downtown", "blurb": "A downtown park that hosts the Downtown at Sundown outdoor concert series each summer.", "maps_query": "Downtown Commons, Clarksville TN" }
-      ]
+        {
+          "name": "Don F. Pratt Memorial Museum",
+          "blurb": "The 101st Airborne Division's museum on Fort Campbell, with aircraft, vehicles, and artifacts from WWII through recent deployments.",
+          "category": "On post",
+          "maps_query": "Don F. Pratt Memorial Museum, Fort Campbell"
+        },
+        {
+          "name": "Dunbar Cave State Park",
+          "blurb": "Guided cave tours and a few miles of wooded walking trails just north of downtown Clarksville.",
+          "category": "Outdoors",
+          "maps_query": "Dunbar Cave State Park, Clarksville TN"
+        },
+        {
+          "name": "Beachaven Vineyards & Winery",
+          "blurb": "A family-run Clarksville winery since 1986, with free tastings and live music in the warmer months.",
+          "category": "Winery",
+          "maps_query": "Beachaven Vineyards & Winery, Clarksville TN"
+        },
+        {
+          "name": "Downtown Commons",
+          "blurb": "A downtown park that hosts the Downtown at Sundown outdoor concert series each summer.",
+          "category": "Downtown",
+          "maps_query": "Downtown Commons, Clarksville TN"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

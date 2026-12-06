@@ -1,0 +1,137 @@
+{
+  "slug": "nsf-thurmont",
+  "schema_version": "0.1",
+  "name": "Naval Support Facility Thurmont (Camp David)",
+  "short_name": "NSF Thurmont",
+  "branch": "U.S. Navy",
+  "states": [
+    "MD"
+  ],
+  "tagline": "Camp David, the President's country residence in Maryland's Catoctin Mountains, run by the Navy.",
+  "coords": {
+    "lat": 39.6487,
+    "lng": -77.4651,
+    "label": "Thurmont, MD"
+  },
+  "last_full_review": "2026-11-22",
+  "_note": "Written on 2026-11-22 by scripts/guides/write_gap_guides_a.py from the official pages named in each section (gap guides, Chris, decision card 2026-11-22 \"Add all 104\").",
+  "sections": [
+    {
+      "id": "quick_facts",
+      "title": "Quick Facts",
+      "type": "facts",
+      "data": {
+        "Branch": "U.S. Navy (Naval District Washington), with a Marine security force",
+        "Location": "Catoctin Mountain Park, Frederick County, Maryland",
+        "What it is": "Camp David, the President's country residence and a place to host foreign leaders",
+        "TRICARE region": "East Region (tricare.mil lists Maryland in the East Region)",
+        "Who serves here": "Sailors of many ratings, hand-picked from the fleet (the Navy's detailing brochure)",
+        "Housing allowance area": "MD130 (Fort Detrick, MD)"
+      },
+      "source": {
+        "url": "https://ndw.cnic.navy.mil/Installations/NSF-Thurmont/",
+        "label": "Naval District Washington, Naval Support Facility Thurmont, read through search results"
+      },
+      "more_sources": [
+        {
+          "url": "https://www.whitehouse.gov/about-the-white-house/camp-david/",
+          "label": "The White House, Camp David, read through search results"
+        },
+        {
+          "url": "https://www.mynavyhr.navy.mil/Portals/55/Career/Detailing/Enlisted/Camp%20David%20Brochure%202024.pdf",
+          "label": "MyNavyHR, Camp David Brochure 2024, read through search results"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in?, read through search results"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "about_this_guide",
+      "title": "About this guide",
+      "type": "prose",
+      "data": [
+        "Assignment to Camp David is by selection: the Navy's detailing brochure describes members hand-picked from the fleet. Ask your detailer about the screening that applies.",
+        "This guide covers the housing office, which is the part of the facility the official pages describe for families."
+      ],
+      "source": {
+        "url": "https://www.mynavyhr.navy.mil/Portals/55/Career/Detailing/Enlisted/Camp%20David%20Brochure%202024.pdf",
+        "label": "MyNavyHR, Camp David Brochure 2024, read through search results"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The Navy Housing Service Center for NSF Thurmont gives housing support to service members and families assigned to the facility. Privatized family housing is run by Liberty Military Housing, whose office is in Sabillasville, Maryland.",
+        "You can start a housing application online, before or after you get PCS orders, with the Housing Early Assistance Tool (HEAT); the page also links the DD Form 1746 application. The page says a housing referral professional will contact you within 2 business days."
+      ],
+      "source": {
+        "url": "https://ffr.cnic.navy.mil/Navy-Housing/Housing-By-Region/Naval-District-Washington/NSF-Thurmont/",
+        "label": "CNIC Fleet and Family Readiness, Navy Housing - NSF Thurmont, read through search results"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Navy Housing Service Center, NSF Thurmont": "301-271-1478 or 301-271-1479 (Thurmont_Housing@us.navy.mil)",
+        "Liberty Military Housing (Sabillasville, MD)": "301-416-0250"
+      },
+      "source": {
+        "url": "https://ffr.cnic.navy.mil/Navy-Housing/Housing-By-Region/Naval-District-Washington/NSF-Thurmont/",
+        "label": "CNIC Fleet and Family Readiness, Navy Housing - NSF Thurmont, read through search results (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "bah",
+      "title": "BAH Calculator",
+      "type": "bah",
+      "data": {
+        "mha": "MD130",
+        "year": 2026,
+        "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+      },
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MD130 (Fort Detrick, MD), looked up for ZIP 21780 (Sabillasville, the postcode OpenStreetMap gives for the facility)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "housing_costs",
+      "title": "Housing Costs",
+      "type": "realestate",
+      "data": {
+        "zip": "21788",
+        "label": "Thurmont, MD"
+      }
+    },
+    {
+      "id": "schools_live",
+      "title": "Schools Near Base",
+      "type": "schools_live",
+      "data": {
+        "city": "Thurmont",
+        "state": "MD"
+      }
+    }
+  ],
+  "_left_out": {
+    "pets": "The housing page shown in the search results gives no pet rules.",
+    "shopping": "No exchange or commissary page was found.",
+    "child_care": "No child development center page was found.",
+    "healthcare": "No clinic page was found.",
+    "gates_access": "Camp David is closed to the public; no visitor access page applies.",
+    "special_needs": "No EFMP page was found."
+  },
+  "guide_kind": "sourced",
+  "coords_source": "approximate point on the facility in Catoctin Mountain Park, from public maps (OpenStreetMap); not a survey point"
+}

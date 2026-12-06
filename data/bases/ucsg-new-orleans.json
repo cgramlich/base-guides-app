@@ -13,7 +13,6 @@
     "lng": -89.8134,
     "label": "New Orleans, LA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,18 +25,134 @@
         "Housing allowance area": "LA116"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/ucsg-new-orleans"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/ucsg-new-orleans",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USCG Base New Orleans: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The base's directions page says to use Coast Guard Gate #5 on Old Gentilly Road, about half a mile along on the right after Almonaster Boulevard becomes Old Gentilly Road. After business hours, Gate #7 at the main entrance of the NASA Michoud Facility gives access to the base.",
+        "No visitor pass rules were readable on the day checked.",
+        "Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-New-Orleans/General-Information/Map",
+        "label": "Coast Guard Base New Orleans, Maps & Local Directions"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The New Orleans Housing Branch at Base New Orleans is the area housing office for what its page calls the lower Eighth District area (the Coast Guard's Heartland District). It oversees the local housing officers in that area, runs 38 Coast Guard-owned homes across the Florida Panhandle, Texas and Louisiana, and provides leased housing for qualified members.",
+        "The office is in the Coast Guard Building, Personnel Support Department, Room 287."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-New-Orleans/Personnel-Support/Housing/",
+        "label": "Coast Guard Base New Orleans, Personnel Support, Housing"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Health Clinic New Orleans, in the Coast Guard Building at Base New Orleans",
+        "Eye care": "Optometry is at NAS JRB Belle Chasse or Keesler Air Force Base",
+        "Pharmacy": "No full pharmacy; a non-prescription medication program",
+        "Services": "Medical and dental appointments, referrals, laboratory, radiology, immunizations and well woman exams. There is no walk-in sick call: every visit is by appointment.",
+        "Who it serves": "Active-duty Coast Guard and Public Health Service members; Coast Guard reservists when on orders",
+        "TRICARE region": "West (tricare.mil lists Louisiana in the West Region)"
+      },
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-New-Orleans/Health-Services/",
+        "label": "Coast Guard Base New Orleans, Health Services"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, How do I know what region I'm in? (last updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "prose",
+      "data": [
+        "MilitaryChildCare.com (https://militarychildcare.com) lists nine Coast Guard child development centers: the Coast Guard Academy, Base Borinquen, Base Cape Cod, Base National Capital Region, Base San Juan, Base Alameda, Base Kodiak, Training Center Cape May and Training Center Petaluma. None of them is at Base New Orleans.",
+        "For care off base, Coast Guard members on active duty, and reservists on active-duty orders of 180 days or more, can request Military Child Care in Your Neighborhood (MCCYN) fee assistance, which pays part of the cost of an approved community provider. Request it through MilitaryChildCare.com (https://militarychildcare.com)."
+      ],
+      "source": {
+        "url": "https://public.militarychildcare.csd.disa.mil/mcc-central/mcchome/coast-guard-child-care",
+        "label": "MilitaryChildCare.com (Department of Defense), Coast Guard Child Care"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "prose",
+      "data": [
+        "The Coast Guard Special Needs Program contact list (February 9, 2026) places the Heartland District's Family Resource Specialists at the Health, Safety and Work-Life Regional Practice detachment New Orleans, 1790 Saturn Blvd, Admin Building 1, New Orleans.",
+        "Ask that office about enrolling a family member with special needs before your move."
+      ],
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Portals/10/CG-1/cg111/docs/pdf/Special%20Needs%20Contact%209%20Feb%202026.pdf",
+        "label": "Coast Guard Workforce and Family Services (CG-WFS), Special Needs Program points of contact (list dated February 9, 2026)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Clinic urgent line": "(504) 329-1447",
+        "Clinic appointment line": "(504) 253-4671",
+        "Housing management specialist": "(504) 253-4724",
+        "Housing administrative assistant": "(504) 253-4807"
+      },
+      "source": {
+        "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-New-Orleans/Personnel-Support/Housing/",
+        "label": "Coast Guard Base New Orleans, Housing and Health Services pages (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "more_sources": [
+        {
+          "url": "https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-New-Orleans/Health-Services/",
+          "label": "Coast Guard Base New Orleans, Health Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "The Coast Guard Exchange's New Orleans store is CGX Michoud, 13800 Old Gentilly Rd., New Orleans, LA 70129, with a gas station"
+      },
+      "source": {
+        "url": "https://www.shopcgx.com/pages/locations",
+        "label": "Coast Guard Exchange (CGX), store locations"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +164,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA LA116",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA LA116"
       }
     },
     {
@@ -67,16 +182,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "LA",
-        "city": "New Orleans"
+        "city": "New Orleans",
+        "state": "LA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -13,7 +13,6 @@
     "lng": -99.2853,
     "label": "Altus AFB, OK"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,232 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it about 1,200 permanent military personnel, 2,000+ students a year.",
         "Branch": "U.S. Air Force",
         "Location": "Altus AFB, OK",
-        "Housing allowance area": "OK235",
-        "Size": "The official directory says it about 1,200 permanent military personnel, 2,000+ students a year."
+        "Housing allowance area": "OK235"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/altus-afb"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/altus-afb",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Altus AFB: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/altus-afb",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Altus AFB: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The main gate is on Falcon Road. From U.S. 62, turn north on Veterans Drive and follow the signs; from State Highway 283, turn east on Falcon Road.",
+        "At the main gate you show your military ID card and identification for each family member or passenger. The gate may send you to the Visitor Control Center, immediately to the left, for a visitor's pass: there you show your military ID card, driver's license and a copy of your orders, and they may ask for your vehicle registration and proof of insurance. The directory lists the Pass and ID office at 307 B Ave, Bldg. 428.",
+        "The 24-hour arrival point is the Red River Inn, Building 82, 307 B Avenue. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/altus-afb",
+        "label": "Military OneSource installation directory, Altus AFB in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Altus AFB check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=11",
+          "label": "Military OneSource installation directory, contacts: Welcome/Visitors Center"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "On-base family housing at Altus AFB is privatized: the directory says the 530 homes on base are privately owned and managed by Balfour Beatty Communities (https://www.altusafbhomes.com/). Eligibility and application information comes from the Housing Office, Building 358, 401 L Avenue.",
+        "Single members in grades E-1 to E-4 with less than three years of service live in the dormitories, near the dining facility, chapel, exchange and commissary; each Airman gets a furnished room and bathroom.",
+        "Temporary lodging is the Red River Inn (Building 82), the 24-hour arrival point. Reservations are first come, first served and can be made once you know your arrival date."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/housing/housing",
+        "label": "Military OneSource installation directory, Altus AFB housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=7",
+          "label": "Military OneSource installation directory, contacts: Housing Referral Office/Housing Privatization"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Altus AFB temporary housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Altus Medical Group, Building 46, 301 N. 1st Street: basic outpatient care for active-duty members, retirees and their families",
+        "Dental": "Dental Clinic, also in Building 46: general dentistry for active-duty members",
+        "TRICARE region": "West (tricare.mil lists Oklahoma in the West Region)",
+        "Nearest hospital": "Jackson County Memorial Hospital, 1200 East Pecan Street, about 2.5 miles from the front gate (the directory says it is the closest hospital); pregnant patients with pregnancy-related problems go to their obstetrics provider or this hospital's emergency room"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/health/health-care",
+        "label": "Military OneSource installation directory, Altus AFB health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange / Express, 105 S 1st Street, Bldg 18, Altus AFB, OK 73523",
+        "Commissary": "Commissary, 205 S 1st Street, Altus AFB, OK 73523"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Youth Center, Building 1866, 308 N. 1st Street: ages 5 to 12, before and after school, summer and holiday camps",
+        "Family Child Care": "Licensed care in on-base homes for ages 6 weeks to 12 years, including part-time, hourly, weekend and extended hours",
+        "Child Development Center": "Building 53, 501 N. Altus Road: ages 6 weeks to 5 years, NAEYC accredited, full-time care and hourly drop-in care (reservations required)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Altus AFB child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Building 52, 308 N. 1st Street",
+        "EFMP enrollment": "EFMP (Medical) Enrollment, Altus Medical Group, Building 46, 301 N. 1st Street",
+        "EFMP family support": "Military and Family Readiness Center, Bldg. 52, Suite 1201, 308 N. 1st Street",
+        "Give Parents a Break": "Free monthly child care (ages 6 weeks to 5 years) by reservation, offered with the Military and Family Readiness Center for families in hardship categories, including members with special needs children"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Altus AFB child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The Red River Inn has a small number of pet-friendly temporary lodging rooms and they fill quickly; if they are taken, you need a boarding kennel in the local community. Book boarding as soon as you know your arrival date and keep your pet's immunization records with you.",
+        "There is no veterinary clinic on Altus AFB in the directory: its Veterinary Services card is the clinic at 721 Macomb Rd., Fort Sill, OK."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Altus AFB shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/altus-afb/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Altus AFB temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Government Housing: 580-481-7235",
+        "School liaison": "School Liaison: 580-481-5439",
+        "Visitor center": "Pass and ID office: 580-481-6340",
+        "Clinic or hospital": "Altus Medical Group (Building 46): 580-481-5235",
+        "Family support center": "Military and Family Readiness Center: 580-481-6761",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 580-481-6547"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=altus-afb/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +257,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA OK235",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA OK235"
       }
     },
     {
@@ -68,16 +275,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "OK",
-        "city": "Altus AFB"
+        "city": "Altus AFB",
+        "state": "OK"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

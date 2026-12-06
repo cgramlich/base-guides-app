@@ -13,10 +13,8 @@
     "lng": 103.834,
     "label": "Sembawang, Singapore"
   },
-  "coords_source": "approximate point at Sembawang, from public maps",
-  "guide_kind": "sourced",
-  "_note": "Written on 2026-11-21 by scripts/guides/write_missed_guides.py from the official pages named in each section. Not in the first installation list; added after the missed-bases check.",
   "last_full_review": "2026-11-21",
+  "_note": "Written on 2026-11-21 by scripts/guides/write_missed_guides.py from the official pages named in each section. Not in the first installation list; added after the missed-bases check.",
   "sections": [
     {
       "id": "quick_facts",
@@ -29,8 +27,8 @@
         "Major command": "Commander, Task Force 73 / Logistics Group Western Pacific"
       },
       "source": {
-        "label": "Military OneSource, NSA Singapore major units",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-singapore/base-essentials/major-units"
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-singapore/base-essentials/major-units",
+        "label": "Military OneSource, NSA Singapore major units"
       },
       "verified": "2026-11-21"
     },
@@ -42,8 +40,8 @@
         "The directory mentions government-leased housing at Sembawang, with a limit of two pets per home. Ask your sponsor how housing is assigned and what is available when you arrive."
       ],
       "source": {
-        "label": "Military OneSource, NSA Singapore",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-singapore"
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-singapore",
+        "label": "Military OneSource, NSA Singapore"
       },
       "verified": "2026-11-21"
     },
@@ -55,8 +53,8 @@
         "There is no DoDEA school in Singapore. Families can enroll children in Singapore's international schools, but a U.S. military connection does not guarantee a place: apply early. Programs for special needs are very limited."
       ],
       "source": {
-        "label": "Military OneSource, NSA Singapore schools",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-singapore/education/overseas-schools"
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-singapore/education/overseas-schools",
+        "label": "Military OneSource, NSA Singapore schools"
       },
       "verified": "2026-11-21"
     },
@@ -64,25 +62,126 @@
       "id": "pcs_first_30",
       "title": "Your first steps",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "An overseas move has extra steps. Start these before you leave."
         ],
         "steps": [
           {
-            "title": "Request a sponsor",
-            "text": "Through your gaining command; the sponsor helps with schools, pet import and temporary lodging."
+            "text": "Through your gaining command; the sponsor helps with schools, pet import and temporary lodging.",
+            "title": "Request a sponsor"
           },
           {
-            "title": "Start pet import early",
-            "text": "Most pets are quarantined at least 10 days, quarantine space books up from June to August, and some breeds cannot be imported."
+            "text": "Most pets are quarantined at least 10 days, quarantine space books up from June to August, and some breeds cannot be imported.",
+            "title": "Start pet import early"
           },
           {
-            "title": "Get passports",
-            "text": "Every member and family member needs a valid passport before travel."
+            "text": "Every member and family member needs a valid passport before travel.",
+            "title": "Get passports"
           }
         ]
       }
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Medical Aid Station, 477-1 Durban Road, Singapore 759641 (the directory lists no other military clinic or hospital)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-singapore/program-service=49",
+        "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, PSA Sembawang Terminal, Bldg 7-4 Deptford Road, Singapore 759657",
+        "Commissary": "The directory lists no commissary card for NSA Singapore"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-singapore/program-service=4",
+        "label": "Military OneSource installation directory, contacts: Exchange(s)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-singapore/program-service=3",
+          "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child and Youth Center": "Child and Youth Center, 213 Lagos Circle, Singapore 758761 (filed under School Age Care)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-singapore/program-service=28",
+        "label": "Military OneSource installation directory, contacts: School Age Care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 213 Lagos Circle, Singapore 758761"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-singapore/program-service=12",
+        "label": "Military OneSource installation directory, contacts: School Liaison Program"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Singapore's Animal and Veterinary Service lists the USA in Schedule II. A dog or cat needs an ISO microchip, must be at least 12 weeks old, and needs a valid rabies vaccination, a rabies blood test taken at least 28 days after the vaccination and between 90 days and 12 months before export, and its core vaccinations. Get a dog or cat licence, then an import licence, before arrival. A pet from a Schedule II country needs no quarantine if it arrives within 5 days of its owner and has lived with the owner for more than 6 months; otherwise home quarantine of at least 10 days applies.",
+        "Singapore does not allow Pit Bull types (American Pit Bull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier), the American Bulldog, Akita, Boerboel, Dogo Argentino, Fila Brasileiro, Neapolitan Mastiff, Tosa, Perro de Presa Canario or crosses of these, or first- to fourth-generation Bengal or Savannah cat crosses."
+      ],
+      "source": {
+        "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/",
+        "label": "Animal and Veterinary Service (NParks, Singapore), importing dogs and cats (last updated 19 October 2026)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office/Government Housing: +65-6750-2800",
+        "School liaison": "School Liaison: +65-9663-4625",
+        "Clinic or hospital": "Medical Aid Station: +65-6257-4233",
+        "Family support center": "Fleet and Family Support Center: +65-6750-2945",
+        "ID card office (DEERS / RAPIDS)": "Customer Service Department (CSD): +65-6750-2671"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-singapore/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     }
-  ]
+  ],
+  "guide_kind": "sourced",
+  "coords_source": "approximate point at Sembawang, from public maps"
 }

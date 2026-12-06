@@ -13,7 +13,6 @@
     "lng": -90.8032,
     "label": "Fort McCoy, WI"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 617 active-duty Army, 699 reserve, 2,061 civilians, 641 contractors.",
         "Branch": "U.S. Army",
         "Location": "Fort McCoy, WI",
-        "Housing allowance area": "WI318",
-        "Size": "The official directory says it 617 active-duty Army, 699 reserve, 2,061 civilians, 641 contractors."
+        "Housing allowance area": "WI318"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort McCoy: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-mccoy",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort McCoy: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,182 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "Family housing is the South Post housing area, about 10 minutes from Fort McCoy in the Sparta Area School District: 120 single-family homes with three or four bedrooms (enlisted and officer), each with a full unfinished basement and an attached garage, plus playgrounds, courts, a skate park and a trail. Apply through The Cadence Communities website (thecadencecommunities.com). All ranks may apply; there is a waiting list, and soldiers coming from an unaccompanied tour get waiting credit for the months served. Housing for Exceptional Family Member enrollees is available, modified as needed.",
+        "All active-duty, Guard and Reserve soldiers assigned to Fort McCoy or within a one-hour commute must report to the Family Housing Office, 6158 H Circle, Sparta, within 30 days of reporting. The office also lists off-post rentals, reviews leases and helps with landlord problems; local homes with 4 or 5 bedrooms are scarce.",
+        "There is no unaccompanied housing for single soldiers on Fort McCoy; single soldiers choose MWR apartments or the local communities. Temporary lodging is the IHG Army Hotel, 51 South O St., open 24 hours and pet-friendly."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/housing/government-housing",
+        "label": "Military OneSource installation directory, Fort McCoy government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/housing/housing",
+          "label": "Military OneSource installation directory, Fort McCoy housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Fort McCoy check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort McCoy temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Dental": "Active-duty members enroll in the Active Duty Dental Program",
+        "On post": "No military clinic for active duty: the Occupational Health Clinic sees active-duty members only rarely, and there are no dental services on Fort McCoy",
+        "TRICARE region": "West: the directory names TriWest Healthcare Alliance as Fort McCoy's TRICARE Prime Remote contact",
+        "Medical records": "Prime Remote members keep their own medical records; the directory points to the patient portals of Gundersen and Mayo Clinic",
+        "TRICARE Prime Remote": "Active duty and AGR soldiers assigned to Fort McCoy enroll in TRICARE Prime Remote and choose a civilian primary care manager; family members may opt in to Prime Remote or default to TRICARE Select"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/health/health-care",
+        "label": "Military OneSource installation directory, Fort McCoy health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Exchange Branch Store and Exchange Express/Class Six, 1538 South J Street, Fort McCoy, WI 54656",
+        "Commissary": "Fort McCoy Commissary (DeCA), 1537 South J Street, Fort McCoy, WI 54656"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        },
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/fort-mccoy",
+          "label": "DeCA, Fort McCoy commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care. You can put your child on the projected care list before you arrive.",
+        "Youth Center": "Building 1792, South F Street, grades 6 to 12",
+        "Supervision rule": "Fort McCoy's Child Supervision Policy says children 9 and under may never be left alone on the installation or in military housing",
+        "School Age Center": "Building 1792, South F Street: after-school, non-school-day and summer care for kindergarten to 5th grade, with bus pickup at Sparta and Tomah area schools",
+        "Child Development Center": "1796 South F Street: mainly full-day care for children 6 weeks to 5 years, with part-day preschool and respite care as space allows and the Strong Beginnings Pre-K program; NAEYC accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Fort McCoy child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-mccoy",
+          "label": "Military OneSource installation directory, Fort McCoy in-depth overview"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "EFMP": "EFMP Enrollment/Processing and EFMP Family Support, Army Community Service, 2111 South 8th Avenue",
+        "Housing": "Government housing for EFMP enrollees is available, with modifications as needed",
+        "School liaison": "School Liaison, 1765 South F Street"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/housing/government-housing",
+          "label": "Military OneSource installation directory, Fort McCoy government housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "There is no veterinary clinic or kennel on Fort McCoy. The Great Lakes, Illinois, Veterinary Treatment Facility holds pet vaccination visits at Fort McCoy for military families a few times a year.",
+        "Monroe County requires a license for any dog at least 5 months old kept more than 30 days, renewed each year by March 31, with proof of a current rabies vaccination. The directory recommends distemper and rabies shots for dogs and cats, plus Bordetella, Lyme and a heartworm check for dogs and feline leukemia for cats."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-mccoy/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Fort McCoy shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 502-898-3704",
+        "School liaison": "School Liaison: 502-898-6814",
+        "Family support center": "Army Community Service: 502-898-3505",
+        "ID card office (DEERS / RAPIDS)": "ID Card/CAC Processing: 502-898-4563"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-mccoy/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +230,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA WI318",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA WI318"
       }
     },
     {
@@ -68,16 +248,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "WI",
-        "city": "Fort McCoy"
+        "city": "Fort McCoy",
+        "state": "WI"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

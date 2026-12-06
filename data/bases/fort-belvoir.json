@@ -4,9 +4,15 @@
   "name": "Fort Belvoir",
   "short_name": "Belvoir",
   "branch": "U.S. Army",
-  "states": ["VA"],
+  "states": [
+    "VA"
+  ],
   "tagline": "A major Army support and intelligence hub just south of Washington, D.C., home to DLA, NGA, and INSCOM.",
-  "coords": { "lat": 38.71, "lng": -77.14, "label": "Fairfax County, VA" },
+  "coords": {
+    "lat": 38.71,
+    "lng": -77.14,
+    "label": "Fairfax County, VA"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-06-25",
   "_note": "Army support/intel post (Fairfax County, ~20 mi S of DC). Facts verified from official sources (home.army.mil/belvoir, Alexander T. Augusta MMC, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA DC053 (Washington, DC metro) via the bah_rates single source of truth. Housing partner not named pending confirmation (start with the housing office). Virginia is TRICARE East. Medium-confidence flags: base coords (approx), representative off-base ZIP 22150 (Springfield).",
@@ -17,14 +23,13 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Fairfax County, VA (~20 mi south of D.C.)",
-        "Major tenants": "Defense Logistics Agency, National Geospatial-Intelligence Agency (NGA), INSCOM, DTRA",
-        "Scale": "145+ DoD organizations; the largest employer in Fairfax County",
-        "Areas": "Main Post, Davison Army Airfield, and the North Area",
-        "Setting": "Northern Virginia, in the D.C. metro"
+        "Directory address": "9800 Belvoir Road, Building 200, Fort Belvoir VA 22060-5561"
       },
-      "source": { "label": "Fort Belvoir (official)", "url": "https://home.army.mil/belvoir/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-belvoir",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Belvoir: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +39,10 @@
         "Fort Belvoir is a major Army support and intelligence installation in the National Capital Region, hosting more than 145 organizations including the Defense Logistics Agency, the National Geospatial-Intelligence Agency, the Army Intelligence and Security Command (INSCOM), and the Defense Threat Reduction Agency.",
         "It is the largest employer in Fairfax County, and unlike an operational post it functions as a headquarters, logistics, and intelligence campus about 20 miles south of Washington, D.C."
       ],
-      "source": { "label": "Fort Belvoir (official)", "url": "https://home.army.mil/belvoir/" },
+      "source": {
+        "url": "https://home.army.mil/belvoir/",
+        "label": "Fort Belvoir (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,42 +50,75 @@
       "title": "The National Capital Region: Cost and Commute",
       "type": "killer",
       "data": {
-        "subtitle": "Belvoir sits in the high-cost, high-traffic D.C. metro. Where you live is mostly a trade between commute and price, and BAH here is among the highest in the country to match.",
         "intro": [
           "The D.C. area is expensive and congested, but BAH is set accordingly. Many families weigh how far they're willing to drive (and sit in traffic) against how much house they want.",
           "Close-in Northern Virginia areas keep the commute short; areas farther south or out toward the Beltway give more space for the money. Public transit (VRE, Metro) factors in for some."
         ],
+        "subtitle": "Belvoir sits in the high-cost, high-traffic D.C. metro. Where you live is mostly a trade between commute and price, and BAH here is among the highest in the country to match.",
         "recommendations": [
-          { "who": "Shortest commute", "advice": "Springfield, Kingstowne, and Newington sit close to Belvoir with quick access to the gates." },
-          { "who": "More space for the money", "advice": "Woodbridge and the Prince William County area to the south offer larger homes at a longer drive up I-95." },
-          { "who": "On-post option", "advice": "On-post housing avoids the worst of the commute; start with the housing office, as demand is high." },
-          { "who": "Use transit", "advice": "The VRE commuter rail and Metro reach parts of the region; some families pick a home around transit to beat traffic." }
+          {
+            "who": "Shortest commute",
+            "advice": "Springfield, Kingstowne, and Newington sit close to Belvoir with quick access to the gates."
+          },
+          {
+            "who": "More space for the money",
+            "advice": "Woodbridge and the Prince William County area to the south offer larger homes at a longer drive up I-95."
+          },
+          {
+            "who": "On-post option",
+            "advice": "On-post housing avoids the worst of the commute; start with the housing office, as demand is high."
+          },
+          {
+            "who": "Use transit",
+            "advice": "The VRE commuter rail and Metro reach parts of the region; some families pick a home around transit to beat traffic."
+          }
         ]
       },
-      "source": { "label": "Fort Belvoir (official)", "url": "https://home.army.mil/belvoir/" },
+      "source": {
+        "url": "https://home.army.mil/belvoir/",
+        "label": "Fort Belvoir (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Fort Belvoir site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "Fort Belvoir (official)", "url": "https://home.army.mil/belvoir/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/belvoir/",
+        "label": "Fort Belvoir (official)"
+      }
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "Fort Belvoir has privatized on-post family housing across several neighborhoods, a strong value against high Northern Virginia rents.",
-        "Eligibility and availability vary by rank and family size, so start with the housing office for the current manager, options, and waitlists."
+        "The Villages at Belvoir's mission is to provide family housing to military families assigned to Fort Belvoir and within the greater Washington, D.C., metropolitan area, who apply for and are eligible for housing on the installation.",
+        "Two-, three-, four- and five-bedroom homes are available.",
+        "Fort Belvoir housing is privatized under the Army's Residential Communities Initiative program.",
+        "Housing referral or privatized housing office: Housing/Family Housing, 5994 12th Street, Fort Belvoir, VA 22060 (703-619-3877)."
       ],
-      "source": { "label": "Fort Belvoir (official)", "url": "https://home.army.mil/belvoir/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-belvoir/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Belvoir: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-belvoir/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Belvoir: government housing (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-belvoir/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Belvoir: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +129,106 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA DC053 (Washington, DC metro)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA DC053 (Washington, DC metro)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "22150", "label": "Springfield, VA" }
+      "data": {
+        "zip": "22150",
+        "label": "Springfield, VA"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here; children attend the local civilian public schools, primarily Fairfax County Public Schools, one of the largest and most highly regarded districts in the country. Families farther south fall in Prince William County schools.",
-        "Your assigned schools depend on your address, so confirm the campus for any neighborhood you are considering."
+        "Children residing on Fort Belvoir will attend the Fort Belvoir Elementary School-located on post, Walt Whitman Middle School or Mount Vernon High School.",
+        "Children who reside in Woodlawn Village Community will attend Woodlawn Elementary School.",
+        "Most children living off post will attend schools in either Fairfax County or Prince William County."
       ],
-      "source": { "label": "Fairfax County Public Schools (official)", "url": "https://www.fcps.edu/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-belvoir/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Belvoir: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "VA", "city": "Springfield" }
+      "data": {
+        "city": "Springfield",
+        "state": "VA"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Hospital": "Alexander T. Augusta Military Medical Center (formerly Fort Belvoir Community Hospital)",
-        "Care": "A large hospital with inpatient, emergency, and dozens of specialty clinics; one of the premier military hospitals on the East Coast",
-        "TRICARE region": "East (Humana Military)"
+        "Hospital": "Alexander T. Augusta Military Medical Center (known prior as Fort Belvoir Community Hospital), 9300 DeWitt Loop, Fort Belvoir, VA 22060 (571-231-3224)",
+        "TRICARE region": "East"
       },
-      "source": { "label": "Alexander T. Augusta Military Medical Center (official)", "url": "https://belvoirhospital.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-belvoir/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Belvoir: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Belvoir Commissary (DeCA)",
-        "Exchange": "Fort Belvoir Exchange (AAFES / PX)"
+        "Exchange": "Fort Belvoir Exchange (AAFES / PX)",
+        "Commissary": "Fort Belvoir Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-belvoir",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Belvoir: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves. In the pricey D.C. metro it leans toward renting for shorter tours, though strong NoVA home values reward longer stays."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan in a historically strong NoVA market.",
+          "You're open to areas farther south for an attainable price.",
+          "You've found a home and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "You want time to learn the D.C. metro before committing.",
           "You'd rather not gamble on resale timing or carry a high payment.",
           "On-base or off-base renting keeps your housing costs predictable."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan in a historically strong NoVA market.",
-          "You're open to areas farther south for an attainable price.",
-          "You've found a home and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves. In the pricey D.C. metro it leans toward renting for shorter tours, though strong NoVA home values reward longer stays."
         ],
         "bottom_line": "There is no universal right answer. The D.C. area is expensive but BAH is high, and NoVA home values have held up well. Run your BAH against the rent and home prices above, weigh your tour length and the commute, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,40 +237,179 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on the D.C. metro before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and Virginia vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact Fairfax County (or Prince William County) schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at the Alexander T. Augusta Military Medical Center or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on the D.C. metro before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and Virginia vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact Fairfax County (or Prince William County) schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at the Alexander T. Augusta Military Medical Center or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "On post": "The directory says Fort Belvoir has three child development centers and one School Age Services center (K to 5th/8th grade); the centers offer full-day care, part-day preschool, hourly care and before- and after-kindergarten care for children 6 weeks to 5 years",
+        "Register": "Registration with Child and Youth Services (CYS Central Registration) is required for all programs",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Child Development Center 1": "Fort Belvoir Child, Youth and School Services - South Post CDC, 5952 12th Street, Building 1028, Fort Belvoir, VA 22060",
+        "Child Development Center 2": "Fort Belvoir Child, Youth and School Services - North Post CDC, 5925 Meeres Road, Building 1745, Fort Belvoir, VA 22060"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-belvoir/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-belvoir/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 9800 Belvoir Road, Building 200, Fort Belvoir, VA 22060",
+        "EFMP family support": "EFMP Family Support, 5965 6th Street, Building 1263, Fort Belvoir, VA 22060"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-belvoir/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-belvoir/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "In Fairfax County, dogs over 4 months old must be licensed every year and vaccinated against rabies; a license is sold only with a veterinarian's rabies certificate.",
+        "Patriot Pet Care, a new facility on Fort Belvoir, offers boarding, day care, grooming and training; book boarding as soon as you know your arrival date. The directory lists Fort Belvoir Veterinary Service at 10015 Theote Road, Building 610; the clinic also runs a stray and homeless animal facility."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-belvoir/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-belvoir/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing/Family Housing: 703-619-3877",
+        "School liaison": "School Liaison: 703-805-1350",
+        "Clinic or hospital": "Alexander T. Augusta Military Medical Center (known prior as Fort Belvoir Community Hospital): 571-231-3224",
+        "Family support center": "Army Community Service (ACS): 571-231-7001"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-belvoir/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's at Fort Belvoir?", "a": "It's a major Army support and intelligence hub with the Defense Logistics Agency, the National Geospatial-Intelligence Agency, INSCOM, DTRA, and 145-plus organizations, the largest employer in Fairfax County." },
-        { "q": "Where do families live?", "a": "Springfield, Kingstowne, and Newington are closest; Woodbridge and Prince William County offer more space farther south. On-post housing is a strong value given NoVA rents." },
-        { "q": "Is it expensive?", "a": "Yes, the D.C. metro is high-cost, but BAH (MHA DC053) is among the highest in the country to match." },
-        { "q": "What is the BAH area?", "a": "Fort Belvoir is MHA DC053 (Washington, DC metro). Use the calculator above for your grade." }
+        {
+          "a": "It's a major Army support and intelligence hub with the Defense Logistics Agency, the National Geospatial-Intelligence Agency, INSCOM, DTRA, and 145-plus organizations, the largest employer in Fairfax County.",
+          "q": "What's at Fort Belvoir?"
+        },
+        {
+          "a": "Springfield, Kingstowne, and Newington are closest; Woodbridge and Prince William County offer more space farther south. On-post housing is a strong value given NoVA rents.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Yes, the D.C. metro is high-cost, but BAH (MHA DC053) is among the highest in the country to match.",
+          "q": "Is it expensive?"
+        },
+        {
+          "a": "Fort Belvoir is MHA DC053 (Washington, DC metro). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Washington, D.C.", "category": "Day trip", "blurb": "The nation's capital, its monuments and Smithsonian museums, about 20 miles north.", "maps_query": "National Mall, Washington DC" },
-        { "name": "Mount Vernon", "category": "History", "blurb": "George Washington's estate on the Potomac, just up the road from Belvoir.", "maps_query": "Mount Vernon, VA" },
-        { "name": "Old Town Alexandria", "category": "Food & shopping", "blurb": "A historic waterfront district of shops and restaurants nearby.", "maps_query": "Old Town Alexandria, VA" },
-        { "name": "National Museum of the U.S. Army", "category": "Museum", "blurb": "The Army's flagship museum, located at Fort Belvoir and free to visit.", "maps_query": "National Museum of the United States Army, Fort Belvoir VA" }
-      ]
+        {
+          "name": "Washington, D.C.",
+          "blurb": "The nation's capital, its monuments and Smithsonian museums, about 20 miles north.",
+          "category": "Day trip",
+          "maps_query": "National Mall, Washington DC"
+        },
+        {
+          "name": "Mount Vernon",
+          "blurb": "George Washington's estate on the Potomac, just up the road from Belvoir.",
+          "category": "History",
+          "maps_query": "Mount Vernon, VA"
+        },
+        {
+          "name": "Old Town Alexandria",
+          "blurb": "A historic waterfront district of shops and restaurants nearby.",
+          "category": "Food & shopping",
+          "maps_query": "Old Town Alexandria, VA"
+        },
+        {
+          "name": "National Museum of the U.S. Army",
+          "blurb": "The Army's flagship museum, located at Fort Belvoir and free to visit.",
+          "category": "Museum",
+          "maps_query": "National Museum of the United States Army, Fort Belvoir VA"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

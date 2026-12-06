@@ -4,10 +4,15 @@
   "name": "Naval Air Facility Atsugi",
   "short_name": "Atsugi",
   "branch": "U.S. Navy",
-  "states": ["Japan"],
-  "region": "OCONUS",
+  "states": [
+    "Japan"
+  ],
   "tagline": "A U.S. Navy and Japanese naval air base in the Tokyo metropolitan area.",
-  "coords": { "lat": 35.45, "lng": 139.45, "label": "Ayase / Yamato, Japan" },
+  "coords": {
+    "lat": 35.45,
+    "lng": 139.45,
+    "label": "Ayase / Yamato, Japan"
+  },
   "tz": "Asia/Tokyo",
   "last_full_review": "2026-06-26",
   "_note": "True OCONUS (Japan). OHA housing, DoDEA Pacific schools, command-sponsorship/SOFA notes, no BAH/RentCast/SchoolDigger/rent-buy. NAF Atsugi is a joint US Navy / Japan Maritime Self-Defense Force air base in greater Tokyo (Kanagawa Prefecture), near Yokosuka. DoDEA: Shirley Lanham Elementary (Atsugi); older students typically attend nearby DoDEA schools (Zama/Yokosuka area). Medical: branch clinic (under USNH Yokosuka). Facts verified from official sources (cnic.navy.mil NAF Atsugi, USNH Yokosuka, DoDEA Pacific, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx); HS arrangement.",
@@ -17,15 +22,21 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
-        "Branch": "U.S. Navy (joint with the Japan Maritime Self-Defense Force)",
-        "Location": "Greater Tokyo, Japan (Kanagawa Prefecture; Ayase/Yamato)",
-        "Role": "Naval aviation support in the Tokyo area",
-        "Nearby": "Fleet Activities Yokosuka and Camp Zama",
-        "Tour type": "Accompanied (command-sponsored) for most",
-        "Setting": "Dense, well-connected Tokyo metropolitan area"
+        "Branch": "U.S. Navy",
+        "Major units": "Naval Air Facility Atsugi, Carrier Air Wing 5, Center for Naval Aviation Technical Training, Command Air Fleet Western Pacific, Defense Contract Management Agency, Fleet Readiness Center Western Pacific",
+        "Directory address": "KANAGAWA-KEN Atsugi Japan 252-1101"
       },
-      "source": { "label": "NAF Atsugi (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility Atsugi: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility Atsugi: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +46,10 @@
         "Naval Air Facility Atsugi is a joint U.S. Navy and Japan Maritime Self-Defense Force air base in the Tokyo metropolitan area, supporting naval aviation and the Navy's presence in Japan, near Fleet Activities Yokosuka.",
         "It puts families in the greater Tokyo area, with one of the world's great cities and Japan's superb rail network at hand."
       ],
-      "source": { "label": "NAF Atsugi (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html",
+        "label": "NAF Atsugi (official, CNIC)"
+      },
       "verified": "2026-06-26"
     },
     {
@@ -43,42 +57,71 @@
       "title": "A Tokyo-Area Tour: On-Base vs. Living on the Economy",
       "type": "killer",
       "data": {
-        "subtitle": "Atsugi is a Tokyo-metro tour. The main choice is on-base housing versus renting on the Japanese economy with OHA, in a dense urban area where many rely on trains.",
         "intro": [
           "Most families come command-sponsored and choose between on-base housing and renting on the Japanese economy with the Overseas Housing Allowance (OHA).",
           "On base is the simplest option with schools and services; living on the economy means deeper immersion in Japanese and Tokyo-metro life, balanced against a Japanese lease, the language, and navigating a dense area (many rely on trains over a car)."
         ],
+        "subtitle": "Atsugi is a Tokyo-metro tour. The main choice is on-base housing versus renting on the Japanese economy with OHA, in a dense urban area where many rely on trains.",
         "recommendations": [
-          { "who": "Easiest transition", "advice": "On-base housing keeps you close to schools and services, ideal for a first overseas tour." },
-          { "who": "Full immersion", "advice": "Renting on the economy in the surrounding communities offers a deeper Japanese experience, with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns on-base housing and must approve economy rentals, and helps with leases and OHA, so start there." },
-          { "who": "Embrace the trains", "advice": "Japan's rail network makes Tokyo and the whole country accessible; many families rely on transit." }
+          {
+            "who": "Easiest transition",
+            "advice": "On-base housing keeps you close to schools and services, ideal for a first overseas tour."
+          },
+          {
+            "who": "Full immersion",
+            "advice": "Renting on the economy in the surrounding communities offers a deeper Japanese experience, with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns on-base housing and must approve economy rentals, and helps with leases and OHA, so start there."
+          },
+          {
+            "who": "Embrace the trains",
+            "advice": "Japan's rail network makes Tokyo and the whole country accessible; many families rely on transit."
+          }
         ]
       },
-      "source": { "label": "NAF Atsugi (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html" },
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html",
+        "label": "NAF Atsugi (official, CNIC)"
+      },
       "verified": "2026-06-26"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access follows U.S. and host-nation (SOFA) rules. Visitors without a DoD ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements can be stricter and change with force-protection levels, so confirm the current details on the official NAF Atsugi site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "NAF Atsugi (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html",
+        "label": "NAF Atsugi (official, CNIC)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing (On-Base & OHA)",
       "type": "prose",
       "data": [
-        "NAF Atsugi has on-base family housing, and many families instead rent on the Japanese economy in the surrounding communities, receiving the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns on-base housing and must approve economy rentals; it also helps with leases, utilities, and OHA. Start there as soon as you have orders."
+        "Military Family Housing consists of over 750 on-base housing units for military service members with dependents which include high-rises, townhouses, garden apartments and single-family dwellings.",
+        "Due to the current on-base occupancy rates, civilians currently do not have the option of living on-base in Military Family Housing.",
+        "Military personnel may be placed on waiting lists for on-base housing only after they have physically arrived at NAF Atsugi.",
+        "Housing office: Atsugi Housing Service Center (AHSC), KANAGAWA-KEN, AYASE-SHI FUKAYA OOGAMI, Atsugi Japan 252-1101 (011-81-467-63-3795)."
       ],
-      "source": { "label": "NAF Atsugi (official, CNIC)", "url": "https://www.cnic.navy.mil/regions/cnrj/installations/naf_atsugi.html" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility Atsugi: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-atsugi/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility Atsugi: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
@@ -88,70 +131,246 @@
         "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools in the Atsugi area (including an on-base elementary school), with older students attending nearby DoDEA schools in the Tokyo-area communities.",
         "Confirm current schools, boundaries, and registration through DoDEA Pacific and the command, and bring records and immunizations when you register."
       ],
-      "source": { "label": "DoDEA Pacific (official)", "url": "https://www.dodea.edu/pacific" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility Atsugi: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
+      "advice": true,
+      "confirm_with": "your sponsor and TRICARE",
       "data": {
-        "Clinic": "Branch Health Clinic Atsugi (under U.S. Naval Hospital Yokosuka)",
-        "Care": "Outpatient primary care on base; inpatient and specialty care via U.S. Naval Hospital Yokosuka and host-nation facilities",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "What to do": "Ask your sponsor or the installation where your family will get care, and check your TRICARE plan before you move."
       },
-      "source": { "label": "U.S. Naval Hospital Yokosuka (official)", "url": "https://yokosuka.tricare.mil/" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://yokosuka.tricare.mil/",
+        "label": "U.S. Naval Hospital Yokosuka (official)"
+      }
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "NAF Atsugi Commissary (DeCA)",
-        "Exchange": "Navy Exchange (NEX) Atsugi"
+        "Exchange": "Navy Exchange (NEX) Atsugi",
+        "Commissary": "NAF Atsugi Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-26"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/housing/housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Facility Atsugi: housing (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS to Japan has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."],
+        "intro": [
+          "An overseas PCS to Japan has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your command and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose on-base housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Handle SOFA, license, and transport", "text": "Get your SOFA driver's license and complete SOFA documentation. In the Tokyo metro many families rely on excellent trains; decide whether you need a car." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA Atsugi-area schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at the Atsugi clinic, with U.S. Naval Hospital Yokosuka for specialty and inpatient care." }
+          {
+            "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your command and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose on-base housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Get your SOFA driver's license and complete SOFA documentation. In the Tokyo metro many families rely on excellent trains; decide whether you need a car.",
+            "title": "Handle SOFA, license, and transport"
+          },
+          {
+            "text": "Register with the DoDEA Atsugi-area schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at the Atsugi clinic, with U.S. Naval Hospital Yokosuka for specialty and inpatient care.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Child and Youth Activities, KANAGAWA-KEN, AYASE-SHI FUKAYA OOGAMI, Atsugi Japan",
+        "About the programs": "The Child Development Center provides full and part day care for children 6 weeks to 5 years; the Youth Center provides before and after school care, and youth sports serve ages 5 to 18",
+        "Child Development Center": "Child Development Center (CDC), KANAGAWA-KEN, AYASE-SHI FUKAYA OOGAMI, Atsugi Japan"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-atsugi/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, NAF Atsugi child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Naval Air Facility, Atsugi Japan, PSC 477 Box 20, BLDG 294, FPO, AP 96306-0005",
+        "EFMP enrollment": "Naval Branch Health Clinic - EFMP Enrollment, KANAGAWA-KEN, AYASE-SHI FUKAYA OOGAMI, Atsugi Japan"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-atsugi/program-service=15",
+        "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-atsugi/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "The directory warns that very little on- or off-base housing at Atsugi takes pets, dogs especially, which can delay your move and add costs that may not be reimbursed. Pets are not allowed in bachelor quarters or temporary billeting; the Navy Gateway Inns & Suites has two pet-friendly rooms. Veterinary care is through the Camp Zama District Veterinary Command.",
+        "Japan's Animal Quarantine Service sets the rules for dogs and cats from the mainland United States (Japan's designated regions are only Iceland, Australia, New Zealand, Fiji, Hawaii and Guam): an ISO microchip before the first rabies vaccination, at least two rabies vaccinations at least 30 days apart, a rabies antibody test at a designated laboratory with a result of 0.5 IU/ml or more, and arrival at least 180 days after that blood sample; a pet that has waited less is held in quarantine for the rest. Notify the Animal Quarantine Service at the port of entry at least 40 days before arrival, and have a veterinarian examine the pet within 10 days before departure. Dogs enter only through designated airports and seaports."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NAF Atsugi shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-facility-atsugi",
+          "label": "Military OneSource installation directory, NAF Atsugi in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/housing/housing",
+          "label": "Military OneSource installation directory, NAF Atsugi housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/housing/temporary-housing",
+          "label": "Military OneSource installation directory, NAF Atsugi temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-atsugi/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+          "label": "Animal Quarantine Service, Japan (MAFF), import of dogs and cats from non-designated regions"
+        },
+        {
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+          "label": "Animal Quarantine Service, Japan (MAFF), designated regions"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Atsugi Housing Service Center (AHSC): 011-81-467-63-3795",
+        "School liaison": "School Liaison: 046-763-4732",
+        "Family support center": "Fleet and Family Support Center: 011-81-467-63-3372"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-air-facility-atsugi/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH at Atsugi?", "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-base housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables." },
-        { "q": "Where do families live?", "a": "Either in on-base housing or on the Japanese economy in the surrounding Tokyo-area communities using OHA." },
-        { "q": "What about schools?", "a": "Kids attend DoDEA schools in the Atsugi area, with older students at nearby DoDEA schools in the Tokyo-area communities." },
-        { "q": "What's it like near Tokyo?", "a": "Excellent for families: Japan's rail network puts Tokyo and the whole country within reach, and many rely on trains rather than driving." }
+        {
+          "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-base housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables.",
+          "q": "Do I get BAH at Atsugi?"
+        },
+        {
+          "a": "Either in on-base housing or on the Japanese economy in the surrounding Tokyo-area communities using OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Kids attend DoDEA schools in the Atsugi area, with older students at nearby DoDEA schools in the Tokyo-area communities.",
+          "q": "What about schools?"
+        },
+        {
+          "a": "Excellent for families: Japan's rail network puts Tokyo and the whole country within reach, and many rely on trains rather than driving.",
+          "q": "What's it like near Tokyo?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Tokyo", "category": "Day trip", "blurb": "One of the world's great cities, reachable by train.", "maps_query": "Tokyo, Japan" },
-        { "name": "Yokohama", "category": "Day trip", "blurb": "A big waterfront city with Chinatown and a famous harbor nearby.", "maps_query": "Yokohama, Japan" },
-        { "name": "Kamakura", "category": "History", "blurb": "Temples, shrines, and the Great Buddha on the nearby coast.", "maps_query": "Kamakura, Japan" },
-        { "name": "Hakone & Mount Fuji", "category": "Outdoors", "blurb": "Hot springs, lake views, and Mount Fuji to the west.", "maps_query": "Hakone, Japan" }
-      ]
+        {
+          "name": "Tokyo",
+          "blurb": "One of the world's great cities, reachable by train.",
+          "category": "Day trip",
+          "maps_query": "Tokyo, Japan"
+        },
+        {
+          "name": "Yokohama",
+          "blurb": "A big waterfront city with Chinatown and a famous harbor nearby.",
+          "category": "Day trip",
+          "maps_query": "Yokohama, Japan"
+        },
+        {
+          "name": "Kamakura",
+          "blurb": "Temples, shrines, and the Great Buddha on the nearby coast.",
+          "category": "History",
+          "maps_query": "Kamakura, Japan"
+        },
+        {
+          "name": "Hakone & Mount Fuji",
+          "blurb": "Hot springs, lake views, and Mount Fuji to the west.",
+          "category": "Outdoors",
+          "maps_query": "Hakone, Japan"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }

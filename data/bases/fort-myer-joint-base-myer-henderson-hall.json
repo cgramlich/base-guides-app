@@ -13,7 +13,6 @@
     "lng": -77.0748,
     "label": "Fort Myer, VA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,24 +20,225 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 5,545 active-duty service members, 2,703 civilians.",
         "Branch": "U.S. Army",
         "Location": "Fort Myer, VA",
-        "Housing allowance area": "DC053",
-        "Size": "The official directory says it 5,545 active-duty service members, 2,703 civilians."
+        "Housing allowance area": "DC053"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Fort Myer (Joint Base Myer - Henderson Hall): installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-myer-joint-base-myer-henderson-hall",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Myer (Joint Base Myer - Henderson Hall): in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
       "title": "About this guide",
       "type": "prose",
       "data": [
-        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "Fort Myer has two gates. The main gate is the Hatfield Gate, on Washington Blvd. at South 2nd Street, open at all times. The Wright Gate, reached from Marshall Drive near the Iwo Jima Memorial, has limited hours.",
+        "The Myer Flyer bus runs between Fort Myer, the Pentagon and Henderson Hall at rush hours; DoD buses need a CAC, and retiree and family member ID cards are not honored. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-myer-joint-base-myer-henderson-hall",
+        "label": "Military OneSource installation directory, Joint Base Myer-Henderson Hall in-depth overview (directions and gates)"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "The directory says Army family housing on Joint Base Myer-Henderson Hall, including Fort McNair, is extremely limited and set aside for specific positions: 17 senior NCO quarters, and 50 officer quarters reserved for key and essential personnel and special command positions. Soldiers assigned to the area may apply under priority two for family quarters at the installation of their choice, such as Fort Belvoir, Joint Base Andrews, Walter Reed or Joint Base Anacostia-Bolling.",
+        "Apply within 30 days of arrival so that your eligibility date goes back to the day you left your last duty station; bring your PCS orders and proof of dependents. Only the service member can apply, but a spouse can accept the quarters. Special needs families are not given priority; requests are handled case by case.",
+        "The barracks have 856 rooms for single soldiers E-5 and below. Soldiers E-6 and above and all officers live off post; there are no senior enlisted or bachelor officer quarters. Temporary lodging is IHG Army Hotels Wainwright Hall, 31 rooms, often full; Fort Belvoir, about 30 minutes away, may have rooms."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/housing/government-housing",
+        "label": "Military OneSource installation directory, Fort Myer government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/housing/housing",
+          "label": "Military OneSource installation directory, Fort Myer housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/fort-myer-joint-base-myer-henderson-hall",
+          "label": "Military OneSource installation directory, Joint Base Myer-Henderson Hall in-depth overview"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/housing/temporary-housing",
+          "label": "Military OneSource installation directory, Fort Myer temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/base-essentials/check-in-procedures",
+          "label": "Military OneSource installation directory, Fort Myer check-in procedures"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Clinic": "Andrew Rader U.S. Army Health Clinic, 401 Carpenter Road, Building 525, Fort Myer: routine primary care, with priority for TRICARE Prime enrollees (active duty first, then their families, then retirees as space permits)",
+        "Dental": "Active duty only; family members use the TRICARE Dental Program",
+        "Services": "Physical therapy, physical exams, optometry (active duty only), audiology, allergy and immunizations, mental health, laboratory, radiology, pharmacy, nutrition and community health",
+        "Emergencies": "Rader has no emergency room; the nearest military emergency room is at Fort Belvoir (Alexander T. Augusta Military Medical Center)",
+        "TRICARE region": "East (tricare.mil lists Virginia in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/health/health-care",
+        "label": "Military OneSource installation directory, Fort Myer health care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=49",
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s)"
+        },
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Shoppette": "Ft. Myer EXPress - Shoppette (AAFES), 204 Pershing Drive, Bldg. 441, Fort Myer, VA",
+        "Commissary": "JBM-HH Commissary (DeCA), 523 Carpenter Road, Bldg 409, Fort Myer, VA"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://corp.commissaries.com/shopping/store-locations/fort-myer",
+          "label": "DeCA, Fort Myer commissary store page"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Wait list": "The directory says on-post child care is limited and the wait lists are very long: get on the list as early as you can. Priority goes to single and dual military families first. There are no Family Child Care homes",
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "1st to 5th grade: before and after school and full days on school breaks; Middle School and Teen program for 6th to 12th grade",
+        "Child Development Center": "102 Carpenter Road, Building 483: full-day care and part-day preschool for children 6 weeks to 5 years, hourly care only as space allows or in an emergency; NAEYC and COA accredited"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Fort Myer child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "Child care": "CYSS meets with families of children with special needs through the Special Needs Accommodation Process (SNAP)",
+        "School liaison": "School Liaison, 102 Custer Road, Bldg. 203",
+        "EFMP enrollment": "EFMP enrollment, updates and family member travel screening at Andrew Rader U.S. Army Health Clinic, 401 Carpenter Road, Bldg 525",
+        "EFMP family support": "EFMP at Army Community Service, 239 Sheridan Ave, Bldg 417, Suite 216; respite care is available for families enrolled in EFMP"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, Fort Myer child care (special needs)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=26",
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All pets older than 90 days kept in government quarters must be registered at the veterinary clinic within 10 days of arrival. On post, pets found loose or off leash may be picked up by the Animal Welfare League of Arlington. All nearby jurisdictions require a dog license, and dogs and cats must have rabies shots.",
+        "The Fort Myer Veterinary Treatment Facility, 101 Buffalo Soldier Avenue, Building 239, sees privately owned pets by appointment as staff allow: required vaccinations, health certificates and treatment of diseases that can pass between animals and people."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-myer-joint-base-myer-henderson-hall/moving/shipping-pets",
+        "label": "Military OneSource installation directory, Fort Myer shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Executive Management Housing Directorate: 703-696-3558",
+        "School liaison": "School Liaison: 703-696-7620",
+        "Clinic or hospital": "Andrew Rader US Army Health Clinic: 1-833-853-1392",
+        "Family support center": "Army Community Service: 703-696-3510",
+        "ID card office (DEERS / RAPIDS)": "ID/CAC Card Processing: 703-696-3030"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-myer-joint-base-myer-henderson-hall/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +250,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA DC053",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA DC053"
       }
     },
     {
@@ -68,16 +268,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "VA",
-        "city": "Fort Myer"
+        "city": "Fort Myer",
+        "state": "VA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

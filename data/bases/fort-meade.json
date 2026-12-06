@@ -4,9 +4,15 @@
   "name": "Fort Meade",
   "short_name": "Meade",
   "branch": "U.S. Army",
-  "states": ["MD"],
+  "states": [
+    "MD"
+  ],
   "tagline": "The home of the NSA and U.S. Cyber Command, the nation's signals-intelligence and cyber hub, between Baltimore and D.C.",
-  "coords": { "lat": 39.11, "lng": -76.74, "label": "Odenton, MD (Anne Arundel County)" },
+  "coords": {
+    "lat": 39.11,
+    "lng": -76.74,
+    "label": "Odenton, MD (Anne Arundel County)"
+  },
   "tz": "America/New_York",
   "last_full_review": "2026-11-10",
   "_note": "Army intel/cyber post (Anne Arundel County, between Baltimore and DC). Facts verified from official sources (home.army.mil/meade, kimbrough.tricare.mil, Corvias, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA MD133 (Fort G. G. Meade) via the bah_rates single source of truth. Housing operated by Corvias. Maryland is TRICARE East. Medium-confidence flags: base coords (approx), representative off-base ZIP 21113 (Odenton). Rechecked 2026-11-10 (research/meade-facts.md): Army Cyber Command HQ left for Fort Gordon in 2020 (780th MI Brigade stays); no posted on-post wait; only Reece Road open 24/7 since July 2025; FY2027 county tax rates; Maryland plate law October 1, 2026; Kimbrough has no ER.",
@@ -17,13 +23,16 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army (joint and intelligence community)",
+        "Setting": "Suburban Maryland, in the Baltimore-Washington corridor",
         "Location": "Anne Arundel County, MD (between Baltimore and D.C.)",
-        "Signature tenants": "National Security Agency (NSA) and U.S. Cyber Command",
-        "Also hosts": "Defense Information Systems Agency, 780th Military Intelligence Brigade (Cyber), Defense Media Activity, Defense Information School and more than 120 partner agencies",
         "Workforce": "More than 64,000 employees; the Army's second largest installation by population (garrison figures)",
-        "Setting": "Suburban Maryland, in the Baltimore-Washington corridor"
+        "Also hosts": "Defense Information Systems Agency, 780th Military Intelligence Brigade (Cyber), Defense Media Activity, Defense Information School and more than 120 partner agencies",
+        "Signature tenants": "National Security Agency (NSA) and U.S. Cyber Command"
       },
-      "source": { "label": "Fort Meade home page (official, November 2026); Army.mil (July 1, 2020)", "url": "https://home.army.mil/meade/" },
+      "source": {
+        "url": "https://home.army.mil/meade/",
+        "label": "Fort Meade home page (official, November 2026); Army.mil (July 1, 2020)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -34,7 +43,10 @@
         "Fort Meade is best known as the home of the National Security Agency and U.S. Cyber Command, making it the center of the nation's signals-intelligence and cyber missions. It also hosts the Defense Information Systems Agency, the 780th Military Intelligence Brigade (Cyber), the Defense Information School and more than 120 partner agencies in all; Army Cyber Command's headquarters moved to Fort Gordon in 2020.",
         "It sits in Anne Arundel County, midway between Baltimore and Washington, D.C., so it functions as a sprawling intelligence and cyber campus rather than an operational post, with a large civilian and joint workforce."
       ],
-      "source": { "label": "Fort Meade home page (official, November 2026); Army.mil (July 1, 2020)", "url": "https://home.army.mil/meade/" },
+      "source": {
+        "url": "https://home.army.mil/meade/",
+        "label": "Fort Meade home page (official, November 2026); Army.mil (July 1, 2020)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -42,19 +54,34 @@
       "title": "Between Baltimore and D.C.: Where to Live",
       "type": "killer",
       "data": {
-        "subtitle": "Meade's location between two major cities gives you lots of options and a high cost of living. Where you live trades commute against price and schools across the Baltimore-Washington corridor.",
         "intro": [
           "Maryland doesn't tax the military pay of a member whose legal residence is another state, so for those families the county choice comes down to property tax, schools, prices and the drive. Fiscal 2027 property tax, county plus state, is $1.080 per $100 of assessed value in Anne Arundel outside incorporated cities, $1.112 in Prince George's outside its cities ($1.570 in Bowie, $1.689 in Laurel) and $1.362 in Howard. Through the Homestead Tax Credit, Anne Arundel caps yearly increases in the taxable assessment of a principal residence at 2%, against 3% in Prince George's and 5% in Howard.",
           "Median sale prices from April to June 2026 were $520,000 in Anne Arundel, $650,000 in Howard and $471,388 in Prince George's (Maryland SDAT). Laurel and Jessup addresses cross county lines, so check the county on Maryland's property search before you compare."
         ],
+        "subtitle": "Meade's location between two major cities gives you lots of options and a high cost of living. Where you live trades commute against price and schools across the Baltimore-Washington corridor.",
         "recommendations": [
-          { "who": "Shortest commute", "advice": "Severn is about 10 minutes from the Kimbrough clinic on post and Odenton about 16 with no traffic. Only the Reece Road Gate is open around the clock." },
-          { "who": "Schools and amenities", "advice": "Howard County (Columbia, about 25 minutes) had a 91.3% graduation rate for the class of 2025, against 88.9% in Anne Arundel and 86.4% statewide, but its median sale price is about $130,000 higher." },
-          { "who": "On-post option", "advice": "Corvias runs 2,628 homes in six communities. No official wait time is posted, so ask Corvias when you have orders." },
-          { "who": "Two-city access", "advice": "MARC's Penn Line stops at Odenton and the Camden Line at Jessup, Savage and Laurel, for jobs and weekends in Baltimore and Washington." }
+          {
+            "who": "Shortest commute",
+            "advice": "Severn is about 10 minutes from the Kimbrough clinic on post and Odenton about 16 with no traffic. Only the Reece Road Gate is open around the clock."
+          },
+          {
+            "who": "Schools and amenities",
+            "advice": "Howard County (Columbia, about 25 minutes) had a 91.3% graduation rate for the class of 2025, against 88.9% in Anne Arundel and 86.4% statewide, but its median sale price is about $130,000 higher."
+          },
+          {
+            "who": "On-post option",
+            "advice": "Corvias runs 2,628 homes in six communities. No official wait time is posted, so ask Corvias when you have orders."
+          },
+          {
+            "who": "Two-city access",
+            "advice": "MARC's Penn Line stops at Odenton and the Camden Line at Jessup, Savage and Laurel, for jobs and weekends in Baltimore and Washington."
+          }
         ]
       },
-      "source": { "label": "Maryland SDAT (FY2027 tax rates and Homestead caps; April to June 2026 sales); HCPSS and AACPS (January 2026)", "url": "https://dat.maryland.gov/SiteAssets/Pages/Tax-Rates/Tax%20Rates%202026-2027%20-%20Tax%20Table%20&%20Homestead%20Credit%20Caps_July%202026_0726-A.pdf" },
+      "source": {
+        "url": "https://dat.maryland.gov/SiteAssets/Pages/Tax-Rates/Tax%20Rates%202026-2027%20-%20Tax%20Table%20&%20Homestead%20Credit%20Caps_July%202026_0726-A.pdf",
+        "label": "Maryland SDAT (FY2027 tax rates and Homestead caps; April to June 2026 sales); HCPSS and AACPS (January 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -65,7 +92,10 @@
         "After gate hours were cut in July 2025, only the Reece Road Gate is open 24 hours, every day. The Mapes/32 and Rockenbach Road gates open weekdays 5:30 a.m. to 6 p.m., and Mapes/175 weekdays 6 to 9 a.m. (both ways) and 3 to 6 p.m. (outbound only); all three close on weekends.",
         "Visitors use the Visitor Control Center, weekdays 7 a.m. to noon and 1 to 4 p.m. (301-677-1389), or the Reece Road visitor lane when it is closed. Unescorted visitors need a REAL ID or an acceptable alternative ID; digital licenses aren't accepted. Hours change, so confirm on the official site before you go."
       ],
-      "source": { "label": "Fort Meade installation access and visitor information (official, September 2026)", "url": "https://home.army.mil/meade/index.php/about/visitor-information" },
+      "source": {
+        "url": "https://home.army.mil/meade/index.php/about/visitor-information",
+        "label": "Fort Meade installation access and visitor information (official, September 2026)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -76,7 +106,10 @@
         "On-post family housing is privatized and operated by Corvias: 2,628 homes in six communities (Midway Common, Meuse Forest, Patriot Ridge, Potomac Place, Heritage Park and Normandy Bluffs), plus Reece Crossings apartments on post for single service members.",
         "No official wait time is posted; Military OneSource says waits vary and to ask Corvias directly. Members assigned to Fort Meade get priority. Army Housing Services Office: 3081 Ernie Pyle Street, 301-677-7748, weekdays 8 a.m. to 4 p.m."
       ],
-      "source": { "label": "Military OneSource, Fort Meade government housing", "url": "https://installations.militaryonesource.mil/military-installation/fort-george-g-meade/housing/government-housing" },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-george-g-meade/housing/government-housing",
+        "label": "Military OneSource, Fort Meade government housing"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -88,14 +121,20 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA MD133 (Fort G. G. Meade)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA MD133 (Fort G. G. Meade)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "21113", "label": "Odenton, MD" }
+      "data": {
+        "zip": "21113",
+        "label": "Odenton, MD"
+      }
     },
     {
       "id": "schools",
@@ -105,25 +144,34 @@
         "There are no DoD schools at Fort Meade; children attend local public schools. On post, Anne Arundel County Public Schools runs three elementary schools, two middle schools, Meade High School and an early education center.",
         "In the 2026 Maryland Report Card, Manor View and Pershing Hill elementary earned 4 of 5 stars, and Meade Heights elementary, MacArthur and Meade middle schools and Meade High 3 stars. Class of 2025 graduation: Howard County 91.3%, Anne Arundel 88.9%, Meade High 82.5%, state 86.4%. Your address sets the school, so confirm it. School Liaison: 301-677-1227."
       ],
-      "source": { "label": "Fort Meade schools page (official); Maryland Report Card (2026)", "url": "https://home.army.mil/meade/about/fort-meade-schools" },
+      "source": {
+        "url": "https://home.army.mil/meade/about/fort-meade-schools",
+        "label": "Fort Meade schools page (official); Maryland Report Card (2026)"
+      },
       "verified": "2026-11-10"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "MD", "city": "Odenton" }
+      "data": {
+        "city": "Odenton",
+        "state": "MD"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Kimbrough Ambulatory Care Center",
         "Care": "Outpatient care on post; no emergency room (dial 911). Kimbrough's list of nearby emergency rooms includes University of Maryland Baltimore Washington Medical Center (Glen Burnie) and Johns Hopkins Howard County Medical Center (Columbia); its military options include Walter Reed (Bethesda) and A.T. Augusta (Fort Belvoir).",
+        "Clinic": "Kimbrough Ambulatory Care Center",
         "TRICARE region": "East (Humana Military)"
       },
-      "source": { "label": "Kimbrough Ambulatory Care Center, emergency medicine (official)", "url": "https://kimbrough.tricare.mil/Health-Services/Urgent-Emergency-Care/Emergency-Medicine" },
+      "source": {
+        "url": "https://kimbrough.tricare.mil/Health-Services/Urgent-Emergency-Care/Emergency-Medicine",
+        "label": "Kimbrough Ambulatory Care Center, emergency medicine (official)"
+      },
       "verified": "2026-11-10"
     },
     {
@@ -131,29 +179,42 @@
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Fort Meade Commissary (DeCA)",
-        "Exchange": "Fort Meade Exchange (AAFES / PX)"
+        "Exchange": "Fort Meade Exchange (AAFES / PX)",
+        "Commissary": "Fort Meade Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/fort-george-g-meade/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Fort Meade: check in procedures (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and at Meade the long, often civilian-heavy tours lead many families to buy, despite the high cost of living."],
+        "buy": [
+          "You expect to be here three or more years, which is common at Meade.",
+          "You want to use your VA loan in a strong, stable corridor market.",
+          "You could rent the home out later given steady regional demand.",
+          "You've found a home and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short or your orders feel uncertain.",
           "You want time to learn the corridor before committing to a neighborhood.",
           "You'd rather not gamble on resale timing or carry a high payment.",
           "On-base or off-base renting keeps your housing costs predictable."
         ],
-        "buy": [
-          "You expect to be here three or more years, which is common at Meade.",
-          "You want to use your VA loan in a strong, stable corridor market.",
-          "You could rent the home out later given steady regional demand.",
-          "You've found a home and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and at Meade the long, often civilian-heavy tours lead many families to buy, despite the high cost of living."
         ],
         "bottom_line": "There is no universal right answer. The Baltimore-Washington corridor is expensive but stable, BAH is high, and tours run long, which favors buying for many. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,41 +223,194 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability with Corvias and get the housing office's read on the counties before you sign anything." },
-          { "title": "Sort your vehicle and base access", "text": "Maryland has no yearly car tax. If your legal residence is another state, you can keep your home-state registration and apply for the MVA's free military nonresident permit; since October 1, 2026 the MVA can notify residents with out-of-state plates and fine them if they don't act within 60 days. Active-duty members don't pay the 6.5% titling tax on a car already titled in their name." },
-          { "title": "Enroll the kids in school", "text": "Contact Anne Arundel County (or Howard County) schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE enrollment so you can be seen at Kimbrough Ambulatory Care Center or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability with Corvias and get the housing office's read on the counties before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Maryland has no yearly car tax. If your legal residence is another state, you can keep your home-state registration and apply for the MVA's free military nonresident permit; since October 1, 2026 the MVA can notify residents with out-of-state plates and fine them if they don't act within 60 days. Active-duty members don't pay the 6.5% titling tax on a car already titled in their name.",
+            "title": "Sort your vehicle and base access"
+          },
+          {
+            "text": "Contact Anne Arundel County (or Howard County) schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE enrollment so you can be seen at Kimbrough Ambulatory Care Center or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "Family Child Care": "Family Child Care for ages 6 weeks to 5 years, provided by military family members in their homes on Fort Meade",
+        "School Age Care 1": "School Age Center II Grades 1st-5th, 909 Ernie Pyle Road, Fort Meade, MD 20755",
+        "School Age Care 2": "School Age Center I Kindergarten - 5th Grade, 1900 Reece Road, Fort Meade, MD 20755",
+        "Child Development Center 1": "Child Development Center II, Buildng 3100 MacArthur Road, Fort Meade, MD 20755",
+        "Child Development Center 2": "Child Development Center 1, 4725 Ruffner Rd, Fort Meade, MD 20755",
+        "Child Development Center 3": "Child Development Center IV/ CD Home, 2410 85th Medical Battalion Ave, Building 2410, Fort Meade, MD 20755"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-george-g-meade/child-and-youth-services/child-care",
+        "label": "Military OneSource installation directory, child care"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-george-g-meade/program-service=29",
+          "label": "Military OneSource installation directory, contacts: Child Development Centers"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-george-g-meade/program-service=28",
+          "label": "Military OneSource installation directory, contacts: School Age Care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, 4550 Parade Field Lane, 3rd Floor, BLDG 4550, Fort Meade, MD 20755-5067",
+        "EFMP enrollment": "EFMP Enrollment: Kimbrough Ambulatory Care Center -, Kimbrough Ambulatory Care Center, 2480 Llewellyn Avenue, Fort Meade, MD 20755-5129",
+        "EFMP family support": "EFMP Family Support, 830 Chisholm Ave., Attn: ACS/EFMP, Fort Meade, MD 20755"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-george-g-meade/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-george-g-meade/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-george-g-meade/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All pets must be registered within the first 10 days of arrival on post. There are no pet quarantines in Maryland, but a certificate of veterinary inspection (or permit or health certificate) and proof of rabies vaccination are required.",
+        "The pet care kennels on Fort George G. Meade offer boarding and grooming, and the IHG Candlewood Suites family lodging on post is pet-friendly. The directory lists the Veterinary Treatment Facility at 2018 20th Street."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/fort-george-g-meade/moving/shipping-pets",
+        "label": "Military OneSource installation directory, shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=fort-george-g-meade/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Corvias Military Housing: 410-305-1258",
+        "School liaison": "School Liaison: 301-677-1227",
+        "Clinic or hospital": "Kimbrough Ambulatory Care Center: 301-677-8392",
+        "ID card office (DEERS / RAPIDS)": "ID Cards: 301-677-3342"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=fort-george-g-meade/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "What's at Fort Meade?", "a": "It's the home of the National Security Agency and U.S. Cyber Command, plus the Defense Information Systems Agency, the 780th Military Intelligence Brigade (Cyber) and more than 120 partner agencies, with more than 64,000 employees." },
-        { "q": "Where do families live?", "a": "Severn (about 10 minutes from the Kimbrough clinic) and Odenton (about 16) are close; Howard County (Columbia, about 25) has the highest graduation rate but higher prices. On-post housing is Corvias, with no official wait time posted." },
-        { "q": "Is it expensive?", "a": "Yes. Median sale prices from April to June 2026 were $520,000 in Anne Arundel and $650,000 in Howard (Maryland SDAT), and property tax differs by county: $1.080 per $100 in Anne Arundel against $1.362 in Howard (FY2027)." },
-        { "q": "What is the BAH area?", "a": "Fort Meade is MHA MD133. Use the calculator above for your grade." },
-        { "q": "Does Maryland tax my military pay?", "a": "Not if your legal residence is another state. If Maryland is your legal residence, your military pay is taxed, plus a county rate (2026: 2.70% to 3.20% in Anne Arundel, 3.20% in Howard and Prince George's)." }
+        {
+          "a": "It's the home of the National Security Agency and U.S. Cyber Command, plus the Defense Information Systems Agency, the 780th Military Intelligence Brigade (Cyber) and more than 120 partner agencies, with more than 64,000 employees.",
+          "q": "What's at Fort Meade?"
+        },
+        {
+          "a": "Severn (about 10 minutes from the Kimbrough clinic) and Odenton (about 16) are close; Howard County (Columbia, about 25) has the highest graduation rate but higher prices. On-post housing is Corvias, with no official wait time posted.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Yes. Median sale prices from April to June 2026 were $520,000 in Anne Arundel and $650,000 in Howard (Maryland SDAT), and property tax differs by county: $1.080 per $100 in Anne Arundel against $1.362 in Howard (FY2027).",
+          "q": "Is it expensive?"
+        },
+        {
+          "a": "Fort Meade is MHA MD133. Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        },
+        {
+          "a": "Not if your legal residence is another state. If Maryland is your legal residence, your military pay is taxed, plus a county rate (2026: 2.70% to 3.20% in Anne Arundel, 3.20% in Howard and Prince George's).",
+          "q": "Does Maryland tax my military pay?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Baltimore Inner Harbor", "category": "Day trip", "blurb": "Baltimore's waterfront with the National Aquarium and museums, north of Meade.", "maps_query": "Inner Harbor, Baltimore MD" },
-        { "name": "Annapolis & the U.S. Naval Academy", "category": "History", "blurb": "Maryland's historic sailing capital and the Naval Academy, a short drive east.", "maps_query": "United States Naval Academy, Annapolis MD" },
-        { "name": "Washington, D.C.", "category": "Day trip", "blurb": "The capital's monuments and Smithsonian museums, to the south.", "maps_query": "National Mall, Washington DC" },
-        { "name": "National Cryptologic Museum", "category": "Museum", "blurb": "The NSA's public museum of codebreaking history, next to Fort Meade.", "maps_query": "National Cryptologic Museum, Annapolis Junction MD" }
-      ]
+        {
+          "name": "Baltimore Inner Harbor",
+          "blurb": "Baltimore's waterfront with the National Aquarium and museums, north of Meade.",
+          "category": "Day trip",
+          "maps_query": "Inner Harbor, Baltimore MD"
+        },
+        {
+          "name": "Annapolis & the U.S. Naval Academy",
+          "blurb": "Maryland's historic sailing capital and the Naval Academy, a short drive east.",
+          "category": "History",
+          "maps_query": "United States Naval Academy, Annapolis MD"
+        },
+        {
+          "name": "Washington, D.C.",
+          "blurb": "The capital's monuments and Smithsonian museums, to the south.",
+          "category": "Day trip",
+          "maps_query": "National Mall, Washington DC"
+        },
+        {
+          "name": "National Cryptologic Museum",
+          "blurb": "The NSA's public museum of codebreaking history, next to Fort Meade.",
+          "category": "Museum",
+          "maps_query": "National Cryptologic Museum, Annapolis Junction MD"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

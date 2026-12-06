@@ -13,7 +13,6 @@
     "lng": -81.5818,
     "label": "Jacksonville, FL"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "FL058"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/usard-jacksonville-battalion"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/usard-jacksonville-battalion",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USARD, Jacksonville Battalion: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -36,8 +36,55 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover gates or shopping. Check those on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "facts",
+      "data": {
+        "Leased Government Housing": "The directory lists the U.S. Army Recruiting Command G4 housing office for Leased Government Housing questions: usarmy.knox.usarec.list.hq-g4-housing-office@mail.mil"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-jacksonville-battalion",
+        "label": "Military OneSource installation directory, Jacksonville Recruiting Battalion in-depth overview"
+      },
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "healthcare",
+      "title": "Healthcare",
+      "type": "facts",
+      "data": {
+        "Help": "The battalion's Soldier and Family Assistance Program Manager gives TRICARE medical and dental information at in-processing",
+        "TRICARE": "Battalion personnel and families are in the TRICARE East Region; soldiers and families who live and work 50 miles or more from a military treatment facility are eligible for TRICARE Prime Remote",
+        "TRICARE region": "East (tricare.mil lists Florida in the East Region)"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/in-depth-overview/usard-jacksonville-battalion",
+        "label": "Military OneSource installation directory, Jacksonville Recruiting Battalion in-depth overview"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, which region am I in (states list, updated January 9, 2026)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Family support center": "Soldier & Family Assistance Program Manager: 904-673-5712"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usard-jacksonville-battalion/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -49,8 +96,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA FL058",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA FL058"
       }
     },
     {
@@ -67,17 +114,18 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "FL",
-        "city": "Jacksonville"
+        "city": "Jacksonville",
+        "state": "FL"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ],
+  "guide_kind": "data",
   "coords_source": "recruiting.army.mil/2ndbde/3ebn (read 2026-11-23): U.S. Army Recruiting Battalion - Jacksonville, 7910 Baymeadows Way, Suite 100, Jacksonville, FL 32256; OpenStreetMap address node 8691463840"
 }

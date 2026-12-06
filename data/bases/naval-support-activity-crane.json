@@ -13,7 +13,6 @@
     "lng": -86.802,
     "label": "Crane, IN"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -21,15 +20,22 @@
       "title": "Quick Facts",
       "type": "facts",
       "data": {
+        "Size": "The official directory says it 5,000+ civilian and contractor; military fewer than 50.",
         "Branch": "U.S. Navy",
         "Location": "Crane, IN",
-        "Housing allowance area": "IN399",
-        "Size": "The official directory says it 5,000+ civilian and contractor; military fewer than 50."
+        "Housing allowance area": "IN399"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-crane"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-crane",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Crane: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-crane",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Crane: in-depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -37,8 +43,102 @@
       "type": "prose",
       "data": [
         "This guide is built from public data that we store and check each month: the official installation directory, the housing allowance rates, Zillow, the Census Bureau, HUD, FEMA and the national school list.",
-        "It does not yet cover gates, on-base housing, healthcare or shopping. Check those on the installation's official website before you move."
+        "It does not yet cover healthcare. Check that on the installation's official website before you move."
       ]
+    },
+    {
+      "id": "gates_access",
+      "title": "Gates & Access",
+      "type": "prose",
+      "data": [
+        "The NSA Crane Visitor's Center is at 103 Furlong Street, Crane. The 24-hour arrival point for Naval Surface Warfare Center Crane Division is the Naval Support Activity Center; its Personnel Center issues temporary passes for visits, at 300 Highway 361.",
+        "Bring your orders, leave forms, travel receipts, military ID, driver's license and auto insurance. Confirm current gate hours and visitor rules on the installation's official website before you travel."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-crane/base-essentials/check-in-procedures",
+        "label": "Military OneSource installation directory, NSA Crane check-in procedures"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-support-activity-crane",
+          "label": "Military OneSource installation directory, NSA Crane in-depth overview"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "on_base_housing",
+      "title": "On-Base Housing",
+      "type": "prose",
+      "data": [
+        "NSA Crane has privatized family housing, handled through the NSA Crane Housing Service Center, Building 3319, 300 Highway 361. Bring DD Form 1746, the Sex Offender Policy Acknowledgement and Disclosure form, your PCS orders and dependent certification (your Page 2 or DD Form 93), plus your spouse's orders and Page 2 if you are dual military."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-crane/housing/government-housing",
+        "label": "Military OneSource installation directory, NSA Crane government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-crane/program-service=8",
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "shopping",
+      "title": "On-Base Shopping",
+      "type": "facts",
+      "data": {
+        "Exchange": "Navy Exchange, Building 1893",
+        "Commissary": "Commissary/Shoppette, Building 1864, 300 Highway 361"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-crane/program-service=3",
+        "label": "Military OneSource installation directory, contacts: Commissary/Shoppette"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-crane/program-service=4",
+          "label": "Military OneSource installation directory, contacts: Exchange(s)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "Child and Youth Program, School Age Care, Building 1920"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-crane/program-service=28",
+        "label": "Military OneSource installation directory, contacts: School Age Care"
+      },
+      "more_sources": [
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "NSA Crane Housing Service Center: 812-854-3339",
+        "School liaison": "School Liaison (Naval Station Great Lakes office): 847-688-3440",
+        "Visitor center": "Welcome/Visitor Center: 812-854-4521"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=naval-support-activity-crane/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "bah",
@@ -50,8 +150,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA IN399",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA IN399"
       }
     },
     {
@@ -68,16 +168,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "IN",
-        "city": "Crane"
+        "city": "Crane",
+        "state": "IN"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

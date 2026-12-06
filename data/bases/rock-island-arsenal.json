@@ -4,9 +4,16 @@
   "name": "Rock Island Arsenal",
   "short_name": "Rock Island",
   "branch": "U.S. Army",
-  "states": ["IL", "IA"],
+  "states": [
+    "IL",
+    "IA"
+  ],
   "tagline": "The nation's largest government-owned arsenal and an Army command hub, on an island in the Mississippi between Illinois and Iowa.",
-  "coords": { "lat": 41.518, "lng": -90.549, "label": "Quad Cities (IL / IA)" },
+  "coords": {
+    "lat": 41.518,
+    "lng": -90.549,
+    "label": "Quad Cities (IL / IA)"
+  },
   "tz": "America/Chicago",
   "last_full_review": "2026-06-25",
   "_note": "Unusual install: a manufacturing arsenal + command hub on a 946-acre island in the Mississippi, mostly civilian workforce, very limited on-post housing (almost everyone lives off post in the Quad Cities). Facts verified from official sources (home.army.mil/ria, rockislandhousing.com, DeCA/AAFES, Wikipedia for corroborated headline facts). BAH MHA IL089 (Rock Island) via the bah_rates single source of truth. Killer content is the Quad Cities IL-vs-IA decision. Medium-confidence flags: base coords (approx, Arsenal Island), representative off-base ZIP 61201 (Rock Island, IL).",
@@ -17,14 +24,25 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army",
-        "Location": "Arsenal Island, Quad Cities (IL / IA)",
-        "Garrison": "U.S. Army Garrison Rock Island Arsenal",
-        "Major commands": "First Army HQ, Army Sustainment Command, Joint Munitions Command",
-        "Manufacturing": "Joint Manufacturing & Technology Center (JMTC)",
-        "Distinction": "Nation's largest government-owned arsenal"
+        "Location": "Rock Island Arsenal Garrison (USAG-RIA) is an active U.S. Army facility located in Rock Island County on a 946-acre island in the Mississippi River, between Davenport, Iowa and Rock Island, Illinois in an area known as the 'Quad Cities'",
+        "Major units": "ILARNG SFAB, Army Sustainment Command, CCBC EBC, Coast Guard Marine Safety Detachment Quad Cities, First Army, Navy Operations Support Center Rock Island",
+        "Directory address": "390 Rodman Avenue, Rock Island IL 61299"
       },
-      "source": { "label": "Rock Island Arsenal (official)", "url": "https://home.army.mil/ria/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/rock-island-arsenal",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: in-depth overview (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/base-essentials/major-units",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: major units (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -34,7 +52,10 @@
         "Rock Island Arsenal sits on a 946-acre island in the Mississippi River between Davenport, Iowa and Rock Island, Illinois. It is the nation's largest government-owned and operated arsenal, with the Joint Manufacturing and Technology Center producing metal components for all the armed services.",
         "It is also a major command hub, home to First Army (the Army's oldest field army), the Army Sustainment Command, and the Joint Munitions Command. With 80-plus tenant organizations and a workforce that is mostly civilian, it functions more like a defense industrial campus than a typical post."
       ],
-      "source": { "label": "Rock Island Arsenal (official)", "url": "https://home.army.mil/ria/" },
+      "source": {
+        "url": "https://home.army.mil/ria/",
+        "label": "Rock Island Arsenal (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -42,19 +63,34 @@
       "title": "Illinois or Iowa? The Quad Cities Decision",
       "type": "killer",
       "data": {
-        "subtitle": "The Arsenal sits on an island between two states, and with little on-post housing almost everyone lives off post. The first real choice is which side of the river, Illinois or Iowa.",
         "intro": [
           "Because the Arsenal is a manufacturing and command installation with a mostly civilian workforce and very limited on-post housing, nearly everyone lives off post in the Quad Cities. That makes the metro, not the gate, the center of daily life.",
           "The Quad Cities straddle the Mississippi: Rock Island, Moline, and East Moline on the Illinois side, and Davenport and Bettendorf on the Iowa side. The two states tax and school differently, so where you settle is partly a state-line decision, plus which bridge you will cross to the island each day."
         ],
+        "subtitle": "The Arsenal sits on an island between two states, and with little on-post housing almost everyone lives off post. The first real choice is which side of the river, Illinois or Iowa.",
         "recommendations": [
-          { "who": "Schools-first families", "advice": "The Iowa side, especially Bettendorf and the Pleasant Valley district, is well-regarded for schools; the Illinois side has solid options in Moline and Rock Island." },
-          { "who": "Shortest commute", "advice": "Rock Island and Moline sit closest to the Arsenal's gates; from the Iowa side you will cross a bridge to the island each day." },
-          { "who": "Weigh the tax math", "advice": "Illinois and Iowa tax income and property differently. Over a multi-year tour the difference adds up, so factor both into your budget." },
-          { "who": "Mostly a civilian town", "advice": "With few military on post, lean on the Housing Services Office and local agents who know the Quad Cities rather than expecting a large on-base community." }
+          {
+            "who": "Schools-first families",
+            "advice": "The Iowa side, especially Bettendorf and the Pleasant Valley district, is well-regarded for schools; the Illinois side has solid options in Moline and Rock Island."
+          },
+          {
+            "who": "Shortest commute",
+            "advice": "Rock Island and Moline sit closest to the Arsenal's gates; from the Iowa side you will cross a bridge to the island each day."
+          },
+          {
+            "who": "Weigh the tax math",
+            "advice": "Illinois and Iowa tax income and property differently. Over a multi-year tour the difference adds up, so factor both into your budget."
+          },
+          {
+            "who": "Mostly a civilian town",
+            "advice": "With few military on post, lean on the Housing Services Office and local agents who know the Quad Cities rather than expecting a large on-base community."
+          }
         ]
       },
-      "source": { "label": "Rock Island Arsenal (official)", "url": "https://home.army.mil/ria/" },
+      "source": {
+        "url": "https://home.army.mil/ria/",
+        "label": "Rock Island Arsenal (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -62,22 +98,46 @@
       "title": "Gates & Access",
       "type": "prose",
       "data": [
-        "The Arsenal is reached by bridges from both the Illinois and Iowa sides. Visitors without a DoD ID need a visitor pass and a REAL ID-compliant ID from the Visitor Control Center.",
-        "Gate hours and visitor requirements change, so confirm the current details on the official Rock Island Arsenal site before you go."
+        "The \"main\" gate is located in Moline, Illinois.",
+        "The welcome and visitors center contact is Visitors Center, Bldg 23 at the entrance to the Moline Gate., Rock Island, IL (309-782-0485)."
       ],
-      "source": { "label": "Rock Island Arsenal (official)", "url": "https://home.army.mil/ria/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=11",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: contacts, welcome center (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/rock-island-arsenal",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: in depth overview (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "housing",
       "title": "On-Base Housing",
       "type": "prose",
       "data": [
-        "On-post housing is limited (largely historic quarters), so the great majority of families live off post in the Quad Cities.",
-        "Start with the Arsenal's Housing Services Office, which can help with both the limited on-post options and finding a place off post on either side of the river."
+        "Rock Island Arsenal has 80 family housing units.",
+        "Military Family Housing can provide a sample of the Military Termination Clause.",
+        "A soldier who wants to be on the wait list for government housing must provide a copy of their orders.",
+        "Housing office: Housing Office, Bldg. 56, 1 Rock Island Arsenal, Rock Island, IL 61299-7680 (309-782-3486)."
       ],
-      "source": { "label": "RIA Housing Services Office (official)", "url": "https://home.army.mil/ria/my-fort/all-services/housing-services-office" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: government housing (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: contacts, housing office (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "bah",
@@ -88,72 +148,106 @@
         "year": 2026,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
-      "source": { "label": "DoD 2026 BAH Rates, MHA IL089 (Rock Island)", "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA IL089 (Rock Island)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "housing_costs",
       "title": "Housing Costs",
       "type": "realestate",
-      "data": { "zip": "61201", "label": "Rock Island, IL" }
+      "data": {
+        "zip": "61201",
+        "label": "Rock Island, IL"
+      }
     },
     {
       "id": "schools",
       "title": "Schools",
       "type": "prose",
       "data": [
-        "There is no DoDEA district here, so children attend the local civilian public schools, and your district depends on which side of the river you choose. The Illinois side includes Rock Island-Milan and Moline-Coal Valley; the Iowa side includes Davenport, Bettendorf, and Pleasant Valley.",
-        "Your assigned schools depend on your address, so confirm the district and campus for any neighborhood you are considering."
+        "Children living on post may attend either the Moline or Rock Island school districts in Illinois, or the Davenport, Bettendorf, or Pleasant Valley school districts in Iowa.",
+        "There are 19 school districts within a 25 mile radius of the installation.",
+        "Children and youth living off post attend the school district in which they reside."
       ],
-      "source": { "label": "Rock Island Arsenal relocation (official garrison)", "url": "https://home.army.mil/ria/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "schools_live",
       "title": "Schools Near Base",
       "type": "schools_live",
-      "data": { "state": "IL", "city": "Rock Island" }
+      "data": {
+        "city": "Rock Island",
+        "state": "IL"
+      }
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "Woodson Health Clinic (Building 110)",
-        "Care": "Primarily active-duty care on post; families and specialty care via TRICARE network providers in the Quad Cities",
-        "TRICARE region": "East (Humana Military)"
+        "Clinic": "Woodson Health Clinic, Building 110, South St., 1 Rock Island Arsenal, Rock Island, IL 61299-7420 (309-782-0805)",
+        "TRICARE region": "West"
       },
-      "source": { "label": "Rock Island Arsenal (official)", "url": "https://home.army.mil/ria/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "Rock Island Arsenal Commissary (DeCA)",
-        "Exchange": "Rock Island Arsenal Exchange (AAFES)"
+        "Exchange": "Rock Island Arsenal Exchange (AAFES)",
+        "Commissary": "Rock Island Arsenal Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://corp.commissaries.com/shopping/store-locations",
+        "label": "DeCA store locations"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Rock Island Arsenal: installation page (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "rent_buy",
       "title": "Rent or Buy?",
       "type": "rentbuy",
+      "advice": true,
+      "confirm_with": "the housing office and a lender",
       "data": {
-        "intro": ["Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."],
+        "buy": [
+          "You expect to be here three or more years.",
+          "You want to use your VA loan and build equity instead of paying rent.",
+          "The market is steady and you could rent the home out later if needed.",
+          "You've found a neighborhood and commute you're confident about."
+        ],
         "rent": [
           "Your tour is short (about two years or less) or your orders feel uncertain.",
           "You want time to learn the area before committing to a neighborhood, or to a side of the river.",
           "You'd rather not gamble on resale timing when you PCS out.",
           "Your BAH comfortably covers rent in the areas you'd consider."
         ],
-        "buy": [
-          "You expect to be here three or more years.",
-          "You want to use your VA loan and build equity instead of paying rent.",
-          "The market is steady and you could rent the home out later if needed.",
-          "You've found a neighborhood and commute you're confident about."
+        "intro": [
+          "Whether to rent or buy is the biggest money decision of most PCS moves, and the answer is mostly about how long you'll be here and how steady the local market is."
         ],
         "bottom_line": "There is no universal right answer. In the Quad Cities, factor in the Illinois-versus-Iowa tax differences and which bridge you'll cross. Run your BAH against the rent and home prices above, weigh your tour length, and talk to a lender and an agent who work with military families before you commit."
       }
@@ -162,41 +256,193 @@
       "id": "pcs_first_30",
       "title": "Your First 30 Days",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."],
+        "intro": [
+          "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
+        ],
         "steps": [
-          { "title": "Line up temporary lodging", "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work." },
-          { "title": "Start with the Housing Office", "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything." },
-          { "title": "Register your vehicle and sort access", "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance." },
-          { "title": "Enroll the kids in school", "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer." },
-          { "title": "Set up healthcare", "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers." }
+          {
+            "text": "Book on-base lodging or a short-term rental before you arrive. You can claim Temporary Lodging Expense (TLE) for a limited number of days while you house-hunt.",
+            "title": "Line up temporary lodging"
+          },
+          {
+            "text": "Report to your unit and finance, and make sure DEERS and ID cards are current for every family member so TRICARE and base access work.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "Check on-base availability and get the housing office's read on off-base neighborhoods before you sign anything.",
+            "title": "Start with the Housing Office"
+          },
+          {
+            "text": "Handle base access and vehicle registration, and learn the visitor-pass process for guests. Bring your registration and insurance.",
+            "title": "Register your vehicle and sort access"
+          },
+          {
+            "text": "Contact the gaining school district or DoDEA early and bring records and immunizations. The School Liaison Office can help with the transfer.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Update your TRICARE region and enrollment so you can be seen at the local military treatment facility or network providers.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Services/Youth Services, 1 Rock Island Arsenal, Bldg. 150, AMIM-RIW-WC, Rock Island, IL 61299-5000",
+        "About the programs": "The DoD-certified, NAEYC-accredited CDC offers full-day and hourly care for children 6 weeks to 5 years, in infant/toddler and preschool programs; the directory says there is currently a waiting list. Family Child Care homes take children 4 weeks to 12 years",
+        "Child Development Center": "Child Development Center, Child Development Center-Main, Building 15, Child Development Center-Annex, Building 16; Child Development Center-Annex, Building 11, 1 Rock Island Arsenal AMIM-RIW-WC, Rock Island, IL 61299"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, Rock Island Arsenal child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Bldg 110, Rodman Avenue, AMIM-RIW-WC, 1 Rock Island Arsenal, Rock Island, IL 61299-5000",
+        "EFMP enrollment": "Woodson Health Clinic - EFMP Enrollment, Building 110, Rodman Avenue, Basement, 1 Rock Island Arsenal, Rock Island, IL 61299-7420",
+        "EFMP family support": "EFMP Family Support, Building 110, Rodman Avenue, 1 Rock Island Arsenal, Attn: AMIM-RIW-A, Rock Island, IL 61299-5000"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "All on-post pets must be registered with the Housing Office and have current immunization records. Residents may keep two dogs, two cats, or one of each. Aggressive or potentially aggressive dogs, including mixes, are not allowed: pit bulls (American and English Staffordshire Bull Terriers), Rottweilers, Doberman Pinschers, Chows and wolf hybrids. Exotic animals such as reptiles, rodents other than hamsters and guinea pigs, ferrets, hedgehogs and farm animals are not allowed.",
+        "Rock Island Arsenal has no veterinary clinic and no boarding kennels on post; use local veterinarians and kennels. Local communities require pets to be licensed and vaccinated against rabies. Pets from overseas need no quarantine with a valid veterinarian's certificate of rabies vaccination."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/housing/government-housing",
+        "label": "Military OneSource installation directory, Rock Island Arsenal government housing"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/rock-island-arsenal/moving/shipping-pets",
+          "label": "Military OneSource installation directory, Rock Island Arsenal shipping pets"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "Housing Office: 309-782-3486",
+        "School liaison": "School Liaison: 309-782-6515",
+        "Visitor center": "Visitors Center: 309-782-0485",
+        "Clinic or hospital": "Woodson Health Clinic: 309-782-0805",
+        "Family support center": "Army Community Service: 309-782-0829",
+        "ID card office (DEERS / RAPIDS)": "Military ID Card Office: 309-782-0596"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=rock-island-arsenal/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Is there housing on the Arsenal?", "a": "Very little. On-post housing is limited, so nearly all families live off post in the Quad Cities. Start with the Housing Services Office." },
-        { "q": "Illinois side or Iowa side?", "a": "Both sides of the Mississippi are options. The Iowa side (Bettendorf, Pleasant Valley) is well-regarded for schools; the Illinois side (Rock Island, Moline) sits closest to the gates. The two states tax differently, so weigh that too." },
-        { "q": "What happens at Rock Island Arsenal?", "a": "It is the nation's largest government-owned arsenal and a command hub, home to First Army, Army Sustainment Command, Joint Munitions Command, and the Joint Manufacturing and Technology Center. The workforce is mostly civilian." },
-        { "q": "Where do I get healthcare?", "a": "The Woodson Health Clinic on the Arsenal serves active-duty members; families and specialty care typically use TRICARE network providers in the Quad Cities. The region is TRICARE East." },
-        { "q": "What is the BAH area?", "a": "Rock Island Arsenal is MHA IL089 (Rock Island). Use the calculator above for your grade." }
+        {
+          "a": "Very little. On-post housing is limited, so nearly all families live off post in the Quad Cities. Start with the Housing Services Office.",
+          "q": "Is there housing on the Arsenal?"
+        },
+        {
+          "a": "Both sides of the Mississippi are options. The Iowa side (Bettendorf, Pleasant Valley) is well-regarded for schools; the Illinois side (Rock Island, Moline) sits closest to the gates. The two states tax differently, so weigh that too.",
+          "q": "Illinois side or Iowa side?"
+        },
+        {
+          "a": "It is the nation's largest government-owned arsenal and a command hub, home to First Army, Army Sustainment Command, Joint Munitions Command, and the Joint Manufacturing and Technology Center. The workforce is mostly civilian.",
+          "q": "What happens at Rock Island Arsenal?"
+        },
+        {
+          "a": "The Woodson Health Clinic on the Arsenal serves active-duty members; families and specialty care typically use TRICARE network providers in the Quad Cities. The region is TRICARE East.",
+          "q": "Where do I get healthcare?"
+        },
+        {
+          "a": "Rock Island Arsenal is MHA IL089 (Rock Island). Use the calculator above for your grade.",
+          "q": "What is the BAH area?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Rock Island Arsenal Museum", "category": "History", "blurb": "On the island, one of the oldest U.S. Army museums, with firearms and Arsenal history.", "maps_query": "Rock Island Arsenal Museum, IL" },
-        { "name": "John Deere Pavilion", "category": "Family", "blurb": "A popular free attraction in downtown Moline showcasing John Deere equipment, past and present.", "maps_query": "John Deere Pavilion, Moline IL" },
-        { "name": "Figge Art Museum", "category": "Museum", "blurb": "A riverfront art museum in downtown Davenport on the Iowa side.", "maps_query": "Figge Art Museum, Davenport IA" },
-        { "name": "Black Hawk State Historic Site", "category": "Outdoors", "blurb": "A wooded historic site and trails along the Rock River in Rock Island.", "maps_query": "Black Hawk State Historic Site, Rock Island IL" }
-      ]
+        {
+          "name": "Rock Island Arsenal Museum",
+          "blurb": "On the island, one of the oldest U.S. Army museums, with firearms and Arsenal history.",
+          "category": "History",
+          "maps_query": "Rock Island Arsenal Museum, IL"
+        },
+        {
+          "name": "John Deere Pavilion",
+          "blurb": "A popular free attraction in downtown Moline showcasing John Deere equipment, past and present.",
+          "category": "Family",
+          "maps_query": "John Deere Pavilion, Moline IL"
+        },
+        {
+          "name": "Figge Art Museum",
+          "blurb": "A riverfront art museum in downtown Davenport on the Iowa side.",
+          "category": "Museum",
+          "maps_query": "Figge Art Museum, Davenport IA"
+        },
+        {
+          "name": "Black Hawk State Historic Site",
+          "blurb": "A wooded historic site and trails along the Rock River in Rock Island.",
+          "category": "Outdoors",
+          "maps_query": "Black Hawk State Historic Site, Rock Island IL"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
   ]
 }

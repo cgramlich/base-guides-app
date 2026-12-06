@@ -13,7 +13,6 @@
     "lng": -75.0802,
     "label": "Philadelphia, PA"
   },
-  "guide_kind": "data",
   "_note": "Data guide made by scripts/guides/make_data_guide.py on 2026-11-21 from src/data/installations.json and data/installations/master-list.json. No hand research.",
   "sections": [
     {
@@ -26,9 +25,10 @@
         "Housing allowance area": "PA248"
       },
       "source": {
-        "label": "Military OneSource installation directory",
-        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-philadelphia"
-      }
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-philadelphia",
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Support Activity Philadelphia: installation page (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "about_this_guide",
@@ -40,6 +40,19 @@
       ]
     },
     {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Pets must be licensed on Naval Support Activity Philadelphia and vaccinated against rabies. Local towns also require dogs, and most require cats, to be registered at the city or town hall. Pennsylvania has no pet quarantine unless an animal is suspected of carrying rabies, and the activity has no facilities for shipping pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/naval-support-activity-philadelphia/moving/shipping-pets",
+        "label": "Military OneSource installation directory, NSA Philadelphia shipping pets"
+      },
+      "verified": "2026-11-22"
+    },
+    {
       "id": "bah",
       "title": "BAH Calculator",
       "type": "bah",
@@ -49,8 +62,8 @@
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
       },
       "source": {
-        "label": "DoD 2026 BAH Rates, MHA PA248",
-        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+        "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
+        "label": "DoD 2026 BAH Rates, MHA PA248"
       }
     },
     {
@@ -67,16 +80,17 @@
       "title": "Schools Near Base",
       "type": "schools_live",
       "data": {
-        "state": "PA",
-        "city": "Philadelphia"
+        "city": "Philadelphia",
+        "state": "PA"
       }
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
-      "picks": []
+      "picks": [],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "guide_kind": "data"
 }

@@ -4,10 +4,15 @@
   "name": "USAG Benelux (Chièvres / SHAPE)",
   "short_name": "Chièvres / SHAPE",
   "branch": "U.S. Army",
-  "states": ["Belgium"],
-  "region": "OCONUS",
+  "states": [
+    "Belgium"
+  ],
   "tagline": "The U.S. Army garrison supporting NATO's military headquarters (SHAPE) in southern Belgium.",
-  "coords": { "lat": 50.55, "lng": 3.83, "label": "Mons / Chièvres, Belgium" },
+  "coords": {
+    "lat": 50.55,
+    "lng": 3.83,
+    "label": "Mons / Chièvres, Belgium"
+  },
   "tz": "Europe/Brussels",
   "last_full_review": "2026-06-25",
   "_note": "True OCONUS (Belgium). OHA housing, DoDEA Europe schools (SHAPE International / DoDEA SHAPE schools), command-sponsorship/SOFA notes, no BAH/RentCast/SchoolDigger/rent-buy. USAG Benelux supports SHAPE (Supreme Headquarters Allied Powers Europe) near Mons + Chièvres Air Base; a joint/NATO multinational community. Medical: SHAPE Healthcare Facility / Brussels clinic + Landstuhl for higher care. Facts verified from official sources (home.army.mil/benelux, TRICARE, DoDEA Europe, Wikipedia for corroborated headline facts). Medium-confidence flags: base coords (approx); exact school names (DoDEA SHAPE community).",
@@ -18,14 +23,27 @@
       "type": "facts",
       "data": {
         "Branch": "U.S. Army (joint/NATO community)",
+        "Setting": "Multinational NATO community in southern Belgium",
+        "Garrison": "U.S. Army Garrison Benelux",
         "Location": "Near Mons, Belgium (Chièvres Air Base + SHAPE)",
         "Supports": "SHAPE — Supreme Headquarters Allied Powers Europe (NATO's military HQ)",
-        "Garrison": "U.S. Army Garrison Benelux",
-        "Tour type": "Accompanied (command-sponsored) for most",
-        "Setting": "Multinational NATO community in southern Belgium"
+        "Tour type": "Accompanied (command-sponsored) for most"
       },
-      "source": { "label": "USAG Benelux (official)", "url": "https://home.army.mil/benelux/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: installation page (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/usag-benelux-shape-chievres",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: in-depth overview (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/education/overseas-schools",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: overseas schools (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "mission",
@@ -35,7 +53,10 @@
         "U.S. Army Garrison Benelux supports the American presence at SHAPE, the Supreme Headquarters Allied Powers Europe, NATO's strategic military headquarters near Mons, along with nearby Chièvres Air Base and sites in Brussels and the Netherlands.",
         "It's a uniquely multinational, joint community in southern Belgium, central to the U.S.-NATO alliance, with the rest of Europe right at hand."
       ],
-      "source": { "label": "USAG Benelux (official)", "url": "https://home.army.mil/benelux/" },
+      "source": {
+        "url": "https://home.army.mil/benelux/",
+        "label": "USAG Benelux (official)"
+      },
       "verified": "2026-06-25"
     },
     {
@@ -43,42 +64,79 @@
       "title": "A NATO Tour: On-Post vs. Living in a Belgian Village",
       "type": "killer",
       "data": {
-        "subtitle": "A SHAPE tour is a sought-after, international assignment. The main choice is on-post housing versus renting on the Belgian economy with the Overseas Housing Allowance (OHA).",
         "intro": [
           "Most families come command-sponsored and choose between on-post housing and renting on the economy with OHA. The SHAPE community is multinational, with American, NATO, and Belgian neighbors.",
           "On post keeps you close to schools and services; living on the economy in the surrounding villages offers an authentic Belgian experience, balanced against a local lease and the languages (French/Dutch)."
         ],
+        "subtitle": "A SHAPE tour is a sought-after, international assignment. The main choice is on-post housing versus renting on the Belgian economy with the Overseas Housing Allowance (OHA).",
         "recommendations": [
-          { "who": "Easiest transition", "advice": "On-post housing at SHAPE keeps you near the DoDEA schools and services, ideal for a first overseas tour." },
-          { "who": "Full immersion", "advice": "Renting in the villages around Mons/Chièvres offers the real Belgian experience, with OHA to offset rent." },
-          { "who": "Use the housing office", "advice": "The housing office assigns on-post housing and must approve economy rentals, and helps with leases and OHA, so start there." },
-          { "who": "Embrace the location", "advice": "Brussels, Paris, Amsterdam, and much of Europe are within easy reach by train or car." }
+          {
+            "who": "Easiest transition",
+            "advice": "On-post housing at SHAPE keeps you near the DoDEA schools and services, ideal for a first overseas tour."
+          },
+          {
+            "who": "Full immersion",
+            "advice": "Renting in the villages around Mons/Chièvres offers the real Belgian experience, with OHA to offset rent."
+          },
+          {
+            "who": "Use the housing office",
+            "advice": "The housing office assigns on-post housing and must approve economy rentals, and helps with leases and OHA, so start there."
+          },
+          {
+            "who": "Embrace the location",
+            "advice": "Brussels, Paris, Amsterdam, and much of Europe are within easy reach by train or car."
+          }
         ]
       },
-      "source": { "label": "USAG Benelux (official)", "url": "https://home.army.mil/benelux/" },
+      "source": {
+        "url": "https://home.army.mil/benelux/",
+        "label": "USAG Benelux (official)"
+      },
       "verified": "2026-06-25"
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
+      "title": "Access",
       "type": "prose",
+      "advice": true,
+      "confirm_with": "the installation",
       "data": [
-        "Access follows U.S. and NATO/host-nation (SOFA) rules. Visitors without a DoD ID need to be sponsored and registered through the Visitor Control Center.",
-        "Requirements for overseas/NATO installations can be stricter and change with force-protection levels, so confirm the current details on the official USAG Benelux site before you go."
+        "If family or guests don't have a military ID, ask the installation how visitors get on base before they come."
       ],
-      "source": { "label": "USAG Benelux (official)", "url": "https://home.army.mil/benelux/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://home.army.mil/benelux/",
+        "label": "USAG Benelux (official)"
+      }
     },
     {
       "id": "housing",
       "title": "Housing (On-Post & OHA)",
       "type": "prose",
       "data": [
-        "The SHAPE community has on-post family housing, and many families instead live on the Belgian economy in the surrounding area, receiving the Overseas Housing Allowance (OHA) to offset rent and utilities rather than the stateside BAH.",
-        "The housing office assigns on-post housing and must approve economy rentals; it also helps with leases, utilities, and OHA. Start there as soon as you have orders."
+        "The SHAPE International Housing Office (SIHO) allocates officers and enlisted housing on SHAPE installations in the SHAPE Village housing area.",
+        "At SHAPE/Chievres, Government Housing is leased and is outside, but close to the installation.",
+        "Housing office: US Army Garrison Benelux Housing Services Office, Hangar 6, Chievres Air Base Belgium 7950.",
+        "Housing referral or privatized housing office: USAG Benelux Housing Services Office, Rue du Potomac, Bldg. 209, SHAPE Belgium 7010."
       ],
-      "source": { "label": "USAG Benelux (official)", "url": "https://home.army.mil/benelux/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/housing/housing",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: housing (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/housing/government-housing",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: government housing (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=8",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: contacts, housing office (read 2026-11-23)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=7",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: contacts, housing referral and privatization (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "schools",
@@ -88,70 +146,248 @@
         "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools in the SHAPE community, serving students from elementary through high school. International and host-nation school options also exist.",
         "Confirm current schools, boundaries, and registration through DoDEA Europe and the garrison, and bring records and immunizations when you register."
       ],
-      "source": { "label": "DoDEA Europe (official)", "url": "https://www.dodea.edu/europe" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/education/education",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: education (read 2026-11-23)"
+      },
+      "verified": "2026-11-23"
     },
     {
       "id": "healthcare",
       "title": "Healthcare",
       "type": "facts",
       "data": {
-        "Clinic": "SHAPE Healthcare Facility / U.S. Army Health Clinic Benelux",
-        "Care": "Outpatient primary and specialty care in the community; inpatient and complex care via Landstuhl Regional Medical Center and host-nation hospitals",
-        "TRICARE": "TRICARE Overseas Program (TOP)"
+        "Clinic": "SHAPE Health Care Facilities, Patient Liaison, Rue d'Oslo, Bldg. 401, Shape Belgium 7010",
+        "TRICARE region": "Overseas Region (contractor: International SOS Government Services)"
       },
-      "source": { "label": "U.S. Army Health Clinic Benelux (TRICARE)", "url": "https://www.tricare.mil/" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=49",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: contacts, hospitals and clinics (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://tricare.mil/FAQs/General/GEN_Regions",
+          "label": "TRICARE, \"How do I know what region I'm in?\" (read 2026-11-22)"
+        }
+      ],
+      "verified": "2026-11-22"
     },
     {
       "id": "shopping",
       "title": "On-Base Shopping",
       "type": "facts",
       "data": {
-        "Commissary": "SHAPE Commissary (DeCA)",
-        "Exchange": "SHAPE Exchange (AAFES / PX)"
+        "Exchange": "SHAPE Exchange (AAFES / PX)",
+        "Commissary": "SHAPE Commissary (DeCA)"
       },
-      "source": { "label": "DeCA store locations", "url": "https://corp.commissaries.com/shopping/store-locations" },
-      "verified": "2026-06-25"
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=3",
+        "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: contacts, commissary (read 2026-11-23)"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/base-essentials/check-in-procedures",
+          "label": "MilitaryINSTALLATIONS (Defense Department), USAG BENELUX-SHAPE/Chievres: check in procedures (read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-23"
     },
     {
       "id": "pcs_first_30",
       "title": "Your First 30 Days (OCONUS)",
       "type": "pcs_first30",
+      "advice": true,
+      "confirm_with": "your command and your sponsor",
       "data": {
-        "intro": ["An overseas PCS to Belgium has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."],
+        "intro": [
+          "An overseas PCS to Belgium has extra steps beyond a stateside move. Get these sorted early to settle in smoothly."
+        ],
         "steps": [
-          { "title": "Confirm command sponsorship", "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements." },
-          { "title": "In-process and update DEERS", "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required." },
-          { "title": "Sort housing and OHA", "text": "See the housing office first. Choose on-post housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look." },
-          { "title": "Handle SOFA, license, and vehicle", "text": "Get your USAREUR/SOFA driver's license, register or ship your vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport." },
-          { "title": "Enroll the kids in school", "text": "Register with the DoDEA SHAPE schools early and bring records and immunizations." },
-          { "title": "Set up healthcare", "text": "Enroll in the TRICARE Overseas Program so you can be seen at the SHAPE clinic, with Landstuhl and host-nation providers for higher-level care." }
+          {
+            "text": "Make sure your family is command-sponsored before or upon arrival; it drives your OHA, DoDEA enrollment, and travel entitlements.",
+            "title": "Confirm command sponsorship"
+          },
+          {
+            "text": "Report to your unit and finance, update DEERS, and get overseas ID and logistics cards as required.",
+            "title": "In-process and update DEERS"
+          },
+          {
+            "text": "See the housing office first. Choose on-post housing or get approval and help to rent on the economy with OHA; claim Temporary Lodging Allowance (TLA) while you look.",
+            "title": "Sort housing and OHA"
+          },
+          {
+            "text": "Get your USAREUR/SOFA driver's license, register or ship your vehicle, and complete SOFA documentation. Confirm whether family members need a no-fee (official) passport.",
+            "title": "Handle SOFA, license, and vehicle"
+          },
+          {
+            "text": "Register with the DoDEA SHAPE schools early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
+          },
+          {
+            "text": "Enroll in the TRICARE Overseas Program so you can be seen at the SHAPE clinic, with Landstuhl and host-nation providers for higher-level care.",
+            "title": "Set up healthcare"
+          }
         ]
       }
+    },
+    {
+      "id": "child_care",
+      "title": "Child Care",
+      "type": "facts",
+      "data": {
+        "Request care": "Request a space through MilitaryChildCare.com (https://militarychildcare.com), the Defense Department's official request and waitlist system for military child care.",
+        "School Age Care": "School Age Center, Rue de Reykjavik, Bldg. 602, SHAPE Belgium 7010",
+        "About the programs": "The NAEYC-accredited SHAPE Child Development Center offers full-day, part-day, part-time and hourly care for children 6 weeks to 5 years, and welcomes international members. Unborn children can be placed on the wait list before the due date",
+        "Child Development Center": "Child Development Center (CDC), Rue de Reykjavik, Bldg. 616, SHAPE Belgium 7010"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=29",
+        "label": "Military OneSource installation directory, contacts: Child Development Centers"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, child care"
+        },
+        {
+          "url": "https://militarychildcare.com",
+          "label": "MilitaryChildCare.com (Department of Defense)"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/child-and-youth-services/child-care",
+          "label": "Military OneSource installation directory, USAG Benelux-SHAPE/Chievres child care"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "special_needs",
+      "title": "Special Needs (EFMP)",
+      "type": "facts",
+      "data": {
+        "School liaison": "School Liaison, Avenue de Madrid, Bldg. 503, SHAPE Belgium 7010",
+        "EFMP enrollment": "EFMP-SHAPE Healthcare Facility, Avenue d'Oslo, Bldg. 401, Room 1A128, SHAPE, Mons Belgium 7010",
+        "EFMP family support": "EFMP Family Support, Rue Brialmont, Bldg. 318, SHAPE Belgium 7010"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=16",
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=15",
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=12",
+          "label": "Military OneSource installation directory, contacts: School Liaison Program"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "type": "prose",
+      "data": [
+        "Register your pets with the veterinary clinic on arrival in Europe; it starts a medical record and issues a local rabies tag. The PHCD-NE Benelux Veterinary Clinic is in Building 20047 at Chievres Air Base, by appointment only: vaccinations, diagnostic tests and routine surgery, and a list of local veterinarians.",
+        "The FMWR Boarding Kennel on Chievres Air Base, open to U.S. and SHAPE ID card holders, takes dogs, cats and small pets with up-to-date shots (rabies, distemper, parvo and kennel cough for dogs; rabies and FVRCP for cats). Pet-friendly rooms at the U.S. Army Lodge are limited, with at most two pets per traveler or family.",
+        "Belgium is in the European Union, so EU rules apply to a dog, cat or ferret arriving from outside the EU (Your Europe, the EU's official guide): a microchip put in before the rabies vaccination, a rabies vaccination given at 12 weeks or older and at least 21 days before travel, and an EU animal health certificate issued by an official state vet in the country of departure no more than 10 days before arrival, with a written declaration that the move is not commercial. Depending on the country you leave from, a rabies antibody test may also be needed. You enter through a designated travellers' point of entry, and the rules cover up to five pets."
+      ],
+      "source": {
+        "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/moving/shipping-pets",
+        "label": "Military OneSource installation directory, USAG Benelux-SHAPE/Chievres shipping pets"
+      },
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/usag-benelux-shape-chievres/housing/temporary-housing",
+          "label": "Military OneSource installation directory, USAG Benelux-SHAPE/Chievres temporary housing"
+        },
+        {
+          "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=59",
+          "label": "Military OneSource installation directory, contacts: Veterinary Services"
+        },
+        {
+          "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+          "label": "Your Europe (European Union), travelling with pets and other animals in the EU (last checked 1 September 2026; new address, read 2026-11-23)"
+        }
+      ],
+      "verified": "2026-11-22"
+    },
+    {
+      "id": "first_week_contacts",
+      "title": "First-Week Numbers",
+      "type": "facts",
+      "data": {
+        "Housing office": "US Army Garrison Benelux Housing Services Office: 011-32-68-25-5332",
+        "School liaison": "School Liaison: 011-32-65-75-7981",
+        "Visitor center": "Installation Access Control System (IACS): 011-32-68-25-5251",
+        "Clinic or hospital": "SHAPE Health Care Facilities: 011-32-65-32-5074",
+        "ID card office (DEERS / RAPIDS)": "US Community Services Center: 011-32-65-75-7489"
+      },
+      "source": {
+        "url": "https://installations.militaryonesource.mil/search?installation=usag-benelux-shape-chievres/program-service=ALL",
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day checked, 2026-11-22)"
+      },
+      "verified": "2026-11-22"
     },
     {
       "id": "faq",
       "title": "FAQ",
       "type": "faq",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
-        { "q": "Do I get BAH here?", "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-post housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables." },
-        { "q": "What is SHAPE?", "a": "SHAPE is the Supreme Headquarters Allied Powers Europe, NATO's strategic military headquarters near Mons, Belgium. USAG Benelux supports the U.S. personnel there." },
-        { "q": "Where do families live?", "a": "Either in on-post SHAPE housing or on the Belgian economy in the surrounding area using OHA." },
-        { "q": "Is it a good tour for travel?", "a": "Excellent. Brussels, Paris, Amsterdam, and much of Europe are within easy reach by train or car." }
+        {
+          "a": "No. Overseas you receive the Overseas Housing Allowance (OHA) for economy rentals, or you live in on-post housing. OHA is based on your actual rent up to a cap, not the stateside BAH tables.",
+          "q": "Do I get BAH here?"
+        },
+        {
+          "a": "SHAPE is the Supreme Headquarters Allied Powers Europe, NATO's strategic military headquarters near Mons, Belgium. USAG Benelux supports the U.S. personnel there.",
+          "q": "What is SHAPE?"
+        },
+        {
+          "a": "Either in on-post SHAPE housing or on the Belgian economy in the surrounding area using OHA.",
+          "q": "Where do families live?"
+        },
+        {
+          "a": "Excellent. Brussels, Paris, Amsterdam, and much of Europe are within easy reach by train or car.",
+          "q": "Is it a good tour for travel?"
+        }
       ]
     },
     {
       "id": "nearby",
       "title": "Food & Things Nearby",
       "type": "places_live",
-      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are.",
       "picks": [
-        { "name": "Mons (Grand-Place)", "category": "In town", "blurb": "A historic Belgian city with a UNESCO-listed belfry and lively square.", "maps_query": "Grand-Place, Mons Belgium" },
-        { "name": "Brussels", "category": "Day trip", "blurb": "Belgium's capital, with the Grand-Place, museums, and EU institutions.", "maps_query": "Grand-Place, Brussels Belgium" },
-        { "name": "Bruges", "category": "Day trip", "blurb": "A storybook medieval city of canals and chocolate.", "maps_query": "Bruges, Belgium" },
-        { "name": "Paris", "category": "Day trip", "blurb": "Reachable by high-speed train for a weekend in France.", "maps_query": "Paris, France" }
-      ]
+        {
+          "name": "Mons (Grand-Place)",
+          "blurb": "A historic Belgian city with a UNESCO-listed belfry and lively square.",
+          "category": "In town",
+          "maps_query": "Grand-Place, Mons Belgium"
+        },
+        {
+          "name": "Brussels",
+          "blurb": "Belgium's capital, with the Grand-Place, museums, and EU institutions.",
+          "category": "Day trip",
+          "maps_query": "Grand-Place, Brussels Belgium"
+        },
+        {
+          "name": "Bruges",
+          "blurb": "A storybook medieval city of canals and chocolate.",
+          "category": "Day trip",
+          "maps_query": "Bruges, Belgium"
+        },
+        {
+          "name": "Paris",
+          "blurb": "Reachable by high-speed train for a weekend in France.",
+          "category": "Day trip",
+          "maps_query": "Paris, France"
+        }
+      ],
+      "note": "Live nearby places via Google Places. Tap 'Use my location' to re-center on where you are."
     }
-  ]
+  ],
+  "region": "OCONUS"
 }
