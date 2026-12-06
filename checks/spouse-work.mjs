@@ -71,11 +71,21 @@ check('a search link that is not https is refused', broken((a) => { a.part.searc
 check('no jobs (checked, none open) is read', (() => { const r = broken((a) => { a.part.jobs = []; }); return r.part && r.part.jobs.length === 0; })());
 check('never checked (no check line) is read', (() => { const r = broken((a) => { a.part.checkedLine = null; a.part.jobs = []; }); return r.part && r.part.checkedLine === null; })());
 
-// 2. Where the part goes: after the first part whose stored id or title names schools, else at the end.
+// 2. Where the part goes: after the schools text and the school list right after it, else at the end.
 const stored = [{ id: 'decision', title: 'The decision' }, { id: 'schools_live', title: 'Schools Near Base' }, { id: 'healthcare', title: 'Healthcare' }];
 const drawn = [stored[0], { id: 'where_to_live', type: 'story' }, stored[1], stored[2]];
 const placed = app.withSpouseWorkSection(drawn, stored, read.part).map((s) => s.id);
 check('the part follows the schools', placed.join(',') === 'decision,where_to_live,schools_live,spouse_work,healthcare', placed.join(','));
+const schoolsText = { id: 'schools', title: 'Schools' };
+const schoolList = { id: 'schools_live', type: 'schools_live', title: 'Schools near the base' };
+const healthcare = { id: 'healthcare', title: 'Healthcare' };
+const listAfter = [stored[0], schoolsText, schoolList, healthcare];
+const listAfterOrder = app.withSpouseWorkSection(listAfter, listAfter, read.part).map((s) => s.id).join(',');
+check('the part follows the school list when it comes right after the schools text (the website order)',
+  listAfterOrder === 'decision,schools,schools_live,spouse_work,healthcare', listAfterOrder);
+const listBefore = [stored[0], schoolList, schoolsText, healthcare];
+const listBeforeOrder = app.withSpouseWorkSection(listBefore, listBefore, read.part).map((s) => s.id).join(',');
+check('the school list is never the anchor itself', listBeforeOrder === 'decision,schools_live,schools,spouse_work,healthcare', listBeforeOrder);
 const titled = [{ id: 'k12', title: 'Local Schools' }, { id: 'pets', title: 'Pets' }];
 check('a title naming schools counts too', app.withSpouseWorkSection(titled, titled, read.part).map((s) => s.id).join(',') === 'k12,spouse_work,pets');
 const none = [{ id: 'decision', title: 'The decision' }, { id: 'pets', title: 'Pets' }];

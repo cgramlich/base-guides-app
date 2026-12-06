@@ -1946,9 +1946,14 @@
        What the answer holds and why: the website's src/lib/spouse-work-for-app.ts. The website decides which guides
        have the part (every installation page; a guide-only page with a U.S. map point) and answers `part: null` for
        the others; the app adds nothing.
-       WHERE IT GOES: after the first part whose stored id or title names schools, else at the end. The website's
-       rule (areaPartAnchors in its src/lib/guide-page-plan.ts: the part "follows the school list", because the
-       approved page order has "schools and work" as one step).
+       WHERE IT GOES: after the guide's own schools text (the first part whose stored id or title names schools),
+       and after "Schools near the base" when that list comes right after it; else at the end. The website's rule
+       (areaPartAnchors in its src/lib/guide-page-plan.ts): its school list follows the schools text, and the spouse
+       work part "follows the school list", because the approved page order has "schools and work" as one step.
+       "Schools near the base" (type schools_live) is the app's school list. The website never draws that stored
+       part (LIVE_ONLY_TYPES in its src/lib/guides.ts), so it is never the anchor here either.
+       WARNING: placed right after the schools text, the part sat above the school list, one place earlier than
+       on the website (found drawing Fort Campbell against the preview, 2026-12-06).
        ACCURACY: an answer of another format, or with any piece the part could not show right (a job without its
        closing date, a link that is not https, a box without its checked dates), is refused whole and logged
        "[SPOUSE]": half a part is never shown. A failed or refused fetch means no part; it never holds up the guide.
@@ -1960,6 +1965,7 @@
        same guide again does not ask again. */
     const SPOUSE_LOG = "[SPOUSE]";
     const SPOUSE_WORK_SECTION_ID = "spouse_work";
+    const SCHOOL_LIST_TYPE = "schools_live";   // "Schools near the base" (WHERE IT GOES above)
 
     /** The route's answer as the guide screen uses it: { part } (null when the guide's page has no part), or
         { part: null, problem: "format" | "shape", format }. Only the fields the part draws are kept. */
@@ -2025,10 +2031,13 @@
     function withSpouseWorkSection(sections, storedSections, part) {
       if (!part) return sections;
       const spouseSection = { id: SPOUSE_WORK_SECTION_ID, type: "spouse_work", title: part.title, data: part };
-      const schools = (storedSections || []).find((s) => s && /school/i.test((s.id || "") + " " + (s.title || "")));
-      const at = schools ? sections.findIndex((s) => s && s.id === schools.id) : -1;
-      if (at < 0) return [...sections, spouseSection];
-      return [...sections.slice(0, at + 1), spouseSection, ...sections.slice(at + 1)];
+      const schoolsText = (storedSections || []).find((s) => s && s.type !== SCHOOL_LIST_TYPE &&
+        /school/i.test((s.id || "") + " " + (s.title || "")));
+      const anchorAt = schoolsText ? sections.findIndex((s) => s && s.id === schoolsText.id) : -1;
+      if (anchorAt < 0) return [...sections, spouseSection];
+      let insertAt = anchorAt + 1;
+      while (sections[insertAt] && sections[insertAt].type === SCHOOL_LIST_TYPE) insertAt += 1;
+      return [...sections.slice(0, insertAt), spouseSection, ...sections.slice(insertAt)];
     }
 
     function SpouseWorkBody({ data }) {
