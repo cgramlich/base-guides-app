@@ -385,6 +385,10 @@
     .story-sources a{color:var(--n-ink); word-break:break-word;}
     .srcline{margin-top:12px; padding-top:9px; border-top:1px solid var(--n-line); font-size:12.5px; color:var(--n-dim);}
     .srcline a{color:var(--n-ink);}
+    /* The EFMP sentence sits above the part's own facts, closed off by its own source line (EFMP LINE). */
+    .efmp-line{margin-bottom:14px;}
+    .efmp-line p{margin:0;}
+    .efmp-line .srcline{margin-top:8px;}
     .feedback{ margin:22px 0 4px; padding:14px 0; border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); text-align:center; }
     .feedback-q{ display:block; font-size:14px; color:var(--n-dim); margin-bottom:7px; }
     .feedback-link{ display:inline-flex; align-items:center; min-height:44px; color:var(--n-ink); font-weight:500; font-size:14.5px; }
@@ -819,7 +823,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.36.3";
+    const APP_VERSION = "0.37.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1950,6 +1954,240 @@
         </div>
       );
     }
+    /* EFMP LINE
+       RULE (Chief, decision card "EFMP line", 2026-12-05; audit cgramlich/milspo-living-audit#105): every guide's
+       Special Needs part (id "special_needs", facts or prose) opens with one sentence that says what EFMP is, with
+       its own source and date, so a family new to the program reads the name before the offices. The same sentence
+       and source as milspoliving.com (src/lib/efmp-line.ts in the website repo); change both together.
+       It lives in the code, not in each guide: the sentence is the same at every base, and one copy cannot drift.
+       ACCURACY: the source is the page that says it, read on the date shown; the line never takes the part's own
+       date, because the part's offices were checked on their own day. */
+    const EFMP_LINE = {
+      sectionId: "special_needs",
+      text: "The Exceptional Family Member Program (EFMP) supports military families with special medical or educational needs.",
+      source: { label: "Military OneSource, EFMP MilLife Guide", url: "https://www.militaryonesource.mil/resources/millife-guides/efmp-resources/" },
+      checked: "2026-12-05",
+    };
+    function EfmpLine() {
+      return (
+        <div className="efmp-line">
+          <p>{EFMP_LINE.text}</p>
+          <div className="srcline">
+            Source: <a href={EFMP_LINE.source.url} target="_blank" rel="noopener noreferrer">{EFMP_LINE.source.label}</a>
+            {" · "}<span>{"Checked " + EFMP_LINE.checked}</span>
+          </div>
+        </div>
+      );
+    }
+    /* ---------------- TERMS ON FIRST USE ----------------
+       RULE (audit cgramlich/milspo-living-audit#110, 2026-12-04; Chief, decision card "Acronyms", 2026-12-05: "Spell
+       out on first use (Recommended)"): each term in GUIDE_TERMS is written out the first time it shows in a guide's own
+       text, in the order the reader meets it on the guide screen: the summary line under the guide's name, then the
+       parts from top to bottom, with the story where withStorySection puts it. Later uses keep the letters. A guide that
+       already writes the name out before its first bare use is left alone. Chief, card "Timing", 2026-12-05 ("Ship both
+       together"): the app and milspoliving.com say the same words.
+       - Never changed: part titles, source lines, text inside double quotes, web addresses, story headings, place
+         names, and the state of Virginia ("VA" is the term only in "VA loan").
+       - The EFMP line (EFMP LINE above) opens the Special Needs part and spells EFMP out, so it counts as read there.
+       - Letters already inside brackets get "name, letters", so there are no brackets inside brackets.
+       - A display rule: the guide as fetched, and the copy the service worker keeps, are not changed.
+       Each name is copied from the official page or document named beside it, on the day given.
+       The website reads parts in its own order (the decision first), so a term can be written out in a different part
+       there; the rule is the same: first use where that reader meets it.
+       WARNING: TWO COPIES OF ONE RULE. This is a copy of milspoliving.com's src/lib/guide-terms.ts (the terms, their
+       names and sources, and the walk). Change both together, then run "node checks/guide-terms.mjs": it runs this
+       copy on the website's test cases and fails on any difference.
+       WARNING: no lookbehind here either (see LINKS IN GUIDE TEXT): the character before the letters is checked in code.
+       ROAD NOT TAKEN: spelling terms out in the backend so the app has no copy. The website reads the database itself,
+       not the backend, so the copy would move rather than go away. */
+    const JOINT_TRAVEL_REGULATIONS = {
+      label: "Joint Travel Regulations, edition of 1 July 2025 (the copy on army.mil)",
+      url: "https://api.army.mil/e2/c/downloads/2025/08/08/3630bdac/jtr-august-2025.pdf",
+    };
+    // letters: as guide text writes them; firstUse: what replaces them at the first use; name: words that, found earlier
+    // in the same text, mean the reader has been told; checked: the day the name was copied from the source.
+    const GUIDE_TERMS = [
+      {
+        letters: "PCS", firstUse: "permanent change of station (PCS)", name: "permanent change of station",
+        source: JOINT_TRAVEL_REGULATIONS, checked: "2026-12-05",
+        // "when you PCS out": a verb there; written out it would read "when you permanent change of station out", so
+        // the next use as a noun ("PCS moves", "PCS orders") is the one written out.
+        notAfter: /\b(?:you|you'll|we|they|will|to)\s+$/i,
+      },
+      {
+        letters: "DoDEA", firstUse: "Department of Defense Education Activity (DoDEA)", name: "Department of Defense Education Activity",
+        source: JOINT_TRAVEL_REGULATIONS, checked: "2026-12-05",
+      },
+      {
+        letters: "EFMP", firstUse: "Exceptional Family Member Program (EFMP)", name: "Exceptional Family Member Program",
+        source: { label: "Military OneSource, Exceptional Family Member Program", url: "https://www.militaryonesource.mil/resources/millife-guides/efmp-resources/" },
+        checked: "2026-11-22",
+      },
+      {
+        letters: "DEERS", firstUse: "Defense Enrollment Eligibility Reporting System (DEERS)", name: "Defense Enrollment Eligibility Reporting System",
+        source: { label: "TRICARE, Defense Enrollment Eligibility Reporting System", url: "https://www.tricare.mil/DEERS" },
+        checked: "2026-11-22",
+      },
+      {
+        // A program name a new family may not know, in TRICARE's own words ("TRICARE is the uniformed services health
+        // care program for active duty service members, ...").
+        letters: "TRICARE", firstUse: "TRICARE (the uniformed services health care program)", name: "uniformed services health care program",
+        source: { label: "TRICARE, TRICARE 101", url: "https://www.tricare.mil/Plans/New" },
+        checked: "2026-12-05",
+      },
+      {
+        letters: "VA", firstUse: "U.S. Department of Veterans Affairs (VA)", name: "Department of Veterans Affairs",
+        source: { label: "VA.gov", url: "https://www.va.gov/" },
+        checked: "2026-12-05",
+        // WARNING: "VA" is also the state of Virginia ("Norfolk, VA"). On 2026-12-05 every Veterans Affairs use in the
+        // ready guides was "VA loan", so only that is the term.
+        onlyBefore: /^ loan\b/,
+      },
+      {
+        // The page's words: "... known as Military Housing Areas (MHAs)".
+        letters: "MHA", firstUse: "Military Housing Area (MHA)", name: "Military Housing Area",
+        source: { label: "Defense Travel Management Office, CONUS Cost-of-Living Allowance", url: "https://www.travel.dod.mil/Allowances/CONUS-Cost-of-Living-Allowance/" },
+        checked: "2026-12-05",
+      },
+      {
+        letters: "AETC", firstUse: "Air Education and Training Command (AETC)", name: "Air Education and Training Command",
+        source: { label: "Air Education and Training Command, About Us", url: "https://www.aetc.af.mil/About-Us/" },
+        checked: "2026-12-05",
+      },
+    ];
+
+    const escapeForPattern = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const capitalized = (text) => text.charAt(0).toUpperCase() + text.slice(1);
+
+    // A quote is copied word for word from its source, so it is never changed. Straight quotes are counted; curly
+    // quotes are matched open against close.
+    function insideQuote(before) {
+      const count = (pattern) => (before.match(pattern) || []).length;
+      return count(/"/g) % 2 === 1 || count(/\u201c/g) > count(/\u201d/g);
+    }
+    function insideWebAddress(text, at) {
+      const start = text.lastIndexOf(" ", at) + 1;
+      const end = text.indexOf(" ", at);
+      return /https?:\/\/|www\.|@/.test(text.slice(start, end === -1 ? undefined : end));
+    }
+    function termWrittenOut(term, before) {
+      // "37th Training Wing (AETC)": the letters already sit inside brackets, so the name goes in front with a comma,
+      // "(Air Education and Training Command, AETC)". Only for a term written "name (letters)"; TRICARE's words are a
+      // description and keep the usual form.
+      const insideBrackets = (before.match(/\(/g) || []).length > (before.match(/\)/g) || []).length;
+      if (insideBrackets && term.firstUse === term.name + " (" + term.letters + ")") return term.name + ", " + term.letters;
+      return /(?:^|[.!?:]\s+)$/.test(before) ? capitalized(term.firstUse) : term.firstUse;
+    }
+    // The change that writes the term out, "explained" when the text names it before its first bare use, or "none".
+    function termFirstUseIn(text, term) {
+      const lettersPattern = new RegExp(escapeForPattern(term.letters) + "(?![A-Za-z0-9])", "g");
+      const namePosition = text.toLowerCase().indexOf(term.name.toLowerCase());
+      let match;
+      while ((match = lettersPattern.exec(text)) !== null) {
+        const at = match.index;
+        if (at > 0 && /[A-Za-z0-9]/.test(text[at - 1])) continue; // inside a longer word
+        if (namePosition !== -1 && namePosition < at) return "explained";
+        const before = text.slice(0, at);
+        const after = text.slice(at + term.letters.length);
+        if (insideQuote(before) || insideWebAddress(text, at)) continue;
+        if (term.onlyBefore && !term.onlyBefore.test(after)) continue;
+        if (term.notAfter && term.notAfter.test(before)) continue;
+        return { at, remove: term.letters.length, insert: termWrittenOut(term, before) };
+      }
+      return namePosition === -1 ? "none" : "explained";
+    }
+    // The terms still to be met, across every text of one guide in reading order.
+    function firstUseWalk(terms) {
+      const pending = new Set(terms);
+      return {
+        done: () => pending.size === 0,
+        visit: (text) => {
+          if (typeof text !== "string") return text;
+          let result = text;
+          for (const term of [...pending]) {
+            const outcome = termFirstUseIn(result, term);
+            if (outcome === "none") continue;
+            pending.delete(term);
+            if (outcome === "explained") continue;
+            result = result.slice(0, outcome.at) + outcome.insert + result.slice(outcome.at + outcome.remove);
+          }
+          return result;
+        },
+      };
+    }
+    // One guide part with its running text walked in the order its renderer draws it (SECTION RENDERER above). Titles,
+    // sources, place names and categories are names, not running text. A part with no running text comes back as is.
+    function sectionWithTermsSpelledOut(s, visit) {
+      const d = s.data;
+      const each = (v) => (Array.isArray(v) ? v.map(visit) : visit(v));
+      switch (s.type) {
+        case "facts": {
+          if (!d || typeof d !== "object") return s;
+          const facts = {};
+          for (const label of Object.keys(d)) facts[visit(label)] = visit(d[label]);
+          return { ...s, data: facts };
+        }
+        case "prose": return { ...s, data: each(d) };
+        case "killer": {
+          if (!d) return s;
+          const subtitle = visit(d.subtitle), intro = each(d.intro);
+          const table = d.table ? { ...d.table, cols: each(d.table.cols), rows: (d.table.rows || []).map(each) } : d.table;
+          const recommendations = Array.isArray(d.recommendations)
+            ? d.recommendations.map((r) => ({ ...r, who: visit(r.who), advice: visit(r.advice) })) : d.recommendations;
+          return { ...s, data: { ...d, subtitle, intro, table, recommendations } };
+        }
+        case "list": return Array.isArray(d) ? { ...s, data: d.map((it) => ({ ...it, name: visit(it.name), detail: visit(it.detail) })) } : s;
+        case "rentbuy": {
+          if (!d) return s;
+          const intro = each(d.intro), rent = each(d.rent), buy = each(d.buy);
+          return { ...s, data: { ...d, intro, rent, buy, bottom_line: visit(d.bottom_line) } };
+        }
+        case "pcs_first30": {
+          if (!d) return s;
+          const intro = each(d.intro);
+          const steps = Array.isArray(d.steps) ? d.steps.map((step) => ({ ...step, title: visit(step.title), text: visit(step.text) })) : d.steps;
+          return { ...s, data: { ...d, intro, steps } };
+        }
+        case "faq": return Array.isArray(d) ? { ...s, data: d.map((it) => ({ ...it, q: visit(it.q), a: visit(it.a) })) } : s;
+        case "places_live": return Array.isArray(s.picks) ? { ...s, picks: s.picks.map((p) => ({ ...p, blurb: visit(p.blurb) })) } : s;
+        case "story": return { ...s, data: storyWithTermsSpelledOut(s.data, visit) };
+        default: return s;
+      }
+    }
+    // The story's blocks in the shape StoryBody draws (storyBlockShape gives the same block back when called again),
+    // walked in the order StoryBlock draws them: a worked example's rows come before what it assumes.
+    function storyWithTermsSpelledOut(story, visit) {
+      const blocks = (story.blocks || []).map(storyBlockShape).filter(Boolean).map((b) => {
+        switch (b.t) {
+          case "p": case "pullquote": case "disclaimer": return { ...b, text: visit(b.text) };
+          case "math": {
+            const rows = b.rows.map((r) => ({ ...r, label: visit(r.label), how: visit(r.how) }));
+            const assumptions = b.assumptions.map(visit);
+            return { ...b, rows, assumptions, note: visit(b.note) };
+          }
+          case "sidebar": {
+            const paragraphs = b.paragraphs.map(visit);
+            const scenarios = b.scenarios.map((x) => ({ ...x, text: visit(x.text) }));
+            return { ...b, paragraphs, scenarios, foot: visit(b.foot) };
+          }
+          case "places": return { ...b, items: b.items.map((x) => ({ ...x, text: visit(x.text) })) };
+          default: return b; // "head" and "subhead": headings stay as stored
+        }
+      });
+      return { ...story, blocks };
+    }
+    // The guide screen's summary line and parts (the story already placed), with each term written out at its first use.
+    function guideTextSpelledOut(tagline, sections, terms = GUIDE_TERMS) {
+      const walk = firstUseWalk(terms);
+      const lead = walk.visit(tagline);
+      const out = sections.map((s) => {
+        if (!s) return s;
+        if (s.id === EFMP_LINE.sectionId) walk.visit(EFMP_LINE.text);
+        return walk.done() ? s : sectionWithTermsSpelledOut(s, walk.visit);
+      });
+      return { tagline: lead, sections: out };
+    }
+
     /* A guide part that opens and closes.
        RULE (independent design audit MSL-UX-001, cgramlich/milspo-living-audit#1, 2026-11-28; WCAG 2.2 SC 2.1.1
        and 4.1.2): the part's name is a heading that holds a native button, so a keyboard reaches each part
@@ -1971,7 +2209,7 @@
               <span className="acc-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
             </button>
           </h3>
-          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}><SectionBody s={s} coords={coords} /><SrcLine s={s} /></div> : null}
+          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} /><SrcLine s={s} /></div> : null}
         </div>
       );
     }
@@ -4616,6 +4854,9 @@
         return () => { live = false; };
       }, [slug, attempt]);
       const tryAgain = useCallback(() => setAttempt((n) => n + 1), []);
+      // The words this screen draws: each term written out at its first use (TERMS ON FIRST USE). Called before the
+      // early returns below, as every hook must be.
+      const guideText = React.useMemo(() => (data ? guideTextSpelledOut(data.tagline, withStorySection(data.sections || [], story)) : null), [data, story]);
       // Listens only while the failure shows, so a guide on screen is never fetched again behind the reader.
       useEffect(() => {
         if (!loadFailure) return undefined;
@@ -4646,7 +4887,7 @@
                 </button>
               </div>
             </div>
-            {data.tagline ? <div className="tag">{data.tagline}</div> : null}
+            {guideText.tagline ? <div className="tag">{guideText.tagline}</div> : null}
             <div className="basehero-meta">{[data.branch, (data.states || []).join(" / ")].filter(Boolean).join("  ·  ")}</div>
             <LocalTime tz={data.tz} />
           </div>
@@ -4657,7 +4898,7 @@
           }} />
           <div style={{ marginTop: 12 }}>
             <GuideDialsUsNumbers.Provider value={dialsUsNumbers(data.states)}>
-              {withStorySection(data.sections || [], story).map((s) => (
+              {guideText.sections.map((s) => (
                 <React.Fragment key={s.id}>
                   <Accordion s={s} coords={data.coords}
                     open={openId === s.id}

@@ -336,6 +336,16 @@ A section the website converted to advice (`"advice": true`, `"confirm_with"`, n
 "Our advice. Confirm with <who>." in place of a date, never as checked (`SrcLine` in `index.html`).
 A section's source line lists its `source`, then its `more_sources` in the stored order, each address once
 (`sectionSources`; the same rule as the website's `src/lib/section-sources.ts`, audit #76, 2026-12-05).
+**The EFMP line** (audit #105, Chief's card "EFMP line", 2026-12-05; section EFMP LINE, `EFMP_LINE`, app 0.37.0):
+every guide's Special Needs part (id `special_needs`) opens with "The Exceptional Family Member Program (EFMP)
+supports military families with special medical or educational needs." and its own source line (Military OneSource,
+EFMP MilLife Guide, checked 2026-12-05). The website shows the same sentence and source; change both together.
+**Terms on first use** (audit #110, Chief's cards "Acronyms" and "Timing", 2026-12-05; section TERMS ON FIRST USE,
+`guideTextSpelledOut`, app 0.37.0): PCS, DoDEA, EFMP, DEERS, TRICARE, VA (only in "VA loan"), MHA and AETC are written out
+the first time the guide screen shows them, in the order the reader meets them: the summary line, then the parts from the
+top, the story after the decision part, the EFMP line counted as read in Special Needs. Later uses keep the letters. Titles,
+source lines, quotes, web addresses and story headings stay as stored; the fetched guide is not changed. It is a COPY of the
+website's `src/lib/guide-terms.ts`: change both, then run `node checks/guide-terms.mjs` (the website's cases on this copy).
 **Links in guide text** (audit #80, Chief's card "Next work", 2026-12-05; section LINKS IN GUIDE TEXT,
 `GuideText`): a display rule, the stored text is unchanged. "Label (https://...)" draws Label as the
 link and hides the address; a bare address is a link named by its host; http(s) only. A number becomes
@@ -399,6 +409,7 @@ no `sections` list.
 - Single-file React via Babel standalone: run the JSX through Babel standalone to
   confirm it transforms cleanly BEFORE delivering, then content-grep each change.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
+- After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 
 ## Rebranding / swapping artwork (BUILD PRINCIPLE - applies to all Forever Apps)
 Brand assets are a **drop-in swap**, never hardcoded, so any app re-skins fast:
