@@ -280,28 +280,54 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   never in the account".
 - REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
   the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move
-  and the PCS countdown on milspoliving.com show the date set in the app. It is the checklist's Arrival day
-  (offset 0); the other steps count from it, as before. In `profiles.report_date`, written only through
+  and the PCS countdown on milspoliving.com show the date set in the app. It is the day the website's checklist
+  counts from (its mark "Arrival", offset 0); each group of steps is dated from it. In `profiles.report_date`, written only through
   `rpc('set_report_date', { d })`; one facade (`useReportDate`, `setReportDate`) over the device value
   (`bg_pcs.moveDate`, the old key, so a date typed before is kept) or the account's. At sign-in the account's
   date wins, a date only the phone has is copied up once, then the device copy is cleared (as the website, My
   base and the pay grade). A missing column or function = "Not available yet. Your report date stays on this
   phone." The field's label is "Report date", and since 0.36.1 every word the reader sees says "report date"
   (Chief's card "App words", 2026-12-05: "Say report date everywhere").
-  `bg_pcs.base` ("Moving to") and the ticks (`bg_pcs_done`) stay on the phone. WARNING: the PR waits for
+  `bg_pcs.base` ("Moving to") stays on the phone; the ticks and answers are the PCS CHECKLIST's (section "The PCS
+  checklist" below). WARNING: the PR waits for
   Chief's approval of the privacy wording; it is not merged before that wording is live.
-- Logs: `[ACCOUNT]`, `[SAVED]`, `[PAYGRADE]`, `[REPORT-DATE]`, masked address, never a code, a password, a
-  grade or a date.
+- Logs: `[ACCOUNT]`, `[SAVED]`, `[PAYGRADE]`, `[REPORT-DATE]`, `[PCS]`, masked address, never a code, a password,
+  a grade, a date, a step id or an answer (`[PCS]` logs counts only).
 - Store builds (Capacitor, appId `com.baseguides.app`, same pattern as
   `menucaptain-native-build`): nothing here depends on a URL callback, so the code flow
   works unchanged inside the wrapper; supabase-js must be vendored with React when the
   wrapper precompiles the app (it is a CDN script tag today).
 
 ## A move date that has passed (app 0.33.2, Chris's card "Past date" 2026-11-28)
-Home's next step (nextPcsStep, NextStepBlock; the date is the REPORT DATE store's since 0.36.0): before the move, the first unticked step as always; from move
-day to 30 days after (MOVE_STEPS_GRACE_DAYS), only the Arrival and First 30 days parts; later, no step but
+Home's next step (pcsNextStep, NextStepBlock; the date is the REPORT DATE store's since 0.36.0, the steps the website's
+checklist since 0.38.0): before the move, the first unticked step on the reader's list; from the report day to 30 days
+after (MOVE_STEPS_GRACE_DAYS), only the groups the website dates on or after the report day (an offset of 0 or more
+in its marks: "Arrival week", "Within 30 days of arrival"); later, no step but
 "Your report date, <date>, has passed." with "Set a new report date" (opens the Plan tab; "report date" since 0.36.1). The date is never cleared
 by itself.
+
+## The PCS checklist: where it comes from and the sync rule (app 0.38.0)
+Chief's cards "Next gaps" (2026-12-05: the app reads the website's sourced checklist) and "Checklist" (2026-12-06:
+"the app and website need to sync interchangeably"). Section PCS CHECKLIST in index.html; the account contract is in
+`docs/app-accounts.md` ("The PCS checklist").
+- The app has NO checklist of its own (`PCS_BUCKETS` is deleted). The Plan tab and Home's next step show the steps,
+  questions, groups and words of milspoliving.com's checklist, fetched from `PCS_CHECKLIST_URL` (CONFIG:
+  `WEBSITE_URL + "/pcs-checklist/data"`, format `PCS_CHECKLIST_FORMAT` = 1; the website's
+  `src/lib/pcs-checklist-for-app.ts`). Every step shows its own source and the day the website checked it.
+- The last good answer is kept on the phone (`bg_pcs_list`) and shown offline or when the route fails. An answer of
+  another format is refused and the copy kept. No copy and no answer: "could not load" and a link to the website's page.
+  `sw.js` never caches the route.
+- Ticks and answers, in the website's shapes: signed out on the phone (`bg_pcs_progress`); signed in in the account's
+  row of `public.pcs_checklist_state`, the website's table. First read of the row on a phone with its own: ticks of
+  both; answers, the account's where both exist; the merged list is written, and only then is the phone's copy
+  cleared. From then on the account wins. Missing table or column: kept on the phone, "Not available yet".
+- The rules are a COPY of the website's (`pcs-checklist-merge.ts`, `-answers.ts`, `pcs-countdown.ts`); change both,
+  then run `checks/pcs-checklist.mjs` (below), which runs the copy against the website's own code.
+- STILL UNSOURCED: the calendar file ("Add to calendar") is the app's own `PCS_MILESTONES` (PCS TIMELINE), kept as it
+  was by the brief of 2026-12-06; the website's checklist does not feed it.
+- WARNING, GOING LIVE: this release must not reach readers before the website's `/pcs-checklist/data` route and its
+  new privacy words are live on milspoliving.com (the route answers only the origin `https://cgramlich.github.io`).
+- `bg_pcs_done` (the old list's ticks) is no longer read; its ids name steps that no longer exist.
 
 ## Side safe areas (app 0.33.1, Chris 2026-11-28)
 The body is padded by env(safe-area-inset-left/right) and the tab bar's edges follow them (style block, "the
@@ -377,7 +403,8 @@ match the website"; paid lookups "Free data first, then a cap"; stores "Stay a w
   `bg_first_screen` (a copy the screen keeps on the phone; deleted when the reader has no base). Its
   markup is a COPY of the hero in `MyBaseFirstScreen`; change both together.
 - **NOT built, on purpose** (same cards; each needs its own go-ahead): the guide kept in the pocket,
-  Near me, the shared checklist, reminders, a tab redesign, the other screens in the website's look.
+  Near me, the shared checklist, reminders, a tab redesign, the other screens in the website's look. (Since 0.38.0
+  the checklist's ticks and answers are shared with the website through the account; section "The PCS checklist".)
 - Checks and how they were run: `docs/first-screen.md`.
 
 ## Ask about this base: where the chips come from
@@ -410,6 +437,9 @@ no `sections` list.
   confirm it transforms cleanly BEFORE delivering, then content-grep each change.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
+- After a change to the PCS CHECKLIST section or Home's next step, run the check against the website's checkout (its
+  path last); it must end "all passed":
+  `node --experimental-strip-types --import <website>/scripts/data/node/register.mjs checks/pcs-checklist.mjs <website>`
 
 ## Rebranding / swapping artwork (BUILD PRINCIPLE - applies to all Forever Apps)
 Brand assets are a **drop-in swap**, never hardcoded, so any app re-skins fast:
