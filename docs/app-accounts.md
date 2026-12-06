@@ -31,7 +31,8 @@ audit #95). Nothing about ownership or company structure (Chris, 2026-11-23).
   reads, so a base saved in the app or on milspoliving.com shows in both. Signed out, or with
   accounts off, saved bases stay on the device exactly as before.
 
-Not in this slice: any restyle, the ranked list, the checklist ticks, the alert choices, a
+Not in this slice: any restyle, the ranked list, the checklist ticks (in the account since 0.38.0: "The PCS
+checklist" below), the alert choices, a
 privacy screen (the app has none; the sign-in screen links the website's policy page).
 
 ## The switch
@@ -227,7 +228,7 @@ approval of the privacy wording: the PR stays a draft until that wording is live
 | --- | --- |
 | `public.profiles.report_date` (date, null, 2000-01-01 to 2100-12-31) | Read with the profile (`select('*')`); a row without the key means the column is not there yet. |
 | `supabase.rpc('set_report_date', { d })` | Sets the caller's own row, null clears, answers the stored date. The website's migration `profiles_report_date` (2026-11-27). |
-| What the date is | The day the reader reports at the new base: the checklist's Arrival day (offset 0). The other steps count from it, as before. |
+| What the date is | The day the reader reports at the new base: the day the website's checklist counts from (its mark "Arrival", offset 0). Each group of steps is dated from it. |
 
 Two stores behind one facade (`useReportDate`, `setReportDate`): the device (`bg_pcs.moveDate`, the
 key the checklist always used, so a date typed before 0.36.0 is kept) while signed out, before the
@@ -235,14 +236,54 @@ profile is read, or while the column or function is missing ("Not available yet.
 stays on this phone."); the account once the row is read. At sign-in the account's date wins, a date
 only the phone has is copied up once (`[ACCOUNT] report date copied up from this device: ok`), then the
 device copy is cleared (the website's rule; signing out leaves the phone with no date). `bg_pcs.base`
-("Moving to") and the ticks stay on the phone. The log never carries the date; a failed write is logged
+("Moving to") stays on the phone; the ticks and answers are in the account since 0.38.0 ("The PCS checklist"
+below). The log never carries the date; a failed write is logged
 by its error code only, because a database message can quote the value.
 
 Where it shows: the PCS checklist (field "Report date"; signed in, a line under it says where the date
 is kept: "Kept in your account and shown on every device you sign in on." or the "Not available yet"
 sentence) and Home's next step. In 0.36.0 only the field's label changed; since 0.36.1 every word the reader sees says "report date"
-(Chief's card "App words", 2026-12-05): "Set your report date", "Enter your report date to put a date on each step.",
+(Chief's card "App words", 2026-12-05): "Set your report date", "Enter your report date to put a date on each group
+of steps." (until 0.38.0 "on each step."),
 "Your report date, <date>, has passed.", "Set a new report date", "Your report date was <date>".
+
+## The PCS checklist (Chief's cards "Next gaps", 2026-12-05, and "Checklist", 2026-12-06; app 0.38.0)
+
+"The app and website need to sync interchangeably" (card "Checklist"). The app shows the website's checklist
+(fetched from `https://milspoliving.com/pcs-checklist/data`, format 1) and shares the reader's ticks and answers
+with the website through the account. Section PCS CHECKLIST in index.html; every rule below is a port of the
+website's `src/lib/pcs-checklist-merge.ts`, `pcs-checklist-account.ts` and `pcs-checklist-answers.ts`.
+
+| Piece | What it is |
+| --- | --- |
+| `public.pcs_checklist_state` | The website's table (its migration `20261126221000_pcs_checklist_state.sql`): one row per account, `user_id` (key), `ticked_step_ids` (text[], at most 200), `answers` (jsonb, `{}` = not answered yet), `updated_at` (set by a trigger). Row level security: each account reads and writes only its own row. |
+| Read | `supabase.from('pcs_checklist_state').select('ticked_step_ids, answers, updated_at').eq('user_id', uid).maybeSingle()`; no row = nothing saved yet. |
+| Write | `supabase.from('pcs_checklist_state').upsert({ user_id, ticked_step_ids, answers }, { onConflict: 'user_id' })`, always the whole checklist. |
+| Answers | `{ mode: 'answered', answers: { <question id>: true \| false } }`, or `{ mode: 'all', answers: {} }` for "Skip, show every step". A question not answered keeps its steps. |
+| On the phone | `bg_pcs_progress` = `{ ticked: [ids], answers: <the same shape> \| null }` while signed out, while the row is read, and while the table is missing; `bg_pcs_list` = the last good checklist and the time it was fetched. |
+
+The merge, once, when the row is first read on a phone holding ticks or answers of its own: ticks of both (a
+tick is never lost); answers, the account's where both exist, the phone's for a question only the phone
+answered, and the account's choice when either side chose "show every step". The merged checklist is written;
+only when that write succeeds is the phone's copy cleared (a merge that changed nothing clears it without a
+write). From then on the account wins, and signing out leaves the phone with no ticks (as saved bases).
+
+Writes go one at a time; changes made during a write go as one next write. A failed write keeps the change on
+the screen, puts the checklist back on the phone and says so once ("We could not save your last change to your
+account. It is still on this phone, and we try again with your next change."). The row is read again when the app comes back into view, at most every 15 seconds,
+because two devices ticking at the same moment can overwrite each other's last tick (the website's own limit).
+
+A missing table or column (the website's codes, plus 42703 and PGRST204 for a missing column) keeps the ticks on
+the phone with "Not available yet. Your progress stays on this phone." Ticks for steps the checklist does not
+have are kept in the stored list but never shown or counted (the website drops them when it writes).
+
+Logs: `[PCS] checklist loaded: N groups, N questions, N steps`, `[PCS] merged: account=N device=M together=K
+ticks`, `[PCS] account checklist not saved (code X)`, `[PCS] account checklist not available yet (code X)`.
+Never a step id, an answer or a user id; a database error by its code only.
+
+WARNING, GOING LIVE: the app must not reach readers before the website's `/pcs-checklist/data` route and its new
+privacy words are live. Until then the route does not answer: the screen says the checklist could not load and
+links the website's page. Still unsourced: the calendar file is the app's own `PCS_MILESTONES`.
 
 ## The bot check (Chris 2026-11-29, cards "Bot guards": "All three layers" and "App": "Update the app first")
 
@@ -482,3 +523,36 @@ The repository has no unit test runner; none was added.
   Compare link) run again on this build: all passed (25, 13 and the link rule over 17,882 guide strings).
 - Not tested here: the real Supabase project (the website's migration `profiles_report_date` and
   `set_report_date`), the website's My move showing the app's date, a real phone.
+
+## Tests run for 0.38.0 (2026-12-06, the website's PCS checklist and the shared ticks)
+
+- Babel standalone transform of the app script: clean. `node --check sw.js`: clean.
+- `checks/pcs-checklist.mjs` (new; run against the website's checkout, path last): 109 cases, all passed. It cuts
+  the PCS CHECKLIST rules, its stores and Home's next step out of index.html and runs them next to the website's
+  own code (answers, merge, detail, countdown, for-app): the step rule and the count under all 19,683 answer
+  mixes, the merge, the format check, the stores with a stand-in Supabase client (merge, coalesced writes, a
+  failed write, missing table and column, the read on coming back into view), the dates and the past-date rule.
+  Two deliberate breaks of the step rule were caught (4 failures); breaking the "show every step" merge order is
+  not, because that order gives the same answers either way (an "all" answer has none).
+- `checks/guide-terms.mjs`: all cases passed.
+- Playwright (Chromium, deviceScaleFactor 1, 390 and 1280 px wide; a copy of the app served by
+  `python3 -m http.server`; the backend answered from stored guide copies; `**/pcs-checklist/data` answered with the
+  website's generated checklist (format 1: 6 groups, 9 questions, 43 steps); supabase-js replaced by a stand-in;
+  every other request to supabase.co and milspoliving.com aborted), 82 of 82 passed at each width:
+  - every group renders in the website's order with its title; all 43 steps with their sources; the 9 questions;
+  - "No" to the pet question hides exactly its 3 steps (40 show), stored as `{ mode: "answered", answers: { pet:
+    false } }`; the count is over the reader's steps; a tick and the answer survive a reload;
+  - Home's next step is the website's first step, "As soon as you have orders, by March 17, 2027." for a report
+    date of June 15, 2027; ticking it moves Home to the next one; the groups are dated by, from June 1, from
+    June 15 (the report date) and by July 15, 2027;
+  - the route answering 500, and no connection: the phone's copy shows with "Showing the copy kept on this
+    phone, loaded <date>."; a format 2 answer: nothing of it shows, the copy is kept and not replaced;
+  - no copy and no answer: "Open the PCS checklist on milspoliving.com" (the website's page), and Home says
+    "The PCS checklist could not load." with no step;
+  - signed in: ticks of both written once (`check-orders` from the account first), the phone's answer kept, the
+    phone's copy cleared, "Your progress is saved to your account."; a new tick writes the whole list; table
+    missing: "Not available yet. Your progress stays on this phone.", nothing sent; a refused write: the tick
+    stays, the checklist goes back on the phone, one try, no loop;
+  - no page errors; no sideways scroll; the `[PCS]` lines carry counts and error codes only.
+- Not tested here: the website's real route (not live yet), the real Supabase table, a real phone, two devices
+  at once.

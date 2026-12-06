@@ -19,7 +19,8 @@ in plain English), the block `FIRST SCREEN LOOK` in the `<style>` block, `LIVE_D
   Service"; weather alerts under the hero (every alert's name always shown; with more than one,
   the notices open on a tap);
 - "Drive time from where you are now": a button, never automatic;
-- the next step of the move: the first PCS checklist step not ticked, with its part and date, when
+- the next step of the move: the first step of the website's PCS checklist that is on the reader's list
+  and not ticked, with its group and the group's date (since 0.38.0; before, the app's own list), when
   a move date is set on the Plan tab (the field "Report date": the report date, in the account when
   signed in, since 0.36.0); else a plain "Set your report date" link to Plan (words since 0.36.1);
 - three actions: Open the guide; Ask a question about this base (opens the guide with the Ask field

@@ -408,6 +408,34 @@
     .task{display:flex; align-items:flex-start; gap:10px; padding:11px 0; min-height:44px; font-size:14.5px; color:var(--n-dim); cursor:pointer;}
     .task input{margin-top:3px; width:17px; height:17px; accent-color:var(--n-ink); flex:none;}
     .task-done{text-decoration:line-through; color:var(--n-faint);}
+    /* ---- PCS CHECKLIST (the website's list on the Plan tab; section PCS CHECKLIST SCREEN in the script) ----
+       The tick row is .task (its whole row is the target, TAP TARGETS); the yes or no answers are .chip.pick
+       buttons (44px by the floor, 8px apart by .chips). Links in a step's source line are inline (not covered). */
+    .pcs-steps{ list-style:none; margin:0; padding:0 0 12px; }
+    .pcs-step{ padding:0 0 12px; border-bottom:1px solid var(--n-line); }
+    .pcs-step:last-child{ border-bottom:0; }
+    .pcs-outside{ color:var(--n-faint); }
+    .pcs-detail{ margin:0 0 0 27px; padding:0 0 0 10px; border-left:2px solid var(--n-line); list-style:none; font-size:14px; line-height:1.5; }
+    .pcs-detail li{ margin:4px 0; }
+    .pcs-meta{ margin:6px 0 0 27px; font-family:'Outfit',sans-serif; font-size:12.5px; line-height:1.5; color:var(--n-dim); display:flex; flex-wrap:wrap; gap:2px 12px; }
+    .pcs-meta-strong{ color:var(--n-ink); font-weight:500; }
+    .pcs-meta-source{ min-width:0; overflow-wrap:anywhere; }
+    .pcs-when{ margin:-6px 0 6px; font-size:13px; color:var(--n-dim); }
+    .pcs-h{ font-size:20px; margin-bottom:4px; }
+    .pcs-q-list{ list-style:none; margin:10px 0 0; padding:0; }
+    .pcs-q{ padding:10px 0; border-top:1px solid var(--n-line); }
+    .pcs-q-text{ margin:0 0 6px; font-size:15px; color:var(--text); }
+    .pcs-q .faint{ margin:0 0 6px; }
+    .pcs-actions{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; margin-top:6px; }
+    .pcs-actions .btn-gold{ margin-top:0; }
+    .pcs-answers{ margin:10px 2px; }
+    .pcs-answers-line{ margin:0; font-weight:500; font-size:15px; color:var(--text); }
+    .pcs-answers-more{ font-weight:400; }
+    .pcs-count{ margin:6px 2px 12px; padding:8px 0; border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); }
+    .pcs-count p{ margin:2px 0; }
+    .pcs-leaving ul{ margin:6px 0 0; padding:0 0 0 18px; }
+    .pcs-leaving a{ display:inline-flex; align-items:center; min-height:44px; }
+    .pcs-group{ margin-bottom:10px; }
     /* min-height here too: a link can wear this class (the allowance part's link to the DoD calculator),
        and the TAP TARGETS floor names buttons, not links. */
     .btn-quiet{font-size:13.5px; color:var(--n-ink); display:inline-flex; align-items:center; gap:5px; font-weight:500; min-height:44px;}
@@ -823,7 +851,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.37.0";
+    const APP_VERSION = "0.38.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -831,6 +859,17 @@
     const DATA_BASE = USING_API ? API_BASE_DEFAULT.replace(/\/$/, "") + "/api/bases" : "data/bases";
     // Backend for the LIVE layer (AI Q&A + nearby places).
     const API_BASE = API_BASE_DEFAULT || "http://localhost:8000";
+    // The website (milspoliving.com): the front door the app links to (WEBSITE TOOLS) and the source of the PCS
+    // checklist. Here in CONFIG, not in WEBSITE TOOLS, because the checklist's address below is built from it.
+    const WEBSITE_URL = "https://milspoliving.com";
+    // THE PCS CHECKLIST is the website's (section PCS CHECKLIST; Chief, cards "Next gaps" 2026-12-05 and "Checklist"
+    // 2026-12-06). Its address, and the one answer format this app reads: an answer of any other format is refused
+    // and the copy on the phone kept. The website raises the format (its PCS_CHECKLIST_FOR_APP_FORMAT) when a field
+    // the app reads changes; raise this one only together with the code that reads the new shape.
+    // WARNING: the route answers only this app's origin (the website's src/lib/app-cors.ts). An app served from
+    // another address cannot read it, and the checklist screen then says it could not load.
+    const PCS_CHECKLIST_URL = WEBSITE_URL + "/pcs-checklist/data";
+    const PCS_CHECKLIST_FORMAT = 1;
 
     // WHAT EACH LIVE LOOKUP COSTS, and so whether a screen may load it by itself.
     // RULE (Chris, decision card 2026-11-25, paid lookups: "Free data first, then a cap"): a
@@ -896,9 +935,9 @@
       return r.json();
     }
 
-    // Browser storage for what stays on the phone: the PCS checklist's "Moving to" and its ticks, and the
-    // device copies of the saved bases, My base, the pay grade and the report date while signed out
-    // (SAVED BASES, MY BASE, PAY GRADE, REPORT DATE).
+    // Browser storage for what stays on the phone: the PCS checklist's "Moving to", the last copy of the checklist
+    // itself, and the device copies of the saved bases, My base, the pay grade, the report date and the checklist's
+    // ticks and answers while signed out (SAVED BASES, MY BASE, PAY GRADE, REPORT DATE, PCS CHECKLIST).
     const LS = {
       get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
       set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* ignore */ } },
@@ -2492,8 +2531,8 @@
        ROAD NOT TAKEN: rebuilding every website tool in the app. Rejected because each copy doubles the
        work and the ways to be wrong, and these three are used at a desk while choosing, not on PCS day.
        WEBSITE_COMPARE_PARAM and WEBSITE_COMPARE_MAX mirror the website's compare page
-       (milspoliving src/lib/compare-model.ts: COMPARE_PARAM = 'bases', MAX_COMPARED = 3). */
-    const WEBSITE_URL = "https://milspoliving.com";
+       (milspoliving src/lib/compare-model.ts: COMPARE_PARAM = 'bases', MAX_COMPARED = 3).
+       WEBSITE_URL itself is in CONFIG: the PCS checklist's address is built from it there. */
     const WEBSITE_COMPARE_PARAM = "bases";
     const WEBSITE_COMPARE_MAX = 3;
     const WEBSITE_TOOLS = [
@@ -3738,9 +3777,9 @@
        the website's My move and PCS countdown show once the same account is signed in on both. It is
        the website's ONE report date (Chris, decision card "Report date", 2026-11-27: "one date is the
        right answer, but it needs to be where they can edit it if something changes").
-       WHAT THE DATE IS HERE: the day the reader reports at the new base, which is the checklist's
-       Arrival day (PCS_BUCKETS "Arrival", offset 0). Every other step's date is counted from it, as
-       before. The checklist's old "move date" was already that day, so nothing is converted.
+       WHAT THE DATE IS HERE: the day the reader reports at the new base, which is the day the website's
+       checklist counts from (its mark "Arrival", offset 0; PCS CHECKLIST). Every group's date is counted
+       from it. The checklist's old "move date" was already that day, so nothing is converted.
        The contract with the website (its migration profiles_report_date, 2026-11-27):
          - public.profiles.report_date (date, null = none, 2000-01-01 to 2100-12-31), read with the
            profile. readProfile uses select("*"), so a database without the column gives a row with
@@ -3871,6 +3910,577 @@
       writeDeviceReportDate(null);
       emitReportDate();
     }
+
+    /* ---------------- PCS CHECKLIST (the website's checklist; the reader's ticks and answers shared with it) ----------------
+       RULE (Chief, decision card "Next gaps", 2026-12-05: the app reads the website's sourced checklist, so both show
+       the same steps and cannot drift; card "Checklist", 2026-12-06: "the app and website need to sync
+       interchangeably"): the app has no checklist of its own. The PCS checklist screen (Plan tab) and Home's next step
+       show the steps, questions, groups and words of milspoliving.com's PCS checklist, read from PCS_CHECKLIST_URL
+       (CONFIG). What the answer holds and why: the website's src/lib/pcs-checklist-for-app.ts. Every step carries its
+       own source and the day the website read it; the app adds no step and no word of its own to a step.
+       ROAD NOT TAKEN: the app's own list (PCS_BUCKETS, deleted with this section). No step of it had a source, and a
+       second list drifts from the website's.
+
+       THREE STORES, one job each:
+         1. THE CHECKLIST (PCS_LIST_KEY): the last good answer of the route, kept on the phone with the time it was
+            fetched. Fetched with cache "no-store" when the checklist screen or Home needs it (a good answer is used
+            again for PCS_CHECKLIST_REUSE_MS). The copy is shown offline, when the fetch fails and when the answer is
+            refused. An answer whose `format` is not PCS_CHECKLIST_FORMAT is refused, logged "[PCS] format N not
+            known", and the copy kept: the website raises the format when a field the app reads changes, and reading a
+            new shape as the old one could show a step wrong. With no copy and no answer, the screen says the
+            checklist could not load and links the website's page.
+         2. THE READER'S TICKS AND ANSWERS ON THE PHONE (PCS_PROGRESS_KEY), in the website's shapes: a list of ticked
+            step ids, and answers { mode: "answered" | "all", answers: { <question id>: true | false } } ("all" is
+            "Skip, show every step"). Used signed out, while the account's row is read, and while the database has
+            no table for it.
+         3. THE SAME IN THE ACCOUNT: public.pcs_checklist_state, the website's table (its migration
+            20261126221000_pcs_checklist_state.sql), one row per account, closed by row level security to the
+            account's own row. The same calls as the website's src/lib/pcs-checklist-account.ts, through
+            supabaseClient(): read .select("ticked_step_ids, answers, updated_at").eq("user_id", uid).maybeSingle();
+            write .upsert({ user_id, ticked_step_ids, answers }, { onConflict: "user_id" }), answers {} meaning "not
+            answered yet".
+       One facade (usePcsProgress, setPcsStepTicked, savePcsAnswers) over stores 2 and 3, as SAVED BASES does: the
+       screens do not know which one they see.
+
+       THE MERGE RULE (the website's src/lib/pcs-checklist-merge.ts, ported below as pcsMergeTicks and
+       pcsMergeAnswers; Chris, decision card 2026-11-26 "Save plans"), run once when the account's row is first read
+       on a phone that holds ticks or answers of its own:
+         - ticks: both. A step ticked in either place is ticked; signing in never loses a tick.
+         - answers: the account's where both exist; a question only the phone answered keeps the phone's answer.
+           When either side chose "show every step", the account's choice stands (the website's exact order).
+         - the merged checklist is written to the account, and only when that write succeeds is the phone's copy
+           cleared. A merge that changed nothing clears it without a write. From then on the account wins.
+       WARNING: that cleared copy is deliberate (saved bases do the same): signing out leaves this phone with no ticks
+       or answers; signing in brings the account's back.
+       WRITES: a change shows at once; writes go one at a time, and changes made during a write go as one next write
+       of the latest checklist. A failed write keeps the change on the screen, puts the whole checklist back on the
+       phone (so the next sign-in merges it), and the screen says so once. The next change tries again; no loop.
+       WARNING, TWO DEVICES AT ONCE: a write sends the whole list, so two devices ticking at the same moment can
+       overwrite each other's last tick. As on the website, the row is read again when the app comes back into view
+       (at most every PCS_REREAD_AFTER_MS) to keep that window small.
+       MISSING TABLE OR COLUMN: the read is refused; the facade stays on the phone's store and the screen says "Not
+       available yet". The test is the website's isMissingInDatabase plus the two "no such column" answers (42703,
+       PGRST204), which the website's does not list.
+       TICKS THE CHECKLIST DOES NOT HAVE: kept in the stored list, never shown or counted. WHY: the copy on the phone
+       can be older than the website's list, and a tick on a step the copy lacks must survive a write from here.
+       (The website drops unknown ids when it writes; its list is always the newest.)
+
+       PRIVACY (the website's rule, the same here): the log says what happened and how many ticks, never a step id,
+       an answer or a user id, and a database error by its code only. Signed out, nothing leaves the phone; signed
+       in, the ticks and answers go only to the reader's own row. The checklist fetch carries no cookie and nothing
+       about the reader.
+       WARNING, GOING LIVE: this release must not reach readers before the website's /pcs-checklist/data route and its
+       new privacy words are live on milspoliving.com. The owner's session releases the website first. Until then
+       the route does not answer, and the screen says the checklist could not load and links the website.
+       WARNING: "bg_pcs_done", the old list's ticks, is no longer read and is left on the phone untouched. Its ids
+       ("d90-0" and so on) name steps that no longer exist, so nothing is carried over. */
+
+    // ---- PCS CHECKLIST: the rules, as plain functions (checks/pcs-checklist.mjs runs them against the website's) ----
+    const PCS_LOG = "[PCS]";
+    // A step id or a question id as the website writes them (its ID_PATTERN); the table refuses any other.
+    const PCS_ID_PATTERN = /^[a-z0-9][a-z0-9_-]{0,79}$/;
+    // The website's MAX_STORED_TICKS: more than any checklist has (43 steps on 2026-12-06). Only a bound; the table
+    // holds the same one.
+    const PCS_MAX_STORED_TICKS = 200;
+    const PCS_DAY_MS = 86400000;
+
+    /** The route's answer as the screens use it: { checklist }, or { checklist: null, problem: "format" | "shape",
+        format }. RULE (store 1 above): an unknown format is refused whole, and so is an answer with any part the
+        screen could not show right (a step without its source or date, a group without a title). Half a checklist
+        is never shown; the copy on the phone stays instead. Only the fields the screens use are kept. */
+    function readPcsChecklist(answer) {
+      if (!answer || typeof answer !== "object" || Array.isArray(answer)) return { checklist: null, problem: "shape" };
+      if (answer.format !== PCS_CHECKLIST_FORMAT) return { checklist: null, problem: "format", format: answer.format };
+      const isText = (v) => typeof v === "string" && v.trim() !== "";
+      const isWebAddress = (v) => isText(v) && /^https:\/\//.test(v);
+      const isDay = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+      const isList = Array.isArray;
+      const leaving = answer.leaving;
+      const groups = isList(answer.groups) ? answer.groups : null;
+      const questions = isList(answer.questions) ? answer.questions : null;
+      const items = isList(answer.items) ? answer.items : null;
+      const marks = isList(answer.marks) ? answer.marks : null;
+      const refused = { checklist: null, problem: "shape" };
+      // The page link may lead to the website only.
+      if (!isText(answer.page) || answer.page.indexOf(WEBSITE_URL + "/") !== 0) return refused;
+      if (!isText(answer.notice) || !isText(answer.suggestedTimingNote)) return refused;
+      if (!leaving || !isText(leaving.title) || !isText(leaving.intro) || !isText(leaving.label)) return refused;
+      if (!groups || !questions || !items || !marks || groups.length === 0 || items.length === 0) return refused;
+      const groupIds = new Set();
+      for (const g of groups) {
+        if (!g || !PCS_ID_PATTERN.test(g.id) || !isText(g.title) || groupIds.has(g.id)) return refused;
+        groupIds.add(g.id);
+      }
+      const questionIds = new Set();
+      for (const q of questions) {
+        if (!q || !PCS_ID_PATTERN.test(q.id) || questionIds.has(q.id)) return refused;
+        if (!isText(q.question) || !isText(q.yes) || !isText(q.no) || !isText(q.whenYes)) return refused;
+        if (!(q.whenNo === null || isText(q.whenNo)) || !(q.note === null || isText(q.note))) return refused;
+        questionIds.add(q.id);
+      }
+      const detailOk = (part) => {
+        if (!part || !isText(part.lead) || !isText(part.text)) return false;
+        if (part.kind === "example") return true;
+        if (part.kind !== "quote" || !isText(part.by)) return false;
+        return part.source === undefined || (!!part.source && isText(part.source.label) && isWebAddress(part.source.url) && isDay(part.source.checked));
+      };
+      const itemIds = new Set();
+      for (const item of items) {
+        if (!item || !PCS_ID_PATTERN.test(item.id) || itemIds.has(item.id) || !groupIds.has(item.group)) return refused;
+        if (!isText(item.appliesTo) || !isText(item.text) || !isText(item.source) || !isWebAddress(item.url) || !isDay(item.checked)) return refused;
+        if (!item.when || typeof item.when !== "object" || isList(item.when)) return refused;
+        if (!Object.entries(item.when).every(([q, needed]) => questionIds.has(q) && typeof needed === "boolean")) return refused;
+        if (!isList(item.detail) || !item.detail.every(detailOk)) return refused;
+        if (!(item.form === null || isText(item.form)) || !(item.formUrl === null || isWebAddress(item.formUrl))) return refused;
+        if ((item.timing !== "source" && item.timing !== "suggested") || typeof item.leaving !== "boolean") return refused;
+        itemIds.add(item.id);
+      }
+      for (const mark of marks) {
+        if (!mark || !isText(mark.id) || !isText(mark.title) || !Number.isInteger(mark.offsetDays) || !isList(mark.parts)) return refused;
+        for (const part of mark.parts) {
+          if (!part || !groupIds.has(part.groupId) || !Number.isInteger(part.offsetDays) || (part.dateReads !== "by" && part.dateReads !== "from")) return refused;
+        }
+      }
+      return {
+        checklist: {
+          format: answer.format,
+          page: answer.page,
+          notice: answer.notice,
+          suggestedTimingNote: answer.suggestedTimingNote,
+          leaving: { title: leaving.title, intro: leaving.intro, label: leaving.label },
+          groups: groups.map((g) => ({ id: g.id, title: g.title })),
+          questions: questions.map((q) => ({ id: q.id, question: q.question, yes: q.yes, no: q.no, whenYes: q.whenYes, whenNo: q.whenNo, note: q.note })),
+          items: items.map((item) => ({
+            id: item.id, group: item.group, appliesTo: item.appliesTo, when: { ...item.when }, text: item.text,
+            detail: item.detail.map((part) => part.kind === "quote"
+              ? { kind: "quote", lead: part.lead, text: part.text, by: part.by, ...(part.source ? { source: { label: part.source.label, url: part.source.url, checked: part.source.checked } } : {}) }
+              : { kind: "example", lead: part.lead, text: part.text }),
+            form: item.form, formUrl: item.formUrl, url: item.url, source: item.source, checked: item.checked,
+            timing: item.timing, leaving: item.leaving,
+          })),
+          marks: marks.map((mark) => ({ id: mark.id, title: mark.title, offsetDays: mark.offsetDays,
+            parts: mark.parts.map((part) => ({ groupId: part.groupId, offsetDays: part.offsetDays, dateReads: part.dateReads })) })),
+        },
+      };
+    }
+
+    /** Whether a step is on the reader's list. RULE (the website's stepApplies, src/lib/pcs-checklist-answers.ts;
+        Chris's brief, 2026-11-22): every answer the step needs must match, and a question not answered never hides a
+        step, so a reader who skips questions sees more steps, never fewer. */
+    function pcsStepApplies(item, answers) {
+      return Object.entries(item.when).every(([questionId, needed]) => answers[questionId] === undefined || answers[questionId] === needed);
+    }
+    /** "N of M steps done". RULE (the website's checklistCount, its ONE count): the steps the answers keep, and how
+        many of them are ticked. A tick on a step the answers hide is not counted. */
+    function pcsChecklistCount(steps, ticked, answers) {
+      const onList = steps.filter((step) => pcsStepApplies(step, answers));
+      return { done: onList.filter((step) => ticked.has(step.id)).length, total: onList.length };
+    }
+    /** The answers that pick the steps: none before the reader has answered, none after "Skip, show every step"
+        (the website's answersThatPickSteps). */
+    function pcsAnswersThatPickSteps(saved) {
+      return saved === null || saved.mode === "all" ? {} : saved.answers;
+    }
+    /** Stored answers cut to the questions of this checklist, yes or no only; null = not answered yet (the website's
+        readSavedAnswers, which every read and every save goes through). */
+    function pcsAnswersForQuestions(stored, questionIds) {
+      if (!stored || typeof stored !== "object") return null;
+      if (stored.mode === "all") return { mode: "all", answers: {} };
+      if (stored.mode !== "answered") return null;
+      const answers = {};
+      const given = stored.answers && typeof stored.answers === "object" ? stored.answers : {};
+      for (const id of questionIds) if (typeof given[id] === "boolean") answers[id] = given[id];
+      return { mode: "answered", answers };
+    }
+
+    // THE STORED SHAPES AND THE MERGE: the website's src/lib/pcs-checklist-merge.ts, function for function.
+    /** The ids in a stored list of ticks: text of the right shape, each once, in the order given (readStoredTicks). */
+    function pcsReadStoredTicks(stored) {
+      if (!Array.isArray(stored)) return [];
+      const ids = [];
+      for (const id of stored) if (typeof id === "string" && PCS_ID_PATTERN.test(id) && !ids.includes(id)) ids.push(id);
+      return ids.slice(0, PCS_MAX_STORED_TICKS);
+    }
+    /** Stored answers of the right shape, or null for "not answered yet" and for anything else (readStoredChecklistAnswers). */
+    function pcsReadStoredAnswers(stored) {
+      if (typeof stored !== "object" || stored === null) return null;
+      if (stored.mode === "all") return { mode: "all", answers: {} };
+      if (stored.mode !== "answered") return null;
+      const clean = {};
+      if (typeof stored.answers === "object" && stored.answers !== null) {
+        for (const [id, answer] of Object.entries(stored.answers)) if (PCS_ID_PATTERN.test(id) && typeof answer === "boolean") clean[id] = answer;
+      }
+      return { mode: "answered", answers: clean };
+    }
+    /** THE TICKS OF BOTH: the account's, then the phone's the account did not have. Nothing is taken away (mergeTicks). */
+    function pcsMergeTicks(account, device) { return pcsReadStoredTicks([...account, ...device]); }
+    /** THE ANSWERS OF BOTH (mergeChecklistAnswers): the account has none, the phone's stand; either side "show every
+        step", the account's stand; both answered, each question takes the account's answer and one only the phone
+        answered keeps the phone's. */
+    function pcsMergeAnswers(account, device) {
+      if (account === null) return device;
+      if (device === null || account.mode === "all" || device.mode === "all") return account;
+      return { mode: "answered", answers: { ...device.answers, ...account.answers } };
+    }
+    /** The same ticks, in any order (sameTicks). A write is sent only when this is false. */
+    function pcsSameTicks(one, other) { return one.length === other.length && one.every((id) => other.includes(id)); }
+    /** The same answers; keys sorted first, because the database hands them back in an order of its own (sameChecklistAnswers). */
+    function pcsSameAnswers(one, other) {
+      if (one === null || other === null) return one === other;
+      const text = (stored) => JSON.stringify([stored.mode, Object.entries(stored.answers).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))]);
+      return text(one) === text(other);
+    }
+
+    // DATES (the website's src/lib/pcs-countdown.ts): a report date is a calendar day with no time. The arithmetic
+    // counts whole days in UTC, so a clock change or the phone's time zone never moves a group's date by a day.
+    // ROAD NOT TAKEN: the app's own addDays (PCS TIMELINE), which counts in the phone's local time; it stays for the
+    // calendar file only.
+    function pcsDayNumber(iso) { const [y, m, d] = iso.split("-").map(Number); return Math.round(Date.UTC(y, m - 1, d) / PCS_DAY_MS); }
+    function pcsAddDays(iso, days) { return new Date((pcsDayNumber(iso) + days) * PCS_DAY_MS).toISOString().slice(0, 10); }
+    /** How many days `toIso` is after `fromIso`; negative when it is before. */
+    function pcsDaysBetween(fromIso, toIso) { return pcsDayNumber(toIso) - pcsDayNumber(fromIso); }
+    const PCS_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    /** "2027-06-03" -> "June 3, 2027", the website's longDate. */
+    function pcsLongDate(iso) { const [y, m, d] = iso.split("-").map(Number); return PCS_MONTHS[m - 1] + " " + d + ", " + y; }
+    /** A day on the phone's own calendar, as YYYY-MM-DD ("today" is the reader's today). */
+    function pcsIsoDay(date) { return date.getFullYear() + "-" + String(date.getMonth() + 1).padStart(2, "0") + "-" + String(date.getDate()).padStart(2, "0"); }
+    /** Each group's date for one report date, as the website's PCS countdown dates it (its marks): a Map from group id
+        to { date, reads, offsetDays }. `reads` is the website's word, "by" a day or "from" a day on; `date` is null
+        without a report date. A group no mark holds has no entry. THE DATES ARE A SUGGESTION, the website's planning
+        order, not a rule of the military: wherever one shows, the checklist's suggestedTimingNote shows with it. */
+    function pcsGroupDates(marks, reportDate) {
+      const dates = new Map();
+      for (const mark of marks) {
+        for (const part of mark.parts) dates.set(part.groupId, { date: reportDate ? pcsAddDays(reportDate, part.offsetDays) : null, reads: part.dateReads, offsetDays: part.offsetDays });
+      }
+      return dates;
+    }
+    /** The line that says which answers pick the steps, in the website's words (its AnswersLine). */
+    function pcsAnswersLine(questions, answers, asking, showsEveryStep, matchingCount, total) {
+      const words = [];
+      for (const q of questions) {
+        if (answers[q.id] === true) words.push(q.whenYes);
+        if (answers[q.id] === false && q.whenNo) words.push(q.whenNo);
+      }
+      const count = matchingCount === total ? "all " + total : matchingCount + " of " + total;
+      if (showsEveryStep || Object.keys(answers).length === 0) return "Showing all " + total + " steps.";
+      if (asking) return "Showing " + count + " steps for your answers so far.";
+      // WHY the replace: "moving within the U.S." already ends with a full stop (the website's own check).
+      if (words.length > 0) return ("Showing " + count + " steps for: " + words.join(", ")).replace(/\.?$/, ".");
+      return "Showing " + count + " steps for your answers.";
+    }
+    /** A part under a step's sentence as a line (the website's detailLine): a quote inside quotation marks with whose
+        words they are; our own example under the lead that says it is ours. Nothing is reworded. */
+    function pcsDetailLine(part) {
+      return part.kind === "quote" ? { lead: part.lead, text: "\"" + part.text + "\" (" + part.by + ")" } : { lead: part.lead, text: part.text };
+    }
+    /** The official pages a step's parts quote beyond its own source, each once (the website's detailSources). */
+    function pcsDetailSources(detail) {
+      const sources = detail.flatMap((part) => (part.kind === "quote" && part.source ? [part.source] : []));
+      return sources.filter((source, index) => sources.findIndex((other) => other.url === source.url) === index);
+    }
+    // ---- end of the PCS CHECKLIST rules ----
+
+    // ---- PCS CHECKLIST: store 1, the checklist itself (the route's answer, and its copy on the phone) ----
+    // WARNING: the key and its shape { fetchedAt, checklist } are kept on readers' phones. A change leaves every phone
+    // without a copy until its next fetch, so the checklist does not show offline until then.
+    const PCS_LIST_KEY = "bg_pcs_list";
+    const PCS_CHECKLIST_TIMEOUT_MS = 10000;
+    // A good answer is used again for this long: switching tabs is no reason to fetch again. A failed fetch is tried
+    // again the next time the screen or Home opens.
+    const PCS_CHECKLIST_REUSE_MS = 5 * 60 * 1000;
+    // The website's checklist page, for the link when nothing can be shown (and when no answer named its page).
+    const PCS_CHECKLIST_PAGE_FALLBACK = WEBSITE_URL + "/pcs-checklist";
+
+    function readPcsListCopy() {
+      const stored = LS.get(PCS_LIST_KEY, null);
+      if (!stored || typeof stored.fetchedAt !== "string" || isNaN(new Date(stored.fetchedAt).getTime())) return null;
+      const read = readPcsChecklist(stored.checklist);
+      return read.checklist ? { checklist: read.checklist, fetchedAt: stored.fetchedAt } : null;
+    }
+    const pcsListListeners = new Set();
+    let pcsListRequest = null;
+    let pcsListGoodAtMs = 0;
+    // { checklist, fetchedAt, fromCopy, problem, loading, page }. problem: null | "failed" | "format" | "shape", the
+    // last fetch's. fromCopy: the checklist shown is the phone's copy, not an answer of this visit. Worked out on the
+    // first read, so the first paint already shows the copy.
+    let pcsListSnapshot = null;
+    function pcsListSnapshotGet() {
+      if (!pcsListSnapshot) {
+        const copy = readPcsListCopy();
+        pcsListSnapshot = { checklist: copy ? copy.checklist : null, fetchedAt: copy ? copy.fetchedAt : null, fromCopy: !!copy,
+          problem: null, loading: false, page: copy ? copy.checklist.page : PCS_CHECKLIST_PAGE_FALLBACK };
+      }
+      return pcsListSnapshot;
+    }
+    function setPcsList(change) {
+      pcsListSnapshot = { ...pcsListSnapshotGet(), ...change };
+      pcsListListeners.forEach((fn) => fn());
+    }
+    async function fetchPcsChecklistAnswer() {
+      const controller = typeof AbortController === "function" ? new AbortController() : null;
+      const timer = controller ? setTimeout(() => controller.abort(), PCS_CHECKLIST_TIMEOUT_MS) : null;
+      try {
+        // no-store: the phone keeps its own copy (above); the browser's cache must not hand back an old answer as new.
+        const r = await fetch(PCS_CHECKLIST_URL, { cache: "no-store", credentials: "omit", signal: controller ? controller.signal : undefined });
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return await r.json();
+      } finally {
+        if (timer) clearTimeout(timer);
+      }
+    }
+    /** Fetches the checklist unless a good answer is fresh or a fetch is on its way. Never throws. */
+    function loadPcsChecklist() {
+      if (pcsListRequest) return pcsListRequest;
+      if (pcsListGoodAtMs && Date.now() - pcsListGoodAtMs < PCS_CHECKLIST_REUSE_MS) return Promise.resolve();
+      setPcsList({ loading: true });
+      pcsListRequest = (async () => {
+        const hasCopy = () => !!pcsListSnapshotGet().checklist;
+        let answer;
+        try {
+          answer = await fetchPcsChecklistAnswer();
+        } catch (e) {
+          console.warn(PCS_LOG + " checklist not loaded (" + (e && e.name === "AbortError" ? "timed out" : (e && e.message) || "error") + "); " + (hasCopy() ? "showing the copy on this phone" : "no copy on this phone"));
+          setPcsList({ loading: false, problem: "failed" });
+          return;
+        }
+        const read = readPcsChecklist(answer);
+        if (!read.checklist) {
+          // The page the refused answer names is still the right link when nothing else can be shown.
+          const page = answer && typeof answer.page === "string" && answer.page.indexOf(WEBSITE_URL + "/") === 0 ? answer.page : null;
+          if (read.problem === "format") console.warn(PCS_LOG + " format " + (typeof read.format === "number" ? read.format : "missing") + " not known; " + (hasCopy() ? "keeping the copy on this phone" : "no copy on this phone"));
+          else console.warn(PCS_LOG + " checklist refused: a part of it is not in the shape this app reads; " + (hasCopy() ? "keeping the copy on this phone" : "no copy on this phone"));
+          setPcsList({ loading: false, problem: read.problem, ...(page && !hasCopy() ? { page } : {}) });
+          return;
+        }
+        const fetchedAt = new Date().toISOString();
+        LS.set(PCS_LIST_KEY, { fetchedAt, checklist: read.checklist });
+        pcsListGoodAtMs = Date.now();
+        const c = read.checklist;
+        console.log(PCS_LOG + " checklist loaded: " + c.groups.length + " groups, " + c.questions.length + " questions, " + c.items.length + " steps");
+        setPcsList({ checklist: c, fetchedAt, fromCopy: false, problem: null, loading: false, page: c.page });
+      })().finally(() => { pcsListRequest = null; });
+      return pcsListRequest;
+    }
+
+    // ---- PCS CHECKLIST: store 2, the ticks and answers on the phone ----
+    // WARNING: the key and the shape { ticked: [step ids], answers: { mode, answers } | null } are kept on readers'
+    // phones; a change loses every signed-out reader's ticks.
+    const PCS_PROGRESS_KEY = "bg_pcs_progress";
+    function readDevicePcsProgress() {
+      const stored = LS.get(PCS_PROGRESS_KEY, null);
+      return { ticked: pcsReadStoredTicks(stored && stored.ticked), answers: pcsReadStoredAnswers(stored && stored.answers) };
+    }
+    function writeDevicePcsProgress(progress) { LS.set(PCS_PROGRESS_KEY, { ticked: [...progress.ticked], answers: progress.answers }); }
+    /** The phone's copy, emptied once the account holds everything that was in it. */
+    function clearDevicePcsProgress() {
+      const device = readDevicePcsProgress();
+      if (device.ticked.length > 0 || device.answers !== null) LS.set(PCS_PROGRESS_KEY, { ticked: [], answers: null });
+    }
+
+    // ---- PCS CHECKLIST: store 3, the ticks and answers in the account (the website's pcs-checklist-account.ts) ----
+    const PCS_TABLE = "pcs_checklist_state";
+    // The row is not read again more often than this when the app comes back into view (the website's REREAD_AFTER_MS).
+    const PCS_REREAD_AFTER_MS = 15000;
+    // "none": nobody signed in (or accounts off). "loading": the row is being read. "active": the account's checklist
+    // is what the screens show. "unavailable": the table (or a column) is not in the database yet. "failed": the row
+    // could not be read; the next sign-in or app start tries again. Only "active" uses the account.
+    let pcsAccountStatus = "none";
+    let pcsAccount = null;     // { ticked, answers } while "active", else null
+    let pcsUserId = null;
+    let pcsSaveFailed = false; // from a write that failed until one succeeds; the screen says it once
+    let pcsUnsent = false;     // a change waits to be written
+    let pcsSending = false;    // a write is on its way
+    let pcsLoadCount = 0;
+    let pcsLastReadAt = 0;
+    let pcsAccountStarted = false;
+
+    /** The website's isMissingInDatabase, plus the "no such column" answers of Postgres (42703) and PostgREST (PGRST204). */
+    function pcsMissingInDatabase(error) {
+      if (!error) return false;
+      if (["PGRST205", "PGRST202", "42P01", "42883", "42703", "PGRST204"].includes(error.code)) return true;
+      return /could not find the (table|function)|relation .* does not exist|function .* does not exist|column .* does not exist|could not find the .* column/i.test(error.message || "");
+    }
+    async function readPcsRow(uid) {
+      const supabase = supabaseClient();
+      if (!supabase) return { status: "failed" };
+      let result;
+      try {
+        result = await supabase.from(PCS_TABLE).select("ticked_step_ids, answers, updated_at").eq("user_id", uid).maybeSingle();
+      } catch (e) {
+        console.warn(PCS_LOG + " account checklist not read (no answer)");
+        return { status: "failed" };
+      }
+      const { data, error } = result;
+      if (error) {
+        const missing = pcsMissingInDatabase(error);
+        console.warn(PCS_LOG + " account checklist " + (missing ? "not available yet" : "not read") + " (code " + (error.code || "none") + ")");
+        return { status: missing ? "unavailable" : "failed" };
+      }
+      return { status: "read", row: data ? { ticked: pcsReadStoredTicks(data.ticked_step_ids), answers: pcsReadStoredAnswers(data.answers) } : null };
+    }
+    /** Writes the whole checklist as the account's one row. True when the database took it. */
+    async function writePcsRow(uid, state) {
+      const supabase = supabaseClient();
+      if (!supabase) return false;
+      try {
+        // {} is the table's own "not answered yet".
+        const { error } = await supabase.from(PCS_TABLE).upsert({ user_id: uid, ticked_step_ids: [...state.ticked], answers: state.answers || {} }, { onConflict: "user_id" });
+        if (error) console.warn(PCS_LOG + " account checklist not saved (code " + (error.code || "none") + ")");
+        return !error;
+      } catch (e) {
+        console.warn(PCS_LOG + " account checklist not saved (no answer)");
+        return false;
+      }
+    }
+    /** Sends what waits, one write at a time; changes made during a write go as the next one (WRITES, above). */
+    async function sendPcsAccount(uid) {
+      if (pcsSending) return;
+      pcsSending = true;
+      while (pcsUnsent && pcsUserId === uid && pcsAccount) {
+        pcsUnsent = false;
+        const state = pcsAccount;
+        const saved = await writePcsRow(uid, state);
+        if (pcsUserId !== uid) break;
+        if (saved) {
+          // The account holds it, so a copy put back on the phone by an earlier failure can go.
+          clearDevicePcsProgress();
+          pcsSaveFailed = false;
+          emitPcsProgress();
+          continue;
+        }
+        // RULE: the change stays on the screen and the screen says so once; the checklist as it stands is kept on
+        // the phone too, so the next sign-in merges it if the app is closed first. No retry in a loop.
+        writeDevicePcsProgress(state);
+        pcsSaveFailed = true;
+        emitPcsProgress();
+        break;
+      }
+      pcsSending = false;
+    }
+    /** The first read for a user: the row, the merge with the phone's own checklist (THE MERGE RULE), the write. */
+    async function loadPcsAccount(uid) {
+      const thisLoad = ++pcsLoadCount;
+      const read = await readPcsRow(uid);
+      if (pcsUserId !== uid || thisLoad !== pcsLoadCount) return;
+      pcsLastReadAt = Date.now();
+      if (read.status !== "read") {
+        pcsAccountStatus = read.status;
+        pcsAccount = null;
+        emitPcsProgress();
+        return;
+      }
+      const fromAccount = read.row || { ticked: [], answers: null };
+      const device = readDevicePcsProgress();
+      const merged = { ticked: pcsMergeTicks(fromAccount.ticked, device.ticked), answers: pcsMergeAnswers(fromAccount.answers, device.answers) };
+      const mergeChangedIt = !pcsSameTicks(merged.ticked, fromAccount.ticked) || !pcsSameAnswers(merged.answers, fromAccount.answers);
+      pcsAccount = merged;
+      pcsAccountStatus = "active";
+      emitPcsProgress();
+      if (!mergeChangedIt) {
+        // Nothing of the phone's was new to the account, so its copy can go without a write.
+        clearDevicePcsProgress();
+        return;
+      }
+      console.log(PCS_LOG + " merged: account=" + fromAccount.ticked.length + " device=" + device.ticked.length + " together=" + merged.ticked.length + " ticks");
+      pcsUnsent = true;
+      await sendPcsAccount(uid);
+    }
+    /** Reads the row again when the app comes back into view, so ticks made on another device show. */
+    async function rereadPcsWhenBackInView() {
+      if (document.visibilityState !== "visible" || pcsAccountStatus !== "active" || !pcsUserId || pcsSending || pcsUnsent) return;
+      if (Date.now() - pcsLastReadAt < PCS_REREAD_AFTER_MS) return;
+      const uid = pcsUserId;
+      pcsLastReadAt = Date.now();
+      const read = await readPcsRow(uid);
+      // A change made here while the read was on its way is newer than what was read.
+      if (pcsUserId !== uid || pcsAccountStatus !== "active" || pcsSending || pcsUnsent || read.status !== "read" || !read.row || !pcsAccount) return;
+      if (pcsSameTicks(read.row.ticked, pcsAccount.ticked) && pcsSameAnswers(read.row.answers, pcsAccount.answers)) return;
+      pcsAccount = read.row;
+      emitPcsProgress();
+    }
+    function onAccountChangeForPcs() {
+      const account = accountSnapshot();
+      const uid = account.status === "signed-in" ? account.user.id : null;
+      if (uid === pcsUserId) return;
+      pcsUserId = uid;
+      pcsAccount = null;
+      pcsSaveFailed = false;
+      pcsUnsent = false;
+      pcsLoadCount += 1;
+      pcsAccountStatus = uid ? "loading" : "none";
+      emitPcsProgress();
+      if (uid) loadPcsAccount(uid);
+    }
+    function startPcsAccount() {
+      if (pcsAccountStarted) return;
+      pcsAccountStarted = true;
+      subscribeAccount(onAccountChangeForPcs);
+      document.addEventListener("visibilitychange", () => { rereadPcsWhenBackInView(); });
+      onAccountChangeForPcs();
+    }
+    /** Shows a change at once and queues its write; nothing is sent when nothing changed. */
+    function changePcsAccount(next) {
+      if (!pcsUserId || !pcsAccount) return;
+      if (pcsSameTicks(next.ticked, pcsAccount.ticked) && pcsSameAnswers(next.answers, pcsAccount.answers)) return;
+      pcsAccount = next;
+      emitPcsProgress();
+      pcsUnsent = true;
+      sendPcsAccount(pcsUserId);
+    }
+
+    // ---- PCS CHECKLIST: the facade over stores 2 and 3 ----
+    const pcsProgressListeners = new Set();
+    // { ticked: [ids], answers, kept: "device" | "account" | "unavailable", saveFailed, reading }. reading: a
+    // signed-in reader's row is being read, so the ticks shown meanwhile are the phone's (Home waits for it).
+    let pcsProgressSnapshot = null;
+    function computePcsProgress() {
+      if (pcsAccount) return { ticked: pcsAccount.ticked, answers: pcsAccount.answers, kept: "account", saveFailed: pcsSaveFailed, reading: false };
+      const device = readDevicePcsProgress();
+      return { ticked: device.ticked, answers: device.answers, kept: pcsAccountStatus === "unavailable" ? "unavailable" : "device",
+        saveFailed: pcsSaveFailed, reading: pcsAccountStatus === "loading" };
+    }
+    function pcsProgressSnapshotGet() {
+      if (!pcsProgressSnapshot) pcsProgressSnapshot = computePcsProgress();
+      return pcsProgressSnapshot;
+    }
+    function emitPcsProgress() {
+      pcsProgressSnapshot = computePcsProgress();
+      pcsProgressListeners.forEach((fn) => fn());
+    }
+    function subscribePcsProgress(fn) {
+      pcsProgressListeners.add(fn);
+      startPcsAccount();
+      return () => pcsProgressListeners.delete(fn);
+    }
+    function writePcsProgress(next) {
+      if (pcsAccount) { changePcsAccount(next); return; }
+      writeDevicePcsProgress(next);
+      emitPcsProgress();
+    }
+    /** The reader ticked or unticked one step (TICKS THE CHECKLIST DOES NOT HAVE, above: other ids are kept). */
+    function setPcsStepTicked(id, on) {
+      const current = pcsProgressSnapshotGet();
+      const others = current.ticked.filter((x) => x !== id);
+      writePcsProgress({ ticked: pcsReadStoredTicks(on ? [...others, id] : others), answers: current.answers });
+    }
+    /** The reader answered (or chose "Skip, show every step"). Only this checklist's questions, yes or no, are kept:
+        the website's saveAnswers cleans them the same way. */
+    function savePcsAnswers(saved, questionIds) {
+      const clean = pcsAnswersForQuestions(saved, questionIds) || { mode: "all", answers: {} };
+      writePcsProgress({ ticked: pcsProgressSnapshotGet().ticked, answers: clean });
+    }
+    // ---- end of the PCS CHECKLIST stores ----
+
+    function subscribePcsList(fn) { pcsListListeners.add(fn); return () => pcsListListeners.delete(fn); }
+    /** The checklist (store 1). `wanted`: this screen needs it now, so it is fetched (at most once per reuse window). */
+    function usePcsChecklist(wanted) {
+      const state = useSyncExternalStore(subscribePcsList, pcsListSnapshotGet);
+      useEffect(() => { if (wanted) loadPcsChecklist(); }, [wanted]);
+      return state;
+    }
+    /** The reader's ticks and answers, from whichever store is in use (the facade). */
+    function usePcsProgress() { return useSyncExternalStore(subscribePcsProgress, pcsProgressSnapshotGet); }
 
     /* ---------------- NAMES (one word per thing, the website's) ----------------
        RULE (auditor round 3, items 1 to 4; Chris's card 2026-11-24, names "Use all four"): the
@@ -4296,54 +4906,65 @@
       catch (e) { return null; }
     }
 
-    /* The next step of the move: the FIRST step of the PCS checklist that is not ticked, in the
-       checklist's own order (PCS_BUCKETS, the Plan tab). Nothing is worked out beyond that: the
-       words are the checklist's, the date is the move date plus that part's offset, exactly as
-       the Plan tab shows it. The move date is the report date (REPORT DATE: the Arrival day, in the
-       account when signed in). Answers null with no move date, { allDone: true } with every step
-       ticked. The ticks and "Moving to" stay on the phone ("bg_pcs_done", bg_pcs.base), as before. */
-    /* THE MOVE DATE ONCE IT HAS PASSED (Chris, decision card "Past date", 2026-11-28: "Yes, as written").
+    /* The next step of the move: the FIRST step of the website's PCS checklist (section PCS CHECKLIST) that is on the
+       reader's list and not ticked, in the checklist's own order (its groups, then its steps). RULE (Chief, cards
+       "Next gaps" 2026-12-05 and "Checklist" 2026-12-06): it comes from the same list, the same ticks and the same
+       answers as the PCS checklist screen and the website, so the three always agree. Nothing is worked out beyond
+       that: the words are the step's, and the date is its group's, counted from the report date the way the
+       website's PCS countdown counts it ("8 to 12 weeks out, by April 2, 2027."), with the timing note beside it.
+       - "On the reader's list": the steps the stored answers keep (pcsStepApplies; none answered keeps them all).
+       - No report date: no step. Home offers "Set your report date" (data-first="move-not-set").
+       - The ticks show only once the account's row is read (progress.reading), so a signed-in reader never sees a
+         step from the phone's empty list for a moment.
+       Answers null with no report date, { passed } after the grace days, { noList } while there is no checklist,
+       { step, groupTitle, date }, { allDone } with every step on the list ticked, or { noStep } (below). */
+    /* THE REPORT DATE ONCE IT HAS PASSED (Chris, decision card "Past date", 2026-11-28: "Yes, as written").
        He saw Home offer a step "around Jun 18" for a move date of Sep 16 that had already gone by.
-       - Before the move: the first unticked step of the whole checklist, as before.
-       - From move day to MOVE_STEPS_GRACE_DAYS after: only the parts that start on or after move day
-         (Arrival, First 30 days; offset >= 0). Steps meant for before the move are skipped, not offered.
+       - Before the report date: the first unticked step of the whole list.
+       - From the report day to MOVE_STEPS_GRACE_DAYS after: only the groups the website dates on or after the report
+         day (its marks with an offset of 0 or more: "Arrival week", "Within 30 days of arrival"). Steps meant for
+         before the move are skipped, not offered.
        - Later than that: no step. Home says the date has passed and offers to set a new one
          (NextStepBlock, data-first="move-passed").
        ROAD NOT TAKEN: clearing the date by itself. The reader may still want the checklist as it is.
-       NAME (Chief, decision card "App words", 2026-12-05: "Say report date everywhere"): every word the
-       reader sees calls this date the "report date", the website's one name for it (NAMES rule). The
-       card "Past date" lines keep their meaning with that word: "Your report date, <date>, has passed."
-       and "Set a new report date". "Confirm move dates" in the checklist stays: it means the movers' dates. */
+       NAME (Chief, decision card "App words", 2026-12-05: "Say report date everywhere"): every word the reader sees
+       calls this date the "report date", the website's one name for it (NAMES rule). The card "Past date" lines keep
+       their meaning with that word: "Your report date, <date>, has passed." and "Set a new report date".
+       The days are counted on the phone's calendar in whole days (pcsDaysBetween): 0 all through the report day,
+       below 0 from the next day. */
     const MOVE_STEPS_GRACE_DAYS = 30;
-    function nextPcsStep(moveDateText, tickedById) {
-      if (!moveDateText) return null;
-      const move = new Date(moveDateText + "T00:00:00");
-      if (isNaN(move.getTime())) return null;
-      const daysLeft = daysUntil(move);
-      if (daysLeft < -MOVE_STEPS_GRACE_DAYS) return { passed: true, move };
-      // WARNING: daysUntil rounds up, so it reads 0 (not below 0) all through move day itself; "from move day"
-      // therefore means daysLeft <= 0 (found by the review bot on app PR 29, 2026-11-28).
-      const parts = daysLeft <= 0 ? PCS_BUCKETS.filter((part) => part.offset >= 0) : PCS_BUCKETS;
-      for (const part of parts) {
-        for (let index = 0; index < part.tasks.length; index += 1) {
-          if (!tickedById[part.key + "-" + index]) return { allDone: false, move, task: part.tasks[index], partLabel: part.label, due: addDays(move, part.offset) };
+    function pcsNextStep(checklist, ticked, storedAnswers, reportDate, todayIso) {
+      if (!reportDate) return null;
+      const daysLeft = pcsDaysBetween(todayIso, reportDate);
+      if (daysLeft < -MOVE_STEPS_GRACE_DAYS) return { passed: true };
+      if (!checklist) return { noList: true };
+      const answers = pcsAnswersThatPickSteps(pcsAnswersForQuestions(storedAnswers, checklist.questions.map((q) => q.id)));
+      const dates = pcsGroupDates(checklist.marks, reportDate);
+      const onList = checklist.items.filter((item) => pcsStepApplies(item, answers));
+      const groups = daysLeft <= 0 ? checklist.groups.filter((g) => dates.has(g.id) && dates.get(g.id).offsetDays >= 0) : checklist.groups;
+      for (const group of groups) {
+        const step = onList.find((item) => item.group === group.id && !ticked.has(item.id));
+        if (step) {
+          const when = dates.get(group.id);
+          return { step, groupTitle: group.title, date: when ? { date: when.date, reads: when.reads } : null };
         }
       }
-      // "Every step is ticked" must be true of the whole checklist. In the weeks after the move only the
-      // after-move parts are searched, so when those are all ticked but a step from before the move is
-      // not, there is no step to offer and no "all ticked" to claim: the block shows only the move date
-      // line (found by the review bot on app PR 29, 2026-11-28).
-      const everyStepTicked = PCS_BUCKETS.every((part) => part.tasks.every((_, index) => tickedById[part.key + "-" + index]));
-      return everyStepTicked ? { allDone: true, move } : { noStep: true, move };
+      // "Every step is ticked" must be true of the reader's whole list. After the report day only the after-move
+      // groups are searched, so when those are all ticked but a step from before the move is not, there is no step to
+      // offer and no "all ticked" to claim: the block shows only the report date line (found by the review bot on
+      // app PR 29, 2026-11-28).
+      return onList.every((item) => ticked.has(item.id)) ? { allDone: true } : { noStep: true };
     }
     function NextStepBlock({ bases, myBaseSlug, onOpenPlan }) {
-      // The date comes from its store (REPORT DATE), so a date that arrives from the account after this
-      // screen opened still shows. The ticks and "Moving to" are read when the screen opens: they change
-      // only on the Plan tab, and coming back from there draws this screen anew.
+      // The date, the checklist, the ticks and the answers come from their stores, so a change that arrives after this
+      // screen opened (the account's row, a fresh checklist) still shows. "Moving to" is read when the screen opens:
+      // it changes only on the Plan tab, and coming back from there draws this screen anew.
       const reportDate = useReportDate();
       const [plan] = useState(readDevicePlan);
-      const [ticked] = useState(() => LS.get("bg_pcs_done", {}));
-      const step = nextPcsStep(reportDate.date, ticked);
+      // Fetched only with a report date: without one there is no step to show.
+      const listState = usePcsChecklist(!!reportDate.date);
+      const progress = usePcsProgress();
+      const step = pcsNextStep(listState.checklist, new Set(progress.ticked), progress.answers, reportDate.date, pcsIsoDay(new Date()));
       if (!step) {
         return (
           <section className="fs-section" data-first="move-not-set">
@@ -4353,11 +4974,12 @@
           </section>
         );
       }
+      const move = new Date(reportDate.date + "T00:00:00");
       if (step.passed) {
         return (
           <section className="fs-section" data-first="move-passed">
             <span className="w-label">Your move</span>
-            <p className="w-caption">Your report date, {fmtDate(step.move)}, has passed.</p>
+            <p className="w-caption">Your report date, {fmtDate(move)}, has passed.</p>
             <button type="button" className="w-btn-quiet" onClick={onOpenPlan}>Set a new report date</button>
             <p className="w-caption">A new date puts the steps of the {PCS_CHECKLIST} back on the calendar.</p>
           </section>
@@ -4365,13 +4987,20 @@
       }
       const movingToSlug = planMovingToSlug(plan, myBaseSlug); // the PCS checklist's "Moving to" (audit #97)
       const movingTo = movingToSlug ? (bases || []).find((b) => b.slug === movingToSlug) : null;
-      const countdown = moveCountdownText(step.move);
+      const countdown = moveCountdownText(move);
+      const showStep = !!step.step && !progress.reading;
+      const timingNote = showStep && step.step.timing === "source" ? "The official page sets the time for this step." : (listState.checklist ? listState.checklist.suggestedTimingNote : "");
       return (
         <section className="fs-section" data-first="move-set">
-          <span className="w-label">{step.noStep ? "Your move" : "Next step"}</span>
-          {step.allDone
-            ? <p className="fs-step w-display">Every step on your checklist is ticked.</p>
-            : !step.noStep && <><p className="fs-step w-display">{step.task}</p><p className="w-caption">{step.partLabel}, around {fmtDate(step.due)}.</p></>}
+          <span className="w-label">{showStep ? "Next step" : "Your move"}</span>
+          {step.allDone && !progress.reading ? <p className="fs-step w-display">Every step on your checklist is ticked.</p> : null}
+          {showStep ? (
+            <>
+              <p className="fs-step w-display" data-next-step>{step.step.text}</p>
+              <p className="w-caption">{step.groupTitle}{step.date ? ", " + step.date.reads + " " + pcsLongDate(step.date.date) : ""}. {timingNote}</p>
+            </>
+          ) : null}
+          {step.noList && listState.problem ? <p className="w-caption" data-next-step-none>The {PCS_CHECKLIST} could not load.</p> : null}
           <p className="w-caption">{countdown}{movingTo ? ", to " + movingTo.name : ""}.</p>
           <button type="button" className="w-btn-quiet" onClick={onOpenPlan}>Open the {PCS_CHECKLIST}</button>
         </section>
@@ -4924,16 +5553,12 @@
       );
     }
 
-    // ---- PCS timeline (general guidance; user confirms specifics with orders/TMO) ----
-    const PCS_BUCKETS = [
-      { key: "d90", label: "90+ days out", offset: -90, tasks: ["Read the installation guide; shortlist neighborhoods", "Decide on-base (join the waitlist) vs off-base", "If buying: get pre-approved; connect with a base-area lender/realtor"] },
-      { key: "d60", label: "~60 days out", offset: -60, tasks: ["Schedule your household goods (HHG) move with the transportation office", "Start medical/dental records transfer (note EFMP if it applies)", "Research schools and request enrollment requirements"] },
-      { key: "d30", label: "~30 days out", offset: -30, tasks: ["Confirm move dates; arrange temporary lodging (TLE/TLA)", "Give notice to your landlord or list your home; schedule utilities", "Update DEERS; gather in-processing paperwork"] },
-      { key: "d14", label: "~2 weeks out", offset: -14, tasks: ["Confirm pack-out dates with the movers", "Finalize travel (route/flights, pets, lodging en route)", "Change bank/address; set aside documents to hand-carry"] },
-      { key: "week", label: "Move week", offset: -3, tasks: ["Supervise pack-out; photograph and keep your own inventory", "Final walkthrough; cancel local utilities", "Hand-carry: orders, IDs, medical records, valuables"] },
-      { key: "arr", label: "Arrival", offset: 0, tasks: ["In-process at the installation; report to your unit", "Pick up keys / begin off-base move-in", "Set up utilities, internet, and vehicle registration"] },
-      { key: "post", label: "First 30 days", offset: 14, tasks: ["Enroll kids in school; transfer TRICARE/medical", "Register vehicles per the state; update license & insurance", "Locate essentials: commissary, MTF, childcare, MWR"] },
-    ];
+    /* ---- PCS TIMELINE: the calendar file ("Add to calendar" on the PCS checklist) ----
+       WARNING: PCS_MILESTONES is still the app's own list and has NO SOURCE. The checklist on screen is the website's
+       (PCS CHECKLIST); this list feeds only the calendar file, and was kept as it is by the brief of 2026-12-06
+       (Chief's cards "Next gaps" and "Checklist" moved the checklist, not the calendar). It needs its own decision.
+       fmtDate, addDays and daysUntil count in the phone's local time; the checklist's group dates use pcsAddDays
+       (whole days in UTC, the website's way). */
     const PCS_MILESTONES = [
       { label: "Schedule HHG move", offsetDays: -60 }, { label: "Confirm dates & lodging", offsetDays: -30 },
       { label: "Pack-out week", offsetDays: -5 }, { label: "Move day", offsetDays: 0 },
@@ -5029,17 +5654,218 @@
       );
     }
 
+    /* ---------------- PCS CHECKLIST SCREEN (the website's list, drawn here) ----------------
+       What the Plan tab shows under the report date and "Moving to": the website's PCS checklist (section PCS
+       CHECKLIST has where it comes from and how the ticks and answers are kept). The order is the website's page:
+       the questions, the line that says which answers are in use, the count, "Before you leave", the groups, the
+       notice at the foot (Chief's card "Notice" put the website's there).
+       RULES carried over from the website's src/components/pcs-checklist.tsx, with its words:
+         - The yes or no questions pick the steps (pcsStepApplies); a question left blank hides nothing. One tap
+           answers, and the answer is kept at once. ROAD NOT TAKEN: the website's "Show my steps" draft, saved only at
+           the end; on a phone a reader who is called away keeps what they answered. A tap on the answer already
+           chosen takes it back, so every question can go back to blank.
+         - "Showing N of M steps for: ..." says which answers are in use; one tap shows the hidden steps, marked "Not
+           in your answers". A tick on a hidden step is kept, never cleared by an answer.
+         - "N of M steps done" is the website's one count (pcsChecklistCount).
+         - Each group shows its date from the report date, as the website's PCS countdown dates it ("By June 3,
+           2027." / "From ..."), with "We suggest this timing." (the dates are a planning order, not a rule). A step
+           whose official page sets the time says so. Without a report date the groups show no date.
+         - Each step: its sentence, its quoted rule and worked example, the form, "Before you leave", who it is for,
+           and its source with the day it was read ("Checked <date>", the app's word: Chris's card 2026-11-23).
+         - The words that say where progress is kept are the website's CHECKLIST_SAVE_TEXT (PROPOSED there, not yet
+           approved by Chris), with "this browser" said as "this phone". Shown only when it is not the phone, as on
+           the website.
+       NOT BUILT, on purpose (each is a website tool the brief did not ask for): print, "Clear my ticks", the answers
+       in the page address, and the "Save my progress" invitation. */
+    const PCS_KEPT_TEXT = {
+      saved: "Your progress is saved to your account.",
+      unavailable: "Not available yet. Your progress stays on this phone.",
+      saveFailed: "We could not save your last change to your account. It is still on this phone, and we try again with your next change.",
+    };
+    function scrollToPcsStep(id) {
+      const el = document.getElementById("pcs-step-" + id);
+      if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    function PcsStepRow({ item, ticked, outsideAnswers, leavingLabel }) {
+      const sources = pcsDetailSources(item.detail);
+      return (
+        <li className="pcs-step" id={"pcs-step-" + item.id} data-pcs-step={item.id} data-pcs-outside={outsideAnswers ? "true" : undefined}>
+          <label className="task">
+            <input type="checkbox" checked={ticked} onChange={(e) => setPcsStepTicked(item.id, e.target.checked)} />
+            <span className={ticked ? "task-done" : (outsideAnswers ? "pcs-outside" : "pcs-text")}>{item.text}</span>
+          </label>
+          {item.detail.length ? (
+            <ul className="pcs-detail">
+              {item.detail.map(pcsDetailLine).map((line) => <li key={line.lead}><strong>{line.lead}:</strong> {line.text}</li>)}
+            </ul>
+          ) : null}
+          <div className="pcs-meta">
+            {outsideAnswers ? <span className="pcs-meta-strong">Not in your answers</span> : null}
+            {item.form ? (
+              <span className="pcs-meta-strong">Form: {item.formUrl ? <a href={item.formUrl} target="_blank" rel="noopener noreferrer">{item.form}</a> : item.form}</span>
+            ) : null}
+            {item.leaving ? <span className="pcs-meta-strong">{leavingLabel}</span> : null}
+            <span>For {item.appliesTo}</span>
+            {item.timing === "source" ? <span className="pcs-meta-strong">The official page sets the time for this step.</span> : null}
+            <span className="pcs-meta-source">
+              Source: <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a>{" · Checked " + item.checked}
+              {sources.map((source) => (
+                <React.Fragment key={source.url}>
+                  {"; and "}<a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>{" · Checked " + source.checked}
+                </React.Fragment>
+              ))}
+            </span>
+          </div>
+        </li>
+      );
+    }
+    function PcsQuestions({ questions, answers, editing, onAnswer, onDone, onSkip }) {
+      return (
+        <section className="card pcs-questions" aria-labelledby="pcs-questions-h" data-pcs-questions>
+          <h3 id="pcs-questions-h" className="pcs-h">{editing ? "Change your answers" : "Show only the steps for your move"}</h3>
+          <p className="faint tiny">{questions.length} yes or no questions. A question you leave blank hides nothing.</p>
+          <ol className="pcs-q-list">
+            {questions.map((q) => {
+              const textId = "pcs-q-" + q.id;
+              return (
+                <li key={q.id} className="pcs-q" data-pcs-question={q.id}>
+                  <p id={textId} className="pcs-q-text">{q.question}</p>
+                  {q.note ? <p className="faint tiny">{q.note}</p> : null}
+                  <div role="group" aria-labelledby={textId} className="chips pcs-q-buttons">
+                    <button type="button" className={"chip pick" + (answers[q.id] === true ? " chip-on" : "")} aria-pressed={answers[q.id] === true} onClick={() => onAnswer(q.id, true)}>{q.yes}</button>
+                    <button type="button" className={"chip pick" + (answers[q.id] === false ? " chip-on" : "")} aria-pressed={answers[q.id] === false} onClick={() => onAnswer(q.id, false)}>{q.no}</button>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+          <div className="pcs-actions">
+            <button type="button" className="btn-gold pcs-done" onClick={onDone}>Show my steps</button>
+            <button type="button" className="btn-quiet" onClick={onSkip}>Skip, show every step</button>
+          </div>
+        </section>
+      );
+    }
+    function PcsChecklistBody({ listState, reportDate }) {
+      const progress = usePcsProgress();
+      // false, "first" (the questions before any answer) or "edit" (opened by "Change answers"): the heading follows it.
+      const [asking, setAsking] = useState(false);
+      const [showHidden, setShowHidden] = useState(false);
+      const checklist = listState.checklist;
+      if (!checklist) {
+        if (!listState.problem) return <div className="pending" style={{ padding: "6px 2px" }} data-pcs-list="loading">Loading the {PCS_CHECKLIST}...</div>;
+        return (
+          <div className="card" data-pcs-list="none">
+            <p className="small">The {PCS_CHECKLIST} could not load. Check your connection and open this tab again.</p>
+            <a className="btn-quiet" href={listState.page} target="_blank" rel="noopener noreferrer">Open the {PCS_CHECKLIST} on milspoliving.com</a>
+          </div>
+        );
+      }
+      const items = checklist.items;
+      const questionIds = checklist.questions.map((q) => q.id);
+      const ticked = new Set(progress.ticked);
+      const saved = pcsAnswersForQuestions(progress.answers, questionIds);
+      // The questions show until the reader has answered once, and again after "Change answers".
+      const isAsking = asking || saved === null;
+      const answersInUse = pcsAnswersThatPickSteps(saved);
+      const draft = saved && saved.mode === "answered" ? saved.answers : {};
+      const matchingIds = new Set(items.filter((item) => pcsStepApplies(item, answersInUse)).map((item) => item.id));
+      const hiddenCount = items.length - matchingIds.size;
+      const shownItems = showHidden ? items : items.filter((item) => matchingIds.has(item.id));
+      const count = pcsChecklistCount(items, ticked, showHidden ? {} : answersInUse);
+      const hiddenTicked = items.filter((item) => !shownItems.includes(item) && ticked.has(item.id)).length;
+      const showsEveryStep = !isAsking && !!saved && saved.mode === "all";
+      const line = pcsAnswersLine(checklist.questions, answersInUse, isAsking, showsEveryStep, matchingIds.size, items.length);
+      const dates = pcsGroupDates(checklist.marks, reportDate);
+      const answer = (questionId, value) => {
+        const next = { ...draft };
+        if (next[questionId] === value) delete next[questionId]; else next[questionId] = value;
+        if (!asking) setAsking("first");
+        savePcsAnswers({ mode: "answered", answers: next }, questionIds);
+      };
+      const done = () => { savePcsAnswers({ mode: "answered", answers: draft }, questionIds); setAsking(false); setShowHidden(false); };
+      const skip = () => { savePcsAnswers({ mode: "all", answers: {} }, questionIds); setAsking(false); setShowHidden(false); };
+      const copyDay = listState.fetchedAt ? pcsLongDate(pcsIsoDay(new Date(listState.fetchedAt))) : "";
+      const leavingItems = shownItems.filter((item) => item.leaving);
+      return (
+        <div className="pcs-list" data-pcs-list="shown">
+          {listState.problem && copyDay ? <p className="faint tiny" data-pcs-copy>Showing the copy kept on this phone, loaded {copyDay}.</p> : null}
+          {isAsking ? <PcsQuestions questions={checklist.questions} answers={draft} editing={asking === "edit"} onAnswer={answer} onDone={done} onSkip={skip} /> : null}
+          <div className="pcs-answers">
+            <p className="pcs-answers-line" role="status" data-pcs-answers-line>
+              {line}
+              {showHidden && hiddenCount > 0 ? <span className="pcs-answers-more"> The {hiddenCount} other {hiddenCount === 1 ? "step is" : "steps are"} shown too, marked "Not in your answers".</span> : null}
+            </p>
+            {!isAsking ? (
+              <div className="pcs-actions">
+                <button type="button" className="btn-quiet" onClick={() => setAsking("edit")}>{showsEveryStep ? "Answer " + checklist.questions.length + " questions to see only your steps" : "Change answers"}</button>
+                {hiddenCount > 0 ? (
+                  <button type="button" className="btn-quiet" aria-pressed={showHidden} onClick={() => setShowHidden(!showHidden)}>
+                    {showHidden ? "Hide the " + hiddenCount + " other steps" : "Show the " + hiddenCount + " hidden steps"}
+                  </button>
+                ) : null}
+              </div>
+            ) : null}
+          </div>
+          <div className="pcs-count">
+            <p className="small" role="status" data-pcs-count>{count.done} of {count.total} steps done</p>
+            {hiddenTicked > 0 ? <p className="faint tiny">Your {hiddenTicked === 1 ? "tick on 1 hidden step is" : "ticks on " + hiddenTicked + " hidden steps are"} kept.</p> : null}
+            {progress.kept === "account" && !progress.saveFailed ? <p className="faint tiny" data-pcs-kept="account">{PCS_KEPT_TEXT.saved}</p> : null}
+            {progress.kept === "unavailable" ? <p className="faint tiny" data-pcs-kept="unavailable">{PCS_KEPT_TEXT.unavailable}</p> : null}
+            {progress.saveFailed ? <p className="acct-msg" role="alert" data-pcs-kept="not-saved">{PCS_KEPT_TEXT.saveFailed}</p> : null}
+          </div>
+          {leavingItems.length ? (
+            <nav className="card pcs-leaving" aria-labelledby="pcs-leaving-h" data-pcs-leaving>
+              <h3 id="pcs-leaving-h" className="pcs-h">{checklist.leaving.title}</h3>
+              <p className="small">{checklist.leaving.intro}</p>
+              <ul>
+                {leavingItems.map((item) => (
+                  <li key={item.id}><a href={"#pcs-step-" + item.id} onClick={(e) => { e.preventDefault(); scrollToPcsStep(item.id); }}>{item.text}</a></li>
+                ))}
+              </ul>
+            </nav>
+          ) : null}
+          {checklist.groups.map((group) => {
+            const groupItems = shownItems.filter((item) => item.group === group.id);
+            if (!groupItems.length) return null;
+            const groupDone = groupItems.filter((item) => ticked.has(item.id)).length;
+            const when = dates.get(group.id);
+            return (
+              <div className="acc open pcs-group" key={group.id} data-pcs-group={group.id}>
+                <div className="acc-head" style={{ cursor: "default" }}>
+                  <span className="sec-ic"><Icon name="calendar" size={16} /></span>
+                  <h3 style={{ fontSize: 15, flex: 1 }}>{group.title}</h3>
+                  <span className="muted tiny">{groupDone} of {groupItems.length} done</span>
+                </div>
+                <p className="pcs-when" data-pcs-when>
+                  {when && when.date ? (when.reads === "by" ? "By " : "From ") + pcsLongDate(when.date) + ". " : ""}{checklist.suggestedTimingNote}
+                </p>
+                <ul className="acc-body pcs-steps">
+                  {groupItems.map((item) => (
+                    <PcsStepRow key={item.id} item={item} ticked={ticked.has(item.id)} outsideAnswers={!matchingIds.has(item.id)} leavingLabel={checklist.leaving.label} />
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+          <div className="srcline" data-pcs-notice>{checklist.notice}</div>
+          <a className="btn-quiet" href={checklist.page} target="_blank" rel="noopener noreferrer">The same {PCS_CHECKLIST} on milspoliving.com</a>
+        </div>
+      );
+    }
+
     function PlanScreen({ bases, onOpen }) {
-      // "Moving to" stays on the phone (bg_pcs.base); the date is the REPORT DATE store's (audit #94).
+      // "Moving to" stays on the phone (bg_pcs.base); the date is the REPORT DATE store's (audit #94); the steps, the
+      // ticks and the answers are the website's checklist and the PCS CHECKLIST stores' (Chief, card "Checklist",
+      // 2026-12-06).
       const [pcs, setPcs] = useState(readDevicePlan);
-      const [done, setDone] = useState(() => LS.get("bg_pcs_done", {}));
       const myBase = useMyBase();
       const account = useAccount();
       const reportDate = useReportDate();
+      const listState = usePcsChecklist(true);
       // Read again before writing: the report date store also writes bg_pcs (its moveDate), so a copy
       // read when this screen opened could put back a date the store has since changed or cleared.
       const saveBase = (slug) => { const next = { ...readDevicePlan(), base: slug }; setPcs(next); LS.set(PCS_PLAN_KEY, next); };
-      const toggleDone = (id) => setDone((p) => { const n = { ...p, [id]: !p[id] }; LS.set("bg_pcs_done", n); return n; });
       // The field shows what the reader is typing; only a whole day in range is stored. WHY: a date field
       // reports each step of typing a year ("0002-03-15", "0020-03-15", ...), and a field bound straight
       // to the store would refuse those steps and undo the typing. A step left unfinished goes back to
@@ -5077,7 +5903,7 @@
             <PlanBaseField bases={bases} slug={movingToSlug} fromMyBase={movingToIsMyBase} knownName={movingToIsMyBase ? myBase.name : null}
               onChange={saveBase} />
           </div>
-          {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your report date to put a date on each step.</div> : (
+          {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your report date to put a date on each group of steps.</div> : (
             <div>
               <div className="muted small" style={{ margin: "4px 2px 12px" }}>{moveCountdownText(move)}</div>
               {/* The housing help link (HOUSING HELP), in the window the checklist always offered help: 90 days
@@ -5090,34 +5916,13 @@
               ) : null}
               <div className="between" style={{ margin: "4px 2px 10px" }}>
                 <h3 style={{ fontSize: 16 }}>Your steps, by date</h3>
+                {/* WARNING: the calendar file is still the app's own PCS_MILESTONES (PCS TIMELINE), with no source; the
+                    website's checklist does not feed it (kept as it was by the brief of 2026-12-06). */}
                 <button className="btn-quiet" onClick={() => downloadFile(buildICS(move, baseObj ? baseObj.name : ""), "pcs-timeline.ics", "text/calendar")}><Icon name="download" size={15} /> Add to calendar</button>
               </div>
-              {PCS_BUCKETS.map((bk) => {
-                const d = addDays(move, bk.offset);
-                return (
-                  <div className="acc open" key={bk.key} style={{ marginBottom: 10 }}>
-                    <div className="acc-head" style={{ cursor: "default" }}>
-                      <span className="sec-ic"><Icon name="calendar" size={16} /></span>
-                      <h3 style={{ fontSize: 15, flex: 1 }}>{bk.label}</h3>
-                      <span className="muted tiny">{fmtDate(d)}</span>
-                    </div>
-                    <div className="acc-body">
-                      {bk.tasks.map((t, i) => {
-                        const id = bk.key + "-" + i;
-                        return (
-                          <label key={i} className="task">
-                            <input type="checkbox" checked={!!done[id]} onChange={() => toggleDone(id)} />
-                            <span className={done[id] ? "task-done" : ""}>{t}</span>
-                          </label>
-                        );
-                      })}
-                    </div>
-                  </div>
-                );
-              })}
-              <div className="srcline">General PCS guidance - confirm specifics with your orders, the transportation office (TMO), and your installation.</div>
             </div>
           )}
+          <PcsChecklistBody listState={listState} reportDate={reportDate.date} />
         </div>
       );
     }
