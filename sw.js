@@ -9,11 +9,11 @@
    - immutable assets (cdnjs libs, Google Fonts, our images) -> cache-first.
    - OSM map tiles -> cache-first, size-capped (passive offline maps).
    - live services (Cloudflare's bot check) -> never touched, never cached (LIVE SERVICES, below).
-   - the website's PCS checklist -> never touched, never cached (THE PCS CHECKLIST, below).
+   - the website's PCS checklist and spouse work parts -> never touched, never cached (THE PCS CHECKLIST, below).
    - it deletes only caches Base Guides made (CACHE OWNERSHIP, below).
    VERSION is kept in lockstep with APP_VERSION in index.html.
 */
-const VERSION = "0.38.0";                     // keep in lockstep with APP_VERSION
+const VERSION = "0.39.0";                     // keep in lockstep with APP_VERSION
 const SHELL_CACHE = "bg-shell-" + VERSION;
 const ASSET_CACHE = "bg-assets-" + VERSION;
 const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so it
@@ -67,6 +67,10 @@ const LIVE_SERVICE_HOSTS = ["challenges.cloudflare.com"];
    could. This check runs before them, as LIVE SERVICES does. */
 const PCS_CHECKLIST_HOST = "milspoliving.com";
 const PCS_CHECKLIST_PATH = "/pcs-checklist/data";
+/* The same for a guide's spouse work part (index.html, section SPOUSE WORK; Chief, card "Next gaps", 2026-12-05):
+   the browser keeps the answer up to the hour the website allows, and the app keeps no copy, because jobs close.
+   A copy here would show closed jobs offline as if they were open. */
+const SPOUSE_WORK_PATH_PREFIX = "/data/spouse-work/";
 
 const CRITICAL_ASSETS = [
   "https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js",
@@ -196,6 +200,7 @@ self.addEventListener("fetch", (event) => {
   if (LIVE_SERVICE_HOSTS.indexOf(url.hostname) !== -1) return;
   // THE PCS CHECKLIST (above): left to the network, before any rule that caches.
   if (url.hostname === PCS_CHECKLIST_HOST && url.pathname === PCS_CHECKLIST_PATH) return;
+  if (url.hostname === PCS_CHECKLIST_HOST && url.pathname.indexOf(SPOUSE_WORK_PATH_PREFIX) === 0) return;
 
   // The app document is the folder the app is served from, or its index.html.
   // WARNING: that folder is "/base-guides-app/" on GitHub Pages, not "/". Through 0.27 this line
