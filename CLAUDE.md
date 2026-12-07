@@ -329,24 +329,32 @@ Chief's cards "Next gaps" (2026-12-05: the app reads the website's sourced check
   new privacy words are live on milspoliving.com (the route answers only the origin `https://cgramlich.github.io`).
 - `bg_pcs_done` (the old list's ticks) is no longer read; its ids name steps that no longer exist.
 
-## Spouse work: the website's part, drawn as it is (app 0.39.0)
-Chief's card "Next gaps" (2026-12-05, "Both next": the checklist first, then Spouse work). Section SPOUSE WORK in index.html.
-- The app has NO spouse work words or jobs of its own. Each guide fetches `SPOUSE_WORK_URL` + its slug (CONFIG:
-  `WEBSITE_URL + "/data/spouse-work/"`, format `SPOUSE_WORK_FORMAT` = 1; the website's `src/lib/spouse-work-for-app.ts`)
-  and draws the answer: intro, the stored USAJOBS jobs still open, the check line, the USAJOBS search link, then the
-  career help and license boxes, each link with the day the website checked it. `part: null` (a short guide, a guide
-  abroad) or a 404 = no part.
+## Spouse work: the website's part, drawn as it is (app 0.39.0; abroad since 0.40.0)
+Chief's card "Next gaps" (2026-12-05, "Both next": the checklist first, then Spouse work); card "Spouse abroad"
+(2026-12-07, "Yes, website then app"; audit #119). Section SPOUSE WORK in index.html.
+- The app has NO spouse work words or jobs of its own. Each guide fetches `SPOUSE_WORK_URL` + its slug + `?format=2`
+  (CONFIG: `WEBSITE_URL + "/data/spouse-work/"`, `SPOUSE_WORK_FORMAT` = 2; the website's `src/lib/spouse-work-for-app.ts`)
+  and draws the answer's part by its kind:
+  - `"us"`: intro, the stored USAJOBS jobs still open, the check line, the USAJOBS search link, then the career help and
+    license boxes, each link with the day the website checked it;
+  - `"abroad"`: the website's numbered list (its AbroadPart): each item's heading, lines, links (44px targets) and source
+    line, `<lead> ` + `label, read <date>` joined by `; ` + `.`; only that punctuation is the app's.
+  `part: null` (a short guide) or a 404 = no part.
+- Format 1 is still read (`SPOUSE_WORK_FORMAT_US_ONLY`): a website from before the part abroad ignores `?format=2`, and its
+  part is a U.S. part. Without the query the website answers format 1 as before, for 0.39.0 on phones. So this release may
+  go out before or after the website's.
 - Placed after the guide's schools text (the first part whose stored id or title names schools) and after "Schools near
   the base" (type `schools_live`) when that list follows it, else at the end: the website's order, schools text, school
   list, spouse work (checked against the preview's Fort Campbell and Camp Atterbury pages, 2026-12-06). Placed after
   TERMS ON FIRST USE: the website draws the part as written, so does the app.
-- An answer of another format, or with any piece the part cannot show right, is refused whole (`[SPOUSE]` in the log). A
-  failed fetch never holds up the guide.
+- An answer of another format, a part of a kind not known, or any piece the part cannot show right, is refused whole
+  (`[SPOUSE]` in the log). A failed fetch never holds up the guide.
 - No copy on the phone, on purpose: jobs close, and a copy would show closed jobs offline. The browser keeps the answer up
   to the hour the website allows. `sw.js` never answers or caches the route.
-- Check: `node checks/spouse-work.mjs` (the reader on good and broken answers, and the placement).
-- WARNING, GOING LIVE: this release must not reach readers before the website's `/data/spouse-work/<slug>` route is live
-  on milspoliving.com. Until then the fetch fails and guides show without the part.
+- Check: `node checks/spouse-work.mjs` (both formats; Ramstein and Aviano stand-ins in the contract's shape; every
+  refusal and its log line; the address asked; the placement).
+- WARNING, GOING LIVE: the part abroad shows only once the website answers `?format=2`. Before that, guides abroad show
+  no part (as in 0.39.0) and U.S. guides keep theirs.
 
 ## Side safe areas (app 0.33.1, Chris 2026-11-28)
 The body is padded by env(safe-area-inset-left/right) and the tab bar's edges follow them (style block, "the
