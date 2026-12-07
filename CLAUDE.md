@@ -329,9 +329,10 @@ Chief's cards "Next gaps" (2026-12-05: the app reads the website's sourced check
   new privacy words are live on milspoliving.com (the route answers only the origin `https://cgramlich.github.io`).
 - `bg_pcs_done` (the old list's ticks) is no longer read; its ids name steps that no longer exist.
 
-## Spouse work: the website's part, drawn as it is (app 0.39.0; abroad since 0.40.0)
+## Spouse work: the website's part, drawn as it is (app 0.39.0; abroad and the Germany part since 0.40.0)
 Chief's card "Next gaps" (2026-12-05, "Both next": the checklist first, then Spouse work); card "Spouse abroad"
-(2026-12-07, "Yes, website then app"; audit #119). Section SPOUSE WORK in index.html.
+(2026-12-07, "Yes, website then app"; audit #119); card "Germany part" (2026-12-07, "Yes, same way"). Section SPOUSE
+WORK in index.html.
 - The app has NO spouse work words or jobs of its own. Each guide fetches `SPOUSE_WORK_URL` + its slug + `?format=2`
   (CONFIG: `WEBSITE_URL + "/data/spouse-work/"`, `SPOUSE_WORK_FORMAT` = 2; the website's `src/lib/spouse-work-for-app.ts`)
   and draws the answer's part by its kind:
@@ -340,6 +341,12 @@ Chief's card "Next gaps" (2026-12-05, "Both next": the checklist first, then Spo
   - `"abroad"`: the website's numbered list (its AbroadPart): each item's heading, lines, links (44px targets) and source
     line, `<lead> ` + `label, read <date>` joined by `; ` + `.`; only that punctuation is the app's.
   `part: null` (a short guide) or a 404 = no part.
+- The Germany part: a format 2 answer also carries `germanyPart`, the website's "Living in Germany: first steps"
+  (`null` on every guide not in Germany). Its items have the shape of the part abroad and are drawn by the same
+  component (`AbroadPartBody`). Placed right after the guide's First-Week Numbers (id `first_week_contacts`), else last;
+  when both parts go last, the spouse work part comes first (the website's rule and part order). Read only from format 2;
+  a format 2 answer without the key has none. The two parts are read apart: a refused Germany part leaves the spouse
+  work part and the guide as they are, and the other way round.
 - Format 1 is still read (`SPOUSE_WORK_FORMAT_US_ONLY`): a website from before the part abroad ignores `?format=2`, and its
   part is a U.S. part. Without the query the website answers format 1 as before, for 0.39.0 on phones. So this release may
   go out before or after the website's.
@@ -348,13 +355,17 @@ Chief's card "Next gaps" (2026-12-05, "Both next": the checklist first, then Spo
   list, spouse work (checked against the preview's Fort Campbell and Camp Atterbury pages, 2026-12-06). Placed after
   TERMS ON FIRST USE: the website draws the part as written, so does the app.
 - An answer of another format, a part of a kind not known, or any piece the part cannot show right, is refused whole
-  (`[SPOUSE]` in the log). A failed fetch never holds up the guide.
+  (`[SPOUSE]` in the log). A source with no address (`url: null`) is drawn as its label without a link, never refused.
+  A failed fetch never holds up the guide.
 - No copy on the phone, on purpose: jobs close, and a copy would show closed jobs offline. The browser keeps the answer up
   to the hour the website allows. `sw.js` never answers or caches the route.
-- Check: `node checks/spouse-work.mjs` (both formats; Ramstein and Aviano stand-ins in the contract's shape; every
-  refusal and its log line; the address asked; the placement).
-- WARNING, GOING LIVE: the part abroad shows only once the website answers `?format=2`. Before that, guides abroad show
-  no part (as in 0.39.0) and U.S. guides keep theirs.
+- Check: `node checks/spouse-work.mjs` (both formats; Ramstein and Aviano stand-ins in the contract's shape, Ramstein's
+  Germany part built by the website's own code; every refusal and its log line; the address asked; the placement of
+  both parts).
+- WARNING, GOING LIVE: this release must not reach readers before the website's `/data/spouse-work/<slug>` route is live
+  on milspoliving.com. Until then the fetch fails and guides show without the part.
+- WARNING, GOING LIVE: the part abroad and the Germany part show only once the website answers `?format=2`. Before that,
+  guides abroad show no part (as in 0.39.0) and U.S. guides keep theirs.
 
 ## Side safe areas (app 0.33.1, Chris 2026-11-28)
 The body is padded by env(safe-area-inset-left/right) and the tab bar's edges follow them (style block, "the

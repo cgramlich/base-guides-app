@@ -402,17 +402,18 @@
     .spouse-box p{margin:8px 0 0;}
     .spouse-box-link{font-size:13px; color:var(--n-dim);}
     .spouse-box-link a, .spouse-jobs a{word-break:break-word;}
-    /* The part abroad: the website's numbered list (its AbroadPart), the number in the heading's weight. An item's link
-       stands alone in its paragraph and keeps the 44px target; the links in its source line are inside a sentence. */
-    .spouse-abroad{margin:0; padding-left:22px;}
-    .spouse-abroad > li{margin-top:20px;}
-    .spouse-abroad > li:first-child{margin-top:0;}
-    .spouse-abroad > li::marker{font-weight:600; color:var(--n-ink);}
-    .spouse-abroad h4{margin:0; font-size:15px; font-weight:600; color:var(--n-ink);}
-    .spouse-abroad p{margin:8px 0 0;}
-    .spouse-abroad-link{display:inline-flex; align-items:center; min-height:44px; min-width:44px; font-weight:600; color:var(--n-ink); word-break:break-word;}
-    .spouse-abroad-sources{font-size:13px; color:var(--n-dim);}
-    .spouse-abroad-sources a{word-break:break-word;}
+    /* A part abroad (the spouse work part abroad, the Germany part): the website's numbered list (its AbroadPart), the
+       number in the heading's weight. An item's link stands alone in its paragraph and keeps the 44px target; the links
+       in its source line are inside a sentence. */
+    .abroad-part{margin:0; padding-left:22px;}
+    .abroad-part > li{margin-top:20px;}
+    .abroad-part > li:first-child{margin-top:0;}
+    .abroad-part > li::marker{font-weight:600; color:var(--n-ink);}
+    .abroad-part h4{margin:0; font-size:15px; font-weight:600; color:var(--n-ink);}
+    .abroad-part p{margin:8px 0 0;}
+    .abroad-part-link{display:inline-flex; align-items:center; min-height:44px; min-width:44px; font-weight:600; color:var(--n-ink); word-break:break-word;}
+    .abroad-part-sources{font-size:13px; color:var(--n-dim);}
+    .abroad-part-sources a{word-break:break-word;}
     .feedback{ margin:22px 0 4px; padding:14px 0; border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); text-align:center; }
     .feedback-q{ display:block; font-size:14px; color:var(--n-dim); margin-bottom:7px; }
     .feedback-link{ display:inline-flex; align-items:center; min-height:44px; color:var(--n-ink); font-weight:500; font-size:14.5px; }
@@ -897,9 +898,9 @@
     // A guide's SPOUSE WORK part is the website's too (section SPOUSE WORK; Chief, card "Next gaps", 2026-12-05, "Both
     // next"): the address takes the guide's slug, and the format follows the same rule as the checklist's (the
     // website's SPOUSE_WORK_FOR_APP_FORMAT). The same WARNING: only this app's origin may read the answer.
-    // The app asks for format 2 (?format=2: the part abroad too; Chief, card "Spouse abroad", 2026-12-07) and still
-    // reads format 1, the answer of a website from before the part abroad, whose part is always a U.S. part (section
-    // SPOUSE WORK, THE FORMATS).
+    // The app asks for format 2 (?format=2: the part abroad too, Chief's card "Spouse abroad", 2026-12-07; and the
+    // Germany part, card "Germany part", the same day) and still reads format 1, the answer of a website from before
+    // the part abroad, whose part is always a U.S. part (section SPOUSE WORK, THE FORMATS).
     const SPOUSE_WORK_URL = WEBSITE_URL + "/data/spouse-work/";
     const SPOUSE_WORK_FORMAT = 2;
     const SPOUSE_WORK_FORMAT_US_ONLY = 1;
@@ -1952,7 +1953,7 @@
       );
     }
 
-    /* ---------------- SPOUSE WORK (the website's "Work for military spouses" part of a guide) ----------------
+    /* ---------------- SPOUSE WORK (the website's "Work for military spouses" part of a guide, and its Germany part) ----
        RULE (Chief, decision card "Next gaps", 2026-12-05, "Both next": after the PCS checklist, Spouse work comes to the
        app): the app has no spouse work words or jobs of its own. It draws the part milspoliving.com shows on the
        guide's page, read from SPOUSE_WORK_URL + the guide's slug (CONFIG). The part is of one of two kinds:
@@ -1965,6 +1966,17 @@
            marks after whose they are, or a line that only points somewhere), its links, then its source line with
            the day each page was read. The website's AbroadPart (its src/components/abroad-parts.tsx; the items and
            every word in its src/lib/abroad-parts.ts).
+       GERMANY PART (Chief, decision card "Germany part", 2026-12-07: "Yes, same way"): a format 2 answer also carries
+       "germanyPart", the website's "Living in Germany: first steps" (its germanyFirstStepsItems), or null. The website
+       sets it on a guide in Germany, through the same decision its page uses, and null on every other guide. Its items
+       have the shape of the part abroad and are drawn by the same component (AbroadPartBody). Format 1 has no Germany
+       part: the key is not read in a format 1 answer. A format 2 answer without the key (a website from before the
+       Germany part) means no Germany part, and no log line.
+       WHERE THE GERMANY PART GOES: right after the guide's First-Week Numbers (id first_week_contacts), the list whose
+       numbers its last item says how to dial; when the guide has none, after the last part. The website's rule (its
+       src/components/base-page-parts.tsx: a part "follows the section named in afterSectionId, or comes last when
+       that section is missing"). When both parts go last, the spouse work part comes first, the website's part order
+       (its guide-only page).
        What the answer holds and why: the website's src/lib/spouse-work-for-app.ts. The website decides which guides
        have which part (a U.S. part on every installation page and on a guide-only page with a U.S. map point; the
        part abroad on a guide outside the 50 states and DC that has no U.S. part) and answers `part: null` for the
@@ -1985,15 +1997,17 @@
        on the website (found drawing Fort Campbell against the preview, 2026-12-06).
        ACCURACY: an answer of another format, a part of a kind not known, or any piece the part could not show right
        is refused whole and logged "[SPOUSE]": half a part is never shown. U.S.: a job without its closing date, a link
-       that is not https, a box without its checked dates. Abroad: an empty list, an item with no heading or no lines,
-       a link that is not https, a source without its read day or its read words. A failed or refused fetch means no
-       part; it never holds up the guide.
-       NO WORD OF THE APP'S OWN, abroad included: every heading, line, link label, "Source:" or "Sources:" and "read
-       <date>" comes from the answer. The app only joins a source line with the website's punctuation ("; " between
+       that is not https, a box without its checked dates. Abroad (both parts): an empty list, an item with no heading
+       or no lines, a link that is not https, a source without its read day or its read words. The two parts are read
+       apart: a refused Germany part leaves the spouse work part as it is, and the other way round. An answer that is
+       not of a known format, or whose page link does not lead to the website, gives neither. A failed or refused
+       fetch means no part; it never holds up the guide.
+       NO WORD OF THE APP'S OWN, both parts abroad included: every heading, line, link label, "Source:" or "Sources:"
+       and "read <date>" comes from the answer. The app only joins a source line with the website's punctuation ("; " between
        sources, ", " before the read words, "." at the end: its SourceLine), in spouseSourceLine. The lead is not
        checked against "Source:" and "Sources:": that would keep the website's words in the app a second time.
-       The words are not run through TERMS ON FIRST USE: the website draws this part as written, outside its guide
-       text walk, and so does the app (the part is placed after the walk).
+       The words are not run through TERMS ON FIRST USE: the website draws these parts as written, outside its guide
+       text walk, and so does the app (the parts are placed after the walk).
        ROAD NOT TAKEN: a copy on the phone for offline use, as the checklist keeps. Jobs close; the website leaves a
        closed job out each time it refills, and a copy would show closed jobs as open. Offline, the guide shows
        without the part. The browser keeps the answer up to an hour (the website's Cache-Control), so opening the
@@ -2001,6 +2015,8 @@
     const SPOUSE_LOG = "[SPOUSE]";
     const SPOUSE_WORK_SECTION_ID = "spouse_work";
     const SCHOOL_LIST_TYPE = "schools_live";   // "Schools near the base" (WHERE IT GOES above)
+    const GERMANY_PART_SECTION_ID = "germany_first_steps";
+    const GERMANY_PART_ANCHOR_ID = "first_week_contacts";   // "First-Week Numbers" (WHERE THE GERMANY PART GOES above)
 
     // What a piece of the answer must be before the part may draw it (ACCURACY above).
     const spouseIsText = (v) => typeof v === "string" && v.trim() !== "";
@@ -2008,25 +2024,39 @@
     const spouseIsWebAddress = (v) => spouseIsText(v) && /^https:\/\//.test(v);
     const spouseIsDay = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
-    /** The route's answer as the guide screen uses it: { part } (null when the guide's page has no part), or
-        { part: null, problem: "format" | "kind" | "shape", format, kind }. A part is { kind: "us", ... } or
-        { kind: "abroad", ... }, holding only the fields it draws. */
+    /** The route's answer as the guide screen uses it: { part, germanyPart }, each null when the guide's page does not
+        show it or when it was refused. A refusal adds `problem` ("format" or "answer" for the whole answer, "kind" or
+        "shape" for the spouse work part, with the `format` or `kind` it did not know) or `germanyProblem` ("shape").
+        A spouse work part is { kind: "us", ... } or { kind: "abroad", ... }, the Germany part { title, items }, each
+        holding only the fields it draws. */
     function readSpouseWork(answer) {
-      if (!answer || typeof answer !== "object" || Array.isArray(answer)) return { part: null, problem: "shape" };
+      const none = { part: null, germanyPart: null };
+      if (!answer || typeof answer !== "object" || Array.isArray(answer)) return { ...none, problem: "answer" };
       if (answer.format !== SPOUSE_WORK_FORMAT && answer.format !== SPOUSE_WORK_FORMAT_US_ONLY) {
-        return { part: null, problem: "format", format: answer.format };
+        return { ...none, problem: "format", format: answer.format };
       }
-      const refused = { part: null, problem: "shape" };
       // The page link may lead to the website only.
-      if (!spouseIsText(answer.page) || answer.page.indexOf(WEBSITE_URL + "/") !== 0) return refused;
+      if (!spouseIsText(answer.page) || answer.page.indexOf(WEBSITE_URL + "/") !== 0) return { ...none, problem: "answer" };
+      const read = { ...none, ...readSpousePart(answer) };
+      // Only format 2 has a Germany part; without the key there is none (GERMANY PART above).
+      const germany = answer.format === SPOUSE_WORK_FORMAT ? answer.germanyPart : undefined;
+      if (germany !== undefined && germany !== null) {
+        read.germanyPart = readGermanyPart(germany);
+        if (!read.germanyPart) read.germanyProblem = "shape";
+      }
+      return read;
+    }
+
+    /** The spouse work part of an answer whose format and page link were accepted: { part } or { part: null, problem }. */
+    function readSpousePart(answer) {
       if (answer.part === null) return { part: null };
       const p = answer.part;
-      if (!p || typeof p !== "object" || Array.isArray(p)) return refused;
+      if (!p || typeof p !== "object" || Array.isArray(p)) return { part: null, problem: "shape" };
       // A format 1 part carries no kind: it is a U.S. part (THE FORMATS above).
       const kind = answer.format === SPOUSE_WORK_FORMAT_US_ONLY ? "us" : p.kind;
       if (kind !== "us" && kind !== "abroad") return { part: null, problem: "kind", kind };
       const part = kind === "us" ? readUsSpousePart(p) : readAbroadSpousePart(p);
-      return part ? { part } : refused;
+      return part ? { part } : { part: null, problem: "shape" };
     }
 
     /** A U.S. part as it is drawn, or null when a piece of it could not be drawn right. */
@@ -2059,31 +2089,42 @@
       };
     }
 
-    /** A part abroad as it is drawn, or null when a piece of it could not be drawn right. */
+    /** A spouse work part abroad as it is drawn, or null when a piece of it could not be drawn right. */
     function readAbroadSpousePart(p) {
-      if (!spouseIsText(p.title) || !Array.isArray(p.items) || p.items.length === 0) return null;
+      const items = spouseIsText(p.title) ? readAbroadItems(p.items) : null;
+      return items ? { kind: "abroad", title: p.title, items } : null;
+    }
+
+    /** The Germany part as it is drawn, or null when a piece of it could not be drawn right. */
+    function readGermanyPart(g) {
+      if (typeof g !== "object" || Array.isArray(g)) return null;
+      const items = spouseIsText(g.title) ? readAbroadItems(g.items) : null;
+      return items ? { title: g.title, items } : null;
+    }
+
+    /** The items of a part abroad (both parts have the same item shape) as they are drawn, or null when the list is
+        empty or any piece of any item could not be drawn right (ACCURACY above). */
+    function readAbroadItems(items) {
+      if (!Array.isArray(items) || items.length === 0) return null;
       const linkOk = (l) => l && spouseIsText(l.label) && spouseIsWebAddress(l.url);
-      // WARNING: a source with no address (url null) is the item's first link, named without a second link to the
-      // same page (the website's SourceLine). In an item with no link, nothing would lead to that source: refused.
-      const sourceOk = (s, item) => s && spouseIsText(s.label) && spouseIsDay(s.readDay) && spouseIsText(s.readText)
-        && (s.url === null ? item.links.length > 0 : spouseIsWebAddress(s.url));
+      // A source with no address (url null) is drawn as its label without a link, as the website's SourceLine draws it
+      // (there it is the item's first link, named without a second link to the same page). Never a refusal, in an
+      // item with no link too.
+      const sourceOk = (s) => s && spouseIsText(s.label) && spouseIsDay(s.readDay) && spouseIsText(s.readText)
+        && (s.url === null || spouseIsWebAddress(s.url));
       const itemOk = (item) => item && spouseIsText(item.heading)
         && Array.isArray(item.lines) && item.lines.length > 0 && item.lines.every(spouseIsText)
         && Array.isArray(item.links) && item.links.every(linkOk)
         && item.sources && spouseIsText(item.sources.lead)
         && Array.isArray(item.sources.items) && item.sources.items.length > 0
-        && item.sources.items.every((s) => sourceOk(s, item));
-      if (!p.items.every(itemOk)) return null;
-      return {
-        kind: "abroad",
-        title: p.title,
-        items: p.items.map((item) => ({
-          heading: item.heading,
-          lines: item.lines.slice(),
-          links: item.links.map((l) => ({ label: l.label, url: l.url })),
-          sourceLine: spouseSourceLine(item.sources),
-        })),
-      };
+        && item.sources.items.every(sourceOk);
+      if (!items.every(itemOk)) return null;
+      return items.map((item) => ({
+        heading: item.heading,
+        lines: item.lines.slice(),
+        links: item.links.map((l) => ({ label: l.label, url: l.url })),
+        sourceLine: spouseSourceLine(item.sources),
+      }));
     }
 
     /** An item's source line abroad, as pieces of text in order; a piece with a url is drawn as its link. The words
@@ -2107,21 +2148,25 @@
     // A value from the answer, as it goes into the log: printable ASCII only, cut short (the log stays ASCII-safe).
     const spouseLogValue = (v) => String(v).replace(/[^\x20-\x7e]/g, "?").slice(0, 40);
 
-    /** The part of one guide, or null for none (no part on its page, a failed fetch, a refused answer). Never throws. */
+    /** The website's parts of one guide, { part, germanyPart }, each null for none (not on its page, a failed fetch,
+        a refused answer or part). Never throws. */
     async function fetchSpouseWork(slug) {
+      const none = { part: null, germanyPart: null };
       try {
         const r = await fetch(spouseWorkAddress(slug), { credentials: "omit" });
         // 404: the website has no guide page with this slug. Not an error worth a log line.
-        if (r.status === 404) return null;
-        if (!r.ok) { console.warn(SPOUSE_LOG, "not loaded: HTTP " + r.status); return null; }
+        if (r.status === 404) return none;
+        if (!r.ok) { console.warn(SPOUSE_LOG, "not loaded: HTTP " + r.status); return none; }
         const read = readSpouseWork(await r.json());
-        if (read.problem === "format") console.warn(SPOUSE_LOG, "format " + spouseLogValue(read.format) + " not known; the part is left out");
+        if (read.problem === "format") console.warn(SPOUSE_LOG, "format " + spouseLogValue(read.format) + " not known; the answer is left out");
+        else if (read.problem === "answer") console.warn(SPOUSE_LOG, "answer refused (shape); the answer is left out");
         else if (read.problem === "kind") console.warn(SPOUSE_LOG, "part kind " + spouseLogValue(read.kind) + " not known; the part is left out");
-        else if (read.problem) console.warn(SPOUSE_LOG, "answer refused (shape); the part is left out");
-        return read.part;
+        else if (read.problem) console.warn(SPOUSE_LOG, "part refused (shape); the part is left out");
+        if (read.germanyProblem) console.warn(SPOUSE_LOG, "Germany part refused (shape); the Germany part is left out");
+        return { part: read.part, germanyPart: read.germanyPart };
       } catch (e) {
         console.warn(SPOUSE_LOG, "not loaded:", e && e.message);
-        return null;
+        return none;
       }
     }
 
@@ -2139,9 +2184,25 @@
       return [...sections.slice(0, insertAt), spouseSection, ...sections.slice(insertAt)];
     }
 
+    /** The guide's parts with the Germany part placed (WHERE THE GERMANY PART GOES above). */
+    function withGermanyPartSection(sections, germanyPart) {
+      if (!germanyPart) return sections;
+      const germanySection = { id: GERMANY_PART_SECTION_ID, type: "germany_first_steps", title: germanyPart.title, data: germanyPart };
+      const anchorAt = sections.findIndex((s) => s && s.id === GERMANY_PART_ANCHOR_ID);
+      if (anchorAt < 0) return [...sections, germanySection];
+      return [...sections.slice(0, anchorAt + 1), germanySection, ...sections.slice(anchorAt + 1)];
+    }
+
+    /** The guide's parts with the website's parts from this route placed. The spouse work part is placed first, so
+        that when both go last they stand in the website's order (WHERE THE GERMANY PART GOES above). */
+    function withWebsiteParts(sections, storedSections, websiteParts) {
+      if (!websiteParts) return sections;
+      return withGermanyPartSection(withSpouseWorkSection(sections, storedSections, websiteParts.part), websiteParts.germanyPart);
+    }
+
     // The part's title is the section's name, drawn by Accordion above the body, for both kinds.
     function SpouseWorkBody({ data }) {
-      return data.kind === "abroad" ? <SpouseWorkAbroadBody data={data} /> : <SpouseWorkUsBody data={data} />;
+      return data.kind === "abroad" ? <AbroadPartBody items={data.items} /> : <SpouseWorkUsBody data={data} />;
     }
 
     function SpouseWorkUsBody({ data }) {
@@ -2182,31 +2243,30 @@
       );
     }
 
-    // The part abroad, drawn as the website's AbroadPart: a numbered list, because the order is the order to do things
-    // in. A line stays one paragraph; a link stands alone in its paragraph, so it keeps the 44px target (TAP TARGETS).
-    // The keys are places in the list: the list is drawn once from one answer and never reordered.
-    function SpouseWorkAbroadBody({ data }) {
+    // A part abroad (the spouse work part abroad, the Germany part), drawn as the website's AbroadPart, which draws
+    // both: a numbered list, because the order is the order to do things in. A line stays one paragraph; a link stands
+    // alone in its paragraph, so it keeps the 44px target (TAP TARGETS). The part's title is the section's name, drawn
+    // by Accordion. The keys are places in the list: the list is drawn once from one answer and never reordered.
+    function AbroadPartBody({ items }) {
       return (
-        <div className="spouse-work">
-          <ol className="spouse-abroad">
-            {data.items.map((item, itemAt) => (
-              <li key={itemAt}>
-                <h4>{item.heading}</h4>
-                {item.lines.map((line, lineAt) => <p key={lineAt}>{line}</p>)}
-                {item.links.map((link, linkAt) => (
-                  <p key={linkAt}>
-                    <a className="spouse-abroad-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
-                  </p>
-                ))}
-                <p className="spouse-abroad-sources">
-                  {item.sourceLine.map((piece, pieceAt) => (piece.url
-                    ? <a key={pieceAt} href={piece.url} target="_blank" rel="noopener noreferrer">{piece.text}</a>
-                    : <React.Fragment key={pieceAt}>{piece.text}</React.Fragment>))}
+        <ol className="abroad-part">
+          {items.map((item, itemAt) => (
+            <li key={itemAt}>
+              <h4>{item.heading}</h4>
+              {item.lines.map((line, lineAt) => <p key={lineAt}>{line}</p>)}
+              {item.links.map((link, linkAt) => (
+                <p key={linkAt}>
+                  <a className="abroad-part-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
                 </p>
-              </li>
-            ))}
-          </ol>
-        </div>
+              ))}
+              <p className="abroad-part-sources">
+                {item.sourceLine.map((piece, pieceAt) => (piece.url
+                  ? <a key={pieceAt} href={piece.url} target="_blank" rel="noopener noreferrer">{piece.text}</a>
+                  : <React.Fragment key={pieceAt}>{piece.text}</React.Fragment>))}
+              </p>
+            </li>
+          ))}
+        </ol>
       );
     }
 
@@ -2225,6 +2285,7 @@
         case "faq": return <FAQ data={s.data} />;
         case "story": return <StoryBody data={s.data} />;
         case "spouse_work": return <SpouseWorkBody data={s.data} />;
+        case "germany_first_steps": return <AbroadPartBody items={s.data.items} />;
         case "places_pending":
           return <div className="live-note">{s.note || "Live nearby recommendations (Google Places) appear here in the app."}</div>;
         case "pending":
@@ -5758,10 +5819,10 @@
       const [attempt, setAttempt] = useState(0);             // a new value fetches the same guide again
       const [openId, setOpenId] = useState(null);
       const [story, setStory] = useState(null);
-      const [spouseWork, setSpouseWork] = useState(null);
+      const [websiteParts, setWebsiteParts] = useState(null);   // { part, germanyPart } from the spouse work route
       useEffect(() => {
         let live = true;
-        setData(null); setLoadFailure(null); setStory(null); setSpouseWork(null);
+        setData(null); setLoadFailure(null); setStory(null); setWebsiteParts(null);
         fetchJSON(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
           .then((d) => { if (live) { setData(d); setOpenId(d.sections && d.sections[0] ? d.sections[0].id : null); } })
           .catch((e) => {
@@ -5773,17 +5834,17 @@
         // fetch must never block the guide, so any error just means "no story section".
         const url = storyUrl(slug);
         if (url) fetchJSON(url).then((d) => { if (live) setStory(d); }).catch(() => {});
-        // The website's spouse work part (SPOUSE WORK): the same rule, it never blocks the guide.
-        fetchSpouseWork(slug).then((part) => { if (live) setSpouseWork(part); });
+        // The website's spouse work part and Germany part (SPOUSE WORK): the same rule, they never block the guide.
+        fetchSpouseWork(slug).then((parts) => { if (live) setWebsiteParts(parts); });
         return () => { live = false; };
       }, [slug, attempt]);
       const tryAgain = useCallback(() => setAttempt((n) => n + 1), []);
       // The words this screen draws: each term written out at its first use (TERMS ON FIRST USE). Called before the
       // early returns below, as every hook must be.
       const guideText = React.useMemo(() => (data ? guideTextSpelledOut(data.tagline, withStorySection(data.sections || [], story)) : null), [data, story]);
-      // The parts drawn: the guide's own (terms written out), then the website's spouse work part placed after the
-      // walk, as the website draws it (SPOUSE WORK).
-      const drawnSections = React.useMemo(() => (guideText ? withSpouseWorkSection(guideText.sections, data.sections, spouseWork) : null), [guideText, data, spouseWork]);
+      // The parts drawn: the guide's own (terms written out), then the website's spouse work part and Germany part
+      // placed after the walk, as the website draws them (SPOUSE WORK).
+      const drawnSections = React.useMemo(() => (guideText ? withWebsiteParts(guideText.sections, data.sections, websiteParts) : null), [guideText, data, websiteParts]);
       // Listens only while the failure shows, so a guide on screen is never fetched again behind the reader.
       useEffect(() => {
         if (!loadFailure) return undefined;
