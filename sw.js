@@ -13,7 +13,7 @@
    - it deletes only caches Base Guides made (CACHE OWNERSHIP, below).
    VERSION is kept in lockstep with APP_VERSION in index.html.
 */
-const VERSION = "0.40.1";                     // keep in lockstep with APP_VERSION
+const VERSION = "0.41.0";                     // keep in lockstep with APP_VERSION
 const SHELL_CACHE = "bg-shell-" + VERSION;
 const ASSET_CACHE = "bg-assets-" + VERSION;
 const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so it
@@ -138,6 +138,23 @@ async function shellNetworkFirst(req) {
   }
 }
 
+/* ---------------- OFFLINE GUIDES ----------------
+   RULE (Chief, decision card "Offline note", 2026-12-09: "Note with saved date"): a guide read from the phone
+   with no signal says so, with the day it was saved, so an old copy never looks current.
+   HOW: the copy kept in DATA_CACHE carries the moment it was saved (SAVED_AT_HEADER). When the network fails
+   and that copy answers, it also carries FROM_PHONE_HEADER; the page shows its note only then
+   (fetchGuide and OfflineGuideNote in index.html). A copy saved before this release has no saved date; the
+   page then says "saved on your phone" without a day. */
+const SAVED_AT_HEADER = "X-BG-Saved-At";
+const FROM_PHONE_HEADER = "X-BG-From-Phone";
+
+async function withHeaders(response, extra) {
+  const headers = new Headers(response.headers);
+  for (const name of Object.keys(extra)) headers.set(name, extra[name]);
+  const body = await response.blob();
+  return new Response(body, { status: response.status, statusText: response.statusText, headers });
+}
+
 async function dataNetworkFirst(req) {
   const cache = await caches.open(DATA_CACHE);
   try {
@@ -145,11 +162,11 @@ async function dataNetworkFirst(req) {
       fetch(req),
       new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), 5000)),
     ]);
-    if (fresh && fresh.ok) cache.put(req, fresh.clone());
+    if (fresh && fresh.ok) cache.put(req, await withHeaders(fresh.clone(), { [SAVED_AT_HEADER]: new Date().toISOString() }));
     return fresh;
   } catch (e) {
     const cached = await cache.match(req);
-    if (cached) return cached;
+    if (cached) return withHeaders(cached, { [FROM_PHONE_HEADER]: "1" });
     throw e;
   }
 }
