@@ -627,6 +627,8 @@
     .nav .ic{display:flex; align-items:center; justify-content:center; height:21px;}
 
     .center{display:flex; flex-direction:column; align-items:center; justify-content:center; padding:50px 20px; text-align:center; color:var(--n-dim);}
+    /* OFFLINE GUIDES: the note over a guide read from the phone. Text in the page's own ink, so its contrast is the body text's. */
+    .offline-note{margin:0 0 12px; padding:10px 12px; border-left:4px solid var(--accent); background:var(--surface-2); color:var(--text); font-size:15px;}
     .spin{width:22px;height:22px;border:2px solid var(--n-line);border-top-color:var(--n-ink);animation:sp 0.8s linear infinite;}
     @keyframes sp{to{transform:rotate(360deg);}}
 
@@ -876,7 +878,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.40.1";
+    const APP_VERSION = "0.41.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -960,6 +962,79 @@
       if (!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
     }
+    /* A guide with where it came from (OFFLINE GUIDES in sw.js): { data, fromPhone, savedAt }. fromPhone is true only
+       when the network failed and the copy kept on the phone answered; savedAt is that copy's saved moment (an ISO
+       string), or null for a copy kept before 0.41.0. */
+    async function fetchGuide(url) {
+      const r = await fetch(url, { cache: "no-cache" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const data = await r.json();
+      return { data, fromPhone: r.headers.get("X-BG-From-Phone") === "1", savedAt: r.headers.get("X-BG-Saved-At") };
+    }
+
+    /* ---------------- OFFLINE GUIDES: kept on the phone ahead of time ----------------
+       RULE (Chief, decision card "Which guides", 2026-12-09: "My base, Moving to, saved"): the guides of My base,
+       the PCS checklist's "Moving to" and every saved base are downloaded while there is a connection, so they
+       open with no signal even if the family never opened them. Families do nothing.
+       HOW: an ordinary fetch of each guide; the service worker keeps the answer (dataNetworkFirst in sw.js). A guide
+       is fetched again at most every KEEP_REFRESH_HOURS, one at a time, so a long saved list never floods the server.
+       Each guide is about 11 KB (553 stored guides, 6.1 MB in all, 2026-12-09).
+       Map tiles are NOT downloaded ahead: OpenStreetMap's tile policy forbids it ("Offline use is not permitted on
+       tile.openstreetmap.org", operations.osmfoundation.org/policies/tiles, read 2026-12-09; Chief, card
+       "Offline maps": text for now). Areas already viewed stay offline, as before.
+       ROAD NOT TAKEN: a "Keep on this phone" button per guide (families would rarely tap it). */
+    const KEEP_LOG = "[OFFLINE]";
+    const KEEP_TIMES_KEY = "bg_kept_at";      // { slug: ISO time of the last good download }; stays on the phone
+    const KEEP_REFRESH_HOURS = 12;
+    function keptGuideSlugs(myBaseSlug, saved) {
+      const list = [myBaseSlug, readDevicePlan().base, ...(saved || [])];
+      return list.filter((slug, i) => typeof slug === "string" && SLUG_SHAPE.test(slug) && list.indexOf(slug) === i);
+    }
+    let keepRunning = false;
+    async function keepGuidesOnPhone(slugs) {
+      // Only with a service worker in charge: without one nothing is kept, so a download would be wasted.
+      if (keepRunning || !navigator.onLine || !("serviceWorker" in navigator) || !navigator.serviceWorker.controller) return;
+      keepRunning = true;
+      try {
+        const times = LS.get(KEEP_TIMES_KEY, {});
+        const due = slugs.filter((slug) => !times[slug] || Date.now() - Date.parse(times[slug]) > KEEP_REFRESH_HOURS * 3600 * 1000);
+        console.info(KEEP_LOG, "guides to keep:", slugs.length, "due now:", due.length);
+        for (const slug of due) {
+          try {
+            const answer = await fetchGuide(baseUrl(slug));
+            if (answer.fromPhone) break; // the connection dropped: stop, the next "online" starts again
+            times[slug] = new Date().toISOString();
+            LS.set(KEEP_TIMES_KEY, times);
+          } catch (e) {
+            console.warn(KEEP_LOG, "not kept:", slug, e && e.message);
+          }
+        }
+      } finally {
+        keepRunning = false;
+      }
+    }
+    function useKeepGuidesOnPhone(myBaseSlug, saved) {
+      const key = keptGuideSlugs(myBaseSlug, saved).join(",");
+      useEffect(() => {
+        const run = () => { keepGuidesOnPhone(key ? key.split(",") : []); };
+        run();
+        window.addEventListener("online", run);
+        return () => window.removeEventListener("online", run);
+      }, [key]);
+    }
+
+    /* The note over a guide read from the phone (Chief, card "Offline note", 2026-12-09). The day is the reader's
+       own calendar day, written out ("Dec 9"), never a time that could look like a checked date. */
+    const OFFLINE_NOTE_TEXT = {
+      withDate: (day) => "No signal. This is the copy saved on your phone on " + day + ". It updates when you are back online.",
+      noDate: "No signal. This is the copy saved on your phone. It updates when you are back online.",
+    };
+    function OfflineGuideNote({ savedAt }) {
+      const when = savedAt ? new Date(savedAt) : null;
+      const day = when && !isNaN(when.getTime()) ? when.toLocaleDateString("en-US", { month: "short", day: "numeric", year: when.getFullYear() === new Date().getFullYear() ? undefined : "numeric" }) : null;
+      return <p role="status" className="offline-note" data-offline-note>{day ? OFFLINE_NOTE_TEXT.withDate(day) : OFFLINE_NOTE_TEXT.noDate}</p>;
+    }
+
     async function postJSON(url, body) {
       const r = await fetch(url, {
         method: "POST", headers: { "Content-Type": "application/json" },
@@ -6013,15 +6088,20 @@
     function BaseDetail({ slug, onBack, backLabel, focusAsk, saved, onToggleSave, myBase, onSetMyBase }) {
       const [data, setData] = useState(null);
       const [loadFailure, setLoadFailure] = useState(null); // null, or { notSavedYet }
+      const [fromPhone, setFromPhone] = useState(null);     // null, or { savedAt }: read from the phone (OFFLINE GUIDES)
       const [attempt, setAttempt] = useState(0);             // a new value fetches the same guide again
       const [openId, setOpenId] = useState(null);
       const [story, setStory] = useState(null);
       const [websiteParts, setWebsiteParts] = useState(null);   // { part, germanyPart } from the spouse work route
       useEffect(() => {
         let live = true;
-        setData(null); setLoadFailure(null); setStory(null); setWebsiteParts(null);
-        fetchJSON(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
-          .then((d) => { if (live) { setData(d); setOpenId(d.sections && d.sections[0] ? d.sections[0].id : null); } })
+        setData(null); setLoadFailure(null); setFromPhone(null); setStory(null); setWebsiteParts(null);
+        fetchGuide(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
+          .then(({ data: d, fromPhone: phone, savedAt }) => {
+            if (!live) return;
+            setData(d); setOpenId(d.sections && d.sections[0] ? d.sections[0].id : null);
+            setFromPhone(phone ? { savedAt } : null);
+          })
           .catch((e) => {
             if (!live) return;
             console.warn("[GUIDE] not loaded:", slug, e && e.message);
@@ -6049,6 +6129,13 @@
         return () => window.removeEventListener("online", tryAgain);
       }, [loadFailure, tryAgain]);
 
+      // A guide read from the phone is fetched again when the connection is back, so the note goes and the copy is fresh.
+      useEffect(() => {
+        if (!fromPhone) return undefined;
+        window.addEventListener("online", tryAgain);
+        return () => window.removeEventListener("online", tryAgain);
+      }, [fromPhone, tryAgain]);
+
       if (loadFailure) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><GuideNotLoaded notSavedYet={loadFailure.notSavedYet} onTryAgain={tryAgain} /></div>;
       if (!data) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><div className="center"><div className="spin" /></div></div>;
       // Where "Get housing help near <base>" stands (HOUSING HELP): only on a guide in the 50 states or DC.
@@ -6057,6 +6144,7 @@
       return (
         <div className="content">
           <BackToList onBack={onBack} label={backLabel} />
+          {fromPhone ? <OfflineGuideNote savedAt={fromPhone.savedAt} /> : null}
           <div className="basehero" style={{ borderTopColor: branchColor(data.branch) }}>
             <div className="between">
               <h1>{data.name}</h1>
@@ -7115,6 +7203,7 @@
       const account = useAccount();
       const { slugs: saved, inAccount } = useSavedBases();
       const myBase = useMyBase();
+      useKeepGuidesOnPhone(myBase.slug, saved); // OFFLINE GUIDES: My base, Moving to and saved bases kept ahead of time
       const [notice, setNotice] = useState("");
 
       /* The base list loads once at launch. WARNING: a failed load used to fall through to an empty list, so Home said

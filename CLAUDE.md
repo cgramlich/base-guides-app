@@ -100,6 +100,15 @@ the same guide and tries again by itself on the window's `online` event; a guide
 offline from the service worker's cache (audit #87, Chief's card "Next work", 2026-12-05;
 `GuideNotLoaded` in index.html).
 
+**Offline guides (app 0.41.0; Chief's cards "Which guides", "Offline note" and "Offline maps", 2026-12-09):**
+the guides of My base, the PCS checklist's "Moving to" and every saved base are downloaded ahead of time while
+there is a connection (`useKeepGuidesOnPhone`, at most every 12 hours a guide, one at a time; times in `bg_kept_at`).
+A guide read from the phone with no signal shows "No signal. This is the copy saved on your phone on <day>."
+(`OfflineGuideNote`); the service worker marks the copy's saved moment (`X-BG-Saved-At`) and an answer from the
+phone (`X-BG-From-Phone`), OFFLINE GUIDES in sw.js. Map tiles are NOT downloaded ahead: OpenStreetMap's tile policy
+forbids offline use and prefetch on tile.openstreetmap.org (operations.osmfoundation.org/policies/tiles, read
+2026-12-09). Chief: maps offline only with a map source that is also much better than OpenStreetMap.
+
 **Website first (Chris, 2026-11-24):** a tool is built on milspoliving.com first and comes to the app
 only when a family needs it in their pocket (saved bases, checklist, offline guides, alerts). Rank,
 Compare and Plan stay on the website; the app links to them (`WEBSITE_TOOLS` in index.html).
@@ -446,8 +455,7 @@ match the website"; paid lookups "Free data first, then a cap"; stores "Stay a w
 - **Launch mark:** with a base, a script under the mark draws that base's hero at first paint from
   `bg_first_screen` (a copy the screen keeps on the phone; deleted when the reader has no base). Its
   markup is a COPY of the hero in `MyBaseFirstScreen`; change both together.
-- **NOT built, on purpose** (same cards; each needs its own go-ahead): the guide kept in the pocket,
-  Near me, the shared checklist, reminders, a tab redesign, the other screens in the website's look. (Since 0.38.0
+- **NOT built, on purpose** (same cards; each needs its own go-ahead): Near me, the shared checklist, reminders, a tab redesign, the other screens in the website's look. (Since 0.38.0
   the checklist's ticks and answers are shared with the website through the account; section "The PCS checklist".)
 - Checks and how they were run: `docs/first-screen.md`.
 
