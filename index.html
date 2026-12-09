@@ -878,7 +878,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.41.0";
+    const APP_VERSION = "0.42.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -6498,6 +6498,108 @@
       );
     }
 
+    /* ---------------- YOUR SAVED PLANS (the website's PCS Plan Builder) ----------------
+       RULE (Chief, decision card "Saved plans", 2026-12-09: "List them, open on website"): a signed-in reader sees the
+       plans saved on milspoliving.com, by place and report date, and a tap opens that plan on the website. The plan
+       builder stays one tool in one place (WEBSITE FIRST); the app never draws a plan.
+       THE ROWS: public.saved_plans, the reader's own (the table's policy "saved_plans: own rows read"; migration
+       20261126220000 in the website repository). Only id, answers and created_at are read; never calendar_token.
+       THE NAME: a COPY of the website's savedPlanNameParts (src/lib/plan-builder/saved-plan-rules.ts) and of the
+       place labels in QUESTIONS.where (src/lib/plan-builder/answers.ts), read 2026-12-09. Change both together.
+       THE ADDRESS: the website's savedPlanHref: /pcs-plan-builder?my=<plan id>. The page reads the plan from the
+       account, so the address holds no answer. Signed out, the section is not drawn: there is nothing to list.
+       ROAD NOT TAKEN: drawing the plan in the app (the plan builder's rules would live twice). */
+    const SAVED_PLANS_LOG = "[PLANS]";
+    const SAVED_PLANS_TABLE = "saved_plans";
+    const PLAN_BUILDER_URL = WEBSITE_URL + "/pcs-plan-builder";
+    const PLAN_JBSA_NAME = "Joint Base San Antonio";
+    const PLAN_PLACE_LABELS = {
+      "jbsa-lackland": "Joint Base San Antonio \u2014 Lackland",
+      "jbsa-fort-sam-houston": "Joint Base San Antonio \u2014 Fort Sam Houston",
+      "jbsa-randolph": "Joint Base San Antonio \u2014 Randolph",
+      "jbsa-unsure": PLAN_JBSA_NAME,
+    };
+    const PLAN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    const SAVED_PLANS_TEXT = {
+      heading: "Your saved plans",
+      intro: "Plans you saved with the PCS Plan Builder on milspoliving.com. Each one opens on the website.",
+      reading: "Reading your plans\u2026",
+      failed: "Could not load your saved plans. Try again later.",
+      none: "No saved plans yet.",
+      make: "Make a plan on the website",
+      open: "Open on the website",
+      noDate: "No report date yet",
+      dateLabel: "Report date",
+    };
+    function planLongDate(iso) {
+      const m = typeof iso === "string" ? /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso) : null;
+      if (!m || Number(m[2]) < 1 || Number(m[2]) > 12) return null;
+      return PLAN_MONTHS[Number(m[2]) - 1] + " " + Number(m[3]) + ", " + m[1];
+    }
+    // The website's own fallback, word for word: a base the list does not know shows as its address in words.
+    function slugAsWords(slug) { return String(slug || "").replace(/-/g, " "); }
+    /** { place, when } of one saved plan, as the website names it (savedPlanNameParts). */
+    function savedPlanNameParts(answers, bases) {
+      const a = answers && typeof answers === "object" ? answers : {};
+      let place;
+      if (a.base === "other") {
+        const slug = typeof a.otherBase === "string" && SLUG_SHAPE.test(a.otherBase) ? a.otherBase : "";
+        const known = slug && bases ? bases.find((b) => b.slug === slug) : null;
+        place = known ? known.name : slugAsWords(slug);
+      } else {
+        place = PLAN_PLACE_LABELS[a.base] || PLAN_JBSA_NAME;
+      }
+      const day = planLongDate(a.reportDate);
+      return { place, when: day ? SAVED_PLANS_TEXT.dateLabel + ": " + day : SAVED_PLANS_TEXT.noDate };
+    }
+    const PLAN_ID_SHAPE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+    async function readSavedPlans(uid) {
+      const supabase = supabaseClient();
+      if (!supabase) return null;
+      const { data, error } = await supabase.from(SAVED_PLANS_TABLE).select("id, answers, created_at").eq("user_id", uid).order("created_at");
+      if (error) { console.warn(SAVED_PLANS_LOG + " saved plans not read: " + error.message); return null; }
+      const rows = (data || []).filter((r) => typeof r.id === "string" && PLAN_ID_SHAPE.test(r.id));
+      console.info(SAVED_PLANS_LOG + " saved plans read: " + rows.length);
+      return rows;
+    }
+    function YourSavedPlans({ bases }) {
+      const account = useAccount();
+      const uid = account.status === "signed-in" && account.user ? account.user.id : null;
+      const [rows, setRows] = useState("reading"); // "reading", "failed", or the rows
+      useEffect(() => {
+        if (!uid) return undefined;
+        let live = true;
+        setRows("reading");
+        readSavedPlans(uid).then((got) => { if (live) setRows(got === null ? "failed" : got); });
+        return () => { live = false; };
+      }, [uid]);
+      if (!uid) return null;
+      return (
+        <section className="card" data-saved-plans style={{ marginBottom: 12 }}>
+          <h3 style={{ margin: "0 0 4px" }}>{SAVED_PLANS_TEXT.heading}</h3>
+          <div className="faint tiny" style={{ marginBottom: 8 }}>{SAVED_PLANS_TEXT.intro}</div>
+          {rows === "reading" ? <div className="muted small" role="status">{SAVED_PLANS_TEXT.reading}</div>
+            : rows === "failed" ? <div className="acct-msg" role="alert">{SAVED_PLANS_TEXT.failed}</div>
+            : rows.length === 0 ? (
+              <div className="small">{SAVED_PLANS_TEXT.none} <a href={PLAN_BUILDER_URL} target="_blank" rel="noopener">{SAVED_PLANS_TEXT.make}</a></div>
+            ) : (
+              <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
+                {rows.map((row) => {
+                  const { place, when } = savedPlanNameParts(row.answers, bases);
+                  return (
+                    <li key={row.id} data-saved-plan={row.id} style={{ padding: "8px 0", borderTop: "1px solid var(--line-soft)" }}>
+                      <div style={{ fontWeight: 600 }}>{place}</div>
+                      <div className="muted small">{when}</div>
+                      <a href={PLAN_BUILDER_URL + "?my=" + row.id} target="_blank" rel="noopener" aria-label={SAVED_PLANS_TEXT.open + ": " + place + ", " + when}>{SAVED_PLANS_TEXT.open}</a>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+        </section>
+      );
+    }
+
     function PlanScreen({ bases, onOpen }) {
       // "Moving to" stays on the phone (bg_pcs.base); the date is the REPORT DATE store's (audit #94); the steps, the
       // ticks and the answers are the website's checklist and the PCS CHECKLIST stores' (Chief, card "Checklist",
@@ -6537,6 +6639,7 @@
       return (
         <div className="content">
           <h2 className="screen-h">{PCS_CHECKLIST}</h2>
+          <YourSavedPlans bases={bases} />
           <div className="card">
             <label className="fld-l" htmlFor="plan-move-date">{REPORT_DATE_TEXT.label}</label>
             <input id="plan-move-date" className="fld" type="date" min={REPORT_DATE_FIRST} max={REPORT_DATE_LAST} value={dateDraft}

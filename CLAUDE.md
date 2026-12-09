@@ -109,6 +109,12 @@ phone (`X-BG-From-Phone`), OFFLINE GUIDES in sw.js. Map tiles are NOT downloaded
 forbids offline use and prefetch on tile.openstreetmap.org (operations.osmfoundation.org/policies/tiles, read
 2026-12-09). Chief: maps offline only with a map source that is also much better than OpenStreetMap.
 
+**Your saved plans (app 0.42.0; Chief's card "Saved plans", 2026-12-09: "List them, open on website"):** the Plan
+tab lists a signed-in reader's `public.saved_plans` rows (id, answers, created_at; never the calendar token) by place
+and report date, and each opens on milspoliving.com at `/pcs-plan-builder?my=<id>`. The name is a COPY of the
+website's `savedPlanNameParts` and the place labels in its QUESTIONS.where (YOUR SAVED PLANS in index.html); change
+both together. Signed out, the section is not drawn. The app never draws a plan (website first).
+
 **Website first (Chris, 2026-11-24):** a tool is built on milspoliving.com first and comes to the app
 only when a family needs it in their pocket (saved bases, checklist, offline guides, alerts). Rank,
 Compare and Plan stay on the website; the app links to them (`WEBSITE_TOOLS` in index.html).
