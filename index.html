@@ -876,7 +876,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.40.0";
+    const APP_VERSION = "0.40.1";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -2293,6 +2293,195 @@
           return <div className="pending">{s.note || "Content pending verification."}</div>;
       }
     }
+    /* JUNE 2026 LABELS
+       RULE (Chris, decision card 2026-11-23, "Label them honestly"; the website's src/lib/guide-check-notes.ts): the
+       June 2026 recheck found 357 sections that no official page can confirm. Only how their date is shown changes,
+       never their words:
+       - "advice" (a decision section, or a section whose only unconfirmed sentences are general advice): "Our advice,
+         based on our June 2026 research." in place of the date, because a date would claim that an official page was
+         compared, and no page states advice;
+       - "not-rechecked" (an opinion or a description no page states): the date stays and "Not yet rechecked against an
+         official page." follows it.
+       The website's words, so a family reads the same thing in both places (Chief, card "Timing", 2026-12-05). Only the
+       date keeps the app's form ("Checked 2026-06-25"; Chris's card "Use 'Checked' in the app", 2026-11-23).
+       WARNING: a label applies only while the section still carries the exact date the table gives it. Once the section
+       is rechecked or rewritten (a new "verified" date), the label stops by itself and the section shows "Checked <new
+       date>". So the table never needs cleaning up, and a stale entry can never mislabel a newer check.
+       The table is a COPY of the website's data/guide-patches/recheck/unconfirmable.json (unchanged since 2026-11-23),
+       grouped by date and label. After a change to either copy, run checks/june-labels.mjs against the website's
+       checkout: it compares the two entry by entry and runs the website's own label function.
+       ROAD NOT TAKEN: fetching the website's list (one more request for every guide, and a failed fetch would show these
+       dates as plain checks); a label written into each section in the database (the website rejected it: the label is
+       about how a date is shown, not a fact of the guide). */
+    const JUNE_CHECK_LABELS = {
+      "2026-06-24": {
+        "advice": [
+          "joint-base-charleston/lowcountry_decision", "joint-base-langley-eustis/peninsula_decision",
+          "vicenza-italy/european_tour",
+        ],
+        "not-rechecked": [
+          "joint-base-charleston/quick_facts",
+        ],
+      },
+      "2026-06-25": {
+        "advice": [
+          "aberdeen-proving-ground/apg_decision", "andersen-afb/guam_decision", "aviano-air-base/italy_decision",
+          "barksdale-afb/barksdale_decision", "beale-afb/beale_decision", "buckley-sfb/buckley_decision",
+          "camp-foster/okinawa_decision", "camp-humphreys/korea_decision", "camp-pendleton/socal_decision",
+          "camp-zama/schools", "camp-zama/zama_decision", "coast-guard-air-station-cape-cod/capecod_decision",
+          "coast-guard-air-station-clearwater/clearwater_decision",
+          "coast-guard-air-station-corpus-christi/cc_decision",
+          "coast-guard-air-station-elizabeth-city/ecity_decision", "coast-guard-air-station-port-angeles/housing",
+          "coast-guard-air-station-port-angeles/pa_decision", "coast-guard-air-station-sitka/sitka_decision",
+          "coast-guard-air-station-traverse-city/tvc_decision", "coast-guard-atc-mobile/mobile_decision",
+          "coast-guard-base-alameda/alameda_decision", "coast-guard-base-boston/boston_decision",
+          "coast-guard-base-honolulu/honolulu_decision", "coast-guard-base-kodiak/housing",
+          "coast-guard-base-kodiak/kodiak_decision", "coast-guard-base-los-angeles-long-beach/lalb_decision",
+          "coast-guard-base-portsmouth/portsmouth_decision", "coast-guard-base-seattle/seattle_decision",
+          "coast-guard-district-9-cleveland/cle_decision", "coast-guard-sector-anchorage/anc_decision",
+          "coast-guard-sector-charleston/chs_decision", "coast-guard-sector-columbia-river/columbia_decision",
+          "coast-guard-sector-delaware-bay/delbay_decision", "coast-guard-sector-guam/guam_decision",
+          "coast-guard-sector-houston-galveston/hg_decision", "coast-guard-sector-jacksonville/jax_decision",
+          "coast-guard-sector-juneau/juneau_decision", "coast-guard-sector-lake-michigan/mke_decision",
+          "coast-guard-sector-long-island-sound/lis_decision", "coast-guard-sector-maryland-ncr/mdncr_decision",
+          "coast-guard-sector-miami/miami_decision", "coast-guard-sector-new-orleans/housing",
+          "coast-guard-sector-new-orleans/nola_decision", "coast-guard-sector-new-york/ny_decision",
+          "coast-guard-sector-northern-new-england/nne_decision", "coast-guard-sector-ohio-valley/ohv_decision",
+          "coast-guard-sector-san-diego/sd_decision", "coast-guard-sector-san-juan/sanjuan_decision",
+          "coast-guard-sector-upper-mississippi/ums_decision", "davis-monthan-afb/dm_decision",
+          "dover-afb/dover_decision", "ellsworth-afb/ellsworth_decision", "fe-warren-afb/schools",
+          "fe-warren-afb/warren_decision", "fleet-activities-sasebo/sasebo_decision",
+          "fleet-activities-sasebo/schools", "fleet-activities-yokosuka/yokosuka_decision",
+          "fort-belvoir/dc_decision", "fort-detrick/detrick_decision", "fort-huachuca/highdesert_decision",
+          "fort-hunter-liggett/remote_decision", "fort-irwin/irwin_decision", "fort-jackson/jackson_decision",
+          "fort-knox/knox_decision", "fort-leavenworth/leavenworth_decision", "fort-leavenworth/schools",
+          "fort-lee/lee_decision", "fort-leonard-wood/lwood_decision", "fort-polk/polk_decision",
+          "fort-rucker/rucker_decision", "fort-sill/sill_decision", "fort-wainwright/wainwright_decision",
+          "hill-afb/housing", "hill-afb/wasatch_decision", "hurlburt-field/hurlburt_decision",
+          "joint-base-andrews/andrews_decision", "joint-base-andrews/housing",
+          "joint-base-lewis-mcchord/pnw_decision", "joint-base-mcguire-dix-lakehurst/jbmdl_decision",
+          "kadena-air-base/okinawa_decision", "keesler-afb/keesler_decision", "kunsan-air-base/kunsan_decision",
+          "laughlin-afb/laughlin_decision", "little-rock-afb/lrafb_decision", "luke-afb/luke_decision",
+          "macdill-afb/tampa_decision", "marine-corps-base-quantico/dc_commute_decision",
+          "maxwell-afb/maxwell_decision", "mcas-cherry-point/coast_decision", "mcas-iwakuni/iwakuni_decision",
+          "mcas-iwakuni/schools", "mcas-miramar/miramar_decision", "mcas-yuma/yuma_decision",
+          "mcconnell-afb/mcconnell_decision", "mcrd-parris-island/parris_decision", "mcrd-parris-island/schools",
+          "mcrd-san-diego/mcrdsd_decision", "minot-afb/minot_decision", "minot-afb/schools",
+          "misawa-air-base/misawa_decision", "mountain-home-afb/mh_decision", "nas-fallon/fallon_decision",
+          "nas-fallon/schools", "nas-jacksonville/jax_decision", "nas-kingsville/smalltown_decision",
+          "nas-lemoore/lemoore_decision", "nas-patuxent-river/pax_decision", "nas-patuxent-river/schools",
+          "nas-sigonella/sicily_decision", "nas-whidbey-island/whidbey_decision",
+          "nas-whiting-field/whiting_decision", "naval-base-guam/guam_decision",
+          "naval-base-san-diego/sandiego_decision", "naval-station-great-lakes/greatlakes_decision",
+          "naval-station-mayport/mayport_decision", "naval-station-rota/spain_decision",
+          "nsa-bahrain/bahrain_decision", "nsa-naples/naples_decision", "offutt-afb/omaha_decision",
+          "osan-air-base/korea_decision", "patrick-sfb/patrick_decision", "patrick-sfb/schools",
+          "peterson-sfb/frontrange_decision", "presidio-of-monterey/monterey_decision",
+          "raf-lakenheath/lakenheath_decision", "raf-mildenhall/mildenhall_decision",
+          "ramstein-air-base/germany_decision", "redstone-arsenal/huntsville_decision", "rock-island-arsenal/housing",
+          "rock-island-arsenal/two_state_decision", "schriever-sfb/schriever_decision", "scott-afb/scott_decision",
+          "seymour-johnson-afb/sj_decision", "shaw-afb/shaw_decision", "sheppard-afb/sheppard_decision",
+          "spangdahlem-air-base/spangdahlem_decision", "submarine-base-kings-bay/kingsbay_decision",
+          "submarine-base-new-london/groton_decision", "tinker-afb/tinker_decision",
+          "tracen-cape-may/capemay_decision", "tracen-petaluma/petaluma_decision",
+          "tracen-yorktown/yorktown_decision", "travis-afb/housing", "travis-afb/norcal_decision",
+          "usag-bavaria/bavaria_decision", "usag-benelux-chievres/benelux_decision", "usag-daegu/daegu_decision",
+          "usag-daegu/schools", "usag-stuttgart/stuttgart_decision", "usag-wiesbaden/wiesbaden_decision",
+          "uscg-academy/academy_decision", "uscg-headquarters/hq_decision", "vandenberg-sfb/vandenberg_decision",
+          "west-point/westpoint_decision", "whiteman-afb/whiteman_decision",
+          "wright-patterson-afb/research_hub_decision", "yokota-air-base/japan_decision",
+          "yuma-proving-ground/desert_decision",
+        ],
+        "not-rechecked": [
+          "barksdale-afb/mission", "beale-afb/mission", "beale-afb/quick_facts", "buckley-sfb/housing",
+          "buckley-sfb/quick_facts", "camp-foster/housing", "camp-pendleton/quick_facts", "camp-pendleton/schools",
+          "camp-zama/quick_facts", "coast-guard-air-station-cape-cod/quick_facts",
+          "coast-guard-air-station-clearwater/mission", "coast-guard-air-station-clearwater/quick_facts",
+          "coast-guard-air-station-corpus-christi/housing", "coast-guard-air-station-corpus-christi/mission",
+          "coast-guard-air-station-corpus-christi/quick_facts", "coast-guard-air-station-elizabeth-city/housing",
+          "coast-guard-air-station-elizabeth-city/mission", "coast-guard-air-station-elizabeth-city/quick_facts",
+          "coast-guard-air-station-port-angeles/mission", "coast-guard-air-station-port-angeles/quick_facts",
+          "coast-guard-air-station-sitka/mission", "coast-guard-air-station-sitka/quick_facts",
+          "coast-guard-air-station-traverse-city/mission", "coast-guard-air-station-traverse-city/quick_facts",
+          "coast-guard-atc-mobile/mission", "coast-guard-atc-mobile/quick_facts", "coast-guard-atc-mobile/schools",
+          "coast-guard-base-alameda/mission", "coast-guard-base-boston/mission", "coast-guard-base-honolulu/mission",
+          "coast-guard-base-honolulu/quick_facts", "coast-guard-base-kodiak/mission",
+          "coast-guard-base-kodiak/quick_facts", "coast-guard-base-los-angeles-long-beach/mission",
+          "coast-guard-base-portsmouth/mission", "coast-guard-base-portsmouth/quick_facts",
+          "coast-guard-base-seattle/mission", "coast-guard-district-9-cleveland/mission",
+          "coast-guard-sector-anchorage/quick_facts", "coast-guard-sector-charleston/mission",
+          "coast-guard-sector-charleston/quick_facts", "coast-guard-sector-columbia-river/mission",
+          "coast-guard-sector-columbia-river/quick_facts", "coast-guard-sector-delaware-bay/quick_facts",
+          "coast-guard-sector-guam/quick_facts", "coast-guard-sector-houston-galveston/quick_facts",
+          "coast-guard-sector-jacksonville/mission", "coast-guard-sector-jacksonville/quick_facts",
+          "coast-guard-sector-juneau/mission", "coast-guard-sector-juneau/quick_facts",
+          "coast-guard-sector-lake-michigan/mission", "coast-guard-sector-lake-michigan/quick_facts",
+          "coast-guard-sector-long-island-sound/quick_facts", "coast-guard-sector-maryland-ncr/quick_facts",
+          "coast-guard-sector-miami/mission", "coast-guard-sector-miami/quick_facts",
+          "coast-guard-sector-new-orleans/mission", "coast-guard-sector-new-orleans/quick_facts",
+          "coast-guard-sector-new-york/quick_facts", "coast-guard-sector-northern-new-england/mission",
+          "coast-guard-sector-northern-new-england/quick_facts", "coast-guard-sector-ohio-valley/mission",
+          "coast-guard-sector-ohio-valley/quick_facts", "coast-guard-sector-san-diego/mission",
+          "coast-guard-sector-san-diego/quick_facts", "coast-guard-sector-san-juan/quick_facts",
+          "coast-guard-sector-upper-mississippi/mission", "coast-guard-sector-upper-mississippi/quick_facts",
+          "davis-monthan-afb/mission", "davis-monthan-afb/quick_facts", "ellsworth-afb/mission",
+          "fe-warren-afb/quick_facts", "fleet-activities-sasebo/housing", "fleet-activities-sasebo/mission",
+          "fleet-activities-sasebo/quick_facts", "fleet-activities-yokosuka/housing", "fort-belvoir/healthcare",
+          "fort-belvoir/quick_facts", "fort-huachuca/quick_facts", "fort-irwin/mission", "fort-jackson/schools",
+          "fort-knox/housing", "fort-leavenworth/housing", "fort-polk/housing", "fort-rucker/quick_facts",
+          "fort-sill/mission", "fort-wainwright/housing", "fort-wainwright/quick_facts",
+          "joint-base-lewis-mcchord/schools", "kadena-air-base/housing", "kadena-air-base/quick_facts",
+          "keesler-afb/mission", "kunsan-air-base/mission", "laughlin-afb/housing", "laughlin-afb/mission",
+          "laughlin-afb/quick_facts", "luke-afb/mission", "luke-afb/quick_facts",
+          "marine-corps-base-quantico/quick_facts", "mcas-miramar/housing", "mcas-miramar/mission",
+          "mcas-yuma/mission", "mcas-yuma/quick_facts", "mcconnell-afb/mission", "mcconnell-afb/quick_facts",
+          "mcrd-parris-island/mission", "minot-afb/housing", "minot-afb/mission", "minot-afb/quick_facts",
+          "misawa-air-base/quick_facts", "mountain-home-afb/housing", "mountain-home-afb/quick_facts",
+          "nas-fallon/mission", "nas-jacksonville/schools", "nas-lemoore/housing", "nas-lemoore/quick_facts",
+          "nas-patuxent-river/quick_facts", "nas-sigonella/housing", "nas-whidbey-island/mission",
+          "nas-whidbey-island/quick_facts", "naval-station-great-lakes/quick_facts", "naval-station-mayport/mission",
+          "naval-station-rota/mission", "nsa-bahrain/quick_facts", "nsa-naples/mission", "offutt-afb/schools",
+          "osan-air-base/housing", "patrick-sfb/housing", "patrick-sfb/mission", "peterson-sfb/quick_facts",
+          "presidio-of-monterey/mission", "raf-lakenheath/mission", "raf-mildenhall/mission",
+          "ramstein-air-base/mission", "schriever-sfb/quick_facts", "scott-afb/quick_facts",
+          "seymour-johnson-afb/quick_facts", "sheppard-afb/mission", "sheppard-afb/quick_facts",
+          "spangdahlem-air-base/mission", "submarine-base-kings-bay/mission", "submarine-base-kings-bay/quick_facts",
+          "submarine-base-new-london/quick_facts", "tracen-cape-may/quick_facts", "tracen-petaluma/housing",
+          "tracen-petaluma/mission", "tracen-yorktown/mission", "travis-afb/mission", "usag-bavaria/mission",
+          "uscg-academy/quick_facts", "uscg-headquarters/mission", "uscg-headquarters/quick_facts",
+          "vandenberg-sfb/housing", "west-point/housing", "whiteman-afb/housing", "whiteman-afb/mission",
+          "wright-patterson-afb/quick_facts", "wright-patterson-afb/schools", "yokota-air-base/housing",
+          "yuma-proving-ground/mission",
+        ],
+      },
+      "2026-06-26": {
+        "advice": [
+          "al-dhafra-ab/dhafra_decision", "al-udeid-ab/udeid_decision", "camp-lemonnier/lemonnier_decision",
+          "incirlik-ab/incirlik_decision", "lajes-field/lajes_decision", "naf-atsugi/atsugi_decision",
+          "naval-station-guantanamo-bay/gtmo_decision", "nsa-souda-bay/souda_decision",
+          "nsf-diego-garcia/dg_decision", "nsf-diego-garcia/housing", "pituffik-space-base/pituffik_decision",
+          "torii-station/torii_decision", "usag-ansbach/ansbach_decision", "usag-baumholder/baumholder_decision",
+          "usag-garmisch/garmisch_decision", "usag-rheinland-pfalz/kmc_decision",
+        ],
+        "not-rechecked": [
+          "al-dhafra-ab/quick_facts", "al-udeid-ab/quick_facts", "camp-lemonnier/quick_facts",
+          "incirlik-ab/quick_facts", "lajes-field/mission", "lajes-field/quick_facts", "naf-atsugi/quick_facts",
+          "naval-station-guantanamo-bay/mission", "naval-station-guantanamo-bay/quick_facts", "nsa-souda-bay/mission",
+          "nsf-diego-garcia/quick_facts", "pituffik-space-base/mission", "usag-ansbach/mission",
+          "usag-ansbach/quick_facts", "usag-baumholder/housing", "usag-baumholder/quick_facts",
+          "usag-garmisch/mission", "usag-garmisch/quick_facts", "usag-rheinland-pfalz/mission",
+        ],
+      },
+    };
+    const JUNE_CHECK_LABEL_BY_SECTION = new Map(
+      Object.entries(JUNE_CHECK_LABELS).flatMap(([verified, byLabel]) =>
+        Object.entries(byLabel).flatMap(([label, keys]) => keys.map((key) => [key, { verified, label }]))));
+    const NOT_RECHECKED_NOTE = "Not yet rechecked against an official page";
+    const JUNE_LABEL_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    function juneCheckLabel(guideSlug, s) {
+      const entry = JUNE_CHECK_LABEL_BY_SECTION.get(guideSlug + "/" + s.id);
+      return entry && s.verified === entry.verified ? entry.label : null;
+    }
     // Accuracy provenance: a section's official source travels with it, next to its check line.
     //
     // RULE (Chris, decision card 2026-11-23, "Convert to advice"): a June 2026 section that no
@@ -2305,14 +2494,22 @@
     // confirmed it, and nothing in advice is a fact a page can confirm. Its source link stays,
     // because that is where the reader goes to confirm.
     // A section with no date and no advice shows its source alone, or no line at all.
-    function sectionCheckLine(s) {
+    function sectionCheckLine(s, guideSlug) {
       if (s.advice) {
         const confirmWith = typeof s.confirm_with === "string" ? s.confirm_with.trim() : "";
         return confirmWith ? "Our advice. Confirm with " + confirmWith + "." : "Our advice.";
       }
+      if (!s.verified) return "";
+      // The June 2026 labels come before the plain date (JUNE 2026 LABELS above).
+      const juneLabel = juneCheckLabel(guideSlug, s);
+      if (juneLabel === "advice") {
+        const [year, month] = s.verified.split("-").map(Number);
+        return "Our advice, based on our " + JUNE_LABEL_MONTHS[month - 1] + " " + year + " research.";
+      }
       // Same word as the website ("Checked <date>"), so a family reads one term in both places
       // (Chris, decision card 2026-11-23 "Use 'Checked' in the app").
-      return s.verified ? "Checked " + s.verified : "";
+      if (juneLabel === "not-rechecked") return "Checked " + s.verified + ". " + NOT_RECHECKED_NOTE + ".";
+      return "Checked " + s.verified;
     }
     // RULE (audit issue 76, 2026-12-05; the same rule as milspoliving.com's src/lib/section-sources.ts):
     // a section shows every source the guide database stores for it, its main "source" first, then its
@@ -2328,8 +2525,8 @@
       }
       return sources;
     }
-    function SrcLine({ s }) {
-      const checkLine = sectionCheckLine(s);
+    function SrcLine({ s, guideSlug }) {
+      const checkLine = sectionCheckLine(s, guideSlug);
       const sources = sectionSources(s);
       if (!sources.length && !checkLine) return null;
       return (
@@ -2589,7 +2786,7 @@
        WARNING: a closed part renders no body at all (not a hidden one), so closed content is out of the tab
        order and nothing in it loads before a tap (a part's body can start paid lookups). aria-controls
        therefore points at the panel only while it exists. */
-    function Accordion({ s, open, onToggle, coords }) {
+    function Accordion({ s, guideSlug, open, onToggle, coords }) {
       const buttonId = "sec-btn-" + s.id;
       const panelId = "sec-panel-" + s.id;
       return (
@@ -2601,7 +2798,7 @@
               <span className="acc-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
             </button>
           </h3>
-          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} /><SrcLine s={s} /></div> : null}
+          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} /><SrcLine s={s} guideSlug={guideSlug} /></div> : null}
         </div>
       );
     }
@@ -5888,7 +6085,7 @@
             <GuideDialsUsNumbers.Provider value={dialsUsNumbers(data.states)}>
               {drawnSections.map((s) => (
                 <React.Fragment key={s.id}>
-                  <Accordion s={s} coords={data.coords}
+                  <Accordion s={s} guideSlug={slug} coords={data.coords}
                     open={openId === s.id}
                     onToggle={() => setOpenId(openId === s.id ? null : s.id)} />
                   {housingHelpAt === s.id ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}

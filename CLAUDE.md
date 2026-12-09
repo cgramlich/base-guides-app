@@ -398,6 +398,12 @@ drawn as a `story` section after the decision (`killer`) section. Its figures ar
 database; one that could not be filled reads "[figure missing]" and the section shows a notice.
 A section the website converted to advice (`"advice": true`, `"confirm_with"`, no `verified`) shows
 "Our advice. Confirm with <who>." in place of a date, never as checked (`SrcLine` in `index.html`).
+**The June 2026 labels** (Chris's card "Label them honestly", 2026-11-23; section JUNE 2026 LABELS, app 0.40.1): a
+section on the website's list of June sections no official page can confirm shows the website's words while it keeps the
+listed date: label "advice" reads "Our advice, based on our June 2026 research." in place of the date; label
+"not-rechecked" reads "Checked 2026-06-25. Not yet rechecked against an official page." A newer date ends the label by
+itself. `JUNE_CHECK_LABELS` is a COPY of the website's `data/guide-patches/recheck/unconfirmable.json` (357 sections);
+change both, then run `checks/june-labels.mjs` against the website's checkout (below).
 A section's source line lists its `source`, then its `more_sources` in the stored order, each address once
 (`sectionSources`; the same rule as the website's `src/lib/section-sources.ts`, audit #76, 2026-12-05).
 **The EFMP line** (audit #105, Chief's card "EFMP line", 2026-12-05; section EFMP LINE, `EFMP_LINE`, app 0.37.0):
@@ -476,6 +482,9 @@ no `sections` list.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
+- After a change to JUNE 2026 LABELS or `sectionCheckLine`, run the check against the website's checkout (its path
+  last); it must end "all passed":
+  `node --experimental-strip-types --import <website>/scripts/data/node/register.mjs checks/june-labels.mjs <website>`
 - After a change to the PCS CHECKLIST section or Home's next step, run the check against the website's checkout (its
   path last); it must end "all passed":
   `node --experimental-strip-types --import <website>/scripts/data/node/register.mjs checks/pcs-checklist.mjs <website>`
