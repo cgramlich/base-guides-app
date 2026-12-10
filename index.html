@@ -881,7 +881,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.43.0";
+    const APP_VERSION = "0.43.1";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1777,17 +1777,18 @@
         return null;
       }
     }
-    // The newest pair of consecutive Januaries the table answers: { older, newer } tables, or null.
-    async function fetchBahJanuaryPair(mha, thisYear) {
+    // The newest pair of consecutive Januaries the table answers: { olderYear, newerYear, older, newer }, or null.
+    // Each January is read for the area the guide was in on that January 1 (areaForDay, BAH AREA BY DATE).
+    async function fetchBahJanuaryPair(areas, thisYear) {
       const years = [thisYear + 1, thisYear, thisYear - 1];
-      const tables = await Promise.all(years.map((y) => fetchBahJanuary(mha, y)));
+      const tables = await Promise.all(years.map((y) => fetchBahJanuary(areaForDay(areas, y + "-01-01"), y)));
       for (let i = 0; i < years.length - 1; i++) {
         if (tables[i] && tables[i + 1]) {
-          console.log("[BAH] change for MHA " + mha + ": January " + years[i + 1] + " to January " + years[i]);
+          console.log("[BAH] change: January " + years[i + 1] + " (MHA " + tables[i + 1].mha + ") to January " + years[i] + " (MHA " + tables[i].mha + ")");
           return { olderYear: years[i + 1], newerYear: years[i], older: tables[i + 1], newer: tables[i] };
         }
       }
-      console.log("[BAH] change for MHA " + mha + ": no two consecutive Januaries on file");
+      console.log("[BAH] change for MHA " + areas.current + ": no two consecutive Januaries on file");
       return null;
     }
     // The change between two monthly amounts, or null when either is missing. The percentage is of the older one.
@@ -1801,51 +1802,83 @@
       return (change.dollars > 0 ? "Up $" : "Down $") + Math.abs(change.dollars).toLocaleString() +
         " (" + change.percent.toFixed(1) + "%) from January " + olderYear;
     }
-    /* GUIDES WHOSE AREA MOVES IN 2027: DTMO's 2027 ZIP file puts these installations' ZIPs in a different housing
-       area (MHA) than in 2026, and a guide stores one area for all years. Its January 2027 line would show the OLD
-       area's 2027 rate, which is not the reader's, so no January line is drawn for them (build lane's option B,
-       2026-12-10). Remove this list once the guide data carries an area per year (follow-up in the content lane).
-       ZIP: 2026 area -> 2027 area. */
-    const BAH_AREA_MOVED_IN_2027 = new Set([
-      "139-aw",                          // 64503: ZZ730 -> ZZ680
-      "173-fw",                          // 97603: ZZ790 -> ZZ730
-      "179th-aw",                        // 44903: ZZ690 -> ZZ660
-      "185arw",                          // 51111: ZZ740 -> ZZ710
-      "arnold-afb",                      // 37388: ZZ630 -> ZZ680
-      "dugway-proving-ground",           // 84022: ZZ790 -> ZZ730
-      "mcalester-army-ammunition-plant", // 74501: ZZ670 -> ZZ540
-      "pine-bluff-arsenal",              // 71602: ZZ560 -> ZZ510
-      "red-river-army-depot",            // 75507: ZZ740 -> ZZ690
+    /* ---------------- BAH AREA BY DATE ----------------
+       DTMO re-bands its county cost groups from time to time; for 2027 it moved 25 of our guides' ZIPs to another
+       housing area (MHA). The guide data says so itself (build lane's brief, 2026-12-10): the BAH part's `data.mha`
+       is the area from the change date on, and `data.previous_mha` the area before it. The change date is
+       `data.mha_from` when the data gives one, else BAH_AREA_CHANGE_DATE (DoD's new rates start January 1).
+       RULE: every rate is read for the area the base was in on that rate's day. Today's card uses previous_mha
+       until the change date; a January before the change date uses previous_mha, a January on or after it uses
+       mha. So the change line for a moved base is old area January 2026 against new area January 2027: what
+       that family's allowance actually does. A guide with no previous_mha has one area for every day.
+       ROAD NOT TAKEN: a per-year map (mha_by_year). previous_mha is the content lane's shape; one move per
+       guide is all DTMO's annual files need.
+       WARNING: the card's own fetch has no date (the backend's day, UTC), so in the hours around midnight on
+       December 31 the card can show the neighbouring year's area; its dates line says which period it is. */
+    const BAH_AREA_CHANGE_DATE = "2027-01-01";
+    function bahAreas(data) {
+      const previous = data && typeof data.previous_mha === "string" && data.previous_mha.trim() ? data.previous_mha.trim() : null;
+      const changeDate = data && /^\d{4}-\d{2}-\d{2}$/.test(data.mha_from || "") ? data.mha_from : BAH_AREA_CHANGE_DATE;
+      return { current: data ? data.mha : null, previous: previous && previous !== data.mha ? previous : null, changeDate };
+    }
+    function areaForDay(areas, isoDay) {
+      return areas.previous && isoDay < areas.changeDate ? areas.previous : areas.current;
+    }
+    function todayIso() {
+      const now = new Date();
+      return now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+    }
+    /* WAITING FOR THE AREA DATA (temporary): these 25 guides change area in 2027 (DTMO's 2027 ZIP file, build
+       lane 2026-12-10), but until the content lane's Load data run they carry only their 2026 area and no
+       previous_mha. Their January line would then show the OLD area's 2027 rate, which is not the reader's, so
+       it is not drawn. The list applies ONLY to a guide without previous_mha: once a guide's data carries
+       previous_mha, the data rules and this list does nothing. Delete the list after the Load data run. */
+    const BAH_AREA_MOVE_AWAITING_DATA = new Set([
+      "139-aw", "173-fw", "179th-aw", "185arw", "arnold-afb", "dugway-proving-ground",
+      "mcalester-army-ammunition-plant", "pine-bluff-arsenal", "red-river-army-depot",
+      "blue-grass-army-depot", "camp-bowie", "camp-grayling", "camp-navajo", "camp-ripley", "camp-swift",
+      "coast-guard-cheboygan", "coast-guard-station-chetco-river", "coast-guard-station-grays-harbor",
+      "coast-guard-station-noyo-river", "fort-pickett", "grissom-arb", "hawthorne-army-depot", "iowa-aap",
+      "sierra-army-depot", "radford-aap",
     ]);
-    function BahJanuaryChange({ mha, grade, guideSlug }) {
+    function BahJanuaryChange({ areas, grade, guideSlug }) {
       const [pair, setPair] = useState(null);
-      const areaMoved = BAH_AREA_MOVED_IN_2027.has(guideSlug);
+      const areaUnknown = !areas.previous && BAH_AREA_MOVE_AWAITING_DATA.has(guideSlug);
+      const areasKey = areas.current + "|" + (areas.previous || "") + "|" + areas.changeDate;
       useEffect(() => {
-        if (!mha || areaMoved) {
-          if (areaMoved) console.log("[BAH] change for " + guideSlug + ": area moves in 2027, no January line");
+        if (!areas.current || areaUnknown) {
+          if (areaUnknown) console.log("[BAH] change for " + guideSlug + ": area moves in 2027, guide data has no previous_mha yet, no January line");
           return;
         }
         let live = true;
         setPair(null);
-        fetchBahJanuaryPair(mha, new Date().getFullYear()).then((p) => { if (live) setPair(p); });
+        fetchBahJanuaryPair(areas, new Date().getFullYear()).then((p) => { if (live) setPair(p); });
         return () => { live = false; };
-      }, [mha, areaMoved]);
-      if (areaMoved || !pair || !grade) return null;
+      }, [areasKey, areaUnknown]);
+      if (areaUnknown || !pair || !grade) return null;
       const olderRow = pair.older.rates[grade], newerRow = pair.newer.rates[grade];
       if (!olderRow || !newerRow) return null;
       const lines = [["w", "with dependents"], ["wo", "without dependents"]]
         .map(([key, label]) => ({ key, label, amount: newerRow[key], change: bahChange(olderRow[key], newerRow[key]) }))
         .filter((line) => line.change);
       if (!lines.length) return null;
+      const moved = pair.older.mha !== pair.newer.mha;
       return (
-        <div className="bah-change" data-bah-change={pair.olderYear + "-" + pair.newerYear}>
+        <div className="bah-change" data-bah-change={pair.olderYear + "-" + pair.newerYear} data-bah-area-moved={moved ? "yes" : "no"}>
           <div className="bah-change-h">January {pair.newerYear} rate, {grade}</div>
           {lines.map((line) => (
             <div key={line.key} className="bah-change-line" data-bah-change-line={line.key}>
               <strong>${line.amount.toLocaleString()}</strong> / month {line.label}. {bahChangeWords(line.change, pair.olderYear)}.
             </div>
           ))}
-          <div className="muted tiny">From the official DoD rate tables for MHA {mha}, January {pair.olderYear} and January {pair.newerYear}.</div>
+          {moved ? (
+            <div className="bah-change-line" data-bah-area-note>This base moved to a different housing area in DoD's {pair.newerYear} rates: MHA {pair.newer.mha}, was MHA {pair.older.mha}.</div>
+          ) : null}
+          <div className="muted tiny">
+            {moved
+              ? <>From the official DoD rate tables: MHA {pair.older.mha} for January {pair.olderYear}, MHA {pair.newer.mha} for January {pair.newerYear}.</>
+              : <>From the official DoD rate tables for MHA {pair.newer.mha}, January {pair.olderYear} and January {pair.newerYear}.</>}
+          </div>
         </div>
       );
     }
@@ -1858,14 +1891,17 @@
       const payGrade = usePayGrade();
       const [pickingGrade, setPickingGrade] = useState(false);
       const [gradeNote, setGradeNote] = useState("");
+      const areas = bahAreas(data);
+      // The area in force today (BAH AREA BY DATE): previous_mha until the change date.
+      const todaysArea = areaForDay(areas, todayIso());
       useEffect(() => {
-        if (data.rates || !data.mha) return;
+        if (data.rates || !todaysArea) return;
         let live = true; setState("loading");
-        fetchJSON(apiUrl("/api/bah?mha=" + encodeURIComponent(data.mha) + "&year=" + (data.year || 2026)))
+        fetchJSON(apiUrl("/api/bah?mha=" + encodeURIComponent(todaysArea) + "&year=" + (data.year || 2026)))
           .then((d) => { if (live) { setTable(d); setState("ok"); } })
           .catch(() => { if (live) setState("err"); });
         return () => { live = false; };
-      }, [data.mha, data.year]);
+      }, [todaysArea, data.year]);
       useEffect(() => {
         const gs = table ? Object.keys(table.rates || {}) : [];
         if (gs.length && !gs.includes(grade)) setGrade(gs[0]);
@@ -1898,7 +1934,7 @@
               <div className="pending" data-bah-no-row>This table has no rate for {payGrade.grade}. <a className="srclink" href={calc} target="_blank" rel="noopener noreferrer">Check the official DoD calculator.</a></div>
             )}
             <div className="muted tiny">Tax-free &middot; MHA {table.mha} &middot; <BahPeriodLine table={table} /></div>
-            <BahJanuaryChange mha={table.mha} grade={payGrade.grade} guideSlug={guideSlug} />
+            <BahJanuaryChange areas={areas} grade={payGrade.grade} guideSlug={guideSlug} />
             {pickingGrade ? picker : <button type="button" className="btn-quiet" onClick={() => { setGradeNote(""); setPickingGrade(true); }}>{PAY_GRADE_TEXT.changeGrade}</button>}
             {noteLine}
             <div className="bah-help">"With dependents" is the rate for a service member with a spouse or family; "without" is the single rate. The amount is set by your pay grade and the base's ZIP code, not by how many dependents you have.</div>
