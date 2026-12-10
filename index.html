@@ -881,7 +881,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.43.2";
+    const APP_VERSION = "0.43.3";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1819,8 +1819,26 @@
     function bahAreas(data) {
       const previous = data && typeof data.previous_mha === "string" && data.previous_mha.trim() ? data.previous_mha.trim() : null;
       const changeDate = data && /^\d{4}-\d{2}-\d{2}$/.test(data.mha_from || "") ? data.mha_from : BAH_AREA_CHANGE_DATE;
-      return { current: data ? data.mha : null, previous: previous && previous !== data.mha ? previous : null, changeDate };
+      // The guide's BAH year (data.year): the newest January its area data was written for. A missing or
+      // unreadable year is null, which this section treats as "cannot judge" (draws as before).
+      const yearNumber = data ? Number(data.year) : NaN;
+      const guideYear = Number.isInteger(yearNumber) && yearNumber > 2000 ? yearNumber : null;
+      return { current: data ? data.mha : null, previous: previous && previous !== data.mha ? previous : null, changeDate, guideYear };
     }
+    /* STALE GUIDE COPY (audit cgramlich/milspo-living-audit#128, criterion 2, 2026-12-10): a guide saved on a
+       phone before the 2027 load (bah data.year 2026, one mha, no previous_mha) does not know that DTMO moved
+       its area for 2027. Shown with today's rules it would read the OLD area's 2027 rate: Arnold AFB E-5 with
+       dependents $1,527 instead of $1,599. RULE: a January figure is drawn only when the guide's year is at
+       least that January's year. Today's card is drawn only when the guide's year is not older than today's
+       year (before January 1 a 2026 guide is current and unaffected). Otherwise the reader sees one line
+       saying the saved copy is older, and no figure. A stable-area guide refreshed by #71 (year 2027,
+       Fort Campbell KY106, Altus OK235) compares as before.
+       ROAD NOT TAKEN: refetching the guide before drawing. Offline there is nothing to fetch, and online the
+       guide refreshes on its own; suppressing is the one answer that is right in both. */
+    function guideCoversYear(areas, year) {
+      return areas.guideYear === null || areas.guideYear >= year;
+    }
+    const STALE_GUIDE_TEXT = "This saved copy of the guide is older than this year's housing allowance. Connect to the internet and open the guide again to see the rate.";
     function areaForDay(areas, isoDay) {
       return areas.previous && isoDay < areas.changeDate ? areas.previous : areas.current;
     }
@@ -1839,6 +1857,10 @@
         return () => { live = false; };
       }, [areasKey]);
       if (!pair || !grade) return null;
+      if (!guideCoversYear(areas, pair.newerYear)) {
+        console.log("[BAH] change: guide data is for " + areas.guideYear + ", older than January " + pair.newerYear + "; no January line (STALE GUIDE COPY)");
+        return null;
+      }
       const olderRow = pair.older.rates[grade], newerRow = pair.newer.rates[grade];
       if (!olderRow || !newerRow) return null;
       const lines = [["w", "with dependents"], ["wo", "without dependents"]]
@@ -1876,20 +1898,30 @@
       const [gradeNote, setGradeNote] = useState("");
       const areas = bahAreas(data);
       // The area in force today (BAH AREA BY DATE): previous_mha until the change date.
-      const todaysArea = areaForDay(areas, todayIso());
+      const today = todayIso();
+      const todaysArea = areaForDay(areas, today);
+      // STALE GUIDE COPY: a guide older than today's year cannot say which area is in force today.
+      const staleToday = !data.rates && !guideCoversYear(areas, Number(today.slice(0, 4)));
       useEffect(() => {
         if (data.rates || !todaysArea) return;
+        if (staleToday) {
+          console.log("[BAH] card: guide data is for " + areas.guideYear + ", older than " + today.slice(0, 4) + "; no rate drawn (STALE GUIDE COPY)");
+          return;
+        }
         let live = true; setState("loading");
         fetchJSON(apiUrl("/api/bah?mha=" + encodeURIComponent(todaysArea) + "&year=" + (data.year || 2026)))
           .then((d) => { if (live) { setTable(d); setState("ok"); } })
           .catch(() => { if (live) setState("err"); });
         return () => { live = false; };
-      }, [todaysArea, data.year]);
+      }, [todaysArea, data.year, staleToday]);
       useEffect(() => {
         const gs = table ? Object.keys(table.rates || {}) : [];
         if (gs.length && !gs.includes(grade)) setGrade(gs[0]);
       }, [table]);
       const calc = (table && table.calc_url) || data.calc_url || BAH_FALLBACK_URL;
+      if (staleToday) return (
+        <div className="pending" data-bah-stale-guide>{STALE_GUIDE_TEXT} <a className="srclink" href={calc} target="_blank" rel="noopener noreferrer">Check the official DoD calculator.</a></div>
+      );
       if (state === "loading") return <div className="center" style={{ padding: "18px" }}><div className="spin" /></div>;
       if (state === "err" || !table) return (
         <div className="pending">BAH rates aren't available right now. <a className="srclink" href={calc} target="_blank" rel="noopener noreferrer">Check the official DoD calculator.</a></div>
