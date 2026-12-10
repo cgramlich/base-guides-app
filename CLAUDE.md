@@ -297,7 +297,10 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   without dependents, and the change from the January before ("Down $72 (4.0%) from January 2026"). January against
   January only, both from `/api/bah?date=<year>-01-01` (the backend ignores `year=`); the years come from the data
   (next January or this January, whichever the table answers, against the one before), so a new year's rows need no
-  code change. Nothing is drawn with no grade, a grade either January lacks, or only one January on file. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
+  code change. Nothing is drawn with no grade, a grade either January lacks, or only one January on file.
+  WARNING: a guide holds ONE MHA for all years. Nine installations' ZIPs move to another area in DTMO's 2027 ZIP
+  file (`BAH_AREA_MOVED_IN_2027`, slugs with old and new areas); they get no January line until the guide data
+  carries an area per year (content lane follow-up), then the list goes. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
   never in the account".
 - REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
   the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move

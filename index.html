@@ -1801,16 +1801,36 @@
       return (change.dollars > 0 ? "Up $" : "Down $") + Math.abs(change.dollars).toLocaleString() +
         " (" + change.percent.toFixed(1) + "%) from January " + olderYear;
     }
-    function BahJanuaryChange({ mha, grade }) {
+    /* GUIDES WHOSE AREA MOVES IN 2027: DTMO's 2027 ZIP file puts these installations' ZIPs in a different housing
+       area (MHA) than in 2026, and a guide stores one area for all years. Its January 2027 line would show the OLD
+       area's 2027 rate, which is not the reader's, so no January line is drawn for them (build lane's option B,
+       2026-12-10). Remove this list once the guide data carries an area per year (follow-up in the content lane).
+       ZIP: 2026 area -> 2027 area. */
+    const BAH_AREA_MOVED_IN_2027 = new Set([
+      "139-aw",                          // 64503: ZZ730 -> ZZ680
+      "173-fw",                          // 97603: ZZ790 -> ZZ730
+      "179th-aw",                        // 44903: ZZ690 -> ZZ660
+      "185arw",                          // 51111: ZZ740 -> ZZ710
+      "arnold-afb",                      // 37388: ZZ630 -> ZZ680
+      "dugway-proving-ground",           // 84022: ZZ790 -> ZZ730
+      "mcalester-army-ammunition-plant", // 74501: ZZ670 -> ZZ540
+      "pine-bluff-arsenal",              // 71602: ZZ560 -> ZZ510
+      "red-river-army-depot",            // 75507: ZZ740 -> ZZ690
+    ]);
+    function BahJanuaryChange({ mha, grade, guideSlug }) {
       const [pair, setPair] = useState(null);
+      const areaMoved = BAH_AREA_MOVED_IN_2027.has(guideSlug);
       useEffect(() => {
-        if (!mha) return;
+        if (!mha || areaMoved) {
+          if (areaMoved) console.log("[BAH] change for " + guideSlug + ": area moves in 2027, no January line");
+          return;
+        }
         let live = true;
         setPair(null);
         fetchBahJanuaryPair(mha, new Date().getFullYear()).then((p) => { if (live) setPair(p); });
         return () => { live = false; };
-      }, [mha]);
-      if (!pair || !grade) return null;
+      }, [mha, areaMoved]);
+      if (areaMoved || !pair || !grade) return null;
       const olderRow = pair.older.rates[grade], newerRow = pair.newer.rates[grade];
       if (!olderRow || !newerRow) return null;
       const lines = [["w", "with dependents"], ["wo", "without dependents"]]
@@ -1830,7 +1850,7 @@
       );
     }
 
-    function BAHCalc({ data }) {
+    function BAHCalc({ data, guideSlug }) {
       const [table, setTable] = useState(data.rates ? data : null);
       const [state, setState] = useState(data.rates ? "ok" : (data.mha ? "loading" : "err"));
       const [grade, setGrade] = useState("");
@@ -1878,7 +1898,7 @@
               <div className="pending" data-bah-no-row>This table has no rate for {payGrade.grade}. <a className="srclink" href={calc} target="_blank" rel="noopener noreferrer">Check the official DoD calculator.</a></div>
             )}
             <div className="muted tiny">Tax-free &middot; MHA {table.mha} &middot; <BahPeriodLine table={table} /></div>
-            <BahJanuaryChange mha={table.mha} grade={payGrade.grade} />
+            <BahJanuaryChange mha={table.mha} grade={payGrade.grade} guideSlug={guideSlug} />
             {pickingGrade ? picker : <button type="button" className="btn-quiet" onClick={() => { setGradeNote(""); setPickingGrade(true); }}>{PAY_GRADE_TEXT.changeGrade}</button>}
             {noteLine}
             <div className="bah-help">"With dependents" is the rate for a service member with a spouse or family; "without" is the single rate. The amount is set by your pay grade and the base's ZIP code, not by how many dependents you have.</div>
@@ -2439,14 +2459,14 @@
       );
     }
 
-    function SectionBody({ s, coords }) {
+    function SectionBody({ s, coords, guideSlug }) {
       switch (s.type) {
         case "facts": return <Facts data={s.data} />;
         case "prose": return <Prose data={s.data} />;
         case "killer": return <Killer data={s.data} />;
         case "list": return <ItemList data={s.data} />;
         case "places_live": return <LivePlaces coords={coords} note={s.note} picks={s.picks} />;
-        case "bah": return <BAHCalc data={s.data} />;
+        case "bah": return <BAHCalc data={s.data} guideSlug={guideSlug} />;
         case "realestate": return <RealEstate data={s.data} />;
         case "schools_live": return <SchoolsLive data={s.data} />;
         case "rentbuy": return <RentBuy data={s.data} />;
@@ -2967,7 +2987,7 @@
               <span className="acc-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
             </button>
           </h3>
-          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} /><SrcLine s={s} guideSlug={guideSlug} /></div> : null}
+          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} guideSlug={guideSlug} /><SrcLine s={s} guideSlug={guideSlug} /></div> : null}
         </div>
       );
     }
