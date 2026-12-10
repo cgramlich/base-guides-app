@@ -303,7 +303,10 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   before it); the change date is `data.mha_from`, else `BAH_AREA_CHANGE_DATE` (2027-01-01). Every rate is read for the
   area on its day: today's card uses previous_mha until then; the change line compares old area January 2026 with
   new area January 2027 and says the base moved area. The temporary list of
-  the 25 slugs that hid the line until previous_mha was loaded was deleted in 0.43.2 (the data now rules). ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
+  the 25 slugs that hid the line until previous_mha was loaded was deleted in 0.43.2 (the data now rules).
+  STALE GUIDE COPY (0.43.3; audit cgramlich/milspo-living-audit#128, criterion 2): a guide saved before the
+  2027 load (bah data.year 2026, one mha) draws no January line for a January after its year, and no card rate
+  once today's year is past its year (one line asks the reader to reconnect). Section STALE GUIDE COPY. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
   never in the account".
 - REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
   the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move
