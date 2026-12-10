@@ -298,12 +298,12 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   January only, both from `/api/bah?date=<year>-01-01` (the backend ignores `year=`); the years come from the data
   (next January or this January, whichever the table answers, against the one before), so a new year's rows need no
   code change. Nothing is drawn with no grade, a grade either January lacks, or only one January on file.
-  AREA BY DATE (0.43.1; build lane 2026-12-10; section BAH AREA BY DATE): DTMO's 2027 ZIP file moves 25 guides to
+  AREA BY DATE (0.43.1, list removed 0.43.2; build lane 2026-12-10; section BAH AREA BY DATE): DTMO's 2027 ZIP file moves 25 guides to
   another MHA. Their BAH part carries `data.mha` (the area from the change date) and `data.previous_mha` (the area
   before it); the change date is `data.mha_from`, else `BAH_AREA_CHANGE_DATE` (2027-01-01). Every rate is read for the
   area on its day: today's card uses previous_mha until then; the change line compares old area January 2026 with
-  new area January 2027 and says the base moved area. WARNING: `BAH_AREA_MOVE_AWAITING_DATA` (the 25 slugs) hides the
-  January line for a listed guide that has no previous_mha yet; delete it after the content lane's Load data run. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
+  new area January 2027 and says the base moved area. The temporary list of
+  the 25 slugs that hid the line until previous_mha was loaded was deleted in 0.43.2 (the data now rules). ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
   never in the account".
 - REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
   the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move

@@ -881,7 +881,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.43.1";
+    const APP_VERSION = "0.43.2";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1828,34 +1828,17 @@
       const now = new Date();
       return now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
     }
-    /* WAITING FOR THE AREA DATA (temporary): these 25 guides change area in 2027 (DTMO's 2027 ZIP file, build
-       lane 2026-12-10), but until the content lane's Load data run they carry only their 2026 area and no
-       previous_mha. Their January line would then show the OLD area's 2027 rate, which is not the reader's, so
-       it is not drawn. The list applies ONLY to a guide without previous_mha: once a guide's data carries
-       previous_mha, the data rules and this list does nothing. Delete the list after the Load data run. */
-    const BAH_AREA_MOVE_AWAITING_DATA = new Set([
-      "139-aw", "173-fw", "179th-aw", "185arw", "arnold-afb", "dugway-proving-ground",
-      "mcalester-army-ammunition-plant", "pine-bluff-arsenal", "red-river-army-depot",
-      "blue-grass-army-depot", "camp-bowie", "camp-grayling", "camp-navajo", "camp-ripley", "camp-swift",
-      "coast-guard-cheboygan", "coast-guard-station-chetco-river", "coast-guard-station-grays-harbor",
-      "coast-guard-station-noyo-river", "fort-pickett", "grissom-arb", "hawthorne-army-depot", "iowa-aap",
-      "sierra-army-depot", "radford-aap",
-    ]);
-    function BahJanuaryChange({ areas, grade, guideSlug }) {
+    function BahJanuaryChange({ areas, grade }) {
       const [pair, setPair] = useState(null);
-      const areaUnknown = !areas.previous && BAH_AREA_MOVE_AWAITING_DATA.has(guideSlug);
       const areasKey = areas.current + "|" + (areas.previous || "") + "|" + areas.changeDate;
       useEffect(() => {
-        if (!areas.current || areaUnknown) {
-          if (areaUnknown) console.log("[BAH] change for " + guideSlug + ": area moves in 2027, guide data has no previous_mha yet, no January line");
-          return;
-        }
+        if (!areas.current) return;
         let live = true;
         setPair(null);
         fetchBahJanuaryPair(areas, new Date().getFullYear()).then((p) => { if (live) setPair(p); });
         return () => { live = false; };
-      }, [areasKey, areaUnknown]);
-      if (areaUnknown || !pair || !grade) return null;
+      }, [areasKey]);
+      if (!pair || !grade) return null;
       const olderRow = pair.older.rates[grade], newerRow = pair.newer.rates[grade];
       if (!olderRow || !newerRow) return null;
       const lines = [["w", "with dependents"], ["wo", "without dependents"]]
@@ -1883,7 +1866,7 @@
       );
     }
 
-    function BAHCalc({ data, guideSlug }) {
+    function BAHCalc({ data }) {
       const [table, setTable] = useState(data.rates ? data : null);
       const [state, setState] = useState(data.rates ? "ok" : (data.mha ? "loading" : "err"));
       const [grade, setGrade] = useState("");
@@ -1934,7 +1917,7 @@
               <div className="pending" data-bah-no-row>This table has no rate for {payGrade.grade}. <a className="srclink" href={calc} target="_blank" rel="noopener noreferrer">Check the official DoD calculator.</a></div>
             )}
             <div className="muted tiny">Tax-free &middot; MHA {table.mha} &middot; <BahPeriodLine table={table} /></div>
-            <BahJanuaryChange areas={areas} grade={payGrade.grade} guideSlug={guideSlug} />
+            <BahJanuaryChange areas={areas} grade={payGrade.grade} />
             {pickingGrade ? picker : <button type="button" className="btn-quiet" onClick={() => { setGradeNote(""); setPickingGrade(true); }}>{PAY_GRADE_TEXT.changeGrade}</button>}
             {noteLine}
             <div className="bah-help">"With dependents" is the rate for a service member with a spouse or family; "without" is the single rate. The amount is set by your pay grade and the base's ZIP code, not by how many dependents you have.</div>
@@ -2502,7 +2485,7 @@
         case "killer": return <Killer data={s.data} />;
         case "list": return <ItemList data={s.data} />;
         case "places_live": return <LivePlaces coords={coords} note={s.note} picks={s.picks} />;
-        case "bah": return <BAHCalc data={s.data} guideSlug={guideSlug} />;
+        case "bah": return <BAHCalc data={s.data} />;
         case "realestate": return <RealEstate data={s.data} />;
         case "schools_live": return <SchoolsLive data={s.data} />;
         case "rentbuy": return <RentBuy data={s.data} />;
