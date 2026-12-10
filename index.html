@@ -610,6 +610,9 @@
     .acct-name .pay-grade-sel{flex:0 1 180px; width:auto; min-width:140px;}
     .bah-mine-h{font-size:13.5px; font-weight:500; color:var(--n-ink); margin:0 0 4px;}
     .bah-mine .bah-out{margin:4px 0 6px;}
+    /* BAH CHANGE FROM LAST JANUARY: the newest January rate and its change, under the reader's own rate. */
+    .bah-change{margin:10px 0 4px; padding:8px 10px; border-left:3px solid var(--n-line); font-size:13.5px; line-height:1.5; color:var(--n-ink);}
+    .bah-change-h{font-weight:500; margin-bottom:2px;}
     /* The Appearance row (section LOOK of the app script): a device setting under the account screen. */
     .look{padding:8px 20px 20px; border-top:1px solid var(--n-line); margin-top:8px;}
     .look-l{font-size:13px; color:var(--n-dim); margin:12px 0 8px;}
@@ -878,7 +881,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.42.0";
+    const APP_VERSION = "0.43.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1737,6 +1740,96 @@
         <span data-bah-period>Rate from {day(start)} to {day(end)}{noticeUrl ? <>{" "}&middot; <a className="srclink" href={noticeUrl} target="_blank" rel="noopener noreferrer">Official notice</a></> : null}</span>
       );
     }
+    /* ---------------- BAH CHANGE FROM LAST JANUARY ----------------
+       What it is (Chief's card "BAH 2027", option "App update", 2026-12-10): under the reader's own rate, the
+       newest January rate at this base and the change from the January before, e.g. "Down $72 (4.0%) from
+       January 2026". DoD publishes each year's rates in December, in force from January 1.
+       RULES:
+       - Only the reader's own pay grade. With no grade kept, or a grade either January has no row for, nothing
+         is drawn: never another grade's figure (no E-5 figure to an O-8 reader). The app does not know whether
+         the reader has dependents, so it shows both lines for the grade, as the card above it does.
+       - January against January, both from the backend's official rate table (/api/bah, the period in force on
+         January 1). No figure is typed here or worked out from another; the change is the subtraction of two
+         figures the table sent. A mid-year change (Abilene's temporary rate, 2026) is never the comparison.
+       - The years come from the data, not from the code: the newest of next January and this January that the
+         table answers, against the January a year before it. In December the table gains next year's rows and
+         the line moves on by itself; with only one January on file, nothing is drawn.
+       ROAD NOT TAKEN: comparing against the rate in force today. Today's rate can be a temporary mid-year rate,
+       which would make a year's change look larger or smaller than DoD's January to January figure.
+       WARNING: the backend ignores `year=`; only `date=` picks a period. Each January has its own fixed address,
+       so the service worker's offline copy (dataNetworkFirst in sw.js) stays good. */
+    function bahJanuaryUrl(mha, year) {
+      return apiUrl("/api/bah?mha=" + encodeURIComponent(mha) + "&date=" + year + "-01-01");
+    }
+    // A January table, or null when the table has none. A period that does not start on January 1 of that year
+    // is refused: it would not be the January rate.
+    async function fetchBahJanuary(mha, year) {
+      try {
+        const table = await fetchJSON(bahJanuaryUrl(mha, year));
+        if (!table || table.effective_start !== year + "-01-01" || !table.rates) {
+          console.log("[BAH] January " + year + " for MHA " + mha + ": no period starting January 1");
+          return null;
+        }
+        return table;
+      } catch (err) {
+        // A 404 is the normal answer for a year not loaded yet.
+        console.log("[BAH] January " + year + " for MHA " + mha + ": " + err.message);
+        return null;
+      }
+    }
+    // The newest pair of consecutive Januaries the table answers: { older, newer } tables, or null.
+    async function fetchBahJanuaryPair(mha, thisYear) {
+      const years = [thisYear + 1, thisYear, thisYear - 1];
+      const tables = await Promise.all(years.map((y) => fetchBahJanuary(mha, y)));
+      for (let i = 0; i < years.length - 1; i++) {
+        if (tables[i] && tables[i + 1]) {
+          console.log("[BAH] change for MHA " + mha + ": January " + years[i + 1] + " to January " + years[i]);
+          return { olderYear: years[i + 1], newerYear: years[i], older: tables[i + 1], newer: tables[i] };
+        }
+      }
+      console.log("[BAH] change for MHA " + mha + ": no two consecutive Januaries on file");
+      return null;
+    }
+    // The change between two monthly amounts, or null when either is missing. The percentage is of the older one.
+    function bahChange(olderAmount, newerAmount) {
+      if (!Number.isFinite(olderAmount) || !Number.isFinite(newerAmount) || olderAmount <= 0) return null;
+      const dollars = newerAmount - olderAmount;
+      return { dollars, percent: Math.round((Math.abs(dollars) / olderAmount) * 1000) / 10 };
+    }
+    function bahChangeWords(change, olderYear) {
+      if (change.dollars === 0) return "No change from January " + olderYear;
+      return (change.dollars > 0 ? "Up $" : "Down $") + Math.abs(change.dollars).toLocaleString() +
+        " (" + change.percent.toFixed(1) + "%) from January " + olderYear;
+    }
+    function BahJanuaryChange({ mha, grade }) {
+      const [pair, setPair] = useState(null);
+      useEffect(() => {
+        if (!mha) return;
+        let live = true;
+        setPair(null);
+        fetchBahJanuaryPair(mha, new Date().getFullYear()).then((p) => { if (live) setPair(p); });
+        return () => { live = false; };
+      }, [mha]);
+      if (!pair || !grade) return null;
+      const olderRow = pair.older.rates[grade], newerRow = pair.newer.rates[grade];
+      if (!olderRow || !newerRow) return null;
+      const lines = [["w", "with dependents"], ["wo", "without dependents"]]
+        .map(([key, label]) => ({ key, label, amount: newerRow[key], change: bahChange(olderRow[key], newerRow[key]) }))
+        .filter((line) => line.change);
+      if (!lines.length) return null;
+      return (
+        <div className="bah-change" data-bah-change={pair.olderYear + "-" + pair.newerYear}>
+          <div className="bah-change-h">January {pair.newerYear} rate, {grade}</div>
+          {lines.map((line) => (
+            <div key={line.key} className="bah-change-line" data-bah-change-line={line.key}>
+              <strong>${line.amount.toLocaleString()}</strong> / month {line.label}. {bahChangeWords(line.change, pair.olderYear)}.
+            </div>
+          ))}
+          <div className="muted tiny">From the official DoD rate tables for MHA {mha}, January {pair.olderYear} and January {pair.newerYear}.</div>
+        </div>
+      );
+    }
+
     function BAHCalc({ data }) {
       const [table, setTable] = useState(data.rates ? data : null);
       const [state, setState] = useState(data.rates ? "ok" : (data.mha ? "loading" : "err"));
@@ -1785,6 +1878,7 @@
               <div className="pending" data-bah-no-row>This table has no rate for {payGrade.grade}. <a className="srclink" href={calc} target="_blank" rel="noopener noreferrer">Check the official DoD calculator.</a></div>
             )}
             <div className="muted tiny">Tax-free &middot; MHA {table.mha} &middot; <BahPeriodLine table={table} /></div>
+            <BahJanuaryChange mha={table.mha} grade={payGrade.grade} />
             {pickingGrade ? picker : <button type="button" className="btn-quiet" onClick={() => { setGradeNote(""); setPickingGrade(true); }}>{PAY_GRADE_TEXT.changeGrade}</button>}
             {noteLine}
             <div className="bah-help">"With dependents" is the rate for a service member with a spouse or family; "without" is the single rate. The amount is set by your pay grade and the base's ZIP code, not by how many dependents you have.</div>

@@ -291,7 +291,13 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   `/api/bah` table are shown; a grade the table lacks (O-8 to O-10) says so and links the DoD calculator.
   Since 0.33.8 (audit MSL-FACT-0006; backend 0.5.0, all 24 grades) the card shows the rates in force today (no
   `&date=`: it would break the offline copy) and, for a rate that covers less than the year, shows "Rate from <start> to <end>" with
-  a link to the official notice (`BahPeriodLine`) instead of "CY<year>". ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
+  a link to the official notice (`BahPeriodLine`) instead of "CY<year>".
+  Since 0.43.0 (Chief's card "BAH 2027", option "App update", 2026-12-10; section BAH CHANGE FROM LAST JANUARY,
+  `BahJanuaryChange`) the card under the reader's own rate shows the newest January rate for that grade, with and
+  without dependents, and the change from the January before ("Down $72 (4.0%) from January 2026"). January against
+  January only, both from `/api/bah?date=<year>-01-01` (the backend ignores `year=`); the years come from the data
+  (next January or this January, whichever the table answers, against the one before), so a new year's rows need no
+  code change. Nothing is drawn with no grade, a grade either January lacks, or only one January on file. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
   never in the account".
 - REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
   the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move
