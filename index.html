@@ -775,6 +775,39 @@
     .fs-keep{ margin:-10px 0 4px; }
   </style>
   <script>
+    /* ---------------- MOVING TO app.milspoliving.com: THE RECEIVING END ----------------
+       Chief, card "App address" (2026-12-10): the app's address becomes app.milspoliving.com. A phone's
+       saved data lives per address, so the old address (cgramlich.github.io/base-guides-app) offers a
+       one-tap move that opens the new address with the data in the link's fragment ("#move=..."). This
+       first script reads it before anything else runs, writes each key only where this address has none
+       (never overwrites), and removes the fragment from the address bar at once.
+       PRIVACY: a fragment is never sent to any server (not GitHub, not Vercel, not our backend); it stays in
+       the browser. Only the keys below are carried; sign-in is not (the reader signs in again), nor caches.
+       The log line says how many keys moved, never their values. */
+    (function () {
+      var MOVE_KEYS = ["bg_my_base", "bg_saved", "bg_pay_grade", "bg_pcs", "bg_pcs_list", "bg_pcs_progress", "bg_look_mode"];
+      try {
+        var hash = window.location.hash || "";
+        if (hash.indexOf("#move=") !== 0) return;
+        var encoded = hash.slice(6).replace(/-/g, "+").replace(/_/g, "/");
+        // Strip the fragment first, so a failed read below still leaves a clean address.
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+        var json = decodeURIComponent(escape(window.atob(encoded)));
+        var payload = JSON.parse(json);
+        if (!payload || payload.v !== 1 || typeof payload.data !== "object") { console.warn("[MOVE] unreadable move link; nothing written"); return; }
+        var written = 0, kept = 0;
+        MOVE_KEYS.forEach(function (key) {
+          var value = payload.data[key];
+          if (typeof value !== "string") return;
+          if (localStorage.getItem(key) !== null) { kept += 1; return; }
+          localStorage.setItem(key, value);
+          written += 1;
+        });
+        console.log("[MOVE] received from the old address: " + written + " kept here, " + kept + " already set here and left as they were");
+      } catch (e) { console.warn("[MOVE] could not read the move link: " + (e && e.message)); }
+    })();
+  </script>
+  <script>
     /* The mode before first paint: the device's choice (Appearance row, bg_look_mode) or the phone's
        setting. The same reading as getLookMode/applyLook in the app script, done here so a dark phone
        never sees a white flash before the app script runs. */
@@ -881,7 +914,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.43.3";
+    const APP_VERSION = "0.44.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -7460,6 +7493,38 @@
     }
 
     /* ---------------- App shell ---------------- */
+    /* ---------------- MOVING TO app.milspoliving.com: THE SENDING END ----------------
+       Chief, card "App address" (2026-12-10). Shown only at the old address (cgramlich.github.io): one line
+       and a button that opens the new address with this phone's saved bases, pay grade, PCS plan and
+       checklist in the link's fragment (the receiving end is the first script in this file). The old
+       address keeps working; nothing is forced and nothing is deleted here. "Not now" hides the line until
+       the app is opened again (session storage), so it is never in the way.
+       PRIVACY: the data goes in the fragment, which no server receives; sign-in is not carried. */
+    const OLD_APP_ORIGIN = "https://cgramlich.github.io";
+    const NEW_APP_URL = "https://app.milspoliving.com/";
+    const MOVE_KEYS = ["bg_my_base", "bg_saved", "bg_pay_grade", "bg_pcs", "bg_pcs_list", "bg_pcs_progress", "bg_look_mode"];
+    function moveLink() {
+      const data = {};
+      MOVE_KEYS.forEach((key) => {
+        try { const value = localStorage.getItem(key); if (value !== null) data[key] = value; } catch (e) { /* storage blocked: nothing to carry */ }
+      });
+      const json = JSON.stringify({ v: 1, data });
+      const encoded = btoa(unescape(encodeURIComponent(json))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+      console.log("[MOVE] opening the new address with " + Object.keys(data).length + " saved items");
+      return NEW_APP_URL + (Object.keys(data).length ? "#move=" + encoded : "");
+    }
+    function MoveBanner() {
+      const [hidden, setHidden] = useState(() => { try { return sessionStorage.getItem("bg_move_later") === "1"; } catch (e) { return false; } });
+      if (window.location.origin !== OLD_APP_ORIGIN || hidden) return null;
+      return (
+        <div className="banner" role="status" data-move-banner>
+          <span>Base Guides has a new address: app.milspoliving.com. Your saved bases and plan come with you.</span>
+          <button onClick={() => { window.location.href = moveLink(); }}>Move</button>
+          <button onClick={() => { try { sessionStorage.setItem("bg_move_later", "1"); } catch (e) { /* ignore */ } setHidden(true); }}>Not now</button>
+        </div>
+      );
+    }
+
     function App() {
       const [tab, setTab] = useState("home");
       const [bases, setBases] = useState(null);
@@ -7576,6 +7641,7 @@
             </div>
           </div>
           <UpdateBanner />
+          <MoveBanner />
           {notice ? <div className="banner" role="status"><span>{notice}</span><button onClick={() => setNotice("")}>OK</button></div> : null}
           {body}
           {tab === "account" ? <LookChooser /> : null}

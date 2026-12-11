@@ -556,3 +556,12 @@ RULE: route every brand string/color/asset path through config + standard filena
   `C:\Users\cjgra\Dropbox\My AI\CG Apps\Base Guides\MilHousing-Base-Guide-Schema-v0.1.md`
 - Forever Apps starter spec:
   `C:\Users\cjgra\Dropbox\My AI\CG Apps\Forever Apps\forever-apps-starter-spec.md`
+
+## Address move (0.44.0; Chief, card "App address", 2026-12-10)
+The app moves from cgramlich.github.io/base-guides-app to app.milspoliving.com (the Vercel project
+base-guides-app, production = main). The old address stays live. There, MoveBanner offers "Move": it opens
+the new address with the phone's saved keys (MOVE_KEYS) in the link's fragment; the first script of the
+page at the new address writes each key only where none is set, and strips the fragment at once. Sign-in
+and caches are not carried. Section MOVING TO app.milspoliving.com (sending and receiving ends).
+WARNING: merge only once app.milspoliving.com serves the app, or "Move" leads nowhere.
+
