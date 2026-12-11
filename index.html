@@ -50,6 +50,44 @@
        pinned; sw.js caches this URL as an immutable asset. If it fails to load, accounts are off
        for that visit and nothing else in the app changes. -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.min.js"></script>
+  <!-- VISIT COUNTING (Chief, decision card "App thumbs", 2026-12-11: "Website now, app with that line").
+       Vercel Web Analytics, the website's cookie-free visit statistics, so the app can count taps on
+       "Was this helpful?" (trackEvent in the script below). Privacy: the website's privacy page carries
+       the sentence Chief approved word for word: "The Base Guides app counts visits and taps on "Was
+       this helpful?" the same way: without cookies and without personal details."
+       RULES (the website's src/lib/analytics.ts, the same here):
+       - only on app.milspoliving.com, the Vercel address; the old GitHub address has no counting script;
+       - our own visits are not counted: a browser driven by a program (navigator.webdriver: every check we
+         run) and a device opted out with ?analytics=off (localStorage "msl.analytics-off" = "1", cleared
+         by ?analytics=on), page views AND events alike;
+       - an event carries no personal data: a fixed name, a guide slug and up or down, checked again in
+         trackEvent. -->
+  <script>
+    (function () {
+      var OFF_KEY = "msl.analytics-off";
+      try {
+        var params = new URLSearchParams(location.search);
+        if (params.get("analytics") === "off") localStorage.setItem(OFF_KEY, "1");
+        if (params.get("analytics") === "on") localStorage.removeItem(OFF_KEY);
+      } catch (e) { /* storage blocked: count normally */ }
+      function uncounted() {
+        if (navigator.webdriver) return true;
+        try { return localStorage.getItem(OFF_KEY) === "1"; } catch (e) { return false; }
+      }
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      window.va("beforeSend", function (event) {
+        if (uncounted()) return null;
+        // The ?analytics= switch is never sent with the address.
+        try { var u = new URL(event.url); u.searchParams.delete("analytics"); event.url = u.toString(); } catch (e) {}
+        return event;
+      });
+      if (location.hostname === "app.milspoliving.com") {
+        var s = document.createElement("script");
+        s.defer = true; s.src = "/_vercel/insights/script.js";
+        document.head.appendChild(s);
+      }
+    })();
+  </script>
 
   <style>
     /* ===== THE NEW LOOK (Navy and Gold) =====
@@ -414,6 +452,14 @@
     .abroad-part-link{display:inline-flex; align-items:center; min-height:44px; min-width:44px; font-weight:600; color:var(--n-ink); word-break:break-word;}
     .abroad-part-sources{font-size:13px; color:var(--n-dim);}
     .abroad-part-sources a{word-break:break-word;}
+    /* "Was this helpful?" (THUMBS in the script). Buttons 44px tall, as every tap target. */
+    .thumbs{ margin:18px 0 0; text-align:center; }
+    .thumbs-q{ display:block; font-size:14px; color:var(--n-ink); font-weight:600; margin-bottom:8px; }
+    .thumbs-row{ display:flex; gap:10px; justify-content:center; }
+    .thumbs-btn{ min-height:44px; padding:0 16px; border:1px solid var(--n-line); border-radius:10px; background:transparent; color:var(--n-ink); font-size:15px; font-weight:600; cursor:pointer; }
+    .thumbs-thanks{ font-size:14px; color:var(--n-dim); }
+    .ask-ans .thumbs{ text-align:left; } .ask-ans .thumbs-row{ justify-content:flex-start; }
+    .feedback.feedback-lit{ outline:2px solid rgba(var(--n-accent-rgb),.6); outline-offset:4px; border-radius:6px; }
     .feedback{ margin:22px 0 4px; padding:14px 0; border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); text-align:center; }
     .feedback-q{ display:block; font-size:14px; color:var(--n-dim); margin-bottom:7px; }
     .feedback-link{ display:inline-flex; align-items:center; min-height:44px; color:var(--n-ink); font-weight:500; font-size:14.5px; }
@@ -914,7 +960,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.44.0";
+    const APP_VERSION = "0.45.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3194,6 +3240,51 @@
       return chips.slice(0, 3);
     }
 
+    /* ---------------- THUMBS ("Was this helpful?") ----------------
+       Chief, decision card "Thumbs" (2026-12-11, content session) and "App thumbs" (build session): the
+       website's buttons, the same here. "Was this guide helpful?" just above the feedback block at the end
+       of a guide (a thumbs down also brings that block into view and lights it), and "Was this answer
+       helpful?" under an "Ask about this base" answer (one vote per answer).
+       COUNTING: one event per tap through trackEvent (VISIT COUNTING in the head): guide_rated or
+       guide_answer_rated, with the guide slug and up or down, the website's event names, so the counts sit
+       together in Vercel. Never the question, the answer or anything typed. One tap per guide view / answer. */
+    const RATED_EVENTS = ["guide_rated", "guide_answer_rated"];
+    function trackEvent(name, data) {
+      try {
+        if (RATED_EVENTS.indexOf(name) === -1) return;
+        const slug = data && typeof data.slug === "string" && /^[a-z0-9-]{1,120}$/.test(data.slug) ? data.slug : null;
+        const outcome = data && (data.outcome === "up" || data.outcome === "down") ? data.outcome : null;
+        if (!slug || !outcome) return;
+        console.log("[ANALYTICS]", name, outcome);
+        if (typeof window.va === "function") window.va("event", { name, data: { slug, outcome } });
+      } catch (e) { /* counting must never break the app */ }
+    }
+    function Thumbs({ question, onRate, thanks }) {
+      const [rated, setRated] = useState(null);
+      const rate = (outcome) => { if (rated) return; setRated(outcome); onRate(outcome); };
+      return (
+        <div className="thumbs" role="group" aria-label={question}>
+          <span className="thumbs-q">{question}</span>
+          {rated ? <div className="thumbs-thanks" role="status">{thanks(rated)}</div> : (
+            <div className="thumbs-row">
+              <button type="button" className="thumbs-btn" onClick={() => rate("up")} aria-label={"Yes. " + question}><span aria-hidden="true">👍</span> Yes</button>
+              <button type="button" className="thumbs-btn" onClick={() => rate("down")} aria-label={"No. " + question}><span aria-hidden="true">👎</span> No</button>
+            </div>
+          )}
+        </div>
+      );
+    }
+    /* A thumbs down on a guide brings the feedback block into view and lights it for a few seconds. */
+    function showFeedbackBlock() {
+      const box = document.querySelector(".feedback");
+      if (!box) return;
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+      box.classList.add("feedback-lit");
+      setTimeout(() => box.classList.remove("feedback-lit"), 4000);
+      const link = box.querySelector("a");
+      if (link) link.focus({ preventScroll: true });
+    }
+
     // "Ask about this base" - grounded AI Q&A via the backend.
     // The one sentence the Ask box shows when no answer comes back (public wording, Chief's card
     // 2026-12-03 "Cap words"; reasons in the RULE beside its use in AskBox).
@@ -3263,6 +3354,7 @@
               <div className="ask-chips"><span className="lbl">From this guide:</span>
                 {chips.map((c) => <button key={c.id} className="chip-src" onClick={() => onOpenSection && onOpenSection(c.id)}>{c.title}</button>)}
               </div>) : null; })()}
+            <Thumbs key={a} question="Was this answer helpful?" onRate={(outcome) => trackEvent("guide_answer_rated", { slug, outcome })} thanks={() => "Thanks for telling us."} />
           </div> : null}
           <div className="faint tiny" style={{ marginTop: 6 }}>Answers come only from this guide's verified content.</div>
         </div>
@@ -6380,6 +6472,9 @@
             </GuideDialsUsNumbers.Provider>
             {housingHelpAt === HOUSING_HELP_AT_END ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
           </div>
+          <Thumbs key={slug} question="Was this guide helpful?"
+            onRate={(outcome) => { trackEvent("guide_rated", { slug, outcome }); if (outcome === "down") showFeedbackBlock(); }}
+            thanks={(outcome) => outcome === "down" ? "Thanks. Tell us what is wrong or missing with the link below." : "Thanks for telling us."} />
           <div className="feedback">
             <span className="feedback-q">Stationed here or spot something off?</span>
             <a className="feedback-link" href={"mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Base guide feedback: " + data.name) + "&body=" + encodeURIComponent("Base: " + data.name + "\n\nType (correction / clarification / enhancement):\n\nDetails:\n")} target="_blank" rel="noopener noreferrer">Suggest a correction or improvement</a>

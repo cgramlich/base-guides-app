@@ -125,8 +125,8 @@ shows "Get housing help near <base>" right after its housing allowance part (typ
 decision part; else at the end), with "Free. A member of the MilSpo Living support team contacts you
 within 24 hours." under it. It opens `https://milspoliving.com/go/housing-help/<guide slug>` in a new tab;
 the website sends it to that base's request form, or to /housing-help when its page has no form. Hidden
-abroad and in the territories. Section HOUSING HELP in index.html. NOT built (same card): a link abroad,
-app analytics. Since 0.33.0 (card "Home button", 2026-11-28) the first screen has the same link as a fourth
+abroad and in the territories. Section HOUSING HELP in index.html. NOT built (same card): a link abroad.
+(App analytics was built later: see "Visit counting and thumbs" below.) Since 0.33.0 (card "Home button", 2026-11-28) the first screen has the same link as a fourth
 button under "This base" for a U.S. My base; My base is stored without its state, so the state is read from the
 bases index (no button until the index has loaded).
 Since 0.33.6 (card "Partner pack", 2026-11-28) the PCS checklist shows the same link, 90 days to 1 day before the
@@ -565,3 +565,15 @@ page at the new address writes each key only where none is set, and strips the f
 and caches are not carried. Section MOVING TO app.milspoliving.com (sending and receiving ends).
 WARNING: merge only once app.milspoliving.com serves the app, or "Move" leads nowhere.
 
+**Visit counting and thumbs (Chief, card "App thumbs", 2026-12-11; app 0.45.0):** the app counts visits and
+two taps with Vercel Web Analytics, the same way as the website: no cookies, no personal details. Section VISIT
+COUNTING in index.html loads `/_vercel/insights/script.js` only on app.milspoliving.com (not on GitHub Pages or
+a local copy), drops visits from automated browsers (`navigator.webdriver`) and from a browser opted out with
+`?analytics=off` (localStorage "msl.analytics-off" = "1", the website's switch), and strips that parameter from
+the counted address. Two events only, with the website's names and shapes: `guide_rated {slug, outcome}` under
+"Was this helpful?" above a guide's feedback block, and `guide_answer_rated {slug, outcome}` under an Ask answer
+(slug `^[a-z0-9-]{1,120}$`, outcome up or down). A thumbs down on a guide lights the feedback block and focuses
+its link. RULE: the website's privacy page carries Chief's sentence for this (privacy item 37: "The Base Guides
+app counts visits and taps on "Was this helpful?" the same way: without cookies and without personal details.");
+it went live before this app version. Adding any other event or fact needs Chief's card and new privacy text.
+Web Analytics must be switched on for the Vercel project base-guides-app, or the counts stay empty.
