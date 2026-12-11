@@ -577,3 +577,11 @@ its link. RULE: the website's privacy page carries Chief's sentence for this (pr
 app counts visits and taps on "Was this helpful?" the same way: without cookies and without personal details.");
 it went live before this app version. Adding any other event or fact needs Chief's card and new privacy text.
 Web Analytics must be switched on for the Vercel project base-guides-app, or the counts stay empty.
+
+**Old names (Chief, card "Old names", 2026-12-11; app 0.46.0):** a guide of a renamed base shows one line under
+its title (.basehero-former, data-former-name), from FORMER_NAMES_BY_SLUG (section BASE NAMES), the website's
+formerNameLine word for word: "Called Fort Liberty from 2023 to 2025" for the seven Army posts that went back
+(kind "interim"; "Formerly" alone would be wrong), "Formerly Joint Base Charleston (2010 to 2026)" and the two
+Alaska sectors (kind "formerly"; Sector Juneau has no official date, so no years). The Alaska old names also
+find their guides in BASE SEARCH. Change the website table (src/lib/base-aliases.ts) first, then copy.
+

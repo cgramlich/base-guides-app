@@ -328,6 +328,7 @@
     .basehero h1{font-size:38px; line-height:1.1;}
     .basehero .tag{color:var(--n-dim); font-size:15px; margin-top:7px;}
     .basehero-meta{margin-top:10px; font-size:13.5px; color:var(--n-dim);}
+    .basehero-former{margin-top:6px; font-size:14.5px; color:var(--n-dim);}
     .localtime{margin-top:6px; font-size:13.5px; color:var(--n-dim);}
     .sec-ic{color:var(--n-ink); display:inline-flex; align-items:center; flex:none;}
 
@@ -960,7 +961,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.45.0";
+    const APP_VERSION = "0.46.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -5555,7 +5556,7 @@
 
     /* ---------------- BASE NAMES: the other names a family may type for a base ----------------
        WARNING: this MIRRORS the website's table in milspoliving src/lib/base-aliases.ts (both parts,
-       copied 2026-12-01, keyed by the same slugs, which are also the app's index slugs). The two must
+       copied 2026-12-01, former names updated 2026-12-11 (card "Old names"), keyed by the same slugs, which are also the app's index slugs). The two must
        change together. The full source notes, with the date each page was read, are in that file.
        RULE (independent auditor round 2, Chris 2026-11-24): nine Army posts renamed in 2023 went back to
        their earlier names in 2025 (U.S. Army, June 10, 2025, https://www.army.mil/article/286223, and
@@ -5576,14 +5577,18 @@
        for them (it has no installation page for either), so "Fort Walker" and "Fort Barfoot" find nothing
        here until the website file adds them. Add them there first, then copy. */
     const FORMER_NAMES_BY_SLUG = {
-      "fort-hood": [{ name: "Fort Cavazos", years: "2023 to 2025" }],
-      "fort-bragg": [{ name: "Fort Liberty", years: "2023 to 2025" }],
-      "fort-benning": [{ name: "Fort Moore", years: "2023 to 2025" }],
-      "fort-gordon": [{ name: "Fort Eisenhower", years: "2023 to 2025" }],
-      "fort-lee": [{ name: "Fort Gregg-Adams", years: "2023 to 2025" }],
-      "fort-polk": [{ name: "Fort Johnson", years: "2023 to 2025" }],
-      "fort-rucker": [{ name: "Fort Novosel", years: "2023 to 2025" }],
-      "joint-base-charleston": [{ name: "Joint Base Charleston", years: "2010 to 2026" }],
+      "fort-hood": [{ name: "Fort Cavazos", years: "2023 to 2025", kind: "interim" }],
+      "fort-bragg": [{ name: "Fort Liberty", years: "2023 to 2025", kind: "interim" }],
+      "fort-benning": [{ name: "Fort Moore", years: "2023 to 2025", kind: "interim" }],
+      "fort-gordon": [{ name: "Fort Eisenhower", years: "2023 to 2025", kind: "interim" }],
+      "fort-lee": [{ name: "Fort Gregg-Adams", years: "2023 to 2025", kind: "interim" }],
+      "fort-polk": [{ name: "Fort Johnson", years: "2023 to 2025", kind: "interim" }],
+      "fort-rucker": [{ name: "Fort Novosel", years: "2023 to 2025", kind: "interim" }],
+      "joint-base-charleston": [{ name: "Joint Base Charleston", years: "2010 to 2026", kind: "formerly" }],
+      // The two Coast Guard sectors in Alaska (guide slugs; sources in the website file, read 2026-11-23).
+      // Sector Juneau has no official rename date, so no years.
+      "coast-guard-sector-anchorage": [{ name: "Coast Guard Sector Anchorage", years: "until 2024", kind: "formerly" }],
+      "coast-guard-sector-juneau": [{ name: "Coast Guard Sector Juneau", kind: "formerly" }],
     };
     const MILITARY_INSTALLATIONS_PAGE = "https://installations.militaryonesource.mil/in-depth-overview";
     const SHORT_NAMES_BY_SLUG = {
@@ -5612,6 +5617,16 @@
     function alsoKnownAs(slug) {
       const former = FORMER_NAMES_BY_SLUG[slug] || [];
       return former.length ? "also known as " + former.map((f) => f.name).join(", ") : "";
+    }
+    /* The line under a guide's title (Chief, decision card "Old names", 2026-12-11: "Line under title"),
+       the website's formerNameLine word for word. "interim": a name used for a while and dropped again
+       (the 2023 Army names; "Formerly" alone would be wrong, Fort Bragg is both the old and current name).
+       "formerly": gone for good. No years when no source dates the rename. */
+    function formerNameLine(slug) {
+      return (FORMER_NAMES_BY_SLUG[slug] || []).map((f) => {
+        if (f.kind === "interim") return f.years ? "Called " + f.name + " from " + f.years : "Once called " + f.name;
+        return f.years ? "Formerly " + f.name + " (" + f.years + ")" : "Formerly " + f.name;
+      }).join(". ");
     }
 
     /* ---------------- BASE SEARCH: one rule for every box that finds a base by typing ----------------
@@ -6450,6 +6465,7 @@
                 </button>
               </div>
             </div>
+            {formerNameLine(slug) ? <div className="basehero-former" data-former-name>{formerNameLine(slug)}</div> : null}
             {guideText.tagline ? <div className="tag">{guideText.tagline}</div> : null}
             <div className="basehero-meta">{[data.branch, (data.states || []).join(" / ")].filter(Boolean).join("  ·  ")}</div>
             <LocalTime tz={data.tz} />
