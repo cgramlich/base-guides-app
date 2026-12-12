@@ -13,7 +13,7 @@
    - it deletes only caches Base Guides made (CACHE OWNERSHIP, below).
    VERSION is kept in lockstep with APP_VERSION in index.html.
 */
-const VERSION = "0.47.0";                     // keep in lockstep with APP_VERSION
+const VERSION = "0.48.0";                     // keep in lockstep with APP_VERSION
 const SHELL_CACHE = "bg-shell-" + VERSION;
 const ASSET_CACHE = "bg-assets-" + VERSION;
 const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so it
@@ -71,6 +71,10 @@ const PCS_CHECKLIST_PATH = "/pcs-checklist/data";
    the browser keeps the answer up to the hour the website allows, and the app keeps no copy, because jobs close.
    A copy here would show closed jobs offline as if they were open. */
 const SPOUSE_WORK_PATH_PREFIX = "/data/spouse-work/";
+/* HOME AFFORDABILITY: the same for the home affordability kit (index.html, section HOME AFFORDABILITY SCREEN; Chief, card
+   "App tool", 2026-12-12). The app keeps no copy, on purpose: the kit holds the day's mortgage rates and the BAH table,
+   and a copy here would show yesterday's price as today's. With no connection the screen says it needs one. */
+const HOME_AFFORD_PATH_PREFIX = "/home-affordability/data/";
 
 const CRITICAL_ASSETS = [
   "https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js",
@@ -218,6 +222,7 @@ self.addEventListener("fetch", (event) => {
   // THE PCS CHECKLIST (above): left to the network, before any rule that caches.
   if (url.hostname === PCS_CHECKLIST_HOST && url.pathname === PCS_CHECKLIST_PATH) return;
   if (url.hostname === PCS_CHECKLIST_HOST && url.pathname.indexOf(SPOUSE_WORK_PATH_PREFIX) === 0) return;
+  if (url.hostname === PCS_CHECKLIST_HOST && url.pathname.indexOf(HOME_AFFORD_PATH_PREFIX) === 0) return;
 
   // The app document is the folder the app is served from, or its index.html.
   // WARNING: that folder is "/base-guides-app/" on GitHub Pages, not "/". Through 0.27 this line

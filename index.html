@@ -590,8 +590,60 @@
     .housing-help{ margin:10px 0 14px; }
     .housing-help-link{ display:inline-flex; align-items:center; min-height:44px; margin-top:0; text-decoration:none; }
     .housing-help-note{ margin-top:6px; }
-    /* The home affordability link (card "App", 2026-12-11): a plain link under the housing help note, 44 px tall to tap. */
-    .housing-afford-link{ display:inline-flex; align-items:center; min-height:44px; margin-top:4px; }
+    /* The way into the home affordability screen: a button that reads as a link under the housing help note, 44 px tall to tap. */
+    .housing-afford-link{ display:inline-flex; align-items:center; min-height:44px; margin-top:4px; padding:0; color:var(--n-ink);
+      text-decoration:underline; text-align:left; font-size:14.5px; }
+    /* ---- HOME AFFORDABILITY SCREEN (section of the same name in the script) ----
+       Phone first: one column; fields side by side only where two still fit at 360 px (.afford-grid). Every choice is a
+       44px button (TAP TARGETS); a link inside a sentence (a source) is not covered, as elsewhere. */
+    .afford-h{ font-size:30px; margin-bottom:4px; }
+    .afford-lede{ margin:0 0 14px; font-size:13.5px; color:var(--n-dim); }
+    .afford-step{ padding:16px 0 18px; border-top:1px solid var(--n-line); }
+    .afford-step-h{ font-size:22px; margin:0 0 10px; display:flex; align-items:baseline; gap:10px; }
+    .afford-step-h span{ font-family:'Outfit',sans-serif; font-size:12.5px; color:var(--n-dim); }
+    .afford-field{ margin:10px 0 0; min-width:0; }
+    .afford-money{ display:flex; align-items:center; gap:6px; color:var(--n-dim); }
+    .afford-money .fld{ min-width:0; }
+    .afford-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:0 16px; }
+    .afford-hint{ margin-top:4px; font-size:12.5px; line-height:1.5; color:var(--n-dim); }
+    .afford-hint p{ margin:4px 0 0; }
+    .afford-note{ margin:8px 0 0; font-size:13px; line-height:1.5; color:var(--n-dim); overflow-wrap:anywhere; }
+    .afford-note-inline{ font-size:13px; color:var(--n-dim); }
+    .afford-strong{ margin:8px 0 0; font-size:13.5px; font-weight:600; color:var(--n-ink); }
+    .afford-inline-btn{ min-height:44px; padding:0; color:var(--n-ink); text-decoration:underline; font-size:13px; text-align:left; }
+    .afford-choice{ margin:12px 0 0; }
+    .afford-choice .chips{ margin-top:4px; }
+    .afford-options{ display:flex; flex-direction:column; gap:8px; margin-top:4px; }
+    .afford-option{ display:block; width:100%; text-align:left; padding:10px 12px; border:1px solid var(--n-ink); color:var(--n-ink); background:transparent; }
+    .afford-option.on{ background:var(--n-solid); color:var(--n-onsolid); }
+    .afford-option-label{ display:block; font-weight:500; font-size:14.5px; }
+    .afford-option-hint{ display:block; margin-top:2px; font-size:12.5px; line-height:1.45; opacity:0.85; }
+    .afford-check{ color:var(--n-ink); }
+    .afford-co{ margin-top:14px; padding-left:12px; border-left:2px solid var(--n-ink); }
+    .afford-co-body{ padding-bottom:4px; }
+    .afford-peek{ position:sticky; top:calc(52px + env(safe-area-inset-top)); z-index:5; display:flex; width:100%; justify-content:space-between; gap:10px;
+      padding:8px 12px; margin:0 0 10px; background:var(--n-bg); border:1px solid var(--n-ink); color:var(--n-ink); font-size:13.5px; text-align:left; }
+    .afford-result{ margin:6px 0 0; padding:16px 14px; border:1px solid var(--n-ink); scroll-margin-top:110px; }
+    .afford-max{ font-family:var(--serif); font-size:44px; line-height:1.05; color:var(--text); margin:4px 0 2px; }
+    .afford-missing{ margin:12px 0 0; padding:0 0 0 10px; border-left:4px solid var(--n-ink); list-style:none; font-size:13.5px; font-weight:600; color:var(--n-ink); }
+    .afford-missing li{ margin:4px 0; }
+    .afford-try{ margin-top:16px; }
+    .afford-range{ width:100%; accent-color:var(--n-ink); }
+    .afford-lines{ display:grid; grid-template-columns:1fr auto; gap:4px 12px; margin:12px 0 0; font-size:14px; }
+    .afford-lines dt{ color:var(--n-dim); }
+    .afford-lines dd{ margin:0; text-align:right; color:var(--text); }
+    .afford-lines .afford-total{ font-weight:600; color:var(--text); border-top:1px solid var(--n-line); padding-top:4px; }
+    .afford-dti{ margin-top:14px; font-size:14px; }
+    .afford-bar{ height:10px; border:1px solid var(--n-ink); margin-top:4px; }
+    .afford-bar div{ height:100%; background:var(--n-solid); }
+    .afford-bar div.over{ background:var(--n-dim); }
+    .afford-foot{ margin-top:14px; }
+    .afford-website{ text-decoration:none; }
+    .afford-fallback p{ margin:0 0 8px; }
+    .afford-sources{ margin-top:14px; font-size:13px; color:var(--n-dim); }
+    .afford-sources summary{ min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--n-ink); cursor:pointer; }
+    .afford-sources ul{ margin:0; padding-left:18px; }
+    .afford-sources li{ margin:4px 0; line-height:1.45; overflow-wrap:anywhere; }
     .saved-explained{ margin:14px 0 0; }
     .center .saved-explained, .center + .saved-explained{ text-align:center; }
     /* The map's tiles are light in both modes; the attribution keeps the kit's fixed colours so it
@@ -963,7 +1015,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.47.0";
+    const APP_VERSION = "0.48.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -991,6 +1043,11 @@
     const SPOUSE_WORK_URL = WEBSITE_URL + "/data/spouse-work/";
     const SPOUSE_WORK_FORMAT = 2;
     const SPOUSE_WORK_FORMAT_US_ONLY = 1;
+    // THE HOME AFFORDABILITY KIT is the website's too (section HOME AFFORDABILITY SCREEN; Chief, card "App tool",
+    // 2026-12-12: "App screen, site data"): one base's figures, rules and sources, by guide slug. The format follows the
+    // checklist's rule (the website's HOME_AFFORD_FOR_APP_FORMAT). The same WARNING: only this app's origin may read it.
+    const HOME_AFFORD_URL = WEBSITE_URL + "/home-affordability/data/";
+    const HOME_AFFORD_FORMAT = 1;
 
     // WHAT EACH LIVE LOOKUP COSTS, and so whether a screen may load it by itself.
     // RULE (Chris, decision card 2026-11-25, paid lookups: "Free data first, then a cap"): a
@@ -3448,6 +3505,12 @@
        serves both, so the saved bases a reader sees there are the same rows as here.
        ROAD NOT TAKEN: rebuilding every website tool in the app. Rejected because each copy doubles the
        work and the ways to be wrong, and these three are used at a desk while choosing, not on PCS day.
+       THE ONE EXCEPTION (Chief, decision card "App tool", 2026-12-12: "App screen, site data"): the home
+       affordability tool is a screen in the app (section HOME AFFORDABILITY SCREEN). It is not a copy of the
+       website's figures: every figure still comes from the website, read per base when the screen opens; only
+       the arithmetic runs on the phone, and the website's own examples prove that copy before a price is shown.
+       It replaces card "App" (2026-12-11, "Link to the website") for that tool alone. Roads not taken on the
+       same card: a framed copy of the web page; a full copy of the tables in the app.
        WEBSITE_COMPARE_PARAM and WEBSITE_COMPARE_MAX mirror the website's compare page
        (milspoliving src/lib/compare-model.ts: COMPARE_PARAM = 'bases', MAX_COMPARED = 3).
        WEBSITE_URL itself is in CONFIG: the PCS checklist's address is built from it there. */
@@ -3508,22 +3571,23 @@
       const housing = sections.find((s) => s.type === "bah") || sections.find((s) => s.type === "killer");
       return housing ? housing.id : null;
     }
-    /* HOME AFFORDABILITY (Chief, decision card "App", 2026-12-11: "Link to the website"): the app links to
-       the website's tool instead of rebuilding it (WEBSITE TOOLS rule above). The link opens the website's
-       /go/home-affordability/<guide slug>, which picks that base's page in the tool when the page shows a
-       U.S. housing allowance (the website alone knows a guide's page slug). Shown with the housing help
-       link, so on the same U.S. guides. WORDS: the website's own link text; no lender, never "match" or
-       "refer". WARNING: the website route must be live before this ships (an app merge is live at once). */
+    /* HOME AFFORDABILITY (Chief, decision card "App tool", 2026-12-12: "App screen, site data"): under the
+       housing help link, so on the same U.S. guides, "See how much house you can afford near <base>" opens
+       the app's own screen for that guide (section HOME AFFORDABILITY SCREEN; `onOpenAfford`). It replaced the
+       link of card "App" (2026-12-11), which opened the website's tool in the browser.
+       The website's /go/home-affordability/<guide slug> is still the way to the website tool when the screen
+       has no kit to read the website's own address from (it picks that base's page in the tool; the website
+       alone knows a guide's page slug). WORDS: the website's own link text; no lender, never "match" or "refer". */
     const HOME_AFFORD_GO_PATH = "/go/home-affordability/";
     function homeAffordUrl(slug) {
       return WEBSITE_URL + HOME_AFFORD_GO_PATH + encodeURIComponent(slug);
     }
-    function HousingHelpLink({ slug, baseName }) {
+    function HousingHelpLink({ slug, baseName, onOpenAfford }) {
       return (
         <div className="housing-help">
           <a className="btn-plain housing-help-link" href={housingHelpUrl(slug)} target="_blank" rel="noopener noreferrer">{HOUSING_HELP_TEXT.link(baseName)}</a>
           <div className="faint tiny housing-help-note">{HOUSING_HELP_TEXT.promise}</div>
-          <a className="housing-afford-link" href={homeAffordUrl(slug)} target="_blank" rel="noopener noreferrer" data-home-afford-link>See how much house you can afford near {baseName}</a>
+          <button type="button" className="housing-afford-link" id={"home-afford-open-" + slug} onClick={() => onOpenAfford(slug, baseName)} data-home-afford-link>See how much house you can afford near {baseName}</button>
         </div>
       );
     }
@@ -6411,8 +6475,16 @@
       const [openId, setOpenId] = useState(null);
       const [story, setStory] = useState(null);
       const [websiteParts, setWebsiteParts] = useState(null);   // { part, germanyPart } from the spouse work route
+      // The home affordability screen (HOME AFFORDABILITY SCREEN) drawn in place of the guide, so Back returns to the
+      // guide as it was (its open part and its fetched data) without a second fetch.
+      const [affordOpen, setAffordOpen] = useState(false);
+      const closeAfford = useCallback(() => {
+        setAffordOpen(false);
+        setTimeout(() => { const el = document.getElementById("home-afford-open-" + slug); if (el && el.scrollIntoView) el.scrollIntoView({ block: "center" }); }, 50);
+      }, [slug]);
       useEffect(() => {
         let live = true;
+        setAffordOpen(false);
         setData(null); setLoadFailure(null); setFromPhone(null); setStory(null); setWebsiteParts(null);
         fetchGuide(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
           .then(({ data: d, fromPhone: phone, savedAt }) => {
@@ -6456,8 +6528,10 @@
 
       if (loadFailure) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><GuideNotLoaded notSavedYet={loadFailure.notSavedYet} onTryAgain={tryAgain} /></div>;
       if (!data) return <div className="content"><BackToList onBack={onBack} label={backLabel} /><div className="center"><div className="spin" /></div></div>;
+      if (affordOpen) return <HomeAffordScreen slug={slug} baseName={data.name} onBack={closeAfford} backLabel={data.name} />;
       // Where "Get housing help near <base>" stands (HOUSING HELP): only on a guide in the 50 states or DC.
       const housingHelpAt = showsHousingHelp(data) ? (housingHelpAfterSectionId(data.sections || []) || HOUSING_HELP_AT_END) : null;
+      const openAfford = () => setAffordOpen(true);
 
       return (
         <div className="content">
@@ -6495,11 +6569,11 @@
                   <Accordion s={s} guideSlug={slug} coords={data.coords}
                     open={openId === s.id}
                     onToggle={() => setOpenId(openId === s.id ? null : s.id)} />
-                  {housingHelpAt === s.id ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
+                  {housingHelpAt === s.id ? <HousingHelpLink slug={slug} baseName={data.name} onOpenAfford={openAfford} /> : null}
                 </React.Fragment>
               ))}
             </GuideDialsUsNumbers.Provider>
-            {housingHelpAt === HOUSING_HELP_AT_END ? <HousingHelpLink slug={slug} baseName={data.name} /> : null}
+            {housingHelpAt === HOUSING_HELP_AT_END ? <HousingHelpLink slug={slug} baseName={data.name} onOpenAfford={openAfford} /> : null}
           </div>
           <Thumbs key={slug} question="Was this guide helpful?"
             onRate={(outcome) => { trackEvent("guide_rated", { slug, outcome }); if (outcome === "down") showFeedbackBlock(); }}
@@ -6820,6 +6894,994 @@
       );
     }
 
+    /* ---------------- HOME AFFORDABILITY SCREEN (the website's tool, figures from the website, arithmetic here) ----------------
+       THE DECISION (Chief, decision card "App tool", 2026-12-12: "App screen, site data"): the home affordability tool is
+       a real screen in the app. The website stays the one source of every figure; the app does the arithmetic on the
+       phone. It replaces, for this one tool, card "App" (2026-12-11, "Link to the website"), and it is the one exception
+       to WEBSITE TOOLS. ROADS NOT TAKEN (the same card): a framed copy of the web page (it feels like a web page and
+       needs the website to allow framing); a full copy of the tables in the app (every rule and every January 1 change
+       made twice, with nobody to notice a copy gone stale).
+       THE KIT: GET HOME_AFFORD_URL + <guide slug> answers one base's figures, rules and sources (the website's
+       src/lib/home-afford-for-app.ts, type HomeAffordKit): its BAH by grade, the pay and BAS tables, the day's average
+       rates, the property tax and insurance estimates, the lending rules and the sentences to print, each with its
+       source and the day it was read. A 404 means the base has no page with these figures: the website link only. A
+       kit of another format than HOME_AFFORD_FORMAT is refused whole (the PCS checklist's rule): the website raises the
+       format when a field the app reads changes, and reading a new shape as the old one could show a wrong price.
+       THE PARITY RULE (the point of the design): the arithmetic below is a COPY of the website's
+       src/lib/home-afford-math.ts, which stays the authority. The kit carries `examples`: this base's own figures run
+       through the WEBSITE's math, with its answers. Before any figure is drawn, every example runs through this copy
+       (homeAffordParity). If any top price or payment differs by more than HOME_AFFORD_PARITY_DOLLARS, the screen draws
+       no figure, logs "[AFFORD] parity failed" and offers only the website tool. A copy that drifts can never show a
+       family a price the website would not. Change the website file first, then this copy, then run
+       checks/home-afford.mjs.
+       PRIVACY (Chief approved the sentence word for word, 2026-12-12; it is the website's): "The numbers you type stay
+       in your browser. We do not send or keep them." So the ONE request here is the GET of the kit, which carries the
+       guide slug and nothing the reader typed, no cookie (credentials "omit"). The typed numbers live in this screen's
+       state only: no storage, no log, no analytics event (checks/home-afford.mjs holds this section to that). The
+       saved pay grade is READ to fill in the grade; a grade picked here is not saved.
+       NO COPY ON THE PHONE, on purpose: the rates change every day and the BAH table every January 1, so an old kit
+       would show a stale price as if it were today's. The screen needs a connection and says so; sw.js leaves the route
+       to the network (HOME AFFORDABILITY in sw.js).
+       V1 LEAVES TO THE WEBSITE: VA residual income, cash to close and the state's taxes at closing, the credit score
+       choice (FHA figures here assume 580 or more) and the typical home value beside the price. The screen says so in
+       one sentence and links the full tool.
+       WORDING: an estimate, not a loan offer or approval. No lender is named; never "match" or "refer". Every sentence
+       with a fact is the website's, from the kit with its source, or built from a kit figure. */
+
+    const AFFORD_LOG = "[AFFORD]";
+    // RULE (the parity rule above): a copy that misses the website's answer by more than this shows no figure.
+    const HOME_AFFORD_PARITY_DOLLARS = 1;
+    const HOME_AFFORD_TIMEOUT_MS = 15000;
+
+    // ---- HOME AFFORDABILITY: the arithmetic, a line-for-line COPY of the website's src/lib/home-afford-math.ts ----
+    // Its RULES, kept with the copy (the website file is the authority):
+    //   - Every limit, fee and rate comes in from the caller (the reader, or a sourced rule in the kit, or the day's
+    //     rate). These functions hold no policy figure. A limit the caller does not have (null) is skipped, never guessed.
+    //   - Debt-to-income is total monthly debts (the new housing payment plus the reader's other debts) divided by gross
+    //     monthly income, the way a lender checks ability to repay.
+    //   - The VA funding fee depends on the down payment as a share of the price, so the highest price is solved once
+    //     for each fee tier and only an answer inside its own tier is kept.
+    //   - Money is rounded only for display, never inside the solve.
+    //   - TAXES AND INSURANCE ARE INSIDE THE SOLVE (audit cgramlich/milspo-living-audit#132, 1a, 2026-12-12): property
+    //     tax and an estimated insurance figure are each a yearly percent of the price, so both grow with the price the
+    //     solve is looking for. A flat monthly insurance quote the reader types is a fixed cost instead.
+    // WARNING: the website writes `??`; this copy writes the same test out, as the rest of this file does.
+
+    /** Monthly principal and interest per dollar borrowed (the standard amortizing payment factor). */
+    function affordPaymentFactor(ratePercent, termYears) {
+      const months = Math.round(termYears * 12);
+      if (months <= 0) return 0;
+      const monthlyRate = ratePercent / 100 / 12;
+      if (monthlyRate === 0) return 1 / months;
+      return monthlyRate / (1 - Math.pow(1 + monthlyRate, -months));
+    }
+
+    /** The VA funding fee share for a down payment share; 0 when there are no tiers. */
+    function affordFeeShareFor(tiers, downShare) {
+      for (const tier of [...tiers].sort((a, b) => b.minDownShare - a.minDownShare)) {
+        if (downShare >= tier.minDownShare) return tier.feeShare;
+      }
+      return 0;
+    }
+
+    function affordFinite(value) {
+      return Number.isFinite(value) ? value : 0;
+    }
+
+    /** The annual mortgage insurance percent for a base loan and down payment share. */
+    function affordMiPercentFor(inputs, baseLoan, downShare) {
+      const tiers = inputs.miTiers || [];
+      if (tiers.length === 0) return Math.max(0, Number.isFinite(inputs.mortgageInsurancePercent) ? inputs.mortgageInsurancePercent : 0);
+      const fits = tiers
+        .filter((tier) => (tier.maxBaseLoan === null || baseLoan <= tier.maxBaseLoan) && (tier.minBaseLoanAbove === null || baseLoan > tier.minBaseLoanAbove))
+        .sort((a, b) => b.minDownShare - a.minDownShare);
+      for (const tier of fits) if (downShare >= tier.minDownShare) return tier.annualPercent;
+      return 0;
+    }
+
+    /** The monthly cost of one price, with the debt-to-income ratios. */
+    function affordMonthlyFor(price, inputs) {
+      const safePrice = Math.max(0, affordFinite(price));
+      const down = Math.min(Math.max(0, affordFinite(inputs.downPayment)), safePrice);
+      const baseLoan = safePrice - down;
+      const downShare = safePrice > 0 ? down / safePrice : 0;
+      const fundingFeeShare = inputs.loanType === "va" ? affordFeeShareFor(inputs.fundingFeeTiers, downShare) : 0;
+      const fundingFee = baseLoan * fundingFeeShare;
+      const financedFee = inputs.financeFundingFee ? fundingFee : 0;
+      const totalLoan = baseLoan + financedFee + baseLoan * Math.max(0, affordFinite(inputs.upfrontFinancedShare));
+
+      const principalAndInterest = totalLoan * affordPaymentFactor(inputs.ratePercent, inputs.termYears);
+      const propertyTax = (safePrice * Math.max(0, affordFinite(inputs.propertyTaxPercent))) / 100 / 12;
+      const insurancePercent = inputs.insurancePercent === undefined || inputs.insurancePercent === null ? 0 : inputs.insurancePercent;
+      const insurance = Math.max(0, affordFinite(inputs.insuranceMonthly)) + (safePrice * Math.max(0, affordFinite(insurancePercent))) / 100 / 12;
+      const hoa = Math.max(0, affordFinite(inputs.hoaMonthly));
+      const miPercent = affordMiPercentFor(inputs, baseLoan, downShare);
+      const mortgageInsurance = (baseLoan * miPercent) / 100 / 12;
+      const housingPayment = principalAndInterest + propertyTax + insurance + hoa + mortgageInsurance;
+
+      const income = Math.max(0, affordFinite(inputs.monthlyIncome));
+      const debts = Math.max(0, affordFinite(inputs.monthlyDebts));
+      return {
+        price: safePrice,
+        baseLoan,
+        totalLoan,
+        fundingFeeShare,
+        fundingFee,
+        miPercent,
+        principalAndInterest,
+        propertyTax,
+        insurance,
+        hoa,
+        mortgageInsurance,
+        housingPayment,
+        debtToIncome: income > 0 ? (housingPayment + debts) / income : null,
+        housingToIncome: income > 0 ? housingPayment / income : null,
+      };
+    }
+
+    /** The highest price whose housing payment keeps debt-to-income at or under maxDebtToIncome (a share), and, when
+        given, housing-to-income at or under maxHousingToIncome. 0 when no price fits.
+        HOW: for a fixed fee share the payment is a straight line in the price, payment(p) = slope * p + intercept, so
+        the limit gives p directly. The VA fee share depends on the down payment share, so each tier is solved and kept
+        only if the answer's own down payment share falls in that tier. */
+    function affordMaxPriceFor(inputs, maxDebtToIncome, maxHousingToIncome) {
+      const housingLimit = maxHousingToIncome === undefined ? null : maxHousingToIncome;
+      const income = Math.max(0, affordFinite(inputs.monthlyIncome));
+      const debts = Math.max(0, affordFinite(inputs.monthlyDebts));
+      if (income <= 0) return 0;
+
+      let allowedPayment = maxDebtToIncome * income - debts;
+      if (housingLimit !== null) allowedPayment = Math.min(allowedPayment, housingLimit * income);
+      const fixed = Math.max(0, affordFinite(inputs.insuranceMonthly)) + Math.max(0, affordFinite(inputs.hoaMonthly));
+      if (allowedPayment <= fixed) return 0;
+
+      const down = Math.max(0, affordFinite(inputs.downPayment));
+      const factor = affordPaymentFactor(inputs.ratePercent, inputs.termYears);
+      const insurancePercent = inputs.insurancePercent === undefined || inputs.insurancePercent === null ? 0 : inputs.insurancePercent;
+      // Per dollar of PRICE each month: property tax plus estimated insurance (both a yearly % of the price).
+      const pricePerDollar = (Math.max(0, affordFinite(inputs.propertyTaxPercent)) + Math.max(0, affordFinite(insurancePercent))) / 100 / 12;
+      const upfront = Math.max(0, affordFinite(inputs.upfrontFinancedShare));
+
+      // Candidates: every VA fee share (or 0) times every mortgage insurance percent (or the flat one).
+      const miTiers = inputs.miTiers || [];
+      const feeShares = inputs.loanType === "va" && inputs.fundingFeeTiers.length > 0 ? inputs.fundingFeeTiers.map((tier) => tier.feeShare) : [0];
+      const miPercents = miTiers.length > 0 ? miTiers.map((tier) => tier.annualPercent) : [Math.max(0, affordFinite(inputs.mortgageInsurancePercent))];
+
+      let best = 0;
+      for (const feeShare of new Set(feeShares)) {
+        for (const miPercent of new Set(miPercents)) {
+          const financed = inputs.loanType === "va" && inputs.financeFundingFee ? feeShare : 0;
+          // Per dollar of base loan: principal and interest on the grown loan, plus mortgage insurance.
+          const perLoanDollar = factor * (1 + financed + upfront) + miPercent / 100 / 12;
+          const slope = perLoanDollar + pricePerDollar;
+          if (slope <= 0) continue;
+          // payment(p) = perLoanDollar * (p - down) + pricePerDollar * p + fixed  =>  solve for p.
+          const price = (allowedPayment - fixed + perLoanDollar * down) / slope;
+          if (!(price > down)) {
+            // The down payment alone covers the price: the payment is taxes, insurance and fixed costs only.
+            const cashOnly = pricePerDollar > 0 ? (allowedPayment - fixed) / pricePerDollar : Number.POSITIVE_INFINITY;
+            if (cashOnly >= down) best = Math.max(best, down);
+            continue;
+          }
+          // Keep the answer only when the price's own fee share and insurance percent are the ones assumed.
+          const check = affordMonthlyFor(price, inputs);
+          if (Math.abs(check.fundingFeeShare - feeShare) < 1e-12 && Math.abs(check.miPercent - miPercent) < 1e-12) best = Math.max(best, price);
+        }
+      }
+
+      // TIER EDGES (the website's rule, from the Vercel Agent Review on its release #525, 2026-12-12): the payment JUMPS
+      // where the down payment share crosses a VA fee or FHA premium edge, or the loan crosses FHA's loan amount
+      // threshold. When the limit falls inside such a jump, every straight-line answer lands in another tier and is
+      // rejected, and the tool said $0. The highest affordable price is then the edge itself, so each edge is tried too.
+      const fits = (price) => {
+        const month = affordMonthlyFor(price, inputs);
+        if (month.debtToIncome === null || month.debtToIncome > maxDebtToIncome + 1e-12) return false;
+        return housingLimit === null || (month.housingToIncome === null ? Infinity : month.housingToIncome) <= housingLimit + 1e-12;
+      };
+      const edges = [];
+      const shares = [...(inputs.loanType === "va" ? inputs.fundingFeeTiers.map((tier) => tier.minDownShare) : []), ...miTiers.map((tier) => tier.minDownShare)];
+      for (const share of shares) if (share > 0 && down > 0) edges.push(down / share);
+      for (const tier of miTiers) if (tier.maxBaseLoan !== null) edges.push(down + tier.maxBaseLoan);
+      for (const edge of edges) {
+        // Step down a cent at a time (at most a dollar) until floating point lands the price on the cheaper side of the edge.
+        for (let cents = 0; cents <= 100; cents += 1) {
+          const price = edge - cents / 100;
+          if (price <= best) break;
+          if (fits(price)) {
+            best = price;
+            break;
+          }
+        }
+      }
+      return best;
+    }
+
+    /** Whether to warn that a conventional loan is missing its mortgage insurance: the field is empty and the down
+        payment is under minDownShare of ANY price on screen (the top price and the tried price).
+        RULE (the website's, from the Vercel Agent Review on its release #533, 2026-12-12): testing only the tried price
+        hid the warning when the tried price had 20 percent down but the larger top price beside it did not. */
+    function affordMortgageInsuranceMissing(downPayment, prices, miPercent, minDownShare) {
+      if (affordFinite(miPercent) > 0) return false;
+      const down = Math.max(0, affordFinite(downPayment));
+      return prices.some((price) => affordFinite(price) > 0 && down / price < minDownShare);
+    }
+
+    // ---- HOME AFFORDABILITY: the parity check (checks/home-afford.mjs runs it on a real kit and on a broken one) ----
+    /** { holds, failed }: every kit example run through the copy above, against the website's own answers. RULE (THE
+        PARITY RULE above): one miss by more than HOME_AFFORD_PARITY_DOLLARS, or no example at all, and nothing is
+        drawn. WHY "no example" fails: a kit with none proves nothing about this copy. */
+    function homeAffordParity(examples) {
+      if (!Array.isArray(examples) || examples.length === 0) return { holds: false, failed: ["(no examples)"] };
+      const failed = [];
+      for (const example of examples) {
+        let maxPrice = NaN;
+        let payment = NaN;
+        try {
+          maxPrice = affordMaxPriceFor(example.inputs, example.maxDebtToIncome, example.maxHousingToIncome === undefined ? null : example.maxHousingToIncome);
+          payment = affordMonthlyFor(maxPrice, example.inputs).housingPayment;
+        } catch (e) {
+          // A broken example is a miss, never a crash of the screen.
+        }
+        const close = (mine, theirs) => typeof theirs === "number" && Math.abs(mine - theirs) <= HOME_AFFORD_PARITY_DOLLARS;
+        if (!close(maxPrice, example.maxPrice) || !close(payment, example.payment)) failed.push(String(example && example.name));
+      }
+      return { holds: failed.length === 0, failed };
+    }
+
+    // ---- HOME AFFORDABILITY: reading the kit ----
+    /** { kit } or { kit: null, problem: "format" | "shape", format }. RULE (THE KIT above): an unknown format, or a kit
+        missing a part the screen reads, is refused whole; half a kit is never drawn. */
+    function readHomeAffordKit(answer) {
+      if (!answer || typeof answer !== "object" || Array.isArray(answer)) return { kit: null, problem: "shape" };
+      if (answer.format !== HOME_AFFORD_FORMAT) return { kit: null, problem: "format", format: answer.format };
+      const isObject = (v) => !!v && typeof v === "object" && !Array.isArray(v);
+      const isText = (v) => typeof v === "string" && v.trim() !== "";
+      const base = answer.base;
+      const pay = answer.pay;
+      const rates = answer.rates;
+      const rules = answer.rules;
+      const okBase = isObject(base) && isText(base.name) && typeof base.overseas === "boolean";
+      const okLink = isText(answer.websiteUrl) && answer.websiteUrl.charAt(0) === "/";
+      const okGrades = Array.isArray(answer.grades) && answer.grades.every(isText);
+      const okPay = isObject(pay) && Array.isArray(pay.columns) && Array.isArray(pay.byGrade) && Array.isArray(pay.basByGrade) && isObject(pay.source) && Array.isArray(pay.basSources);
+      const okRates = isObject(rates) && isObject(rates.snapshot) && isObject(rates.snapshot.rates) && isObject(rates.series) && isObject(rates.source)
+        // The index that raised the insurance estimate is named by the website (kit.rates.insuranceIndex), never copied here.
+        && isObject(rates.insuranceIndex) && isText(rates.insuranceIndex.label) && isText(rates.insuranceIndex.url);
+      const okRules = isObject(rules) && isObject(rules.dti) && isObject(rules.defaultDtiId) && isObject(rules.vaFundingFee) && isObject(rules.fhaMortgageInsurance)
+        && isObject(rules.fhaMinDown) && isObject(rules.conformingLimit) && typeof rules.conventionalMiDownShare === "number"
+        && ["va", "conventional", "fha"].every((type) => isObject(rules.dti[type]) && Array.isArray(rules.dti[type].value) && rules.dti[type].value.length > 0);
+      const okAllowance = answer.allowance === null || (isObject(answer.allowance) && Array.isArray(answer.allowance.withDependents) && Array.isArray(answer.allowance.withoutDependents) && isObject(answer.allowance.source));
+      const okRest = isObject(answer.estimates) && isObject(answer.words) && Array.isArray(answer.examples);
+      if (!(okBase && okLink && okGrades && okPay && okRates && okRules && okAllowance && okRest)) return { kit: null, problem: "shape" };
+      return { kit: answer };
+    }
+
+    /** GET of one base's kit: the slug and nothing else. Answers { status: "ok", answer } or { status: "none" } (404).
+        Throws on a network failure, a timeout or another status. */
+    async function fetchHomeAffordKit(slug) {
+      const controller = typeof AbortController === "function" ? new AbortController() : null;
+      const timer = controller ? setTimeout(() => controller.abort(), HOME_AFFORD_TIMEOUT_MS) : null;
+      try {
+        // no-store: the day's rates must never come back from the browser's cache as today's (NO COPY ON THE PHONE).
+        const r = await fetch(HOME_AFFORD_URL + encodeURIComponent(slug), { cache: "no-store", credentials: "omit", signal: controller ? controller.signal : undefined });
+        if (r.status === 404) return { status: "none" };
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return { status: "ok", answer: await r.json() };
+      } finally {
+        if (timer) clearTimeout(timer);
+      }
+    }
+
+    /** The screen's kit: { state: "loading" | "ok" | "none" | "failed" | "refused" | "parity", kit }. "ok" only when
+        the kit is read whole and THE PARITY RULE holds (an overseas kit draws no figure, so it has no examples to run). */
+    function useHomeAffordKit(slug) {
+      const [answer, setAnswer] = useState({ state: "loading", kit: null, slug });
+      const [attempt, setAttempt] = useState(0);
+      useEffect(() => {
+        let live = true;
+        setAnswer({ state: "loading", kit: null, slug });
+        fetchHomeAffordKit(slug)
+          .then((got) => {
+            if (!live) return;
+            if (got.status === "none") { console.log(AFFORD_LOG + " no kit for " + slug + " (404): website link only"); setAnswer({ state: "none", kit: null, slug }); return; }
+            const read = readHomeAffordKit(got.answer);
+            if (!read.kit) {
+              console.warn(AFFORD_LOG + " kit refused for " + slug + ": " + (read.problem === "format" ? "format " + (typeof read.format === "number" ? read.format : "missing") + " not known" : "a part is missing"));
+              setAnswer({ state: "refused", kit: null, slug });
+              return;
+            }
+            if (!read.kit.base.overseas) {
+              const parity = homeAffordParity(read.kit.examples);
+              if (!parity.holds) {
+                console.warn(AFFORD_LOG + " parity failed for " + slug + ": " + parity.failed.join("; ") + ". No figure shown; website link only.");
+                setAnswer({ state: "parity", kit: read.kit, slug });
+                return;
+              }
+              console.log(AFFORD_LOG + " parity holds for " + slug + " (" + read.kit.examples.length + " examples)");
+            }
+            setAnswer({ state: "ok", kit: read.kit, slug });
+          })
+          .catch((e) => {
+            if (!live) return;
+            console.warn(AFFORD_LOG + " kit not loaded for " + slug + " (" + (e && e.name === "AbortError" ? "timed out" : (e && e.message) || "error") + ")");
+            setAnswer({ state: "failed", kit: null, slug });
+          });
+        return () => { live = false; };
+      }, [slug, attempt]);
+      const tryAgain = useCallback(() => setAttempt((n) => n + 1), []);
+      // Tries again by itself when the connection comes back, as a guide that did not load does (GuideNotLoaded).
+      useEffect(() => {
+        if (answer.state !== "failed") return undefined;
+        window.addEventListener("online", tryAgain);
+        return () => window.removeEventListener("online", tryAgain);
+      }, [answer.state, tryAgain]);
+      return { ...(answer.slug === slug ? answer : { state: "loading", kit: null }), tryAgain };
+    }
+
+    // ---- HOME AFFORDABILITY: small helpers (each the website tool's, home-afford-tool.tsx and home-afford-math.ts) ----
+    /** A number the reader typed; empty or bad input counts as 0. */
+    function affordNum(text) {
+      const value = Number(String(text).replace(/[$,%\s]/g, ""));
+      return Number.isFinite(value) && value >= 0 ? value : 0;
+    }
+    /** Whole dollars for display, e.g. 312450 -> "$312,450". */
+    function affordDollars(value) {
+      return "$" + Math.round(affordFinite(value)).toLocaleString("en-US");
+    }
+    /** A share as a percent with one decimal, e.g. 0.4123 -> "41.2%". */
+    function affordPercentOf(share) {
+      return share === null ? "-" : (share * 100).toFixed(1) + "%";
+    }
+    const affordAsPercent = (value) => String(Math.round(value * 1000) / 1000);
+    const affordCents = (value) => value.toFixed(2);
+    /** "2026-10" -> "October 2026". */
+    function affordMonthName(yearMonth) {
+      const parts = String(yearMonth).split("-").map(Number);
+      return new Date(Date.UTC(parts[0], parts[1] - 1, 1)).toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+    }
+    /** The kit's grade code ("E05", "O01E") as the reader reads it ("E-5", "O-1E"): the website's gradeLabel. */
+    function affordGradeLabel(code) {
+      const parts = /^([EWO])0?(\d+)(E?)$/.exec(code);
+      return parts ? parts[1] + "-" + parts[2] + parts[3] : code;
+    }
+    /** The app's saved grade ("E-5", PAY GRADE) as the kit's code ("E05"); null for none. */
+    function affordGradeCode(appGrade) {
+      const parts = /^([EWO])-(\d+)(E?)$/.exec(appGrade || "");
+      return parts ? parts[1] + (parts[2].length === 1 ? "0" : "") + parts[2] + parts[3] : null;
+    }
+    /** The day's rate series for a loan: VA and FHA have one 30-year series; a conventional loan above the conforming
+        limit at 30 years is a jumbo loan (the website's rateKeyFor). */
+    function affordRateKeyFor(loanType, termYears, jumbo) {
+      if (loanType === "va") return "va30";
+      if (loanType === "fha") return "fha30";
+      if (jumbo) return "jumbo30";
+      return termYears === 15 ? "conv15" : "conv30";
+    }
+    /** A table figure from a kit list, or null where the list has none. */
+    function affordTableFigure(list, index) {
+      const value = Array.isArray(list) && index !== null && index >= 0 ? list[index] : null;
+      return typeof value === "number" && Number.isFinite(value) ? value : null;
+    }
+    /** A figure that fills in from a table or an estimate and that the reader can type over (the website's useFilled;
+        Chief, 2026-12-11: "prepopulates information already known ... and of course allowable to edit"). The typed text
+        remembers which table figure it replaced, so picking another grade or year fills in again. */
+    function useAffordFilled(table, show) {
+      const [edit, setEdit] = useState(null);
+      const typed = edit && edit.forValue === table ? edit.text : null;
+      const text = typed !== null ? typed : (table !== null ? show(table) : "");
+      return { text, typed, set: (next) => setEdit(next === null ? null : { forValue: table, text: next }) };
+    }
+
+    const AFFORD_LOAN_TYPES = [
+      { key: "va", label: "VA loan", hint: () => "No down payment needed. A one-time funding fee unless you are exempt." },
+      { key: "conventional", label: "Conventional", hint: (miShare) => "Mortgage insurance usually applies with less than " + Math.round(miShare * 100) + "% down." },
+      { key: "fha", label: "FHA", hint: () => "Low down payment. Upfront and yearly mortgage insurance." },
+    ];
+    /** The loan type inside a sentence: "a VA loan", keeping the capitals of VA and FHA. */
+    const AFFORD_LOAN_NAMES = { va: "a VA loan", conventional: "a conventional loan", fha: "an FHA loan" };
+    // THE WORDS the screen prints, the website tool's own (home-afford-tool.tsx, read 2026-12-12) except where noted.
+    const HOME_AFFORD_TEXT = {
+      title: "How much house can you afford?",
+      estimate: "An estimate from the numbers you typed, not a loan offer or approval.",
+      // Chief approved this sentence word for word (card "App tool", 2026-12-12). Do not change it.
+      privacy: "The numbers you type stay in your browser. We do not send or keep them.",
+      fullTool: "Open the full tool on the website",
+      // The app's own sentence: what v1 leaves to the website (V1 LEAVES TO THE WEBSITE above).
+      v1: "Residual income, cash to close and the state's taxes at closing are in the full tool on the website.",
+      needsConnection: "This screen needs a connection. It keeps no copy of the figures on this phone, because the rates change every day.",
+      loading: "Loading the figures from milspoliving.com.",
+      failed: "The figures could not load.",
+      none: "The website has no home affordability figures for this base yet.",
+      refused: "This version of the app cannot read the website's figures. Update the app, or use the website.",
+      parity: "The app's math gives a different answer from the website's today, so it shows no figure. Use the website.",
+      taxMissing: "Property tax is not included. Your top price and monthly payment are too high without it.",
+      insuranceMissing: "Home insurance is not included. Your top price and monthly payment are too high without it.",
+      // The website's sentence, with its "20%" built from the kit's figure.
+      miMissing: (share) => "Mortgage insurance is not included. With less than " + Math.round(share * 100) + "% down a lender may require it, so your top price may be too high without it.",
+      miMissingShort: "Mortgage insurance is not included. Type the rate from your lender's quote.",
+      basePayMissing: "Base pay is not counted yet. Pick your years of service.",
+      // The app's own sentence (V1 LEAVES TO THE WEBSITE): the website asks for the score, the app does not.
+      fha580: "These FHA figures assume a credit score of 580 or more. For a lower score, use the full tool on the website.",
+      noEstimate: "We have no local estimate here. Type your own figure.",
+      over: "Above the limit. Most lenders would need more income, less debt or a lower price.",
+    };
+
+    // ---- HOME AFFORDABILITY: the parts of the screen ----
+    function AffordSourceLink({ source }) {
+      return <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>;
+    }
+    /** A checked sentence from the kit's words with its source and the day it was read (the website's RuleLine). */
+    function AffordWords({ words, dataName }) {
+      if (!words) return null;
+      return (
+        <p className="afford-note" data-afford-words={dataName}>
+          {words.text} <AffordSourceLink source={words.source} />{words.source.read ? ", read " + words.source.read : ""}.
+        </p>
+      );
+    }
+    function AffordMoney({ id, label, value, onChange, hint, dataName }) {
+      return (
+        <div className="afford-field" data-afford-field={dataName}>
+          <label className="fld-l" htmlFor={id}>{label}</label>
+          <div className="afford-money">
+            <span aria-hidden="true">$</span>
+            <input id={id} className="fld" inputMode="decimal" autoComplete="off" placeholder="0" value={value} onChange={(e) => onChange(e.target.value)} />
+          </div>
+          {hint ? <div className="afford-hint">{hint}</div> : null}
+        </div>
+      );
+    }
+    function AffordPercent({ id, label, value, onChange, dataName }) {
+      return (
+        <div className="afford-field" data-afford-field={dataName}>
+          <label className="fld-l" htmlFor={id}>{label}</label>
+          <div className="afford-money">
+            <input id={id} className="fld" inputMode="decimal" autoComplete="off" placeholder="0" value={value} onChange={(e) => onChange(e.target.value)} />
+            <span aria-hidden="true">%</span>
+          </div>
+        </div>
+      );
+    }
+    /** One choice of a few: buttons that say which is on (aria-pressed), each 44px (TAP TARGETS). */
+    function AffordChoice({ legend, options, value, onChange, stacked, dataName }) {
+      return (
+        <div className="afford-choice" role="group" aria-label={legend} data-afford-choice={dataName}>
+          <div className="fld-l">{legend}</div>
+          <div className={stacked ? "afford-options" : "chips"}>
+            {options.map((option) => (
+              <button key={option.value} type="button" aria-pressed={value === option.value}
+                className={stacked ? "afford-option" + (value === option.value ? " on" : "") : "chip pick" + (value === option.value ? " chip-on" : "")}
+                onClick={() => onChange(option.value)}>
+                <span className="afford-option-label">{option.label}</span>
+                {option.hint ? <span className="afford-option-hint">{option.hint}</span> : null}
+              </button>
+            ))}
+          </div>
+        </div>
+      );
+    }
+    function AffordCheck({ checked, onChange, children, dataName }) {
+      return (
+        <label className="task afford-check" data-afford-check={dataName}>
+          <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+          <span>{children}</span>
+        </label>
+      );
+    }
+    function AffordGradeSelect({ id, label, grades, value, onChange, empty }) {
+      return (
+        <div className="afford-field">
+          <label className="fld-l" htmlFor={id}>{label}</label>
+          <select id={id} className="fld" value={value === null ? "" : String(value)} onChange={(e) => onChange(e.target.value === "" ? null : Number(e.target.value))}>
+            <option value="">{empty}</option>
+            {grades.map((grade, index) => <option key={grade} value={index}>{affordGradeLabel(grade)}</option>)}
+          </select>
+        </div>
+      );
+    }
+    function AffordServiceSelect({ id, label, columns, value, onChange }) {
+      return (
+        <div className="afford-field">
+          <label className="fld-l" htmlFor={id}>{label}</label>
+          <select id={id} className="fld" value={value === null ? "" : String(value)} onChange={(e) => onChange(e.target.value === "" ? null : Number(e.target.value))} data-afford-service>
+            <option value="">Pick to fill in base pay</option>
+            {columns.map((column, index) => <option key={column} value={index}>{column} years</option>)}
+          </select>
+        </div>
+      );
+    }
+    /** The line under a pre-filled estimate (the website's EstimateLine, word for word), with "Use the estimate" once the
+        reader has typed over it. No estimate: ask for the reader's own figure. */
+    function AffordEstimateLine({ estimate, typed, onReset, what, valueSource, indexSource }) {
+      if (!estimate) return <div className="afford-hint" data-afford-estimate={what}>{HOME_AFFORD_TEXT.noEstimate}</div>;
+      const changed = typed !== null && affordNum(typed) !== estimate.percent;
+      const shown = estimate.percent.toFixed(2) + "%";
+      const raised = estimate.raised;
+      let words;
+      if (what === "tax") {
+        words = <>Estimated property tax: {shown} of the price a year, the median in {estimate.where} (<AffordSourceLink source={estimate.source} />). Type your own if you have a quote.</>;
+      } else if (raised) {
+        words = (
+          <>
+            Estimated homeowners insurance: {shown} of the price a year. That is the {estimate.source.year} median premium in {estimate.where}, {affordDollars(raised.premium2022)} (<AffordSourceLink source={estimate.source} />),
+            raised {Math.round(raised.share * 100)}% by the national homeowners insurance price index to {affordMonthName(raised.month)}{raised.preliminary ? " (preliminary)" : ""} (<AffordSourceLink source={indexSource} />),
+            to {affordDollars(raised.premiumNow)} a year, over the median home value there, {affordDollars(raised.valueNow)}{valueSource ? <> (<AffordSourceLink source={valueSource} />)</> : null}. Prices near you may have risen more or less. Get a quote.
+          </>
+        );
+      } else {
+        words = <>Estimated homeowners insurance: {shown} of the price a year, from {estimate.source.year} premiums in {estimate.where} (<AffordSourceLink source={estimate.source} />). Premiums have risen since {estimate.source.year}. Get a quote.</>;
+      }
+      return (
+        <div className="afford-hint" data-afford-estimate={what}>
+          {estimate.topCoded ? <p className="afford-strong">Taxes here are often over $10,000 a year. Enter your own figure.</p> : null}
+          <p>
+            {words}
+            {changed ? <> <button type="button" className="afford-inline-btn" onClick={onReset}>Use the estimate ({shown})</button>.</> : null}
+          </p>
+          {estimate.floor ? (
+            <p>In California a buyer pays at least {estimate.floor.percent}% of the price, plus local bonds, so the estimate starts there (<AffordSourceLink source={estimate.floor.source} />, read {estimate.floor.source.read}).</p>
+          ) : null}
+        </div>
+      );
+    }
+    /** The costs left out of the result, said next to it (the website's MissingCosts; audit #132, 1a, 1b, 1d). */
+    function AffordMissingCosts({ tax, insurance, mortgageInsurance, basePay, miShare }) {
+      const lines = [
+        tax ? HOME_AFFORD_TEXT.taxMissing : null,
+        insurance ? HOME_AFFORD_TEXT.insuranceMissing : null,
+        mortgageInsurance ? HOME_AFFORD_TEXT.miMissing(miShare) : null,
+        basePay ? HOME_AFFORD_TEXT.basePayMissing : null,
+      ].filter((line) => line !== null);
+      if (lines.length === 0) return null;
+      return <ul className="afford-missing" data-afford-missing>{lines.map((line) => <li key={line}>{line}</li>)}</ul>;
+    }
+    function AffordSourceItem({ name, source }) {
+      if (!source) return null;
+      return (
+        <li>
+          {name}: <AffordSourceLink source={source} />{source.read ? ", read " + source.read : ""}{source.dated ? " (" + source.dated + ")" : ""}
+        </li>
+      );
+    }
+    /** The website tool for this base: the kit's own address, else the website's route that picks the base by guide slug. */
+    function homeAffordWebsiteUrl(kit, slug) {
+      return kit && typeof kit.websiteUrl === "string" && kit.websiteUrl.charAt(0) === "/" ? WEBSITE_URL + kit.websiteUrl : homeAffordUrl(slug);
+    }
+    function AffordWebsiteLink({ kit, slug }) {
+      return <a className="btn-plain afford-website" href={homeAffordWebsiteUrl(kit, slug)} target="_blank" rel="noopener noreferrer" data-afford-website-link>{HOME_AFFORD_TEXT.fullTool}</a>;
+    }
+
+    /** The screen: the website kit for one base, the reader's own numbers, the top price. Opened from a U.S. guide's
+        housing help block (HousingHelpLink) or the PCS checklist's; Back returns there. */
+    function HomeAffordScreen({ slug, baseName, onBack, backLabel }) {
+      const answer = useHomeAffordKit(slug);
+      // The screen opens at its top, not at the scroll position of the guide under it.
+      useEffect(() => { if (typeof window.scrollTo === "function") window.scrollTo(0, 0); }, [slug]);
+      const kit = answer.state === "ok" ? answer.kit : null;
+      let body;
+      if (answer.state === "loading") {
+        body = <div className="center" role="status"><div className="spin" /><p>{HOME_AFFORD_TEXT.loading}</p></div>;
+      } else if (!kit) {
+        const message = { failed: HOME_AFFORD_TEXT.failed, none: HOME_AFFORD_TEXT.none, refused: HOME_AFFORD_TEXT.refused, parity: HOME_AFFORD_TEXT.parity }[answer.state];
+        body = (
+          <div className="afford-fallback" data-afford-state={answer.state}>
+            <p role="alert">{message}</p>
+            {answer.state === "failed" ? <p className="afford-hint">{HOME_AFFORD_TEXT.needsConnection}</p> : null}
+            {answer.state === "failed" ? <button type="button" className="btn-quiet" onClick={answer.tryAgain}>Try again</button> : null}
+            <div><AffordWebsiteLink kit={answer.kit} slug={slug} /></div>
+          </div>
+        );
+      } else if (kit.base.overseas) {
+        body = (
+          <div className="afford-fallback" data-afford-state="overseas">
+            <AffordWords words={kit.words.overseasOha} dataName="overseas-oha" />
+            <AffordWords words={kit.words.overseasHome} dataName="overseas-home" />
+            <div><AffordWebsiteLink kit={kit} slug={slug} /></div>
+          </div>
+        );
+      } else {
+        body = <HomeAffordTool kit={kit} slug={slug} />;
+      }
+      return (
+        <div className="content afford" data-home-afford-screen={slug}>
+          <BackToList onBack={onBack} label={backLabel} />
+          <h2 className="screen-h afford-h">{HOME_AFFORD_TEXT.title}</h2>
+          <p className="afford-lede">Near {kit ? kit.base.name : baseName}. Figures from milspoliving.com; the math runs on this phone.</p>
+          {body}
+        </div>
+      );
+    }
+
+    /** The tool itself, drawn only from a kit that passed THE PARITY RULE. Every figure here is the kit's or the reader's. */
+    function HomeAffordTool({ kit, slug }) {
+      const payGrade = usePayGrade();
+      const rules = kit.rules;
+      const grades = kit.grades;
+      const allowance = kit.allowance;
+      const miShare = rules.conventionalMiDownShare;
+
+      // --- the reader's grade, dependents and BAH year ---------------------------------------------------------------
+      // RULE ("never show a figure that is not the reader's"): the grade starts as the reader's saved grade (PAY GRADE),
+      // else none; dependents start unpicked, since the app does not know them. No BAH figure until both are picked.
+      const savedCode = affordGradeCode(payGrade.grade);
+      const savedIndex = savedCode ? grades.indexOf(savedCode) : -1;
+      const [gradePick, setGradePick] = useState(null); // null = not picked on this screen: the saved grade stands
+      const gradeIndex = gradePick !== null ? (gradePick.index === null ? null : gradePick.index) : (savedIndex >= 0 ? savedIndex : null);
+      const savedGradeWithoutRow = gradePick === null && payGrade.grade && savedIndex < 0 ? payGrade.grade : null;
+      const [dependents, setDependents] = useState(null); // null, "with" or "without"
+      // RULE (the website's, content session test 2026-12-11, and Chief: "cite the date"): the BAH names its year. Before
+      // January 1 of that year the rate in force is still last year's; the reader picks, the one in force today first,
+      // since a closing in the new year is paid at the new rate.
+      const todayIso = new Date().toISOString().slice(0, 10);
+      const previous = allowance && allowance.previousJanuary ? allowance.previousJanuary : null;
+      const beforeNewRates = !!(allowance && previous && todayIso < allowance.year + "-01-01");
+      const [bahYearPick, setBahYearPick] = useState(null);
+      const bahYear = !allowance ? null : (beforeNewRates ? (bahYearPick || previous.year) : allowance.year);
+      const bahTable = !allowance ? null : (bahYear === allowance.year ? allowance : previous);
+      const bahTableRate = bahTable && dependents ? affordTableFigure(dependents === "with" ? bahTable.withDependents : bahTable.withoutDependents, gradeIndex) : null;
+      const bah = useAffordFilled(bahTableRate, String);
+
+      // --- pay and BAS ---------------------------------------------------------------------------------------------
+      // RULE (audit #132, 1d, the website's): no years of service is picked for the reader; a default would put a pay
+      // figure on the screen that may not be theirs.
+      const [serviceColumn, setServiceColumn] = useState(null);
+      const tablePay = gradeIndex !== null && serviceColumn !== null ? affordTableFigure(kit.pay.byGrade[gradeIndex], serviceColumn) : null;
+      const pay = useAffordFilled(tablePay, affordCents);
+      const tableBas = affordTableFigure(kit.pay.basByGrade, gradeIndex);
+      const bas = useAffordFilled(tableBas, affordCents);
+      const [otherIncome, setOtherIncome] = useState("");
+
+      // --- spouse or co-borrower (audit #132, part 2): off by default -------------------------------------------------
+      const [coOn, setCoOn] = useState(false);
+      const [coKind, setCoKind] = useState("military");
+      const [coGradeIndex, setCoGradeIndex] = useState(null);
+      // RULE (audit #132, part 2; kit words.dualMilitaryBah): a spouse in the military starts at the without-dependents rate.
+      const [coDependents, setCoDependents] = useState("without");
+      const [coService, setCoService] = useState(null);
+      const [coGross, setCoGross] = useState("");
+      const [coDebts, setCoDebts] = useState("");
+      const coBahTable = bahTable ? affordTableFigure(coDependents === "with" ? bahTable.withDependents : bahTable.withoutDependents, coGradeIndex) : null;
+      const coBah = useAffordFilled(coBahTable, String);
+      const coTablePay = coGradeIndex !== null && coService !== null ? affordTableFigure(kit.pay.byGrade[coGradeIndex], coService) : null;
+      const coPay = useAffordFilled(coTablePay, affordCents);
+      const coTableBas = affordTableFigure(kit.pay.basByGrade, coGradeIndex);
+      const coBas = useAffordFilled(coTableBas, affordCents);
+
+      // --- the loan ----------------------------------------------------------------------------------------------
+      const [loanType, setLoanType] = useState("va");
+      const [dtiIds, setDtiIds] = useState(rules.defaultDtiId);
+      const [vaUse, setVaUse] = useState("first");
+      const [vaExempt, setVaExempt] = useState(false);
+      const [financeFee, setFinanceFee] = useState(true);
+      const [termYears, setTermYears] = useState(30);
+      const [pmiPercent, setPmiPercent] = useState("");
+      const [debts, setDebts] = useState("");
+      const [downPayment, setDownPayment] = useState("0");
+      const [insuranceQuote, setInsuranceQuote] = useState("");
+      const [hoa, setHoa] = useState("");
+      const [ownRate, setOwnRate] = useState("");
+      const [chosenPrice, setChosenPrice] = useState(null);
+      const taxEstimate = kit.estimates.tax;
+      const insuranceEstimate = kit.estimates.insurance;
+      const tax = useAffordFilled(taxEstimate ? taxEstimate.percent : null, affordAsPercent);
+      const insurancePct = useAffordFilled(insuranceEstimate ? insuranceEstimate.percent : null, affordAsPercent);
+
+      // --- the solve (the website tool's order, line for line) -------------------------------------------------------
+      // FHA: the app does not ask the credit score, and says the figures assume 580 or more (HOME_AFFORD_TEXT.fha580),
+      // so every FHA limit is offered and the standard minimum down payment applies.
+      const dtiOptions = rules.dti[loanType].value;
+      const dti = dtiOptions.find((option) => option.id === dtiIds[loanType]) || dtiOptions[0];
+      const borrowerIncome = affordNum(bah.text) + affordNum(pay.text) + affordNum(bas.text) + affordNum(otherIncome);
+      const coIncome = !coOn ? 0 : coKind === "military" ? affordNum(coBah.text) + affordNum(coPay.text) + affordNum(coBas.text) : affordNum(coGross);
+      // RULE (audit #132, part 2): "household income = borrower + co-borrower; household debts = both."
+      const income = borrowerIncome + coIncome;
+      const debtTotal = affordNum(debts) + (coOn ? affordNum(coDebts) : 0);
+      const conforming = rules.conformingLimit.now;
+      const nextLimit = rules.conformingLimit.next;
+      const inputsAt = (ratePercent) => ({
+        loanType,
+        monthlyIncome: income,
+        monthlyDebts: debtTotal,
+        downPayment: affordNum(downPayment),
+        ratePercent,
+        termYears: loanType === "conventional" ? termYears : 30,
+        propertyTaxPercent: affordNum(tax.text),
+        // A typed monthly quote wins over the estimate; never both (audit #132, 1a).
+        insuranceMonthly: affordNum(insuranceQuote),
+        insurancePercent: affordNum(insuranceQuote) > 0 ? 0 : affordNum(insurancePct.text),
+        hoaMonthly: affordNum(hoa),
+        mortgageInsurancePercent: loanType === "conventional" ? affordNum(pmiPercent) : 0,
+        miTiers: loanType === "fha" ? rules.fhaMortgageInsurance.value.annual : [],
+        upfrontFinancedShare: loanType === "fha" ? rules.fhaMortgageInsurance.value.upfrontShare : 0,
+        fundingFeeTiers: loanType === "va" && !vaExempt ? rules.vaFundingFee[vaUse].value : [],
+        financeFundingFee: financeFee,
+      });
+      const snapshotRates = kit.rates.snapshot.rates;
+      const rateOf = (key) => (snapshotRates[key] && typeof snapshotRates[key].rate === "number" ? snapshotRates[key] : null);
+      const typedRate = ownRate.trim() ? affordNum(ownRate) : null;
+      const conformingRate = rateOf(affordRateKeyFor(loanType, termYears, false));
+      const firstRate = typedRate !== null ? typedRate : (conformingRate ? conformingRate.rate : 0);
+      const firstMax = firstRate > 0 ? affordMaxPriceFor(inputsAt(firstRate), dti.total, dti.housing) : 0;
+      // RULE (the website's, content session test 2026-12-11, findings 5 to 7): the limit check runs for both terms;
+      // only a 30-year loan switches to the jumbo average (no 15-year jumbo average is stored); a typed rate always wins.
+      const aboveLimit = loanType === "conventional" && conforming !== null && firstMax - affordNum(downPayment) > conforming.limit;
+      const jumbo = aboveLimit && termYears === 30;
+      const rateKey = affordRateKeyFor(loanType, termYears, jumbo);
+      const dayRate = rateOf(rateKey);
+      const ratePercent = typedRate !== null ? typedRate : (dayRate ? dayRate.rate : 0);
+      const inputs = inputsAt(ratePercent);
+      const ratioMax = ratePercent > 0 ? affordMaxPriceFor(inputs, dti.total, dti.housing) : 0;
+      // RULE (HUD 4000.1 Update 18, the kit's fhaMinDown): an FHA price is at most the down payment over the minimum share.
+      const fhaMinDownShare = rules.fhaMinDown.value.standard;
+      const fhaDownCap = loanType === "fha" ? affordNum(downPayment) / fhaMinDownShare : Number.POSITIVE_INFINITY;
+      const cappedByDown = loanType === "fha" && fhaDownCap < ratioMax;
+      const maxPrice = Math.min(ratioMax, fhaDownCap);
+      const price = chosenPrice !== null && chosenPrice <= maxPrice * 1.5 ? chosenPrice : maxPrice;
+      const month = affordMonthlyFor(price, inputs);
+      // Over the limit when EITHER ratio is (the website's, Vercel Agent Review on its #525).
+      const overHousing = dti.housing !== null && month.housingToIncome !== null && month.housingToIncome > dti.housing + 1e-9;
+      const overLimit = (month.debtToIncome !== null && month.debtToIncome > dti.total + 1e-9) || overHousing;
+      // WARNINGS beside the result (audit #132, 1a, 1b, 1d): a cost left out makes the top price too high, so the screen
+      // says so instead of counting a blank as $0 without a word.
+      const taxMissing = affordNum(tax.text) <= 0;
+      const insuranceMissing = affordNum(insuranceQuote) <= 0 && affordNum(insurancePct.text) <= 0;
+      const miMissing = loanType === "conventional" && affordMortgageInsuranceMissing(affordNum(downPayment), [maxPrice, price], affordNum(pmiPercent), miShare);
+      const basePayMissing = gradeIndex !== null && affordNum(pay.text) <= 0;
+      // RULE ("never show a figure that is not the reader's"): with a grade picked and a BAH table here, no price is drawn
+      // until the reader says with or without dependents (or types a BAH), so a price never stands on BAS alone.
+      const bahPending = !!allowance && gradeIndex !== null && dependents === null && bah.typed === null;
+      const showResult = income > 0 && ratePercent > 0 && !bahPending;
+
+      const gradeLabelShown = gradeIndex !== null ? affordGradeLabel(grades[gradeIndex]) : null;
+      const resultRef = useRef(null);
+      const loanSources = [];
+      if (loanType === "va") loanSources.push(["VA funding fee", rules.vaFundingFee[vaUse].source]);
+      if (loanType === "fha") loanSources.push(["FHA mortgage insurance", rules.fhaMortgageInsurance.source], ["FHA minimum down payment", rules.fhaMinDown.source]);
+      if (loanType === "conventional") {
+        loanSources.push(["Conforming loan limit", rules.conformingLimit.source]);
+        if (kit.words.conventionalMi) loanSources.push(["Mortgage insurance", kit.words.conventionalMi.source]);
+      }
+
+      return (
+        <div className="afford-tool" data-afford-parity="ok">
+          {showResult ? (
+            <button type="button" className="afford-peek" onClick={() => resultRef.current && resultRef.current.scrollIntoView({ behavior: "smooth", block: "start" })} data-afford-peek>
+              <span>Top price <strong>{affordDollars(maxPrice)}</strong></span>
+              <span>{affordDollars(month.housingPayment)} a month</span>
+            </button>
+          ) : null}
+
+          {/* ---- 1. pay grade and BAH ---- */}
+          <section className="afford-step" aria-labelledby="afford-step-1">
+            <h3 id="afford-step-1" className="afford-step-h"><span>1</span>Your pay grade and BAH</h3>
+            <AffordGradeSelect id="afford-grade" label="Your pay grade" grades={grades} value={gradeIndex} empty="Pick your pay grade"
+              onChange={(index) => setGradePick({ index })} />
+            {savedGradeWithoutRow ? <div className="afford-hint">The website's tables have no {savedGradeWithoutRow} rates for this base. Type your BAH and pay below.</div> : null}
+            <AffordChoice legend="Your BAH rate" dataName="dependents" value={dependents} onChange={setDependents}
+              options={[{ value: "with", label: "With dependents" }, { value: "without", label: "Without dependents" }]} />
+            {beforeNewRates ? (
+              <AffordChoice legend="Which year's rate" dataName="bah-year" value={bahYear} onChange={setBahYearPick}
+                options={[{ value: previous.year, label: previous.year + " rate, in force now" }, { value: allowance.year, label: allowance.year + " rate, from January 1, " + allowance.year }]} />
+            ) : null}
+            <AffordMoney id="afford-bah" dataName="bah" label={"BAH a month at " + kit.base.name} value={bah.text} onChange={bah.set}
+              hint={bahTableRate !== null
+                ? gradeLabelShown + " " + dependents + " dependents, " + bahYear + " rate" + (bahYear === (allowance && allowance.year) && beforeNewRates ? ", from January 1, " + bahYear : "") + ". Filled in from the rate tables; type over it if yours differs."
+                : !allowance ? kit.base.name + " has no U.S. housing allowance figure. Type yours if you get one."
+                : "Fills in when you pick your pay grade and BAH rate."} />
+            {bah.typed !== null && bahTableRate !== null && affordNum(bah.typed) !== bahTableRate ? (
+              <button type="button" className="afford-inline-btn" onClick={() => bah.set(null)}>Use the {bahYear} table rate ({affordDollars(bahTableRate)})</button>
+            ) : null}
+            {allowance ? <p className="afford-note">BAH source: <AffordSourceLink source={allowance.source} />.</p> : null}
+          </section>
+
+          {/* ---- 2. other income ---- */}
+          <section className="afford-step" aria-labelledby="afford-step-2">
+            <h3 id="afford-step-2" className="afford-step-h"><span>2</span>Your other monthly income</h3>
+            <p className="afford-hint">Before taxes. Lenders count base pay, BAS and other steady income with BAH.</p>
+            <AffordServiceSelect id="afford-service" label="Years of service" columns={kit.pay.columns} value={serviceColumn} onChange={setServiceColumn} />
+            <div className="afford-grid">
+              <AffordMoney id="afford-pay" dataName="pay" label="Base pay a month" value={pay.text} onChange={pay.set}
+                hint={tablePay !== null ? gradeLabelShown + ", " + kit.pay.year + " rate. Type over it if yours differs."
+                  : gradeIndex !== null && serviceColumn !== null ? "The " + kit.pay.year + " table has no rate for " + gradeLabelShown + " at that service. Type yours." : null} />
+              <AffordMoney id="afford-bas" dataName="bas" label="BAS a month" value={bas.text} onChange={bas.set}
+                hint={tableBas !== null ? kit.pay.year + " " + (grades[gradeIndex].charAt(0) === "E" ? "enlisted" : "officer") + " rate. Type over it if yours differs" + (grades[gradeIndex].charAt(0) === "E" ? " (no BAS during basic training)." : ".") : "Type yours from your LES."} />
+              <AffordMoney id="afford-other" dataName="other-income" label="COLA and other income a month" value={otherIncome} onChange={setOtherIncome} hint="CONUS COLA if you get it, and other steady income." />
+            </div>
+            {basePayMissing ? <p className="afford-strong" data-afford-pay-missing>{HOME_AFFORD_TEXT.basePayMissing}</p> : null}
+            <p className="afford-note">
+              Your Leave and Earnings Statement shows these figures. Base pay source: <AffordSourceLink source={kit.pay.source} />, read {kit.pay.source.read}.
+              {kit.pay.basSources[0] ? <> BAS source: <AffordSourceLink source={kit.pay.basSources[0]} />, read {kit.pay.basSources[0].read}.</> : null}
+              {pay.typed !== null && tablePay !== null && affordNum(pay.typed) !== tablePay ? <> <button type="button" className="afford-inline-btn" onClick={() => pay.set(null)}>Use the {kit.pay.year} table rate ({affordDollars(tablePay)})</button>.</> : null}
+            </p>
+
+            <div className="afford-co" data-afford-co>
+              <AffordCheck checked={coOn} onChange={setCoOn} dataName="co">Add a spouse or co-borrower</AffordCheck>
+              {coOn ? (
+                <div className="afford-co-body">
+                  <AffordChoice legend="Who is the co-borrower?" dataName="co-kind" value={coKind} onChange={setCoKind}
+                    options={[{ value: "military", label: "A spouse in the military" }, { value: "civilian", label: "Not in the military" }]} />
+                  {coKind === "military" ? (
+                    <>
+                      <div className="afford-grid">
+                        <AffordGradeSelect id="afford-co-grade" label="Their pay grade" grades={grades} value={coGradeIndex} empty="Pick their grade" onChange={setCoGradeIndex} />
+                        <AffordServiceSelect id="afford-co-service" label="Their years of service" columns={kit.pay.columns} value={coService} onChange={setCoService} />
+                      </div>
+                      <AffordChoice legend="Their BAH rate" dataName="co-dependents" value={coDependents} onChange={setCoDependents}
+                        options={[{ value: "without", label: "Without dependents" }, { value: "with", label: "With dependents" }]} />
+                      <AffordWords words={kit.words.dualMilitaryBah} dataName="co-bah-rule" />
+                      <div className="afford-grid">
+                        <AffordMoney id="afford-co-bah" dataName="co-bah" label="Their BAH a month" value={coBah.text} onChange={coBah.set}
+                          hint={coBahTable !== null ? affordGradeLabel(grades[coGradeIndex]) + " " + coDependents + " dependents, " + bahYear + " rate. Type over it if theirs differs."
+                            : !allowance ? "No U.S. housing allowance figure here. Type theirs if they get one." : "Fills in when you pick their grade."} />
+                        <AffordMoney id="afford-co-pay" dataName="co-pay" label="Their base pay a month" value={coPay.text} onChange={coPay.set}
+                          hint={coTablePay !== null ? kit.pay.year + " rate. Type over it if theirs differs." : coGradeIndex !== null && coService !== null ? "The " + kit.pay.year + " table has no rate there. Type theirs." : null} />
+                        <AffordMoney id="afford-co-bas" dataName="co-bas" label="Their BAS a month" value={coBas.text} onChange={coBas.set}
+                          hint={coTableBas !== null ? kit.pay.year + " rate. Type over it if theirs differs." : null} />
+                      </div>
+                    </>
+                  ) : (
+                    <AffordMoney id="afford-co-gross" dataName="co-gross" label="Their gross monthly income" value={coGross} onChange={setCoGross} hint="Before taxes. Lenders usually want a steady work history." />
+                  )}
+                  <AffordMoney id="afford-co-debts" dataName="co-debts" label="Their monthly debts" value={coDebts} onChange={setCoDebts} hint="Optional. Their minimum payments, added to the household debts." />
+                </div>
+              ) : null}
+            </div>
+          </section>
+
+          {/* ---- 3. loan type and debt-to-income limit ---- */}
+          <section className="afford-step" aria-labelledby="afford-step-3">
+            <h3 id="afford-step-3" className="afford-step-h"><span>3</span>Loan type</h3>
+            <AffordChoice legend="Loan type" dataName="loan" stacked value={loanType} onChange={(value) => { setLoanType(value); setChosenPrice(null); }}
+              options={AFFORD_LOAN_TYPES.map((type) => ({ value: type.key, label: type.label, hint: type.hint(miShare) }))} />
+            {loanType === "va" ? (
+              <>
+                <AffordChoice legend="Have you used a VA home loan before?" dataName="va-use" value={vaUse} onChange={setVaUse}
+                  options={[{ value: "first", label: "No, first time" }, { value: "subsequent", label: "Yes, used before" }]} />
+                <AffordCheck checked={vaExempt} onChange={setVaExempt} dataName="va-exempt">I do not pay the funding fee (for example, VA disability compensation).</AffordCheck>
+                {!vaExempt ? <AffordCheck checked={financeFee} onChange={setFinanceFee} dataName="va-finance">Add the funding fee to the loan instead of paying it at closing</AffordCheck> : null}
+              </>
+            ) : null}
+            {loanType === "conventional" ? (
+              <>
+                <AffordChoice legend="Loan term" dataName="term" value={termYears} onChange={setTermYears}
+                  options={[{ value: 30, label: "30 years" }, { value: 15, label: "15 years" }]} />
+                <AffordPercent id="afford-pmi" dataName="pmi" label={"Mortgage insurance a year, % of the loan (from your lender's quote, if under " + Math.round(miShare * 100) + "% down)"} value={pmiPercent} onChange={setPmiPercent} />
+                {miMissing ? (
+                  <div data-afford-mi-missing>
+                    <p className="afford-strong">{HOME_AFFORD_TEXT.miMissingShort}</p>
+                    <AffordWords words={kit.words.conventionalMi} dataName="conventional-mi" />
+                  </div>
+                ) : null}
+              </>
+            ) : null}
+            {loanType === "fha" ? (
+              <p className="afford-note" data-afford-fha-580>{HOME_AFFORD_TEXT.fha580} <a href={homeAffordWebsiteUrl(kit, slug)} target="_blank" rel="noopener noreferrer">The full tool</a>.</p>
+            ) : null}
+            <AffordChoice legend="Debt-to-income limit" dataName="dti" stacked value={dti.id} onChange={(value) => { setDtiIds({ ...dtiIds, [loanType]: value }); setChosenPrice(null); }}
+              options={dtiOptions.map((option) => ({ value: option.id, label: option.label, hint: option.condition }))} />
+            {rules.dti[loanType].note ? <p className="afford-note">{rules.dti[loanType].note}</p> : null}
+            {loanType === "fha" && rules.fhaMortgageInsurance.note ? (
+              <p className="afford-note">{rules.fhaMortgageInsurance.note} Premium rates as printed in <AffordSourceLink source={rules.fhaMortgageInsurance.source} />, read {rules.fhaMortgageInsurance.source.read}.</p>
+            ) : null}
+          </section>
+
+          {/* ---- 4. money you bring and debts ---- */}
+          <section className="afford-step" aria-labelledby="afford-step-4">
+            <h3 id="afford-step-4" className="afford-step-h"><span>4</span>Down payment and debts</h3>
+            <div className="afford-grid">
+              <AffordMoney id="afford-down" dataName="down" label="Down payment" value={downPayment} onChange={setDownPayment} />
+              <AffordMoney id="afford-debts" dataName="debts" label="Your monthly debts" value={debts} onChange={setDebts}
+                hint={"The minimum payments a lender counts: car and student loans, card minimums, support. Leave out rent you will stop paying." + (coOn ? " Your co-borrower's debts are above, with their income." : "")} />
+            </div>
+          </section>
+
+          {/* ---- 5. home costs ---- */}
+          <section className="afford-step" aria-labelledby="afford-step-5">
+            <h3 id="afford-step-5" className="afford-step-h"><span>5</span>Home costs</h3>
+            <p className="afford-hint">Tax and insurance grow with the price, so both are a share of it. Type your own figure from a listing, the county's tax page or an insurance quote.</p>
+            <AffordPercent id="afford-tax" dataName="tax" label="Property tax a year, % of price" value={tax.text} onChange={tax.set} />
+            <AffordEstimateLine estimate={taxEstimate} typed={tax.typed} onReset={() => tax.set(null)} what="tax" />
+            <AffordPercent id="afford-insurance" dataName="insurance" label="Home insurance a year, % of price" value={affordNum(insuranceQuote) > 0 ? "" : insurancePct.text} onChange={insurancePct.set} />
+            {affordNum(insuranceQuote) > 0
+              ? <div className="afford-hint">Your monthly quote below is used instead.</div>
+              : <AffordEstimateLine estimate={insuranceEstimate} typed={insurancePct.typed} onReset={() => insurancePct.set(null)} what="insurance" valueSource={taxEstimate ? taxEstimate.source : null} indexSource={kit.rates.insuranceIndex} />}
+            <div className="afford-grid">
+              <AffordMoney id="afford-quote" dataName="insurance-quote" label="Or your insurance quote, $ a month" value={insuranceQuote} onChange={setInsuranceQuote} hint="A quote replaces the estimate. Clear it to use the estimate again." />
+              <AffordMoney id="afford-hoa" dataName="hoa" label="HOA dues a month" value={hoa} onChange={setHoa} />
+            </div>
+            <AffordWords words={kit.words.insuranceFactors} dataName="insurance-factors" />
+            <AffordWords words={kit.words.insuranceVaries} dataName="insurance-varies" />
+          </section>
+
+          {/* ---- 6. the rate ---- */}
+          <section className="afford-step" aria-labelledby="afford-step-6">
+            <h3 id="afford-step-6" className="afford-step-h"><span>6</span>Interest rate</h3>
+            {dayRate ? (
+              <p data-afford-rate>
+                Average {kit.rates.series[rateKey] ? kit.rates.series[rateKey].label : rateKey} rate: <strong>{dayRate.rate.toFixed(3)}%</strong> for {dayRate.observedOn}{typedRate !== null ? " (you typed your own rate below)" : ""}.{" "}
+                <span className="afford-note-inline">Source: {kit.rates.series[rateKey] ? <a href={kit.rates.series[rateKey].url} target="_blank" rel="noopener noreferrer">{kit.rates.source.label}</a> : <AffordSourceLink source={kit.rates.source} />}.</span>
+              </p>
+            ) : <p data-afford-rate="none">The day's average rate is not available right now. Type the rate you were quoted.</p>}
+            {aboveLimit && conforming ? (
+              <p className="afford-note" data-afford-jumbo>
+                The loan is above the {conforming.year} conforming limit of {affordDollars(conforming.limit)} in most counties, so it is a jumbo loan.
+                {nextLimit ? " From January 1, " + nextLimit.year + " the limit is " + affordDollars(nextLimit.limit) + "." : ""}{" "}
+                {typedRate !== null ? "Your typed rate is used." : termYears === 30 ? "The jumbo average rate is used." : "The 15-year average shown is for conforming loans; type your quoted jumbo rate."}{" "}
+                (<a href={conforming.url} target="_blank" rel="noopener noreferrer">FHFA</a>, read {rules.conformingLimit.source.read}.)
+              </p>
+            ) : null}
+            <AffordPercent id="afford-rate" dataName="rate" label="Or type the rate you were quoted" value={ownRate} onChange={setOwnRate} />
+          </section>
+
+          {/* ---- the answer ---- */}
+          <section className="afford-result" ref={resultRef} aria-live="polite" data-afford-result>
+            <div className="fld-l">Estimated top price</div>
+            {!showResult ? (
+              <p data-afford-waiting>{bahPending ? "Pick your BAH rate, with or without dependents, to see your figure." : income <= 0 ? "Pick your pay grade and BAH rate, or type your income, to see your figure." : "Type the rate you were quoted to see your figure."}</p>
+            ) : (
+              <>
+                <div className="afford-max" data-afford-max>{affordDollars(maxPrice)}</div>
+                <p className="afford-note">At a {dti.label} debt-to-income limit for {AFFORD_LOAN_NAMES[loanType]}.</p>
+                {loanType === "va" ? <p className="afford-note">The tool stops at exactly {affordPercentOf(dti.total)}. The VA rounds the ratio to a whole percent, so a lender may accept a little more.</p> : null}
+                <AffordMissingCosts tax={taxMissing} insurance={insuranceMissing} mortgageInsurance={miMissing} basePay={basePayMissing} miShare={miShare} />
+                {cappedByDown ? <p className="afford-note" data-afford-fha-cap>Capped by your down payment: FHA needs at least {affordPercentOf(fhaMinDownShare)} down. More down raises this price.</p> : null}
+
+                <label className="fld-l afford-try" htmlFor="afford-try">Try a price: <strong>{affordDollars(price)}</strong></label>
+                <input id="afford-try" type="range" className="afford-range" min={0} max={Math.max(50000, Math.round(maxPrice * 1.5))} step={1000}
+                  value={Math.round(price)} onChange={(e) => setChosenPrice(Number(e.target.value))} aria-valuetext={affordDollars(price)} />
+
+                <dl className="afford-lines" data-afford-breakdown>
+                  <dt>Principal and interest</dt><dd>{affordDollars(month.principalAndInterest)}</dd>
+                  <dt>Property tax</dt><dd>{affordDollars(month.propertyTax)}</dd>
+                  <dt>Insurance</dt><dd>{affordDollars(month.insurance)}</dd>
+                  <dt>Mortgage insurance</dt><dd>{affordDollars(month.mortgageInsurance)}</dd>
+                  <dt>HOA</dt><dd>{affordDollars(month.hoa)}</dd>
+                  <dt className="afford-total">Monthly payment</dt><dd className="afford-total" data-afford-payment>{affordDollars(month.housingPayment)}</dd>
+                </dl>
+
+                <div className="afford-dti">
+                  <div className="between"><strong>Debt-to-income</strong><span data-afford-dti>{affordPercentOf(month.debtToIncome)} of {affordPercentOf(dti.total)}</span></div>
+                  <div className="afford-bar" aria-hidden="true"><div className={overLimit ? "over" : ""} style={{ width: Math.min(100, ((month.debtToIncome || 0) / dti.total) * 100) + "%" }} /></div>
+                  {overLimit ? <p className="afford-strong" data-afford-over>{overHousing ? "The housing payment is above " + affordPercentOf(dti.housing) + " of income. " : ""}{HOME_AFFORD_TEXT.over}</p> : null}
+                </div>
+
+                <dl className="afford-lines">
+                  <dt>{coOn ? "Your income a month" : "Income counted a month"}</dt><dd>{affordDollars(borrowerIncome)}</dd>
+                  {coOn ? <><dt>{coKind === "military" ? "Your spouse's income a month" : "Co-borrower's income a month"}</dt><dd data-afford-co-income>{affordDollars(coIncome)}</dd>
+                    <dt className="afford-total">Household income a month</dt><dd className="afford-total">{affordDollars(income)}</dd></> : null}
+                  <dt>{coOn ? "Household debts a month" : "Debts a month"}</dt><dd>{affordDollars(debtTotal)}</dd>
+                </dl>
+              </>
+            )}
+          </section>
+
+          <div className="afford-foot">
+            <p className="afford-note" data-afford-estimate-line>{HOME_AFFORD_TEXT.estimate}</p>
+            <AffordWords words={kit.words.abilityToRepay} dataName="ability-to-repay" />
+            <p className="afford-note" data-afford-privacy>{HOME_AFFORD_TEXT.privacy}</p>
+            <p className="afford-note">{HOME_AFFORD_TEXT.v1}</p>
+            <AffordWebsiteLink kit={kit} slug={slug} />
+            <details className="afford-sources">
+              <summary>Sources</summary>
+              <ul>
+                {allowance ? <li>BAH: <AffordSourceLink source={allowance.source} />{bahYear ? ", the " + bahYear + " table" : ""}</li> : null}
+                <AffordSourceItem name="Base pay" source={kit.pay.source} />
+                {kit.pay.basSources.map((source) => <AffordSourceItem key={source.url} name="BAS" source={source} />)}
+                <li>Rates: <AffordSourceLink source={kit.rates.source} />{dayRate && kit.rates.series[rateKey] ? <>, <a href={kit.rates.series[rateKey].url} target="_blank" rel="noopener noreferrer">{kit.rates.series[rateKey].label}</a> for {dayRate.observedOn}</> : ""}</li>
+                {taxEstimate ? <li>Property tax estimate: <AffordSourceLink source={taxEstimate.source} />, {taxEstimate.source.year}, read {taxEstimate.source.read}</li> : null}
+                {insuranceEstimate ? <li>Insurance estimate: <AffordSourceLink source={insuranceEstimate.source} />, {insuranceEstimate.source.year} premiums, read {insuranceEstimate.source.read}{insuranceEstimate.raised ? <>, brought forward by the <AffordSourceLink source={kit.rates.insuranceIndex} /></> : null}</li> : null}
+                <AffordSourceItem name="Debt-to-income limit" source={rules.dti[loanType].source} />
+                {kit.words.abilityToRepay ? <AffordSourceItem name="What a lender must check" source={kit.words.abilityToRepay.source} /> : null}
+                {loanSources.map(([name, source]) => <AffordSourceItem key={name} name={name} source={source} />)}
+                {coOn && coKind === "military" && kit.words.dualMilitaryBah ? <AffordSourceItem name="A spouse in the military" source={kit.words.dualMilitaryBah.source} /> : null}
+              </ul>
+              <p className="afford-note">Figures from milspoliving.com, made {kit.made}.</p>
+            </details>
+          </div>
+        </div>
+      );
+    }
+
     /* ---------------- YOUR SAVED PLANS (the website's PCS Plan Builder) ----------------
        RULE (Chief, decision card "Saved plans", 2026-12-09: "List them, open on website"): a signed-in reader sees the
        plans saved on milspoliving.com, by place and report date, and a tap opens that plan on the website. The plan
@@ -6931,6 +7993,8 @@
       const account = useAccount();
       const reportDate = useReportDate();
       const listState = usePcsChecklist(true);
+      // The home affordability screen, opened from the housing help block below (HOME AFFORDABILITY SCREEN); Back returns here.
+      const [affordFor, setAffordFor] = useState(null); // null, or { slug, name }
       // Read again before writing: the report date store also writes bg_pcs (its moveDate), so a copy
       // read when this screen opened could put back a date the store has since changed or cleared.
       const saveBase = (slug) => { const next = { ...readDevicePlan(), base: slug }; setPcs(next); LS.set(PCS_PLAN_KEY, next); };
@@ -6958,6 +8022,7 @@
       const movingToIsMyBase = !pcs.base && !!myBase.slug;
       const baseObj = bases ? bases.find((b) => b.slug === movingToSlug) : null;
       const until = move ? daysUntil(move) : null;
+      if (affordFor) return <HomeAffordScreen slug={affordFor.slug} baseName={affordFor.name} onBack={() => setAffordFor(null)} backLabel={PCS_CHECKLIST} />;
       return (
         <div className="content">
           <h2 className="screen-h">{PCS_CHECKLIST}</h2>
@@ -6981,7 +8046,7 @@
                   ROAD NOT TAKEN: the old box ("Talk to a vetted realtor", "No pressure, no spam", a mailto to our
                   inbox): it bypassed the website's request form and its What to expect. */}
               {baseObj && housingHelpOffered(baseObj.state) && until != null && until >= 1 && until <= 90 ? (
-                <HousingHelpLink slug={baseObj.slug} baseName={baseObj.name} />
+                <HousingHelpLink slug={baseObj.slug} baseName={baseObj.name} onOpenAfford={(slug, name) => setAffordFor({ slug, name })} />
               ) : null}
               <div className="between" style={{ margin: "4px 2px 10px" }}>
                 <h3 style={{ fontSize: 16 }}>Your steps, by date</h3>
