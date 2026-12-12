@@ -511,6 +511,8 @@ no `sections` list.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
+- After a change to HOME AFFORDABILITY SCREEN: `node checks/home-afford.mjs` must end "all passed"; with the website's
+  checkout as the last argument (and `--experimental-strip-types`) it also runs the website's own math beside the copy.
 - After a change to JUNE 2026 LABELS or `sectionCheckLine`, run the check against the website's checkout (its path
   last); it must end "all passed":
   `node --experimental-strip-types --import <website>/scripts/data/node/register.mjs checks/june-labels.mjs <website>`
@@ -585,8 +587,23 @@ formerNameLine word for word: "Called Fort Liberty from 2023 to 2025" for the se
 Alaska sectors (kind "formerly"; Sector Juneau has no official date, so no years). The Alaska old names also
 find their guides in BASE SEARCH. Change the website table (src/lib/base-aliases.ts) first, then copy.
 
-**Home affordability link (Chief, card "App", 2026-12-11: "Link to the website"; app 0.47.0):** a U.S. guide's
-housing help block also shows "See how much house you can afford near <base>", opening the website's
-`/go/home-affordability/<guide slug>`, which picks that base's page in the website tool. The app builds no
-calculator of its own. WARNING: that website route must be live before this app change merges.
+**Home affordability screen (Chief, decision card "App tool", 2026-12-12: "App screen, site data"; app 0.48.0):** the
+one exception to WEBSITE TOOLS. A U.S. guide's housing help block (and the PCS checklist's) shows "See how much house you
+can afford near <base>", which opens the app's own screen (section HOME AFFORDABILITY SCREEN in index.html; Back returns
+to the guide). It replaced card "App" (2026-12-11, a link to the website's `/go/home-affordability/<slug>`, still the
+fallback link). Roads not taken: a framed web page; a full copy of the tables in the app.
+- Every figure comes from the website's kit, `GET HOME_AFFORD_URL + <slug>` (CONFIG; format `HOME_AFFORD_FORMAT` = 1; the
+  website's `src/lib/home-afford-for-app.ts`): BAH by grade (and last January's before January 1), pay and BAS tables, the
+  day's rates, tax and insurance estimates, lending rules, sentences, each with its source. 404 or another format: website
+  link only. No copy on the phone (rates change daily); `sw.js` leaves the route to the network.
+- The arithmetic is a COPY of the website's `src/lib/home-afford-math.ts` (the authority). THE PARITY RULE: the kit's
+  `examples` run through the copy before any figure; a miss over $1 shows no figure, logs `[AFFORD] parity failed` and
+  links the website tool. Change the website file first, then the copy, then run the check.
+- PRIVACY: the website's sentence word for word, "The numbers you type stay in your browser. We do not send or keep them."
+  The only request is the GET of the kit; typed numbers stay in screen state (no storage, log or analytics). The saved
+  pay grade is read to fill in the grade; dependents are asked on the screen, and no price shows until they are picked.
+- v1 leaves residual income, cash to close, state closing taxes and the credit score choice to the website (FHA figures
+  assume 580 or more); the screen says so and links the full tool.
+- WARNING, GOING LIVE: the website's `/home-affordability/data/<slug>` route must be live (with this app's origin allowed)
+  before this merges, or the screen says the figures could not load.
 
