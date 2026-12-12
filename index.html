@@ -1032,7 +1032,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.49.0";
+    const APP_VERSION = "0.49.1";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -8026,13 +8026,17 @@
                 ) : null}
                 <AffordMissingCosts tax={taxMissing} insurance={insuranceMissing} mortgageInsurance={miMissing} basePay={basePayMissing} miShare={miShare} leftOut={figureLeftOut} />
                 {miDropped ? <p className="afford-note" data-afford-mi-dropped-result>{HOME_AFFORD_TEXT.miDroppedResult(price, miShare)}</p> : null}
+                {/* The CFPB sentence behind that line, when the kit carries it (website PR #547, words.conventionalMiNotRequired). */}
+                {miDropped ? <AffordWords words={kit.words.conventionalMiNotRequired} dataName="mi-not-required" /> : null}
                 {fhaNoDown ? (
                   <div data-afford-fha-no-down>
                     <p className="afford-strong">{HOME_AFFORD_TEXT.fhaNoDown}</p>
-                    {/* WHY not the website's HUD sentence: the kit does not carry it (the website's FHA_MIN_DOWN_NOTE is not in
-                        kit.words, live Fort Hood kit 2026-12-12). This sentence is built from the kit's rules.fhaMinDown figure
-                        with that rule's own source, as the cap line below is. */}
-                    <p className="afford-note">FHA needs a down payment of at least {affordPercentOf(fhaMinDownShare)} of the price, so with no down payment it fits no price (<AffordSourceLink source={rules.fhaMinDown.source} />{rules.fhaMinDown.source.read ? ", read " + rules.fhaMinDown.source.read : ""}).</p>
+                    {/* RULE (website PR cgramlich/milspoliving#547, 2026-12-12): the kit carries HUD's sentence as
+                        words.fhaMinDown; print it with its source. A kit without it (older website) falls back to a sentence
+                        built from rules.fhaMinDown with that rule's own source, as the cap line below is. */}
+                    {kit.words.fhaMinDown
+                      ? <AffordWords words={kit.words.fhaMinDown} dataName="fha-min-down" />
+                      : <p className="afford-note">FHA needs a down payment of at least {affordPercentOf(fhaMinDownShare)} of the price, so with no down payment it fits no price (<AffordSourceLink source={rules.fhaMinDown.source} />{rules.fhaMinDown.source.read ? ", read " + rules.fhaMinDown.source.read : ""}).</p>}
                   </div>
                 ) : null}
                 {cappedByDown && downAmount > 0 ? <p className="afford-note" data-afford-fha-cap>Capped by your down payment: FHA needs at least {affordPercentOf(fhaMinDownShare)} down. More down raises this price.</p> : null}
