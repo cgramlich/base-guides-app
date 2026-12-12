@@ -638,6 +638,23 @@
     .afford-bar div{ height:100%; background:var(--n-solid); }
     .afford-bar div.over{ background:var(--n-dim); }
     .afford-foot{ margin-top:14px; }
+    /* A typed figure the screen leaves out (AffordFieldProblem): ink and bold, never hidden in a fold. */
+    .afford-problem{ display:block; margin-top:4px; font-size:13px; font-weight:600; color:var(--n-ink); }
+    .afford-fees{ margin-top:10px; }
+    .afford-fees dt{ color:var(--n-dim); }
+    /* "How this is figured" (AffordMoreInfo, the website's MoreInfo): the browser's own <details>. The summary is 44 px
+       for a thumb and shows a visible focus ring. The "?" sits in a small ink square: the website draws a circle, but every
+       corner in this app is square (the WARNING over the square-corners rule), so it is not added to the kept circles. */
+    .afford-more{ margin-top:2px; font-size:13px; line-height:1.5; color:var(--n-dim); }
+    .afford-more summary{ display:inline-flex; align-items:center; gap:8px; min-height:44px; cursor:pointer; list-style:none; font-weight:600; color:var(--n-ink); }
+    .afford-more summary::-webkit-details-marker{ display:none; }
+    .afford-more summary:focus-visible{ outline:2px solid var(--n-ink); outline-offset:3px; }
+    .afford-more-q{ display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; flex:none; border:1px solid var(--n-ink); font-size:12.5px; line-height:1; }
+    .afford-more-label{ text-decoration:underline; text-underline-offset:4px; }
+    .afford-more-body{ padding-bottom:6px; overflow-wrap:anywhere; }
+    .afford-more-body p{ margin:4px 0 0; }
+    /* Read by a screen reader, not drawn: the input a fold is about. */
+    .afford-sr{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
     .afford-website{ text-decoration:none; }
     .afford-fallback p{ margin:0 0 8px; }
     .afford-sources{ margin-top:14px; font-size:13px; color:var(--n-dim); }
@@ -1015,7 +1032,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.48.0";
+    const APP_VERSION = "0.49.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -6968,6 +6985,21 @@
       return Number.isFinite(value) ? value : 0;
     }
 
+    /** A conventional mortgage insurance quote the reader typed, as tiers: none from noMiDownShare down up, the typed
+        percent below it (the website's conventionalMiTiers). RULE (audit cgramlich/milspo-living-audit#134, item 5,
+        2026-12-12): the typed rate charged PMI even with 20% or more down; the CFPB says it is not required then (the
+        website's CONVENTIONAL_MI_NOT_REQUIRED; the share is the kit's rules.conventionalMiDownShare). WHY tiers and not a
+        check after the solve: the down payment share depends on the price being solved, as with FHA's premium tiers, so
+        the solve and its TIER EDGES must see both. Empty for no quote. */
+    function affordConventionalMiTiers(typedPercent, noMiDownShare) {
+      const percent = Math.max(0, affordFinite(typedPercent));
+      if (percent <= 0) return [];
+      return [
+        { minDownShare: noMiDownShare, maxBaseLoan: null, minBaseLoanAbove: null, annualPercent: 0 },
+        { minDownShare: 0, maxBaseLoan: null, minBaseLoanAbove: null, annualPercent: percent },
+      ];
+    }
+
     /** The annual mortgage insurance percent for a base loan and down payment share. */
     function affordMiPercentFor(inputs, baseLoan, downShare) {
       const tiers = inputs.miTiers || [];
@@ -7218,11 +7250,63 @@
       return { ...(answer.slug === slug ? answer : { state: "loading", kit: null }), tryAgain };
     }
 
+    // ---- HOME AFFORDABILITY: reading a typed figure, a COPY of the website's src/lib/home-afford-inputs.ts ----
+    // RULES (audit cgramlich/milspo-living-audit#134, item 7, 2026-12-12: "Non-numeric (abc) and negative (-5000)
+    // inputs silently turn into 0 with no feedback. Extreme values ... produce nonsensical or $0 results without
+    // warning."):
+    //   - Typing is never blocked. A figure that is not a number, is below 0, or is above its field's limit gets a
+    //     message under the field and is LEFT OUT of the solve (counted as 0; a typed rate falls back to the day's
+    //     average), so a typo can never become the reader's top price.
+    //   - An empty field is not an error: it counts as 0, and the warnings beside the result say when a left-out cost
+    //     makes the top price too high.
+    //   - The limits are SANITY LIMITS, not lending policy and not a figure the screen states as a fact. Each is far
+    //     above any real case, so it only catches a slip (an extra zero, a yearly figure in a monthly box).
+    // COPY: AFFORD_FIELD_LIMITS is the website's FIELD_LIMITS (src/lib/home-afford-inputs.ts, read 2026-12-12; each
+    // limit's reason is written there). The kit does not carry them because they are no fact or policy, only the
+    // tool's own slip-catchers; change the website file first, then this copy (checks/home-afford.mjs compares both
+    // with the website's checkout). The website's closingCash and squareFeet limits are left out: the app has no such field.
+    // ROAD NOT TAKEN (the website's): tighter limits from lending rules (they differ by lender and loan, and a reader
+    // with an unusual quote must not be refused).
+    const AFFORD_FIELD_LIMITS = {
+      monthly: { max: 50000, unit: "dollars" },
+      downPayment: { max: 5000000, unit: "dollars" },
+      homeMonthly: { max: 10000, unit: "dollars" },
+      pricePercent: { max: 10, unit: "percent" },
+      rate: { max: 25, unit: "percent" },
+      mortgageInsurance: { max: 5, unit: "percent" },
+    };
+    /** A typed figure, read: "$1,500" -> 1500; empty -> 0 with no problem; a problem -> value 0 (left out). */
+    function affordReadField(text, limit) {
+      const clean = String(text).replace(/[$,%\s]/g, "");
+      if (clean === "") return { value: 0, problem: null };
+      const value = Number(clean);
+      if (!Number.isFinite(value)) return { value: 0, problem: "not-a-number" };
+      if (value < 0) return { value: 0, problem: "negative" };
+      if (value > limit.max) return { value: 0, problem: "too-high" };
+      return { value, problem: null };
+    }
+    /** The message under a field, or null when the figure is fine (the website's fieldMessage, word for word). */
+    function affordFieldMessage(text, limit) {
+      const problem = affordReadField(text, limit).problem;
+      if (problem === "not-a-number") return "Type a number, digits only. This figure is not counted.";
+      if (problem === "negative") return "Type 0 or more. This figure is not counted.";
+      if (problem === "too-high") {
+        const shown = limit.unit === "dollars" ? "$" + limit.max.toLocaleString("en-US") : limit.unit === "percent" ? limit.max + "%" : limit.max.toLocaleString("en-US");
+        return "Check this figure: the tool takes up to " + shown + " here. This figure is not counted.";
+      }
+      return null;
+    }
+
     // ---- HOME AFFORDABILITY: small helpers (each the website tool's, home-afford-tool.tsx and home-afford-math.ts) ----
-    /** A number the reader typed; empty or bad input counts as 0. */
-    function affordNum(text) {
-      const value = Number(String(text).replace(/[$,%\s]/g, ""));
-      return Number.isFinite(value) && value >= 0 ? value : 0;
+    /** A number the reader typed (the website's num): empty counts as 0; a figure with a problem (not a number, below
+        0, over the field's sanity limit) also counts as 0, and its field says so. */
+    function affordNum(text, limit) {
+      return affordReadField(text, limit || AFFORD_FIELD_LIMITS.monthly).value;
+    }
+    /** A fee share as the VA's table prints it, up to two decimals with no trailing zero: 0.0215 -> "2.15%" (the
+        website's feePercentOf; audit #134, item 8: one decimal showed the 2.15% first-use fee as "2.1%"). */
+    function affordFeePercentOf(share) {
+      return Number((affordFinite(share) * 100).toFixed(2)) + "%";
     }
     /** Whole dollars for display, e.g. 312450 -> "$312,450". */
     function affordDollars(value) {
@@ -7304,6 +7388,16 @@
       fha580: "These FHA figures assume a credit score of 580 or more. For a lower score, use the full tool on the website.",
       noEstimate: "We have no local estimate here. Type your own figure.",
       over: "Above the limit. Most lenders would need more income, less debt or a lower price.",
+      // The website's MissingCosts line for a figure left out (audit #134, item 7).
+      leftOut: "A figure you typed is not counted. The message under it says why.",
+      // The website's lines for a typed conventional rate that the price does not pay (audit #134, item 5), with
+      // its "20%" built from the kit's figure. The CFPB sentence the website prints under the first one is not in
+      // the kit (kit.words has no such entry, checked on the live Fort Hood kit 2026-12-12), so the app prints none.
+      miDropped: (price, share) => "Mortgage insurance: $0 at " + affordDollars(price) + ". Your down payment is " + Math.round(share * 100) + "% or more of the price.",
+      miDroppedResult: (price, share) => "No mortgage insurance at " + affordDollars(price) + ": " + Math.round(share * 100) + "% or more down.",
+      // The website's line for FHA at $0 down (audit #134, item 9).
+      fhaNoDown: "Type your down payment in step 4 to see an FHA top price.",
+      more: "How this is figured",
     };
 
     // ---- HOME AFFORDABILITY: the parts of the screen ----
@@ -7319,27 +7413,66 @@
         </p>
       );
     }
-    function AffordMoney({ id, label, value, onChange, hint, dataName }) {
+    /** The message under a field whose figure is left out (the website's FieldProblemLine; audit #134, item 7); nothing
+        when the figure is fine. Tied to its input (aria-describedby), so a screen reader hears it with the field. */
+    function AffordFieldProblem({ id, text, limit }) {
+      const message = affordFieldMessage(text, limit);
+      if (!message) return null;
+      return <span id={id + "-problem"} className="afford-problem" role="alert" data-afford-field-problem>{message}</span>;
+    }
+    function AffordMoney({ id, label, value, onChange, hint, dataName, limit }) {
+      const fieldLimit = limit || AFFORD_FIELD_LIMITS.monthly;
+      const problem = affordFieldMessage(value, fieldLimit) !== null;
       return (
         <div className="afford-field" data-afford-field={dataName}>
           <label className="fld-l" htmlFor={id}>{label}</label>
           <div className="afford-money">
             <span aria-hidden="true">$</span>
-            <input id={id} className="fld" inputMode="decimal" autoComplete="off" placeholder="0" value={value} onChange={(e) => onChange(e.target.value)} />
+            <input id={id} className="fld" inputMode="decimal" autoComplete="off" placeholder="0" value={value} onChange={(e) => onChange(e.target.value)}
+              aria-invalid={problem ? "true" : undefined} aria-describedby={problem ? id + "-problem" : undefined} />
           </div>
+          <AffordFieldProblem id={id} text={value} limit={fieldLimit} />
           {hint ? <div className="afford-hint">{hint}</div> : null}
         </div>
       );
     }
-    function AffordPercent({ id, label, value, onChange, dataName }) {
+    function AffordPercent({ id, label, value, onChange, dataName, limit }) {
+      const problem = affordFieldMessage(value, limit) !== null;
       return (
         <div className="afford-field" data-afford-field={dataName}>
           <label className="fld-l" htmlFor={id}>{label}</label>
           <div className="afford-money">
-            <input id={id} className="fld" inputMode="decimal" autoComplete="off" placeholder="0" value={value} onChange={(e) => onChange(e.target.value)} />
+            <input id={id} className="fld" inputMode="decimal" autoComplete="off" placeholder="0" value={value} onChange={(e) => onChange(e.target.value)}
+              aria-invalid={problem ? "true" : undefined} aria-describedby={problem ? id + "-problem" : undefined} />
             <span aria-hidden="true">%</span>
           </div>
+          <AffordFieldProblem id={id} text={value} limit={limit} />
         </div>
+      );
+    }
+    /** "How this is figured": the fine print under an input, folded (the website's MoreInfo; Chief, decision card
+        "Design", 2026-12-12: "Fold calculator text"). RULES, the website's:
+        - One short line stays open under an input; the longer explanation, the rule it rests on and its source with
+          the read date go in here. Every source stays one tap away: in a fold or in Sources.
+        - NEVER inside a fold: a warning (AffordMissingCosts, the mortgage insurance warning, the base pay note, a
+          field's problem message, the overseas notes), the result, the estimate line or the privacy line. A reader must
+          see those without asking. checks/home-afford.mjs holds this.
+        - The words inside are moved, never reworded. Where an open line was shortened, the whole sentence is in here.
+        WHY the browser's own <details>: keyboard, screen readers and find-in-page work without script. The summary is
+        44 px tall with a visible focus ring. WHY one label everywhere: the reader learns it once; `about` names the
+        input for a screen reader ("How this is figured: BAH"), which would otherwise hear the same label many times.
+        ROAD NOT TAKEN (the website's): a hover tooltip (no tap on a phone); one fold per step (the reader loses which
+        note belongs to which input). */
+    function AffordMoreInfo({ about, children }) {
+      return (
+        <details className="afford-more" data-afford-more-info>
+          <summary>
+            <span className="afford-more-q" aria-hidden="true">?</span>
+            <span className="afford-more-label">{HOME_AFFORD_TEXT.more}</span>
+            <span className="afford-sr">: {about}</span>
+          </summary>
+          <div className="afford-more-body">{children}</div>
+        </details>
       );
     }
     /** One choice of a few: buttons that say which is on (aria-pressed), each 44px (TAP TARGETS). */
@@ -7391,7 +7524,8 @@
       );
     }
     /** The line under a pre-filled estimate (the website's EstimateLine, word for word), with "Use the estimate" once the
-        reader has typed over it. No estimate: ask for the reader's own figure. */
+        reader has typed over it. No estimate: ask for the reader's own figure. Open: the warning for a capped tax figure
+        and one short line with the figure; the whole sentence with its sources is in the fold (AffordMoreInfo). */
     function AffordEstimateLine({ estimate, typed, onReset, what, valueSource, indexSource }) {
       if (!estimate) return <div className="afford-hint" data-afford-estimate={what}>{HOME_AFFORD_TEXT.noEstimate}</div>;
       const changed = typed !== null && affordNum(typed) !== estimate.percent;
@@ -7414,19 +7548,23 @@
       return (
         <div className="afford-hint" data-afford-estimate={what}>
           {estimate.topCoded ? <p className="afford-strong">Taxes here are often over $10,000 a year. Enter your own figure.</p> : null}
-          <p>
-            {words}
+          <p data-afford-estimate-short>
+            {what === "tax" ? "Estimated property tax" : "Estimated homeowners insurance"}: {shown} of the price a year.
             {changed ? <> <button type="button" className="afford-inline-btn" onClick={onReset}>Use the estimate ({shown})</button>.</> : null}
           </p>
-          {estimate.floor ? (
-            <p>In California a buyer pays at least {estimate.floor.percent}% of the price, plus local bonds, so the estimate starts there (<AffordSourceLink source={estimate.floor.source} />, read {estimate.floor.source.read}).</p>
-          ) : null}
+          <AffordMoreInfo about={what === "tax" ? "the property tax estimate" : "the insurance estimate"}>
+            <p>{words}</p>
+            {estimate.floor ? (
+              <p>In California a buyer pays at least {estimate.floor.percent}% of the price, plus local bonds, so the estimate starts there (<AffordSourceLink source={estimate.floor.source} />, read {estimate.floor.source.read}).</p>
+            ) : null}
+          </AffordMoreInfo>
         </div>
       );
     }
     /** The costs left out of the result, said next to it (the website's MissingCosts; audit #132, 1a, 1b, 1d). */
-    function AffordMissingCosts({ tax, insurance, mortgageInsurance, basePay, miShare }) {
+    function AffordMissingCosts({ tax, insurance, mortgageInsurance, basePay, miShare, leftOut }) {
       const lines = [
+        leftOut ? HOME_AFFORD_TEXT.leftOut : null,
         tax ? HOME_AFFORD_TEXT.taxMissing : null,
         insurance ? HOME_AFFORD_TEXT.insuranceMissing : null,
         mortgageInsurance ? HOME_AFFORD_TEXT.miMissing(miShare) : null,
@@ -7576,35 +7714,45 @@
       // RULE (audit #132, part 2): "household income = borrower + co-borrower; household debts = both."
       const income = borrowerIncome + coIncome;
       const debtTotal = affordNum(debts) + (coOn ? affordNum(coDebts) : 0);
+      // The typed figures with their own sanity limits (audit #134, item 7); a figure with a problem counts as 0.
+      const downAmount = affordNum(downPayment, AFFORD_FIELD_LIMITS.downPayment);
+      const taxPercent = affordNum(tax.text, AFFORD_FIELD_LIMITS.pricePercent);
+      const insurancePercentTyped = affordNum(insurancePct.text, AFFORD_FIELD_LIMITS.pricePercent);
+      const quoteMonthly = affordNum(insuranceQuote, AFFORD_FIELD_LIMITS.homeMonthly);
+      const hoaMonthly = affordNum(hoa, AFFORD_FIELD_LIMITS.homeMonthly);
+      const pmiTyped = affordNum(pmiPercent, AFFORD_FIELD_LIMITS.mortgageInsurance);
       const conforming = rules.conformingLimit.now;
       const nextLimit = rules.conformingLimit.next;
       const inputsAt = (ratePercent) => ({
         loanType,
         monthlyIncome: income,
         monthlyDebts: debtTotal,
-        downPayment: affordNum(downPayment),
+        downPayment: downAmount,
         ratePercent,
         termYears: loanType === "conventional" ? termYears : 30,
-        propertyTaxPercent: affordNum(tax.text),
+        propertyTaxPercent: taxPercent,
         // A typed monthly quote wins over the estimate; never both (audit #132, 1a).
-        insuranceMonthly: affordNum(insuranceQuote),
-        insurancePercent: affordNum(insuranceQuote) > 0 ? 0 : affordNum(insurancePct.text),
-        hoaMonthly: affordNum(hoa),
-        mortgageInsurancePercent: loanType === "conventional" ? affordNum(pmiPercent) : 0,
-        miTiers: loanType === "fha" ? rules.fhaMortgageInsurance.value.annual : [],
+        insuranceMonthly: quoteMonthly,
+        insurancePercent: quoteMonthly > 0 ? 0 : insurancePercentTyped,
+        hoaMonthly,
+        mortgageInsurancePercent: 0,
+        // A typed conventional rate is charged only under the kit's 20% down (audit #134, item 5; affordConventionalMiTiers).
+        miTiers: loanType === "fha" ? rules.fhaMortgageInsurance.value.annual : loanType === "conventional" ? affordConventionalMiTiers(pmiTyped, miShare) : [],
         upfrontFinancedShare: loanType === "fha" ? rules.fhaMortgageInsurance.value.upfrontShare : 0,
         fundingFeeTiers: loanType === "va" && !vaExempt ? rules.vaFundingFee[vaUse].value : [],
         financeFundingFee: financeFee,
       });
       const snapshotRates = kit.rates.snapshot.rates;
       const rateOf = (key) => (snapshotRates[key] && typeof snapshotRates[key].rate === "number" ? snapshotRates[key] : null);
-      const typedRate = ownRate.trim() ? affordNum(ownRate) : null;
+      // A typed rate with a problem is left out, so the day's average is used (audit #134, item 7).
+      const typedRateReading = affordReadField(ownRate, AFFORD_FIELD_LIMITS.rate);
+      const typedRate = ownRate.trim() && typedRateReading.problem === null ? typedRateReading.value : null;
       const conformingRate = rateOf(affordRateKeyFor(loanType, termYears, false));
       const firstRate = typedRate !== null ? typedRate : (conformingRate ? conformingRate.rate : 0);
       const firstMax = firstRate > 0 ? affordMaxPriceFor(inputsAt(firstRate), dti.total, dti.housing) : 0;
       // RULE (the website's, content session test 2026-12-11, findings 5 to 7): the limit check runs for both terms;
       // only a 30-year loan switches to the jumbo average (no 15-year jumbo average is stored); a typed rate always wins.
-      const aboveLimit = loanType === "conventional" && conforming !== null && firstMax - affordNum(downPayment) > conforming.limit;
+      const aboveLimit = loanType === "conventional" && conforming !== null && firstMax - downAmount > conforming.limit;
       const jumbo = aboveLimit && termYears === 30;
       const rateKey = affordRateKeyFor(loanType, termYears, jumbo);
       const dayRate = rateOf(rateKey);
@@ -7613,7 +7761,7 @@
       const ratioMax = ratePercent > 0 ? affordMaxPriceFor(inputs, dti.total, dti.housing) : 0;
       // RULE (HUD 4000.1 Update 18, the kit's fhaMinDown): an FHA price is at most the down payment over the minimum share.
       const fhaMinDownShare = rules.fhaMinDown.value.standard;
-      const fhaDownCap = loanType === "fha" ? affordNum(downPayment) / fhaMinDownShare : Number.POSITIVE_INFINITY;
+      const fhaDownCap = loanType === "fha" ? downAmount / fhaMinDownShare : Number.POSITIVE_INFINITY;
       const cappedByDown = loanType === "fha" && fhaDownCap < ratioMax;
       const maxPrice = Math.min(ratioMax, fhaDownCap);
       const price = chosenPrice !== null && chosenPrice <= maxPrice * 1.5 ? chosenPrice : maxPrice;
@@ -7623,10 +7771,27 @@
       const overLimit = (month.debtToIncome !== null && month.debtToIncome > dti.total + 1e-9) || overHousing;
       // WARNINGS beside the result (audit #132, 1a, 1b, 1d): a cost left out makes the top price too high, so the screen
       // says so instead of counting a blank as $0 without a word.
-      const taxMissing = affordNum(tax.text) <= 0;
-      const insuranceMissing = affordNum(insuranceQuote) <= 0 && affordNum(insurancePct.text) <= 0;
-      const miMissing = loanType === "conventional" && affordMortgageInsuranceMissing(affordNum(downPayment), [maxPrice, price], affordNum(pmiPercent), miShare);
+      const taxMissing = taxPercent <= 0;
+      const insuranceMissing = quoteMonthly <= 0 && insurancePercentTyped <= 0;
+      const miMissing = loanType === "conventional" && affordMortgageInsuranceMissing(downAmount, [maxPrice, price], pmiTyped, miShare);
+      // Audit #134, item 5: a typed rate that the price on screen does not pay, because the down payment is 20% or more of it.
+      const miDropped = loanType === "conventional" && pmiTyped > 0 && price > 0 && month.mortgageInsurance === 0;
+      // Audit #134, item 9: at $0 down an FHA top price is $0; the screen says why instead of a bare $0.
+      const fhaNoDown = loanType === "fha" && downAmount <= 0;
       const basePayMissing = gradeIndex !== null && affordNum(pay.text) <= 0;
+      // Audit #134, item 7: any typed figure left out of the solve is also said beside the result (the website's list,
+      // less the fields this screen does not have).
+      const monthlyTexts = [bah.typed !== null ? bah.typed : "", pay.text, bas.text, otherIncome, debts, ...(coOn ? [coBah.text, coPay.text, coBas.text, coGross, coDebts] : [])];
+      const figureLeftOut = [
+        ...monthlyTexts.map((text) => [text, AFFORD_FIELD_LIMITS.monthly]),
+        [downPayment, AFFORD_FIELD_LIMITS.downPayment],
+        [tax.text, AFFORD_FIELD_LIMITS.pricePercent],
+        [insurancePct.text, AFFORD_FIELD_LIMITS.pricePercent],
+        [insuranceQuote, AFFORD_FIELD_LIMITS.homeMonthly],
+        [hoa, AFFORD_FIELD_LIMITS.homeMonthly],
+        [pmiPercent, AFFORD_FIELD_LIMITS.mortgageInsurance],
+        [ownRate, AFFORD_FIELD_LIMITS.rate],
+      ].some(([text, limit]) => affordReadField(text, limit).problem !== null);
       // RULE ("never show a figure that is not the reader's"): with a grade picked and a BAH table here, no price is drawn
       // until the reader says with or without dependents (or types a BAH), so a price never stands on BAS alone.
       const bahPending = !!allowance && gradeIndex !== null && dependents === null && bah.typed === null;
@@ -7671,7 +7836,11 @@
             {bah.typed !== null && bahTableRate !== null && affordNum(bah.typed) !== bahTableRate ? (
               <button type="button" className="afford-inline-btn" onClick={() => bah.set(null)}>Use the {bahYear} table rate ({affordDollars(bahTableRate)})</button>
             ) : null}
-            {allowance ? <p className="afford-note">BAH source: <AffordSourceLink source={allowance.source} />.</p> : null}
+            {allowance ? (
+              <AffordMoreInfo about="BAH">
+                <p>BAH source: <AffordSourceLink source={allowance.source} />.</p>
+              </AffordMoreInfo>
+            ) : null}
           </section>
 
           {/* ---- 2. other income ---- */}
@@ -7689,10 +7858,15 @@
             </div>
             {basePayMissing ? <p className="afford-strong" data-afford-pay-missing>{HOME_AFFORD_TEXT.basePayMissing}</p> : null}
             <p className="afford-note">
-              Your Leave and Earnings Statement shows these figures. Base pay source: <AffordSourceLink source={kit.pay.source} />, read {kit.pay.source.read}.
-              {kit.pay.basSources[0] ? <> BAS source: <AffordSourceLink source={kit.pay.basSources[0]} />, read {kit.pay.basSources[0].read}.</> : null}
+              Your Leave and Earnings Statement shows these figures.
               {pay.typed !== null && tablePay !== null && affordNum(pay.typed) !== tablePay ? <> <button type="button" className="afford-inline-btn" onClick={() => pay.set(null)}>Use the {kit.pay.year} table rate ({affordDollars(tablePay)})</button>.</> : null}
             </p>
+            <AffordMoreInfo about="base pay and BAS">
+              <p>
+                Base pay source: <AffordSourceLink source={kit.pay.source} />, read {kit.pay.source.read}.
+                {kit.pay.basSources[0] ? <> BAS source: <AffordSourceLink source={kit.pay.basSources[0]} />, read {kit.pay.basSources[0].read}.</> : null}
+              </p>
+            </AffordMoreInfo>
 
             <div className="afford-co" data-afford-co>
               <AffordCheck checked={coOn} onChange={setCoOn} dataName="co">Add a spouse or co-borrower</AffordCheck>
@@ -7708,7 +7882,11 @@
                       </div>
                       <AffordChoice legend="Their BAH rate" dataName="co-dependents" value={coDependents} onChange={setCoDependents}
                         options={[{ value: "without", label: "Without dependents" }, { value: "with", label: "With dependents" }]} />
-                      <AffordWords words={kit.words.dualMilitaryBah} dataName="co-bah-rule" />
+                      {kit.words.dualMilitaryBah ? (
+                        <AffordMoreInfo about="their BAH rate">
+                          <AffordWords words={kit.words.dualMilitaryBah} dataName="co-bah-rule" />
+                        </AffordMoreInfo>
+                      ) : null}
                       <div className="afford-grid">
                         <AffordMoney id="afford-co-bah" dataName="co-bah" label="Their BAH a month" value={coBah.text} onChange={coBah.set}
                           hint={coBahTable !== null ? affordGradeLabel(grades[coGradeIndex]) + " " + coDependents + " dependents, " + bahYear + " rate. Type over it if theirs differs."
@@ -7745,7 +7923,8 @@
               <>
                 <AffordChoice legend="Loan term" dataName="term" value={termYears} onChange={setTermYears}
                   options={[{ value: 30, label: "30 years" }, { value: 15, label: "15 years" }]} />
-                <AffordPercent id="afford-pmi" dataName="pmi" label={"Mortgage insurance a year, % of the loan (from your lender's quote, if under " + Math.round(miShare * 100) + "% down)"} value={pmiPercent} onChange={setPmiPercent} />
+                <AffordPercent id="afford-pmi" dataName="pmi" label={"Mortgage insurance a year, % of the loan (from your lender's quote, if under " + Math.round(miShare * 100) + "% down)"} value={pmiPercent} onChange={setPmiPercent} limit={AFFORD_FIELD_LIMITS.mortgageInsurance} />
+                {miDropped ? <p className="afford-strong" data-afford-mi-dropped>{HOME_AFFORD_TEXT.miDropped(price, miShare)}</p> : null}
                 {miMissing ? (
                   <div data-afford-mi-missing>
                     <p className="afford-strong">{HOME_AFFORD_TEXT.miMissingShort}</p>
@@ -7759,9 +7938,13 @@
             ) : null}
             <AffordChoice legend="Debt-to-income limit" dataName="dti" stacked value={dti.id} onChange={(value) => { setDtiIds({ ...dtiIds, [loanType]: value }); setChosenPrice(null); }}
               options={dtiOptions.map((option) => ({ value: option.id, label: option.label, hint: option.condition }))} />
-            {rules.dti[loanType].note ? <p className="afford-note">{rules.dti[loanType].note}</p> : null}
-            {loanType === "fha" && rules.fhaMortgageInsurance.note ? (
-              <p className="afford-note">{rules.fhaMortgageInsurance.note} Premium rates as printed in <AffordSourceLink source={rules.fhaMortgageInsurance.source} />, read {rules.fhaMortgageInsurance.source.read}.</p>
+            {rules.dti[loanType].note || (loanType === "fha" && rules.fhaMortgageInsurance.note) ? (
+              <AffordMoreInfo about={loanType === "fha" ? "the limit and FHA mortgage insurance" : "the debt-to-income limit"}>
+                {rules.dti[loanType].note ? <p>{rules.dti[loanType].note}</p> : null}
+                {loanType === "fha" && rules.fhaMortgageInsurance.note ? (
+                  <p data-afford-fha-mip>{rules.fhaMortgageInsurance.note} Premium rates as printed in <AffordSourceLink source={rules.fhaMortgageInsurance.source} />, read {rules.fhaMortgageInsurance.source.read}.</p>
+                ) : null}
+              </AffordMoreInfo>
             ) : null}
           </section>
 
@@ -7769,7 +7952,7 @@
           <section className="afford-step" aria-labelledby="afford-step-4">
             <h3 id="afford-step-4" className="afford-step-h"><span>4</span>Down payment and debts</h3>
             <div className="afford-grid">
-              <AffordMoney id="afford-down" dataName="down" label="Down payment" value={downPayment} onChange={setDownPayment} />
+              <AffordMoney id="afford-down" dataName="down" label="Down payment" value={downPayment} onChange={setDownPayment} limit={AFFORD_FIELD_LIMITS.downPayment} />
               <AffordMoney id="afford-debts" dataName="debts" label="Your monthly debts" value={debts} onChange={setDebts}
                 hint={"The minimum payments a lender counts: car and student loans, card minimums, support. Leave out rent you will stop paying." + (coOn ? " Your co-borrower's debts are above, with their income." : "")} />
             </div>
@@ -7778,19 +7961,22 @@
           {/* ---- 5. home costs ---- */}
           <section className="afford-step" aria-labelledby="afford-step-5">
             <h3 id="afford-step-5" className="afford-step-h"><span>5</span>Home costs</h3>
-            <p className="afford-hint">Tax and insurance grow with the price, so both are a share of it. Type your own figure from a listing, the county's tax page or an insurance quote.</p>
-            <AffordPercent id="afford-tax" dataName="tax" label="Property tax a year, % of price" value={tax.text} onChange={tax.set} />
+            <p className="afford-hint">Type your own figure from a listing, the county's tax page or an insurance quote.</p>
+            <AffordPercent id="afford-tax" dataName="tax" label="Property tax a year, % of price" value={tax.text} onChange={tax.set} limit={AFFORD_FIELD_LIMITS.pricePercent} />
             <AffordEstimateLine estimate={taxEstimate} typed={tax.typed} onReset={() => tax.set(null)} what="tax" />
-            <AffordPercent id="afford-insurance" dataName="insurance" label="Home insurance a year, % of price" value={affordNum(insuranceQuote) > 0 ? "" : insurancePct.text} onChange={insurancePct.set} />
-            {affordNum(insuranceQuote) > 0
+            <AffordPercent id="afford-insurance" dataName="insurance" label="Home insurance a year, % of price" value={quoteMonthly > 0 ? "" : insurancePct.text} onChange={insurancePct.set} limit={AFFORD_FIELD_LIMITS.pricePercent} />
+            {quoteMonthly > 0
               ? <div className="afford-hint">Your monthly quote below is used instead.</div>
               : <AffordEstimateLine estimate={insuranceEstimate} typed={insurancePct.typed} onReset={() => insurancePct.set(null)} what="insurance" valueSource={taxEstimate ? taxEstimate.source : null} indexSource={kit.rates.insuranceIndex} />}
             <div className="afford-grid">
-              <AffordMoney id="afford-quote" dataName="insurance-quote" label="Or your insurance quote, $ a month" value={insuranceQuote} onChange={setInsuranceQuote} hint="A quote replaces the estimate. Clear it to use the estimate again." />
-              <AffordMoney id="afford-hoa" dataName="hoa" label="HOA dues a month" value={hoa} onChange={setHoa} />
+              <AffordMoney id="afford-quote" dataName="insurance-quote" label="Or your insurance quote, $ a month" value={insuranceQuote} onChange={setInsuranceQuote} hint="A quote replaces the estimate. Clear it to use the estimate again." limit={AFFORD_FIELD_LIMITS.homeMonthly} />
+              <AffordMoney id="afford-hoa" dataName="hoa" label="HOA dues a month" value={hoa} onChange={setHoa} limit={AFFORD_FIELD_LIMITS.homeMonthly} />
             </div>
-            <AffordWords words={kit.words.insuranceFactors} dataName="insurance-factors" />
-            <AffordWords words={kit.words.insuranceVaries} dataName="insurance-varies" />
+            <AffordMoreInfo about="tax and insurance">
+              <p>Tax and insurance grow with the price, so both are a share of it.</p>
+              <AffordWords words={kit.words.insuranceFactors} dataName="insurance-factors" />
+              <AffordWords words={kit.words.insuranceVaries} dataName="insurance-varies" />
+            </AffordMoreInfo>
           </section>
 
           {/* ---- 6. the rate ---- */}
@@ -7803,14 +7989,20 @@
               </p>
             ) : <p data-afford-rate="none">The day's average rate is not available right now. Type the rate you were quoted.</p>}
             {aboveLimit && conforming ? (
-              <p className="afford-note" data-afford-jumbo>
-                The loan is above the {conforming.year} conforming limit of {affordDollars(conforming.limit)} in most counties, so it is a jumbo loan.
-                {nextLimit ? " From January 1, " + nextLimit.year + " the limit is " + affordDollars(nextLimit.limit) + "." : ""}{" "}
-                {typedRate !== null ? "Your typed rate is used." : termYears === 30 ? "The jumbo average rate is used." : "The 15-year average shown is for conforming loans; type your quoted jumbo rate."}{" "}
-                (<a href={conforming.url} target="_blank" rel="noopener noreferrer">FHFA</a>, read {rules.conformingLimit.source.read}.)
-              </p>
+              <div data-afford-jumbo>
+                <p className="afford-note">
+                  The loan is above the {conforming.year} conforming limit of {affordDollars(conforming.limit)} in most counties, so it is a jumbo loan.{" "}
+                  {typedRate !== null ? "Your typed rate is used." : termYears === 30 ? "The jumbo average rate is used." : "The 15-year average shown is for conforming loans; type your quoted jumbo rate."}
+                </p>
+                <AffordMoreInfo about="the conforming limit">
+                  <p>
+                    {nextLimit ? "From January 1, " + nextLimit.year + " the limit is " + affordDollars(nextLimit.limit) + ". " : ""}
+                    (<a href={conforming.url} target="_blank" rel="noopener noreferrer">FHFA</a>, read {rules.conformingLimit.source.read}.)
+                  </p>
+                </AffordMoreInfo>
+              </div>
             ) : null}
-            <AffordPercent id="afford-rate" dataName="rate" label="Or type the rate you were quoted" value={ownRate} onChange={setOwnRate} />
+            <AffordPercent id="afford-rate" dataName="rate" label="Or type the rate you were quoted" value={ownRate} onChange={setOwnRate} limit={AFFORD_FIELD_LIMITS.rate} />
           </section>
 
           {/* ---- the answer ---- */}
@@ -7822,9 +8014,23 @@
               <>
                 <div className="afford-max" data-afford-max>{affordDollars(maxPrice)}</div>
                 <p className="afford-note">At a {dti.label} debt-to-income limit for {AFFORD_LOAN_NAMES[loanType]}.</p>
-                {loanType === "va" ? <p className="afford-note">The tool stops at exactly {affordPercentOf(dti.total)}. The VA rounds the ratio to a whole percent, so a lender may accept a little more.</p> : null}
-                <AffordMissingCosts tax={taxMissing} insurance={insuranceMissing} mortgageInsurance={miMissing} basePay={basePayMissing} miShare={miShare} />
-                {cappedByDown ? <p className="afford-note" data-afford-fha-cap>Capped by your down payment: FHA needs at least {affordPercentOf(fhaMinDownShare)} down. More down raises this price.</p> : null}
+                {loanType === "va" ? (
+                  <AffordMoreInfo about={"the " + Math.round(dti.total * 100) + "% limit"}>
+                    <p>The tool stops at exactly {affordPercentOf(dti.total)}. The VA rounds the ratio to a whole percent, so a lender may accept a little more.</p>
+                  </AffordMoreInfo>
+                ) : null}
+                <AffordMissingCosts tax={taxMissing} insurance={insuranceMissing} mortgageInsurance={miMissing} basePay={basePayMissing} miShare={miShare} leftOut={figureLeftOut} />
+                {miDropped ? <p className="afford-note" data-afford-mi-dropped-result>{HOME_AFFORD_TEXT.miDroppedResult(price, miShare)}</p> : null}
+                {fhaNoDown ? (
+                  <div data-afford-fha-no-down>
+                    <p className="afford-strong">{HOME_AFFORD_TEXT.fhaNoDown}</p>
+                    {/* WHY not the website's HUD sentence: the kit does not carry it (the website's FHA_MIN_DOWN_NOTE is not in
+                        kit.words, live Fort Hood kit 2026-12-12). This sentence is built from the kit's rules.fhaMinDown figure
+                        with that rule's own source, as the cap line below is. */}
+                    <p className="afford-note">FHA needs a down payment of at least {affordPercentOf(fhaMinDownShare)} of the price, so with no down payment it fits no price (<AffordSourceLink source={rules.fhaMinDown.source} />{rules.fhaMinDown.source.read ? ", read " + rules.fhaMinDown.source.read : ""}).</p>
+                  </div>
+                ) : null}
+                {cappedByDown && downAmount > 0 ? <p className="afford-note" data-afford-fha-cap>Capped by your down payment: FHA needs at least {affordPercentOf(fhaMinDownShare)} down. More down raises this price.</p> : null}
 
                 <label className="fld-l afford-try" htmlFor="afford-try">Try a price: <strong>{affordDollars(price)}</strong></label>
                 <input id="afford-try" type="range" className="afford-range" min={0} max={Math.max(50000, Math.round(maxPrice * 1.5))} step={1000}
@@ -7838,6 +8044,20 @@
                   <dt>HOA</dt><dd>{affordDollars(month.hoa)}</dd>
                   <dt className="afford-total">Monthly payment</dt><dd className="afford-total" data-afford-payment>{affordDollars(month.housingPayment)}</dd>
                 </dl>
+
+                {/* The one-time fee at this price (audit #134, item 8, the website's cash to close lines): the VA fee with two
+                    decimals, and its dollars even when it is added to the loan; the FHA upfront premium the same way. */}
+                {(loanType === "va" && !vaExempt) || loanType === "fha" ? (
+                  <dl className="afford-lines afford-fees" data-afford-fees>
+                    {loanType === "va" ? (
+                      <><dt data-afford-va-fee>VA funding fee ({affordFeePercentOf(month.fundingFeeShare)}){financeFee ? ", added to the loan, not paid at closing" : ", paid at closing"}</dt>
+                        <dd data-afford-va-fee-amount>{affordDollars(month.fundingFee)}</dd></>
+                    ) : (
+                      <><dt data-afford-fha-upfront>FHA upfront premium ({affordFeePercentOf(rules.fhaMortgageInsurance.value.upfrontShare)}), added to the loan, not paid at closing</dt>
+                        <dd>{affordDollars(month.baseLoan * rules.fhaMortgageInsurance.value.upfrontShare)}</dd></>
+                    )}
+                  </dl>
+                ) : null}
 
                 <div className="afford-dti">
                   <div className="between"><strong>Debt-to-income</strong><span data-afford-dti>{affordPercentOf(month.debtToIncome)} of {affordPercentOf(dti.total)}</span></div>
