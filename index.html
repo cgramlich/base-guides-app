@@ -7781,15 +7781,20 @@
       const basePayMissing = gradeIndex !== null && affordNum(pay.text) <= 0;
       // Audit #134, item 7: any typed figure left out of the solve is also said beside the result (the website's list,
       // less the fields this screen does not have).
-      const monthlyTexts = [bah.typed !== null ? bah.typed : "", pay.text, bas.text, otherIncome, debts, ...(coOn ? [coBah.text, coPay.text, coBas.text, coGross, coDebts] : [])];
+      // RULE (Vercel Agent Review on app #92, 2026-12-12): only fields the reader can see count. A bad figure left in a
+      // field that is hidden now (the other kind of co-borrower, the PMI field after leaving conventional, the insurance
+      // percent once a monthly quote replaces it) is not in the solve either, and a warning with no visible field to
+      // explain it would only confuse.
+      const coTexts = !coOn ? [] : coKind === "military" ? [coBah.text, coPay.text, coBas.text, coDebts] : [coGross, coDebts];
+      const monthlyTexts = [bah.typed !== null ? bah.typed : "", pay.text, bas.text, otherIncome, debts, ...coTexts];
       const figureLeftOut = [
         ...monthlyTexts.map((text) => [text, AFFORD_FIELD_LIMITS.monthly]),
         [downPayment, AFFORD_FIELD_LIMITS.downPayment],
         [tax.text, AFFORD_FIELD_LIMITS.pricePercent],
-        [insurancePct.text, AFFORD_FIELD_LIMITS.pricePercent],
+        ...(quoteMonthly > 0 ? [] : [[insurancePct.text, AFFORD_FIELD_LIMITS.pricePercent]]),
         [insuranceQuote, AFFORD_FIELD_LIMITS.homeMonthly],
         [hoa, AFFORD_FIELD_LIMITS.homeMonthly],
-        [pmiPercent, AFFORD_FIELD_LIMITS.mortgageInsurance],
+        ...(loanType === "conventional" ? [[pmiPercent, AFFORD_FIELD_LIMITS.mortgageInsurance]] : []),
         [ownRate, AFFORD_FIELD_LIMITS.rate],
       ].some(([text, limit]) => affordReadField(text, limit).problem !== null);
       // RULE ("never show a figure that is not the reader's"): with a grade picked and a BAH table here, no price is drawn

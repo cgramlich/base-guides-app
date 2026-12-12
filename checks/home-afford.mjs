@@ -206,6 +206,7 @@ check('"$1,500" reads as 1500; empty is 0 with no message', app.affordNum('$1,50
 check('every field that takes a typed figure names its limit', ['L.downPayment', 'L.pricePercent', 'L.homeMonthly', 'L.mortgageInsurance', 'L.rate'].every((name) => SECTION.includes('limit={AFFORD_FIELD_LIMITS.' + name.slice(2) + '}')));
 check('a typed rate with a problem falls back to the day\'s average', SECTION.includes('const typedRate = ownRate.trim() && typedRateReading.problem === null ? typedRateReading.value : null;'));
 check('a field\'s message is drawn under it and named by the input (aria-describedby)', SECTION.includes('<AffordFieldProblem id={id} text={value} limit={fieldLimit} />') && SECTION.includes('aria-describedby={problem ? id + "-problem" : undefined}'));
+check('the left-out warning counts only fields the reader can see (Vercel review on #92)', SECTION.includes('coKind === "military" ? [coBah.text, coPay.text, coBas.text, coDebts] : [coGross, coDebts]') && SECTION.includes('...(quoteMonthly > 0 ? [] : [[insurancePct.text') && SECTION.includes('...(loanType === "conventional" ? [[pmiPercent'));
 check('"A figure you typed is not counted" beside the result', SECTION.includes('"A figure you typed is not counted. The message under it says why."') && SECTION.includes('leftOut={figureLeftOut}'));
 check('no input blocks typing (no maxLength or pattern)', !/maxLength=|pattern=/.test(SECTION));
 
