@@ -585,3 +585,8 @@ formerNameLine word for word: "Called Fort Liberty from 2023 to 2025" for the se
 Alaska sectors (kind "formerly"; Sector Juneau has no official date, so no years). The Alaska old names also
 find their guides in BASE SEARCH. Change the website table (src/lib/base-aliases.ts) first, then copy.
 
+**Home affordability link (Chief, card "App", 2026-12-11: "Link to the website"; app 0.47.0):** a U.S. guide's
+housing help block also shows "See how much house you can afford near <base>", opening the website's
+`/go/home-affordability/<guide slug>`, which picks that base's page in the website tool. The app builds no
+calculator of its own. WARNING: that website route must be live before this app change merges.
+

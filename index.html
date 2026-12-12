@@ -590,6 +590,8 @@
     .housing-help{ margin:10px 0 14px; }
     .housing-help-link{ display:inline-flex; align-items:center; min-height:44px; margin-top:0; text-decoration:none; }
     .housing-help-note{ margin-top:6px; }
+    /* The home affordability link (card "App", 2026-12-11): a plain link under the housing help note, 44 px tall to tap. */
+    .housing-afford-link{ display:inline-flex; align-items:center; min-height:44px; margin-top:4px; }
     .saved-explained{ margin:14px 0 0; }
     .center .saved-explained, .center + .saved-explained{ text-align:center; }
     /* The map's tiles are light in both modes; the attribution keeps the kit's fixed colours so it
@@ -961,7 +963,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.46.0";
+    const APP_VERSION = "0.47.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3506,11 +3508,22 @@
       const housing = sections.find((s) => s.type === "bah") || sections.find((s) => s.type === "killer");
       return housing ? housing.id : null;
     }
+    /* HOME AFFORDABILITY (Chief, decision card "App", 2026-12-11: "Link to the website"): the app links to
+       the website's tool instead of rebuilding it (WEBSITE TOOLS rule above). The link opens the website's
+       /go/home-affordability/<guide slug>, which picks that base's page in the tool when the page shows a
+       U.S. housing allowance (the website alone knows a guide's page slug). Shown with the housing help
+       link, so on the same U.S. guides. WORDS: the website's own link text; no lender, never "match" or
+       "refer". WARNING: the website route must be live before this ships (an app merge is live at once). */
+    const HOME_AFFORD_GO_PATH = "/go/home-affordability/";
+    function homeAffordUrl(slug) {
+      return WEBSITE_URL + HOME_AFFORD_GO_PATH + encodeURIComponent(slug);
+    }
     function HousingHelpLink({ slug, baseName }) {
       return (
         <div className="housing-help">
           <a className="btn-plain housing-help-link" href={housingHelpUrl(slug)} target="_blank" rel="noopener noreferrer">{HOUSING_HELP_TEXT.link(baseName)}</a>
           <div className="faint tiny housing-help-note">{HOUSING_HELP_TEXT.promise}</div>
+          <a className="housing-afford-link" href={homeAffordUrl(slug)} target="_blank" rel="noopener noreferrer" data-home-afford-link>See how much house you can afford near {baseName}</a>
         </div>
       );
     }
