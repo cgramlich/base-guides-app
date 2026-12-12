@@ -6932,13 +6932,6 @@
     // RULE (the parity rule above): a copy that misses the website's answer by more than this shows no figure.
     const HOME_AFFORD_PARITY_DOLLARS = 1;
     const HOME_AFFORD_TIMEOUT_MS = 15000;
-    // The website's INSURANCE_INDEX (src/lib/mortgage-rate-series.ts, read 2026-12-12): its name and page only, printed
-    // where the kit's insurance estimate says it was raised by that index. The kit carries the raised figures, not the
-    // index's name. COPY: change both together.
-    const HOME_AFFORD_INSURANCE_INDEX = {
-      label: "U.S. Bureau of Labor Statistics, homeowners insurance price index, via FRED",
-      url: "https://fred.stlouisfed.org/series/PCU9241269241262",
-    };
 
     // ---- HOME AFFORDABILITY: the arithmetic, a line-for-line COPY of the website's src/lib/home-afford-math.ts ----
     // Its RULES, kept with the copy (the website file is the authority):
@@ -7151,7 +7144,9 @@
       const okLink = isText(answer.websiteUrl) && answer.websiteUrl.charAt(0) === "/";
       const okGrades = Array.isArray(answer.grades) && answer.grades.every(isText);
       const okPay = isObject(pay) && Array.isArray(pay.columns) && Array.isArray(pay.byGrade) && Array.isArray(pay.basByGrade) && isObject(pay.source) && Array.isArray(pay.basSources);
-      const okRates = isObject(rates) && isObject(rates.snapshot) && isObject(rates.snapshot.rates) && isObject(rates.series) && isObject(rates.source);
+      const okRates = isObject(rates) && isObject(rates.snapshot) && isObject(rates.snapshot.rates) && isObject(rates.series) && isObject(rates.source)
+        // The index that raised the insurance estimate is named by the website (kit.rates.insuranceIndex), never copied here.
+        && isObject(rates.insuranceIndex) && isText(rates.insuranceIndex.label) && isText(rates.insuranceIndex.url);
       const okRules = isObject(rules) && isObject(rules.dti) && isObject(rules.defaultDtiId) && isObject(rules.vaFundingFee) && isObject(rules.fhaMortgageInsurance)
         && isObject(rules.fhaMinDown) && isObject(rules.conformingLimit) && typeof rules.conventionalMiDownShare === "number"
         && ["va", "conventional", "fha"].every((type) => isObject(rules.dti[type]) && Array.isArray(rules.dti[type].value) && rules.dti[type].value.length > 0);
@@ -7397,7 +7392,7 @@
     }
     /** The line under a pre-filled estimate (the website's EstimateLine, word for word), with "Use the estimate" once the
         reader has typed over it. No estimate: ask for the reader's own figure. */
-    function AffordEstimateLine({ estimate, typed, onReset, what, valueSource }) {
+    function AffordEstimateLine({ estimate, typed, onReset, what, valueSource, indexSource }) {
       if (!estimate) return <div className="afford-hint" data-afford-estimate={what}>{HOME_AFFORD_TEXT.noEstimate}</div>;
       const changed = typed !== null && affordNum(typed) !== estimate.percent;
       const shown = estimate.percent.toFixed(2) + "%";
@@ -7409,7 +7404,7 @@
         words = (
           <>
             Estimated homeowners insurance: {shown} of the price a year. That is the {estimate.source.year} median premium in {estimate.where}, {affordDollars(raised.premium2022)} (<AffordSourceLink source={estimate.source} />),
-            raised {Math.round(raised.share * 100)}% by the national homeowners insurance price index to {affordMonthName(raised.month)}{raised.preliminary ? " (preliminary)" : ""} (<AffordSourceLink source={HOME_AFFORD_INSURANCE_INDEX} />),
+            raised {Math.round(raised.share * 100)}% by the national homeowners insurance price index to {affordMonthName(raised.month)}{raised.preliminary ? " (preliminary)" : ""} (<AffordSourceLink source={indexSource} />),
             to {affordDollars(raised.premiumNow)} a year, over the median home value there, {affordDollars(raised.valueNow)}{valueSource ? <> (<AffordSourceLink source={valueSource} />)</> : null}. Prices near you may have risen more or less. Get a quote.
           </>
         );
@@ -7789,7 +7784,7 @@
             <AffordPercent id="afford-insurance" dataName="insurance" label="Home insurance a year, % of price" value={affordNum(insuranceQuote) > 0 ? "" : insurancePct.text} onChange={insurancePct.set} />
             {affordNum(insuranceQuote) > 0
               ? <div className="afford-hint">Your monthly quote below is used instead.</div>
-              : <AffordEstimateLine estimate={insuranceEstimate} typed={insurancePct.typed} onReset={() => insurancePct.set(null)} what="insurance" valueSource={taxEstimate ? taxEstimate.source : null} />}
+              : <AffordEstimateLine estimate={insuranceEstimate} typed={insurancePct.typed} onReset={() => insurancePct.set(null)} what="insurance" valueSource={taxEstimate ? taxEstimate.source : null} indexSource={kit.rates.insuranceIndex} />}
             <div className="afford-grid">
               <AffordMoney id="afford-quote" dataName="insurance-quote" label="Or your insurance quote, $ a month" value={insuranceQuote} onChange={setInsuranceQuote} hint="A quote replaces the estimate. Clear it to use the estimate again." />
               <AffordMoney id="afford-hoa" dataName="hoa" label="HOA dues a month" value={hoa} onChange={setHoa} />
@@ -7874,7 +7869,7 @@
                 {kit.pay.basSources.map((source) => <AffordSourceItem key={source.url} name="BAS" source={source} />)}
                 <li>Rates: <AffordSourceLink source={kit.rates.source} />{dayRate && kit.rates.series[rateKey] ? <>, <a href={kit.rates.series[rateKey].url} target="_blank" rel="noopener noreferrer">{kit.rates.series[rateKey].label}</a> for {dayRate.observedOn}</> : ""}</li>
                 {taxEstimate ? <li>Property tax estimate: <AffordSourceLink source={taxEstimate.source} />, {taxEstimate.source.year}, read {taxEstimate.source.read}</li> : null}
-                {insuranceEstimate ? <li>Insurance estimate: <AffordSourceLink source={insuranceEstimate.source} />, {insuranceEstimate.source.year} premiums, read {insuranceEstimate.source.read}{insuranceEstimate.raised ? <>, brought forward by the <AffordSourceLink source={HOME_AFFORD_INSURANCE_INDEX} /></> : null}</li> : null}
+                {insuranceEstimate ? <li>Insurance estimate: <AffordSourceLink source={insuranceEstimate.source} />, {insuranceEstimate.source.year} premiums, read {insuranceEstimate.source.read}{insuranceEstimate.raised ? <>, brought forward by the <AffordSourceLink source={kit.rates.insuranceIndex} /></> : null}</li> : null}
                 <AffordSourceItem name="Debt-to-income limit" source={rules.dti[loanType].source} />
                 {kit.words.abilityToRepay ? <AffordSourceItem name="What a lender must check" source={kit.words.abilityToRepay.source} /> : null}
                 {loanSources.map(([name, source]) => <AffordSourceItem key={name} name={name} source={source} />)}
