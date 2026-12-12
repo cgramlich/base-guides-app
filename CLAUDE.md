@@ -512,7 +512,8 @@ no `sections` list.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
 - After a change to HOME AFFORDABILITY SCREEN: `node checks/home-afford.mjs` must end "all passed"; with the website's
-  checkout as the last argument (and `--experimental-strip-types`) it also runs the website's own math beside the copy.
+  checkout as the last argument (and `--experimental-strip-types`) it also runs the website's own math, PMI tiers, fee
+  format and input checks (`src/lib/home-afford-inputs.ts`) beside the copy.
 - After a change to JUNE 2026 LABELS or `sectionCheckLine`, run the check against the website's checkout (its path
   last); it must end "all passed":
   `node --experimental-strip-types --import <website>/scripts/data/node/register.mjs checks/june-labels.mjs <website>`
@@ -606,4 +607,21 @@ fallback link). Roads not taken: a framed web page; a full copy of the tables in
   assume 580 or more); the screen says so and links the full tool.
 - WARNING, GOING LIVE: the website's `/home-affordability/data/<slug>` route must be live (with this app's origin allowed)
   before this merges, or the screen says the figures could not load.
+- **Level with the website's audit #134 and card "Fold calculator text" (app 0.49.0; website release 73366364,
+  2026-12-12):** a typed conventional PMI rate is two tiers, none from the kit's `conventionalMiDownShare` (20%) down
+  (`affordConventionalMiTiers`, the website's `conventionalMiTiers`), so the solve and its tier edges see the drop; the
+  screen says "Mortgage insurance: $0 at <price>" in step 3 and beside the result. The VA funding fee shows two decimals
+  (2.15%, `affordFeePercentOf`) with its dollars, and the FHA upfront premium its dollars. FHA at $0 down says why the
+  top price is $0, from the kit's `rules.fhaMinDown` and its source. Every typed figure is checked (not a number, below
+  0, over a sanity limit): a message under the field, the figure left out of the solve, a line beside the result; the
+  limits `AFFORD_FIELD_LIMITS` are a COPY of the website's `src/lib/home-afford-inputs.ts` (sanity limits, not policy;
+  typing is never blocked). The fine print folds behind "How this is figured" (`AffordMoreInfo`, the website's
+  `MoreInfo`: a native `<details>`, 44 px summary, focus ring, the input named for a screen reader). NEVER folded:
+  every warning, a field's message, the result, the estimate line, the privacy line and the website link
+  (`checks/home-afford.mjs`, section 6). The app has no household field (no VA residual income step), so the website's
+  household rule has nothing to apply to. A base abroad already showed no top price (0.48.0).
+- WAITING ON THE KIT: the website prints the CFPB sentence under the PMI $0 line (`CONVENTIONAL_MI_NOT_REQUIRED`) and
+  HUD's sentence for FHA at $0 down (`FHA_MIN_DOWN_NOTE`); neither is in `kit.words` (live Fort Hood kit, 2026-12-12),
+  so the app prints neither. Once the kit carries them, draw them with `AffordWords`. The kit's examples run PMI as a
+  flat rate under 20% down, so they do not test the tiers; the check compares the tiers with the website's own math.
 
