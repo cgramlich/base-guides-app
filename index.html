@@ -328,6 +328,14 @@
     .basehero h1{font-size:38px; line-height:1.1;}
     .basehero .tag{color:var(--n-dim); font-size:15px; margin-top:7px;}
     .basehero-meta{margin-top:10px; font-size:13.5px; color:var(--n-dim);}
+    /* GUIDE PHOTOGRAPH: the guide's lead photograph at its own shape, under the base's name, with the credit beneath it,
+       as the website's guide page draws it. */
+    .guide-photo{margin:12px 0 0;}
+    .guide-photo img{display:block; width:100%; height:auto; background:var(--n-line);}
+    .guide-photo figcaption{display:flex; flex-direction:column; gap:3px; margin-top:8px; padding-bottom:10px; border-bottom:1px solid var(--n-line); font-size:13px;}
+    .guide-photo-title{font-weight:600;}
+    .guide-photo-credit{color:var(--n-dim);}
+    .guide-photo-credit a{color:inherit; text-decoration:underline;}
     .basehero-former{margin-top:6px; font-size:14.5px; color:var(--n-dim);}
     .localtime{margin-top:6px; font-size:13.5px; color:var(--n-dim);}
     .sec-ic{color:var(--n-ink); display:inline-flex; align-items:center; flex:none;}
@@ -1032,7 +1040,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.49.1";
+    const APP_VERSION = "0.50.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1065,6 +1073,11 @@
     // checklist's rule (the website's HOME_AFFORD_FOR_APP_FORMAT). The same WARNING: only this app's origin may read it.
     const HOME_AFFORD_URL = WEBSITE_URL + "/home-affordability/data/";
     const HOME_AFFORD_FORMAT = 1;
+    // THE GUIDE PHOTOGRAPH is the website's too (section GUIDE PHOTOGRAPH; Chief, card "Next build", 2026-12-13, "App
+    // photos"): the lead photograph the guide page shows, with its credit, by guide slug. The format follows the
+    // checklist's rule (the website's GUIDE_PHOTO_FOR_APP_FORMAT). The same WARNING: only this app's origin may read it.
+    const GUIDE_PHOTO_URL = WEBSITE_URL + "/data/guide-photo/";
+    const GUIDE_PHOTO_FORMAT = 1;
 
     // WHAT EACH LIVE LOOKUP COSTS, and so whether a screen may load it by itself.
     // RULE (Chris, decision card 2026-11-25, paid lookups: "Free data first, then a cap"): a
@@ -6484,6 +6497,90 @@
       );
     }
 
+    /* GUIDE PHOTOGRAPH (Chief, card "Next build", 2026-12-13, "App photos": "Show the same DVIDS guide photo, with its
+       credit, at the top of each base screen in the app").
+       THE ANSWER: GET GUIDE_PHOTO_URL + <guide slug> answers { format, photo } (the website's
+       src/lib/guide-photo-for-app.ts). photo is null when the guide page shows no lead photograph.
+       RULES
+         1. Only the guide's own photograph: the app draws what the website answers and nothing else; no word, picture
+            or credit is the app's own. A guide with no photograph shows none, never a stand-in.
+         2. The credit always shows with it, as the website prints it (src/components/photo-figure.tsx): author ·
+            source (linked to the photograph's DVIDS page) · year · license · changes. RULE (DVIDS terms and copyright
+            page): the credit names the photographer and DVIDS and links to the DVIDS page. A photograph whose credit
+            is not whole is left out.
+         3. Never blocks the guide: a failed fetch, an unknown format or a broken answer means no photograph, with one
+            log line. The guide's own fetch does not wait for it.
+         4. Only https addresses, for the image and the credit link: a plain http image is blocked in an https page.
+       ROAD NOT TAKEN: the photograph in the backend's guide data (/api/bases/<slug>). The backend has no photograph
+       field, and the website already holds the picks and their credits; a second copy could differ. */
+    const GUIDE_PHOTO_LOG = "[PHOTO]";
+
+    /** The photograph in a website answer, or { photo: null, problem } with why it was left out. */
+    function readGuidePhoto(answer) {
+      if (!answer || typeof answer !== "object") return { photo: null, problem: "answer" };
+      if (answer.format !== GUIDE_PHOTO_FORMAT) return { photo: null, problem: "format" };
+      const p = answer.photo;
+      if (p === null) return { photo: null, problem: null };
+      const text = (v) => typeof v === "string" && v.trim() !== "";
+      const https = (v) => typeof v === "string" && v.indexOf("https://") === 0;
+      const size = (v) => typeof v === "number" && isFinite(v) && v > 0;
+      const c = p && p.credit;
+      const whole = !!(p && https(p.src) && size(p.width) && size(p.height) && text(p.alt) && text(p.title) &&
+        c && text(c.author) && text(c.source) && text(c.license) &&
+        (c.href === null || https(c.href)) &&
+        (c.year === null || (typeof c.year === "number" && isFinite(c.year))) &&
+        (c.changes === null || text(c.changes)));
+      if (!whole) return { photo: null, problem: "shape" };
+      return {
+        photo: {
+          src: p.src, width: p.width, height: p.height, alt: p.alt, title: p.title,
+          credit: { author: c.author, source: c.source, year: c.year, license: c.license, changes: c.changes, href: c.href },
+        },
+        problem: null,
+      };
+    }
+
+    /** The guide's lead photograph from the website, or null. Never throws (RULE 3). */
+    async function fetchGuidePhoto(slug) {
+      try {
+        const r = await fetch(GUIDE_PHOTO_URL + encodeURIComponent(slug), { credentials: "omit" });
+        // 404: the website has no guide with this slug. Not an error worth a log line.
+        if (r.status === 404) return null;
+        if (!r.ok) { console.warn(GUIDE_PHOTO_LOG, "not loaded: HTTP " + r.status); return null; }
+        const read = readGuidePhoto(await r.json());
+        if (read.problem) console.warn(GUIDE_PHOTO_LOG, "answer refused (" + read.problem + "); no photograph");
+        return read.photo;
+      } catch (e) {
+        console.warn(GUIDE_PHOTO_LOG, "not loaded:", e && e.message);
+        return null;
+      }
+    }
+
+    /** The credit line around the linked source name, in the website's order (RULE 2). */
+    function guidePhotoCreditParts(credit) {
+      return {
+        before: credit.author + " · ",
+        after: (credit.year ? " · " + credit.year : "") + " · " + credit.license + (credit.changes ? " · " + credit.changes : ""),
+      };
+    }
+
+    function GuidePhoto({ photo }) {
+      const parts = guidePhotoCreditParts(photo.credit);
+      return (
+        <figure className="guide-photo">
+          <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="eager" decoding="async" />
+          <figcaption>
+            <span className="guide-photo-title">{photo.title}</span>
+            <span className="guide-photo-credit">
+              {parts.before}
+              {photo.credit.href ? <a href={photo.credit.href} target="_blank" rel="noopener noreferrer">{photo.credit.source}</a> : photo.credit.source}
+              {parts.after}
+            </span>
+          </figcaption>
+        </figure>
+      );
+    }
+
     function BaseDetail({ slug, onBack, backLabel, focusAsk, saved, onToggleSave, myBase, onSetMyBase }) {
       const [data, setData] = useState(null);
       const [loadFailure, setLoadFailure] = useState(null); // null, or { notSavedYet }
@@ -6492,6 +6589,7 @@
       const [openId, setOpenId] = useState(null);
       const [story, setStory] = useState(null);
       const [websiteParts, setWebsiteParts] = useState(null);   // { part, germanyPart } from the spouse work route
+      const [photo, setPhoto] = useState(null);                 // the guide's lead photograph (GUIDE PHOTOGRAPH), or null
       // The home affordability screen (HOME AFFORDABILITY SCREEN) drawn in place of the guide, so Back returns to the
       // guide as it was (its open part and its fetched data) without a second fetch.
       const [affordOpen, setAffordOpen] = useState(false);
@@ -6502,7 +6600,7 @@
       useEffect(() => {
         let live = true;
         setAffordOpen(false);
-        setData(null); setLoadFailure(null); setFromPhone(null); setStory(null); setWebsiteParts(null);
+        setData(null); setLoadFailure(null); setFromPhone(null); setStory(null); setWebsiteParts(null); setPhoto(null);
         fetchGuide(baseUrl(slug)) // per-base fetch ON DEMAND - the architecture in action
           .then(({ data: d, fromPhone: phone, savedAt }) => {
             if (!live) return;
@@ -6520,6 +6618,8 @@
         if (url) fetchJSON(url).then((d) => { if (live) setStory(d); }).catch(() => {});
         // The website's spouse work part and Germany part (SPOUSE WORK): the same rule, they never block the guide.
         fetchSpouseWork(slug).then((parts) => { if (live) setWebsiteParts(parts); });
+        // The guide's lead photograph and its credit (GUIDE PHOTOGRAPH): the same rule, it never blocks the guide.
+        fetchGuidePhoto(slug).then((p) => { if (live) setPhoto(p); });
         return () => { live = false; };
       }, [slug, attempt]);
       const tryAgain = useCallback(() => setAttempt((n) => n + 1), []);
@@ -6574,6 +6674,7 @@
             <div className="basehero-meta">{[data.branch, (data.states || []).join(" / ")].filter(Boolean).join("  ·  ")}</div>
             <LocalTime tz={data.tz} />
           </div>
+          {photo ? <GuidePhoto photo={photo} /> : null}
           <LiveWeather coords={data.coords} />
           <AskBox slug={slug} sections={data.sections || []} focusOnOpen={focusAsk} onOpenSection={(id) => {
             setOpenId(id);
