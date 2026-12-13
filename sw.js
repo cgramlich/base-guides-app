@@ -13,7 +13,7 @@
    - it deletes only caches Base Guides made (CACHE OWNERSHIP, below).
    VERSION is kept in lockstep with APP_VERSION in index.html.
 */
-const VERSION = "0.50.0";                     // keep in lockstep with APP_VERSION
+const VERSION = "0.50.1";                     // keep in lockstep with APP_VERSION
 const SHELL_CACHE = "bg-shell-" + VERSION;
 const ASSET_CACHE = "bg-assets-" + VERSION;
 const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so it
@@ -163,6 +163,26 @@ async function withHeaders(response, extra) {
   return new Response(body, { status: response.status, statusText: response.statusText, headers });
 }
 
+/* RULE (2026-12-13): a data answer is kept on the phone only when it is whole: a body that is not empty
+   and parses as JSON. WHY: GitHub Pages answered some data/bases/*.json files with "200 OK" and an empty
+   body after the deploy of app PR #105 (ETag ending "-0", content-length 0; 31 of 553 files at 21:30 UTC,
+   found by the content session). Kept as before, that empty copy replaced the reader's good offline copy,
+   and the guide would not open offline until the next good answer.
+   When the answer is not whole and a good copy is on the phone, the page gets that copy (marked as from
+   the phone) instead of the broken answer. With no copy on the phone, the answer goes to the page as it
+   came, which shows its own error. ROAD NOT TAKEN: retrying the network here (a second wait for the
+   reader, and Pages gave a different broken set on each read). */
+async function isWholeJson(response) {
+  try {
+    const text = await response.clone().text();
+    if (!text.trim()) return false;
+    JSON.parse(text);
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
 async function dataNetworkFirst(req) {
   const cache = await caches.open(DATA_CACHE);
   try {
@@ -170,7 +190,14 @@ async function dataNetworkFirst(req) {
       fetch(req),
       new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), 5000)),
     ]);
-    if (fresh && fresh.ok) cache.put(req, await withHeaders(fresh.clone(), { [SAVED_AT_HEADER]: new Date().toISOString() }));
+    if (fresh && fresh.ok) {
+      if (await isWholeJson(fresh)) {
+        cache.put(req, await withHeaders(fresh.clone(), { [SAVED_AT_HEADER]: new Date().toISOString() }));
+        return fresh;
+      }
+      const kept = await cache.match(req);
+      if (kept) return withHeaders(kept, { [FROM_PHONE_HEADER]: "1" });
+    }
     return fresh;
   } catch (e) {
     const cached = await cache.match(req);
