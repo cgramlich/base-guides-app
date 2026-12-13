@@ -1,0 +1,54 @@
+# Pages guard: after every GitHub Pages job, make sure the Pages address shows the head of main.
+# Rule and reasons: .github/scripts/pages-guard.mjs (Chief, card "Pages guard", 2026-12-13).
+#
+# Triggers:
+# - workflow_run: right after each Pages job finishes, so a late job for an older commit is repaired
+#   within a minute or two.
+# - schedule: every hour, in case GitHub does not send workflow_run for its built-in Pages job.
+#   The repo is public, so these minutes are free.
+# - workflow_dispatch: by hand. dry_run logs the decision only; test_rerun publishes the current commit
+#   again to prove the token may start a re-run.
+name: Pages guard
+
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment", "pages build and deployment"]
+    types: [completed]
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Log the decision only"
+        type: boolean
+        default: false
+      test_rerun:
+        description: "Re-run the current commit's Pages job to prove the re-run works"
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # One guard at a time; a newer check replaces a waiting one, since it reads fresher state.
+    concurrency:
+      group: pages-guard
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check what Pages shows
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GUARD_DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          GUARD_TEST_RERUN: ${{ inputs.test_rerun && '1' || '0' }}
+        run: node .github/scripts/pages-guard.mjs
