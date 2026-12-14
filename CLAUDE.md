@@ -310,8 +310,8 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   SOURCE OF THE TABLE DRAWN (0.50.2; audit cgramlich/milspo-living-audit#5, retest 2026-12-14): the card ends with
   the source the backend sends for the table it draws (`bahTableSource`, linked to the notice inside it, else the
   official calculator); the part's stored label, which names the newest January from the December load ("DoD 2027
-  BAH Rates"), is left out of its source line. Check: `node checks/bah-source.mjs`. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
-  never in the account".
+  BAH Rates"), is left out of its source line. Check: `node checks/bah-source.mjs`.
+  ROAD NOT TAKEN (pay grade): the rule until 2026-11-27, "pay grade stays on the phone, never in the account".
 - REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
   the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move
   and the PCS countdown on milspoliving.com show the date set in the app. It is the day the website's checklist
