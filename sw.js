@@ -13,7 +13,7 @@
    - it deletes only caches Base Guides made (CACHE OWNERSHIP, below).
    VERSION is kept in lockstep with APP_VERSION in index.html.
 */
-const VERSION = "0.50.2";                     // keep in lockstep with APP_VERSION
+const VERSION = "0.50.3";                     // keep in lockstep with APP_VERSION
 const SHELL_CACHE = "bg-shell-" + VERSION;
 const ASSET_CACHE = "bg-assets-" + VERSION;
 const DATA_CACHE  = "bg-data-v1";              // base guides; un-versioned so it
@@ -80,10 +80,17 @@ const HOME_AFFORD_PATH_PREFIX = "/home-affordability/data/";
    the website allows, and with no connection the guide simply shows no photograph. */
 const GUIDE_PHOTO_PATH_PREFIX = "/data/guide-photo/";
 
+/* RULE (audit cgramlich/milspo-living-audit#142, 2026-12-14): app.milspoliving.com serves the app precompiled
+   (scripts/build.mjs), so its page never loads Babel and this worker does not download it there. The GitHub
+   Pages copy still serves index.html as it is in git, which compiles in the browser: there Babel is precached
+   as before, or that copy would not open without a connection.
+   WARNING: keep the Babel address here equal to the tag in index.html's <head>. */
+const PAGE_COMPILES_IN_BROWSER = self.location.hostname === "cgramlich.github.io";
+const BABEL_STANDALONE = "https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.6/babel.min.js";
 const CRITICAL_ASSETS = [
   "https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js",
   "https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js",
-  "https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.6/babel.min.js",
+  ...(PAGE_COMPILES_IN_BROWSER ? [BABEL_STANDALONE] : []),
   "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.min.js",
 ];
 

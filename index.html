@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <!--
   BASE GUIDES - single-file mobile web app  (MilSpo Living)
-  Stack: React 18 + Babel Standalone (CDN). No build step. Open or host the file.
+  Stack: React 18 (CDN). This file is the SOURCE: its app script is JSX. app.milspoliving.com serves
+  the precompiled page that `npm run build` makes from it (scripts/build.mjs, audit #142, 2026-12-14);
+  the old GitHub Pages address still serves this file as it is and compiles it in the browser.
   Architecture: the app ships with NO base content. Each base's guide is fetched
   ON DEMAND (data/bases/<slug>.json now; backend API later) and cached by the
   service worker. One app, all bases, light forever. (Anti-Touch-Stay design.)
@@ -43,6 +45,8 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+  <!-- The in-browser compiler, for this file served as it is (GitHub Pages, or a local copy of the source).
+       scripts/build.mjs removes this tag and compiles the script below ahead of time for app.milspoliving.com. -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.6/babel.min.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -951,17 +955,17 @@
 </head>
 <body>
   <!-- LAUNCH MARK (auditor round 3, item 21; Chris's card 2026-11-24 "The clear fixes, one batch").
-       WHY this is in the HTML: the app script is compiled in the browser on every launch (about a
-       second on a fast machine, about three on a mid-range phone, measured 2026-11-25), and until
-       then React has drawn nothing: the page was blank. This is what the reader sees meanwhile:
+       WHY this is in the HTML: until React's first render the page would be blank. Through 0.50.2 the
+       app script was compiled in the browser on every launch (about a second on a fast machine, about
+       three on a mid-range phone, measured 2026-11-25); app.milspoliving.com now serves it precompiled
+       (scripts/build.mjs, audit #142), so the wait is shorter, but the script still has to download
+       and run before React draws, and the GitHub Pages copy still compiles in the browser. This is what the reader sees meanwhile:
        the top bar's wordmark and the Home hero, in the same boxes and classes the app draws them
        in, so nothing moves when React takes over (React empties #root on its first render).
        WARNING: the three texts and the image below are a COPY of APP_NAME, BRAND, HOME_TAGLINE and
        ASSETS.logoMark in the app script; HTML cannot read those before the script has run. On every
        launch the app compares the two (checkLaunchMark) and logs "[LAUNCH] ... differ" when a rename
        changed one side only. Change both together.
-       ROAD NOT TAKEN: precompiling the app so the wait itself goes away. That needs a build step,
-       which this single-file web app does not have by design; it is planned for the store wrapper.
        THE FIRST SCREEN AT FIRST PAINT (0.28): the mark below is the first screen WITHOUT a base (the
        coin over the question). For a reader WITH a base the script right under it hides the coin and
        draws that base's hero from what the phone kept (FIRST SCREEN MEMORY in the app script), in
@@ -1040,7 +1044,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.2";
+    const APP_VERSION = "0.50.3";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";

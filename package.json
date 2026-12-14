@@ -1,0 +1,13 @@
+{
+  "name": "base-guides-app",
+  "private": true,
+  "description": "Base Guides app. index.html is the source; npm run build writes the precompiled page to dist/ (audit #142).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:build": "node checks/precompiled.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

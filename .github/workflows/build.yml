@@ -1,0 +1,38 @@
+# Build check: the page app.milspoliving.com serves is precompiled, with no Babel in the browser
+# (audit cgramlich/milspo-living-audit#142, 2026-12-14; the rule and reasons are in scripts/build.mjs).
+# Vercel runs the same `npm run build` on every push; this job fails the pull request first if the build
+# breaks or the built page would still load Babel. It also runs the app's checks that need nothing but this
+# repository (june-labels and pcs-checklist need the website's checkout and are run by hand, see CLAUDE.md).
+# The repo is public, so these minutes are free.
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the served page
+        run: npm run build
+      - name: No Babel in the served page
+        run: node checks/precompiled.mjs
+      - name: App checks
+        run: |
+          for check in bah-source guide-photo guide-terms home-afford spouse-work sw-data pages-guard; do
+            echo "== checks/$check.mjs"
+            node checks/$check.mjs
+          done

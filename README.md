@@ -5,18 +5,25 @@ A single-file React PWA on the Forever Apps / MenuCaptain stack. One app, all ba
 content fetched per-base on demand.
 
 ## Run it locally
-It's a static single-file app. Serve the folder (a server is needed so `fetch()` and
-the service worker work - opening the file via `file://` will not load the data):
+`index.html` is the source. app.milspoliving.com serves the precompiled page that the build
+writes to `dist/` (audit #142); Vercel runs it on every push. To run that page locally:
 
 ```
-python -m http.server 8000
+npm ci
+npm run build
+python -m http.server 8000 -d dist
 ```
+
+Serving the folder itself (`python -m http.server 8000`) still works too: the page then
+compiles in the browser with Babel, as the old GitHub Pages copy does.
 
 Then open http://localhost:8000/ and tap **Fort Campbell**.
 
 ## Structure
 ```
-index.html              the entire app (config block at top of the babel script)
+index.html              the entire app, the source (config block at top of the babel script)
+scripts/build.mjs       the build: index.html -> dist/index.html, precompiled (no Babel)
+vercel.json             Vercel runs npm ci + npm run build and serves dist/
 sw.js                   service worker (offline shell + per-base data cache)
 manifest.json           PWA manifest
 data/bases/index.json   the base list (Home screen)
