@@ -1,0 +1,67 @@
+# Pages move page: publishes ONLY the folder pages-site/ to the old address, https://cgramlich.github.io/base-guides-app/.
+# Chief, card "github.io", 2026-12-14: "Small move page" (audit cgramlich/milspo-living-audit#142). The app itself lives
+# at https://app.milspoliving.com/ (Vercel); the old address keeps only the Move step for readers who have not moved.
+#
+# WARNING, ONE SETTING: this workflow publishes only once the repository's Pages source is "GitHub Actions"
+# (Settings, Pages, Build and deployment, Source). Until then GitHub's built-in job keeps publishing the repository
+# root from main, as before, and the deploy job below is skipped (the "source" step reads the setting). Nothing breaks
+# in between. The command that switches it is in the pull request that added this file.
+#
+# Every push to main runs it (not only changes to pages-site/): the Pages guard (.github/scripts/pages-guard.mjs)
+# expects the published commit to be the head of main. The repo is public, so these minutes are free.
+#
+# The actions are pinned to a full commit (the tag in the comment), so a moved tag cannot change what runs.
+name: Pages move page
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One publish at a time, in push order; a newer push replaces a waiting one. Never cancel a running publish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      source: ${{ steps.source.outputs.type }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check the move page
+        run: node checks/move-page.mjs
+      # GitHub Pages serves 404.html for any unknown path of the site, so old deep links land on the move page too.
+      # It is a copy made here, never kept in git, so the two can never differ.
+      - name: Add 404.html
+        run: cp pages-site/index.html pages-site/404.html
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: pages-site
+      - name: Read the Pages source
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          type=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .build_type || echo unknown)
+          echo "Pages source: ${type} (workflow = GitHub Actions; legacy = the built-in job publishes the root)"
+          echo "type=${type}" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: prepare
+    if: needs.prepare.outputs.source == 'workflow'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

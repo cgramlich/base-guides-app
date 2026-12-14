@@ -23,6 +23,17 @@
 
 export const PAGES_WORKFLOW_PATH = "dynamic/pages/pages-build-deployment";
 
+// Since the move page (Chief, card "github.io", 2026-12-14; audit #142) the Pages address can be published by the
+// repository's own workflow instead: once the Pages source is "GitHub Actions" (build_type "workflow"), the
+// built-in job above stops running and .github/workflows/pages.yml publishes pages-site/. The guard reads the
+// source on every run and watches the job that really publishes; without this it would see no built-in job for
+// main after the switch and fail every hour. Before the switch the move workflow also runs (its deploy skipped),
+// so its runs must NOT count as a publish then.
+export const MOVE_PAGE_WORKFLOW_PATH = ".github/workflows/pages.yml";
+export function pagesPathFor(buildType) {
+  return buildType === "workflow" ? MOVE_PAGE_WORKFLOW_PATH : PAGES_WORKFLOW_PATH;
+}
+
 // A Pages job normally finishes in about 1 minute (runs on 2026-12-13 took 40 to 70 seconds). A job for
 // the head of main that has claimed to be in flight for longer than this is treated as stuck, like
 // 49163643731, so the guard repairs instead of waiting for it forever.
@@ -32,8 +43,8 @@ const IN_FLIGHT_STATES = new Set(["queued", "in_progress", "waiting", "pending",
 
 // decide: pure. Takes the head of main, the Pages jobs (newest first or in any order) and the time now.
 // Returns { action: "ok" | "wait" | "rerun" | "alarm", reason, runId? }.
-export function decide({ mainSha, runs, now }) {
-  const pagesRuns = runs.filter((run) => run.path === PAGES_WORKFLOW_PATH);
+export function decide({ mainSha, runs, now, pagesPath = PAGES_WORKFLOW_PATH }) {
+  const pagesRuns = runs.filter((run) => run.path === pagesPath);
   const byNewestUpdate = (a, b) => Date.parse(b.updated_at) - Date.parse(a.updated_at);
 
   // The last publish is the successful job that finished most recently. updated_at, not created_at:
@@ -110,17 +121,24 @@ async function main() {
   const mainSha = head.sha;
   console.log(`[MAIN] head of main is ${short(mainSha)}`);
 
-  // 50 newest dynamic jobs cover far more than a day of pushes to main.
-  const list = await github("/actions/runs?event=dynamic&per_page=50");
-  const runs = list.workflow_runs;
-  console.log(`[RUNS] read ${runs.length} dynamic jobs`);
+  const pages = await github("/pages");
+  const pagesPath = pagesPathFor(pages.build_type);
+  console.log(`[SOURCE] Pages source is ${pages.build_type}; watching ${pagesPath}`);
 
-  let decision = decide({ mainSha, runs, now: Date.now() });
+  // 50 newest jobs cover far more than a day of pushes to main.
+  const list =
+    pagesPath === PAGES_WORKFLOW_PATH
+      ? await github("/actions/runs?event=dynamic&per_page=50")
+      : await github("/actions/workflows/pages.yml/runs?branch=main&per_page=50");
+  const runs = list.workflow_runs;
+  console.log(`[RUNS] read ${runs.length} Pages jobs`);
+
+  let decision = decide({ mainSha, runs, now: Date.now(), pagesPath });
   console.log(`[DECIDE] ${decision.action}: ${decision.reason}`);
 
   if (process.env.GUARD_TEST_RERUN === "1" && decision.action === "ok") {
     const sameCommit = runs
-      .filter((run) => run.path === PAGES_WORKFLOW_PATH && run.head_sha === mainSha && run.conclusion === "success")
+      .filter((run) => run.path === pagesPath && run.head_sha === mainSha && run.conclusion === "success")
       .sort((a, b) => Date.parse(b.updated_at) - Date.parse(a.updated_at))[0];
     if (sameCommit) {
       decision = { action: "rerun", runId: sameCommit.id, reason: "test re-run of the current commit" };
