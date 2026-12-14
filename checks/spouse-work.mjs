@@ -525,5 +525,144 @@ const onlyGermany = app.withWebsiteParts(ramsteinStored, ramsteinStored, { part:
 check('the Germany part alone (spouse work part refused) still goes after First-Week Numbers',
   onlyGermany[onlyGermany.indexOf('first_week_contacts') + 1] === 'germany_first_steps' && !onlyGermany.includes('spouse_work'), onlyGermany.join(','));
 
+// ---------------------------------------------------------------------------------------------------------------
+// 6. The Japan part under the same key (the website's card "PCS tools", 2026-12-14, item 7; its PR #601): the key
+//    "germanyPart" now carries the guide's country part, Germany or Japan. The app draws it unchanged, with the title
+//    the answer gives. The part below is the website's own output for Yokota (firstStepsPartForGuide, then
+//    germanyPartForApp in its src/lib/spouse-work-for-app-answer.ts), run on 2026-12-14.
+// ---------------------------------------------------------------------------------------------------------------
+const JAPAN_PART = {
+  "id": "japan-first-steps",
+  "title": "Living in Japan: first steps",
+  "navTitle": "Japan first steps",
+  "pagePart": "https://milspoliving.com/bases/yokota-air-base#japan-first-steps",
+  "items": [
+    {
+      "id": "sofa",
+      "heading": "Your SOFA status and passports",
+      "lines": [
+        "U.S. Army Garrison Japan: \u201cU.S. military members, government civilian employees and their dependents in Japan live here pursuant to the United States-Japan Status of Forces Agreement (SOFA).\u201d",
+        "U.S. Army Garrison Japan: \u201cU.S. government civilian employees and all dependents who are not Japanese citizens are required to have official orders, ID card(s) and Special Issuance Passports (SIPs) with a SOFA stamp.\u201d",
+        "U.S. Army Garrison Japan: \u201cSOFA stamps are issued by Japanese immigration upon arrival.\u201d"
+      ],
+      "links": [],
+      "sources": {
+        "lead": "Source:",
+        "items": [
+          {
+            "label": "U.S. Army Garrison Japan, Installation Passport/Visa Office",
+            "url": "https://home.army.mil/japan/about/Garrison/directorate-human-resources/military-personnel-division/installation-passportvisa-office",
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "driving",
+      "heading": "Driving and your car",
+      "lines": [
+        "Military OneSource: \u201cDriving is on the left side of the road.\u201d",
+        "Military OneSource: \u201cThe U.S. Forces, Japan Operator\u2019s License For Civilian Vehicle (USFJ Form 4EJ) is the only authorized license.\u201d",
+        "Read your base\u2019s page before you drive or ship a car."
+      ],
+      "links": [
+        {
+          "label": "Vehicle registration and licensing for this base, on Military OneSource",
+          "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/transportation/motor-vehicles"
+        }
+      ],
+      "sources": {
+        "lead": "Sources:",
+        "items": [
+          {
+            "label": "Military OneSource, vehicle page for this base",
+            "url": null,
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          },
+          {
+            "label": "Military OneSource, Naval Air Facility Atsugi Vehicle Registration, Licensing and Regulations",
+            "url": "https://installations.militaryonesource.mil/military-installation/naval-air-facility-atsugi/transportation/motor-vehicles",
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          },
+          {
+            "label": "Military OneSource, Marine Corps Air Station Iwakuni Vehicle Registration, Licensing and Regulations",
+            "url": "https://installations.militaryonesource.mil/military-installation/marine-corps-air-station-iwakuni/transportation/motor-vehicles",
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pets",
+      "heading": "Pets",
+      "lines": [
+        "Animal Quarantine Service of Japan: \u201cTo import dogs and cats from the designated regions (Iceland, Australia, New Zealand, Fiji Islands, Hawaii and Guam), they must meet import requirements including microchipping and clinical inspection.\u201d",
+        "Animal Quarantine Service of Japan: \u201cTo import dogs and cats from other than the designated regions, the animals must meet import requirements such as microchip implanting, rabies vaccination at least twice, rabies antibody testing and a 180-day waiting.\u201d",
+        "Animal Quarantine Service of Japan: \u201cDogs and cats are required to arrive in Japan after 180 days have passed from the date of blood sampling for the rabies antibody test.\u201d",
+        "Military OneSource: \u201cPet spaces on Patriot Express are limited, booked on a first-come, first-served basis and should be requested as early as possible.\u201d",
+        "Start with your base\u2019s pet page."
+      ],
+      "links": [
+        {
+          "label": "Shipping pets to this base, on Military OneSource",
+          "url": "https://installations.militaryonesource.mil/military-installation/yokota-ab/moving/shipping-pets"
+        },
+        {
+          "label": "Japan\u2019s rules for dogs and cats, from the Animal Quarantine Service",
+          "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
+        }
+      ],
+      "sources": {
+        "lead": "Sources:",
+        "items": [
+          {
+            "label": "Military OneSource, pet page for this base",
+            "url": null,
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          },
+          {
+            "label": "Animal Quarantine Service of Japan, Import dogs and cats into Japan from the designated regions",
+            "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          },
+          {
+            "label": "Animal Quarantine Service of Japan, Import dogs and cats into Japan from non-designated regions",
+            "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          },
+          {
+            "label": "Military OneSource, Passenger and Pet Transportation for PCS Moves",
+            "url": "https://www.militaryonesource.mil/benefits/passenger-and-pet-transportation-for-pcs-moves/",
+            "readDay": "2026-12-14",
+            "readText": "read December 14, 2026"
+          }
+        ]
+      }
+    }
+  ]
+};
+const YOKOTA_WITH_JAPAN = (() => { const a = clone(RAMSTEIN); a.guide = 'yokota-air-base'; a.page = 'https://milspoliving.com/bases/yokota-air-base'; a.pagePart = null; a.part = null; a.germanyPart = clone(JAPAN_PART); return a; })();
+const japanRead = app.readSpouseWork(clone(YOKOTA_WITH_JAPAN));
+check('Yokota: the Japan part under "germanyPart" is read whole, no problem', japanRead.germanyPart && !japanRead.germanyProblem, JSON.stringify(japanRead).slice(0, 200));
+check('Yokota: its title is the answer\'s, "Living in Japan: first steps"', japanRead.germanyPart && japanRead.germanyPart.title === 'Living in Japan: first steps');
+check('Yokota: three items, in the website\'s order', japanRead.germanyPart && japanRead.germanyPart.items.map((it) => it.heading).join(' | ') === JAPAN_PART.items.map((it) => it.heading).join(' | '));
+JAPAN_PART.items.forEach((item, i) => {
+  const drawnItem = japanRead.germanyPart.items[i];
+  check(`Japan item ${i + 1} (${item.id}): every line, word for word`, isDeepStrictEqual(drawnItem.lines, item.lines), JSON.stringify(drawnItem.lines));
+  check(`Japan item ${i + 1} (${item.id}): every link, label and address`, isDeepStrictEqual(drawnItem.links, item.links), JSON.stringify(drawnItem.links));
+});
+const gotJapan = await fetchWith(YOKOTA_WITH_JAPAN, 200, 'yokota-air-base');
+check('fetch: the Japan part comes back whole, with nothing in the log', gotJapan.germanyPart && gotJapan.germanyPart.items.length === 3 && gotJapan.log.length === 0, JSON.stringify(gotJapan.log));
+const japanSection = app.withGermanyPartSection(ramsteinStored, japanRead.germanyPart).find((s) => s.id === 'germany_first_steps');
+check('the Japan part is drawn as its own part, named by its own title, after First-Week Numbers',
+  japanSection && japanSection.title === 'Living in Japan: first steps' && japanSection.data.items.length === 3);
+
 console.log(failures.length ? `\n${failures.length} FAILED` : '\nall passed');
 process.exit(failures.length ? 1 : 0);

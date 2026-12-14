@@ -371,8 +371,10 @@ WORK in index.html.
   - `"abroad"`: the website's numbered list (its AbroadPart): each item's heading, lines, links (44px targets) and source
     line, `<lead> ` + `label, read <date>` joined by `; ` + `.`; only that punctuation is the app's.
   `part: null` (a short guide) or a 404 = no part.
-- The Germany part: a format 2 answer also carries `germanyPart`, the website's "Living in Germany: first steps"
-  (`null` on every guide not in Germany). Its items have the shape of the part abroad and are drawn by the same
+- The Germany part: a format 2 answer also carries `germanyPart`, the website's country part of the guide: "Living in
+  Germany: first steps" on a guide in Germany, and since 2026-12-14 the same part for Japan, Italy and South Korea
+  ("Living in Japan: first steps" and so on; the website's card "PCS tools", item 7; `null` on every other guide). The
+  key kept its name so phones draw the new parts with no release: the reader draws the title it is sent. `checks/spouse-work.mjs` section 6 holds Yokota's part. Its items have the shape of the part abroad and are drawn by the same
   component (`AbroadPartBody`). Placed right after the guide's First-Week Numbers (id `first_week_contacts`), else last;
   when both parts go last, the spouse work part comes first (the website's rule and part order). Read only from format 2;
   a format 2 answer without the key has none. The two parts are read apart: a refused Germany part leaves the spouse

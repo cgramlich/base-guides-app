@@ -2376,8 +2376,12 @@
            the day each page was read. The website's AbroadPart (its src/components/abroad-parts.tsx; the items and
            every word in its src/lib/abroad-parts.ts).
        GERMANY PART (Chief, decision card "Germany part", 2026-12-07: "Yes, same way"): a format 2 answer also carries
-       "germanyPart", the website's "Living in Germany: first steps" (its germanyFirstStepsItems), or null. The website
-       sets it on a guide in Germany, through the same decision its page uses, and null on every other guide. Its items
+       "germanyPart", the website's country part of the guide, or null. The website sets it through the same decision
+       its page uses (its firstStepsPartForGuide): "Living in Germany: first steps" on a guide in Germany, and since
+       2026-12-14 the same part for Japan, Italy and South Korea ("Living in Japan: first steps" and so on; its card
+       "PCS tools", item 7), null on every other guide. WHY THE KEY KEPT ITS NAME: this reader already draws whatever
+       part the key carries, with the title it is sent, so the new parts reached phones with no app release; a new key would be ignored by phones on 0.40 and
+       later. The names below still say "Germany"; they mean the country part. Its items
        have the shape of the part abroad and are drawn by the same component (AbroadPartBody). Format 1 has no Germany
        part: the key is not read in a format 1 answer. A format 2 answer without the key (a website from before the
        Germany part) means no Germany part, and no log line.
