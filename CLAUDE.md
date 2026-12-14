@@ -306,8 +306,12 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   the 25 slugs that hid the line until previous_mha was loaded was deleted in 0.43.2 (the data now rules).
   STALE GUIDE COPY (0.43.3; audit cgramlich/milspo-living-audit#128, criterion 2): a guide saved before the
   2027 load (bah data.year 2026, one mha) draws no January line for a January after its year, and no card rate
-  once today's year is past its year (one line asks the reader to reconnect). Section STALE GUIDE COPY. ROAD NOT TAKEN: the rule until 2026-11-27, "pay grade stays on the phone,
-  never in the account".
+  once today's year is past its year (one line asks the reader to reconnect). Section STALE GUIDE COPY.
+  SOURCE OF THE TABLE DRAWN (0.50.2; audit cgramlich/milspo-living-audit#5, retest 2026-12-14): the card ends with
+  the source the backend sends for the table it draws (`bahTableSource`, linked to the notice inside it, else the
+  official calculator); the part's stored label, which names the newest January from the December load ("DoD 2027
+  BAH Rates"), is left out of its source line. Check: `node checks/bah-source.mjs`.
+  ROAD NOT TAKEN (pay grade): the rule until 2026-11-27, "pay grade stays on the phone, never in the account".
 - REPORT DATE (audit #94, Chief's card "Next work" 2026-12-05; section REPORT DATE in index.html; app 0.36.0):
   the PCS checklist's date is the website's ONE report date (its card "Report date", 2026-11-27), so My move
   and the PCS countdown on milspoliving.com show the date set in the app. It is the day the website's checklist
@@ -513,6 +517,7 @@ no `sections` list.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
+- After a change to the BAH card or SrcLine: `node checks/bah-source.mjs` must end "all passed".
 - After a change to HOME AFFORDABILITY SCREEN: `node checks/home-afford.mjs` must end "all passed"; with the website's
   checkout as the last argument (and `--experimental-strip-types`) it also runs the website's own math, PMI tiers, fee
   format and input checks (`src/lib/home-afford-inputs.ts`) beside the copy.
