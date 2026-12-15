@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!--
+  THE MOVE PAGE of the old address, https://cgramlich.github.io/base-guides-app/ (GitHub Pages).
+
+  WHY (Chief, card "github.io", 2026-12-14: "Small move page"; audit cgramlich/milspo-living-audit#142): the old
+  address served a second, slower copy of the app (Babel in the browser). It now serves only this page. A phone's
+  saved data lives per address, so the page keeps the one step that carries it to the app's address,
+  https://app.milspoliving.com/: the app's own Move (app 0.44.0, Chief's card "App address", 2026-12-10).
+
+  WHAT THIS PAGE OWNS:
+  - the SENDING END of the move: the same keys (MOVE_KEYS), the same link format ("#move=" + base64url of the
+    UTF-8 JSON {v: 1, data}) as MoveBanner in the app's index.html. The RECEIVING END is the first script of the
+    app's index.html, unchanged: it writes a key only where none is set and strips the fragment at once.
+    checks/move-page.mjs runs this page's link through that receiving script, and keeps the key lists in step.
+  - retiring the old copy on the phone: it unregisters the old service worker of this folder and deletes the
+    caches Base Guides made here (the app's own cache names, sw.js CACHE OWNERSHIP). Without it, a phone could
+    keep opening the cached old app.
+  WHAT IT DELIBERATELY DOES NOT DO:
+  - move on open. The reader taps the button, so nobody is sent anywhere by surprise (Chief, 2026-12-14).
+  - delete or change the saved data here. Nothing is lost if the reader never taps, or taps twice.
+  - load any script, style, font or picture from anywhere: no app, no React, no Babel, no CDN. Everything is in
+    this one file, because GitHub Pages also serves it as 404.html for old deep links (/base-guides-app/?base=...,
+    /base-guides-app/any/path), where a relative address would point to the wrong folder.
+  - carry sign-in or caches (as the app's Move: the reader signs in again at the new address).
+  PRIVACY: the data travels only in the link's fragment, which no server receives. The log lines give counts,
+  never values.
+
+  Road not taken: a plain redirect. Saved data lives per address, so a redirect would lose every unmoved reader's
+  saved bases, My base, pay grade and checklist (PR #114, option 3).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Base Guides has moved</title>
+  <meta name="description" content="Base Guides now lives at app.milspoliving.com.">
+  <link rel="canonical" href="https://app.milspoliving.com/">
+  <meta name="theme-color" content="#121621">
+  <style>
+    :root { --bg: #f6f4ef; --text: #121621; --dim: #4a5060; --line: #d6d2c8; --button: #121621; --button-text: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #121621; --text: #f3f1ec; --dim: #b8bcc8; --line: #343a4a; --button: #f3f1ec; --button-text: #121621; }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--text); }
+    body { font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main { max-width: 520px; margin: 0 auto; padding: 48px 16px; }
+    .brand { margin: 0 0 24px; font-size: 15px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--dim); }
+    h1 { margin: 0 0 12px; font-size: 28px; line-height: 1.2; }
+    p { margin: 0 0 16px; }
+    .dim { color: var(--dim); font-size: 15px; }
+    .go { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin: 24px 0 16px;
+          padding: 12px 16px; border: 0; border-radius: 8px; background: var(--button); color: var(--button-text);
+          font: inherit; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer; }
+    .go:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+    a { color: inherit; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">Base Guides</p>
+    <h1>Base Guides has moved</h1>
+    <p>Base Guides now lives at app.milspoliving.com.</p>
+
+    <!-- Shown when this phone has saved data here (and only once the script has looked). -->
+    <div data-move hidden>
+      <p>Tap the button to take your saved bases and plan with you.</p>
+      <button type="button" class="go" data-move-button>Move my saved bases</button>
+      <p class="dim">Your saved bases also stay here. If you signed in, sign in again at the new address.</p>
+    </div>
+
+    <!-- Shown when there is nothing to carry, and without JavaScript. -->
+    <div data-open>
+      <a class="go" href="https://app.milspoliving.com/" data-open-link>Open app.milspoliving.com</a>
+    </div>
+
+    <hr>
+    <p class="dim">Did you add Base Guides to your home screen? Add it again from the new address.</p>
+  </main>
+
+  <script>
+    (function () {
+      /* ---------------- THE SENDING END (a copy of MoveBanner's moveLink in the app's index.html) ----------------
+         RULE: the key list and the link format are the app's own (section MOVING TO app.milspoliving.com). Change
+         them there first, then here; checks/move-page.mjs fails while the lists differ. */
+      var NEW_APP_URL = "https://app.milspoliving.com/";
+      var MOVE_KEYS = ["bg_my_base", "bg_saved", "bg_pay_grade", "bg_pcs", "bg_pcs_list", "bg_pcs_progress", "bg_look_mode"];
+
+      function readSavedData(storage) {
+        var data = {};
+        MOVE_KEYS.forEach(function (key) {
+          try { var value = storage.getItem(key); if (value !== null) data[key] = value; } catch (e) { /* storage blocked: nothing to carry */ }
+        });
+        return data;
+      }
+
+      function buildMoveLink(data) {
+        var count = Object.keys(data).length;
+        if (!count) return NEW_APP_URL;
+        var json = JSON.stringify({ v: 1, data: data });
+        var encoded = btoa(unescape(encodeURIComponent(json))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+        return NEW_APP_URL + "#move=" + encoded;
+      }
+
+      /* ---------------- RETIRING THE OLD COPY ON THIS PHONE ----------------
+         The old app registered sw.js in its folder, /base-guides-app/. Only that worker goes: GitHub Pages
+         serves every cgramlich.github.io project from one origin, so other projects' workers and caches are
+         theirs and are never touched (the rule of sw.js CACHE OWNERSHIP, audit #11). Base Guides' cache names,
+         the same test as isBaseGuidesCache in sw.js: "bg-shell-<version>", "bg-assets-<version>", "bg-data-v1",
+         "bg-tiles-v1". The sw.js beside this page does the same from inside the worker, for a phone whose old
+         worker updates before this page runs. */
+      var APP_FOLDER = "/base-guides-app/";
+      function isBaseGuidesCache(name) {
+        return name === "bg-data-v1" || name === "bg-tiles-v1" || /^bg-(shell|assets)-\d+\.\d+\.\d+$/.test(name);
+      }
+      function retireOldCopy() {
+        try {
+          if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function (registrations) {
+              registrations.forEach(function (registration) {
+                if (new URL(registration.scope).pathname.indexOf(APP_FOLDER) !== 0) return;
+                registration.unregister().then(function (done) { console.log("[MOVE-PAGE] old service worker removed: " + done); });
+              });
+            }).catch(function () { /* not allowed here: nothing to remove */ });
+          }
+          if (window.caches) {
+            caches.keys().then(function (names) {
+              var ours = names.filter(isBaseGuidesCache);
+              return Promise.all(ours.map(function (name) { return caches.delete(name); })).then(function () {
+                console.log("[MOVE-PAGE] old caches removed: " + ours.length);
+              });
+            }).catch(function () { /* not allowed here: nothing to remove */ });
+          }
+        } catch (e) { /* an old browser: nothing to remove */ }
+      }
+
+      /* ---------------- THE PAGE ----------------
+         With saved data: the Move button. Without: the plain link (also what a browser without JavaScript sees).
+         The move happens only on the tap, never on open (Chief, card "github.io", 2026-12-14). */
+      var data = {};
+      try { data = readSavedData(window.localStorage); } catch (e) { /* storage blocked: the plain link stays */ }
+      var count = Object.keys(data).length;
+      console.log("[MOVE-PAGE] saved items on this phone: " + count);
+      if (count) {
+        document.querySelector("[data-open]").hidden = true;
+        document.querySelector("[data-move]").hidden = false;
+        document.querySelector("[data-move-button]").addEventListener("click", function () {
+          var fresh = readSavedData(window.localStorage);
+          console.log("[MOVE-PAGE] opening the new address with " + Object.keys(fresh).length + " saved items");
+          window.location.href = buildMoveLink(fresh);
+        });
+      }
+      retireOldCopy();
+    })();
+  </script>
+</body>
+</html>

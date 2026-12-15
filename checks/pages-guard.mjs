@@ -3,7 +3,7 @@
 // no network. Case 2 is the real event of 2026-12-13 (job 49163643731).
 // How to run: node checks/pages-guard.mjs
 
-import { decide, PAGES_WORKFLOW_PATH, IN_FLIGHT_LIMIT_MINUTES } from "../.github/scripts/pages-guard.mjs";
+import { decide, pagesPathFor, PAGES_WORKFLOW_PATH, MOVE_PAGE_WORKFLOW_PATH, IN_FLIGHT_LIMIT_MINUTES } from "../.github/scripts/pages-guard.mjs";
 
 let failures = 0;
 let passes = 0;
@@ -80,6 +80,34 @@ expect("10 order of the list does not matter", d.action === "rerun" && d.runId =
 // 11. A cancelled job for main does not count as published.
 d = decide({ mainSha: MAIN, now: NOW, runs: [job(4, MAIN, "completed", "cancelled", 1), job(3, MID, "completed", "success", 10)] });
 expect("11 cancelled is not published", d.action !== "ok");
+
+// 12. The move page (card "github.io", 2026-12-14): the Pages source picks which job publishes.
+expect("12 legacy source watches the built-in job", pagesPathFor("legacy") === PAGES_WORKFLOW_PATH);
+expect("12 Actions source watches pages.yml", pagesPathFor("workflow") === MOVE_PAGE_WORKFLOW_PATH);
+
+// 13. Before the switch, the move workflow runs for main too (deploy skipped); it must not hide a late old publish.
+d = decide({
+  mainSha: MAIN,
+  now: NOW,
+  runs: [job(21, MAIN, "completed", "success", 1, MOVE_PAGE_WORKFLOW_PATH), job(3, MAIN, "completed", "success", 30), job(1, OLD, "completed", "success", 2)],
+});
+expect("13 legacy: move workflow runs ignored, rerun built-in job", d.action === "rerun" && d.runId === 3);
+
+// 14. After the switch, the move workflow's runs are the publishes, and the built-in job no longer runs.
+d = decide({
+  mainSha: MAIN,
+  now: NOW,
+  pagesPath: MOVE_PAGE_WORKFLOW_PATH,
+  runs: [job(22, MAIN, "completed", "success", 3, MOVE_PAGE_WORKFLOW_PATH), job(3, MID, "completed", "success", 300)],
+});
+expect("14 Actions source: move workflow for main is ok", d.action === "ok");
+d = decide({
+  mainSha: MAIN,
+  now: NOW,
+  pagesPath: MOVE_PAGE_WORKFLOW_PATH,
+  runs: [job(22, MAIN, "completed", "success", 30, MOVE_PAGE_WORKFLOW_PATH), job(20, OLD, "completed", "success", 2, MOVE_PAGE_WORKFLOW_PATH)],
+});
+expect("14 Actions source: late old move publish is re-run for main", d.action === "rerun" && d.runId === 22);
 
 console.log(`[RESULT] ${passes} passed, ${failures} failed`);
 if (failures > 0) process.exit(1);

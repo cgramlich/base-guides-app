@@ -596,6 +596,21 @@ page at the new address writes each key only where none is set, and strips the f
 and caches are not carried. Section MOVING TO app.milspoliving.com (sending and receiving ends).
 WARNING: merge only once app.milspoliving.com serves the app, or "Move" leads nowhere.
 
+**The old address keeps only a move page (Chief, card "github.io", 2026-12-14: "Small move page"; audit #142):**
+`pages-site/` is all the old address serves once the Pages source is "GitHub Actions": `index.html` (no app, no
+React, no Babel, nothing from a CDN; one "Move my saved bases" button that builds MoveBanner's exact link, on the tap
+only; no saved data: just a link to app.milspoliving.com) and a retired `sw.js` (deletes Base Guides' caches,
+unregisters itself, reloads an open old window). The page also unregisters the old worker of `/base-guides-app/`
+and deletes Base Guides' caches; another cgramlich.github.io project's worker and caches are never touched.
+`.github/workflows/pages.yml` publishes ONLY that folder on every push to main and copies `index.html` to `404.html`,
+so old deep links land there too. The receiving end in `index.html` is unchanged. `.vercelignore` keeps the folder
+off app.milspoliving.com. The Pages guard watches the job that really publishes (built-in job while the source is
+"Deploy from a branch", `pages.yml` once it is "GitHub Actions"). Check: `node checks/move-page.mjs` (also run by
+pages.yml before every upload): key lists in step with MOVE_KEYS here, the page's link run through the real
+receiving script, no CDN/React/Babel, only pages-site uploaded. Change MOVE_KEYS here first, then in the move page.
+ONE STEP AFTER MERGE (a repository setting, not code): switch the Pages source to "GitHub Actions". Until then
+Pages keeps serving the repository root as before (the deploy job is skipped).
+
 **Visit counting and thumbs (Chief, card "App thumbs", 2026-12-11; app 0.45.0):** the app counts visits and
 two taps with Vercel Web Analytics, the same way as the website: no cookies, no personal details. Section VISIT
 COUNTING in index.html loads `/_vercel/insights/script.js` only on app.milspoliving.com (not on GitHub Pages or

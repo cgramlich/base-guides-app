@@ -12,7 +12,7 @@ name: Pages guard
 
 on:
   workflow_run:
-    workflows: ["pages-build-deployment", "pages build and deployment"]
+    workflows: ["pages-build-deployment", "pages build and deployment", "Pages move page"]
     types: [completed]
   schedule:
     - cron: "17 * * * *"
@@ -30,6 +30,7 @@ on:
 permissions:
   actions: write
   contents: read
+  pages: read # the guard reads the Pages source to know which job publishes
 
 jobs:
   guard:
