@@ -242,7 +242,7 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
 - The words on the sign-in screen are the website's (`SIGN_IN_TEXT`, version
   `SIGN_IN_SCREEN_VERSION`, `2026-11-27-d` = the website's version of the same name: `2026-11-27-b` with the
   weekly-email sentence replaced by the "Send me MilSpo Minute" box and its line, "MilSpo Minute comes out
-  twice a month: tips, recipes, giveaways and helpful information for military families. See past issues."
+  once or twice a month: tips, recipes, giveaways and helpful information for military families. See past issues."
   (link: milspo-minute.beehiiv.com); `2026-11-27-b` = `-d` plus "Use a password instead" and "We email you a code.
   A password is optional." (Chris's card "Sign-in line", 2026-11-27; was "No password: we email you a code.";
   `-a` was the same with a semicolon, never released); `-d` = `-c` with "then MilSpo Minute"
@@ -252,7 +252,8 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   company structure (Chris 2026-11-23).
 - THE NEWSLETTER BOX (Chris, decision card "Sign-in", 2026-11-27: "Box, ticked outside Europe
   (Recommended)"; in chat the same day: our code sends a subscriber NOTHING but beehiiv's welcome email,
-  the newsletter goes out twice a month from beehiiv, and the weekly "changes at your bases" email is
+  the newsletter goes out from beehiiv (once or twice a month since Chief's card "Pace", 2026-12-14; the
+  line said "twice a month" until app 0.50.4), and the weekly "changes at your bases" email is
   DROPPED). Section SIGN-IN NEWSLETTER BOX in index.html: the box starts unticked and is ticked only when
   the website's `GET /consent-region` answers `boxMayStartTicked: true` (never in Europe, the UK,
   Switzerland, Canada (Chris's card "Canada", 2026-11-27) or an unknown country; the list is the website's); the reader's touch wins. The tick as it was when the code was SENT
