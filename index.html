@@ -1044,7 +1044,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.3";
+    const APP_VERSION = "0.50.4";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3933,10 +3933,11 @@
       firstNameLabel: "First name (optional)",
       emailLabel: "Email address",
       // The newsletter box and its line: the website's words (account-settings.ts, newsletterBox,
-      // newsletterLine, pastIssues; site.ts NEWSLETTER.cadence, the owner's cadence of 2026-11-27).
+      // newsletterLine, pastIssues; site.ts NEWSLETTER.cadence: "once or twice a month" since Chief's card
+      // "Pace", 2026-12-14, "twice a month" before).
       // What a tick does is SIGN-IN NEWSLETTER BOX below.
       newsletterBox: "Send me MilSpo Minute",
-      newsletterLine: "MilSpo Minute comes out twice a month: tips, recipes, giveaways and helpful information for military families.",
+      newsletterLine: "MilSpo Minute comes out once or twice a month: tips, recipes, giveaways and helpful information for military families.",
       pastIssues: "See past issues",
       noCallsNoTexts: PUBLISHER_LINE + " No calls, no texts.",
       button: "Send me a code",
@@ -4169,7 +4170,8 @@
        THE DECISIONS (Chris, 2026-11-27): decision card "Sign-in": "Box, ticked outside Europe
        (Recommended)", on the website and in the app alike; in chat the same day: our code sends a
        subscriber NOTHING but beehiiv's welcome email, asked for at the moment of sign-up, and the
-       newsletter goes out twice a month from beehiiv to the whole list as one group. So the app
+       newsletter goes out from beehiiv to the whole list as one group (once or twice a month since
+       Chief's card "Pace", 2026-12-14; "twice a month" before). So the app
        adds one address to the list, once, and never sends to the list.
        RULES (the website's, src/lib/sign-in-newsletter.ts; the same rule in both places)
        - THE START STATE: unticked, and ticked a moment later only when the website's GET
