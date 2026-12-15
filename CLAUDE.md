@@ -83,11 +83,32 @@ It exists because these specific failures actually happened:
 rule. If the gate is wrong, fix the checker; don't push around it.
 
 ## What this is
-Base Guides frontend: a SINGLE-FILE HTML PWA (React via CDN + Babel standalone),
-no build step. Part of the **MilSpo Living** brand (rebrand of MilHousing Network),
+Base Guides frontend: a SINGLE-FILE HTML PWA (React via CDN), whose one source file is `index.html`
+with a JSX app script, precompiled for app.milspoliving.com by a small build (next section). Part of the **MilSpo Living** brand (rebrand of MilHousing Network),
 published under MilSpo Life LLC. One of the **Forever Apps**, built on the proven
 MenuCaptain stack. Backend is a SEPARATE repo (`base-guides-backend`, FastAPI on
 Railway - not yet created).
+
+## The build (audit #142; reverses "no build step", 2026-12-14)
+Until 0.50.2 this app had NO build step by design: phones downloaded Babel standalone (about 3 MB) and compiled
+the app script on every launch. The independent audit (cgramlich/milspo-living-audit#142) found the console
+warnings ("You are using the in-browser Babel transformer ... precompile your scripts for production") and the
+slow first load; the owner approved a review PR on 2026-12-14. Measured on 2026-12-14 (Playwright, first visit,
+median of 5): the app drew its tab bar after about 1.5 to 1.9 s with Babel and about 0.25 s precompiled; with the
+CPU slowed 4x like a mid-range phone, about 4.7 s against 0.5 s.
+- `index.html` stays the ONE source. Edit it exactly as before; every check in `checks/` reads it.
+- `npm run build` (`scripts/build.mjs`, esbuild pinned in `package.json`) writes `dist/`: the same page with the
+  JSX turned into `React.createElement` calls, the Babel tag removed, whitespace and comments dropped, and every
+  other file copied. Nothing is renamed, so `APP_VERSION="x.y.z"` stays readable for the update check.
+- Vercel (project base-guides-app, app.milspoliving.com) runs the build on every push (`vercel.json`: `npm ci`,
+  `npm run build`, serves `dist/`). `dist/` is never in git; never edit it.
+- GitHub Pages (the old address) runs no build: it serves `index.html` as it is, with Babel, so the source keeps
+  its `<script type="text/babel">` block and the Babel tag. `sw.js` precaches Babel only there.
+- RULE, before every push: run `npm ci` once, then `npm run build` and `node checks/precompiled.mjs` (it must end
+  "0 failed"). The GitHub workflow `Build` runs the same on every pull request, with the app's other checks.
+- After a deploy: `node checks/precompiled.mjs https://app.milspoliving.com/` checks the page really served.
+- ROADS NOT TAKEN (details in `scripts/build.mjs`): committing the compiled page; moving the app script into its
+  own app.js (the service worker, the update check and every check read index.html); a bundler.
 
 ## The core architecture rule (why this app stays light)
 The app ships with **NO base content**. Each base's guide is fetched **ON DEMAND**
@@ -410,7 +431,7 @@ reports it as a right inset; without this, "Sign in" ran under it. An upright or
 nothing moves there. Same fix as MenuCaptain 1.596.3. Anything new pinned to the screen must follow the sides too.
 
 ## Pinned CDN libraries
-React, ReactDOM, Babel standalone and Leaflet from cdnjs; `@supabase/supabase-js` from
+React, ReactDOM, Babel standalone (GitHub Pages copy only, see "The build") and Leaflet from cdnjs; `@supabase/supabase-js` from
 jsdelivr at an exact version (the `<script>` tag in `<head>`). `sw.js` caches each as an
 immutable asset, so bump the version in BOTH the tag and `sw.js` `CRITICAL_ASSETS`.
 The one exception: Cloudflare Turnstile's `api.js` (BOT CHECK) is a live service, loaded by the script only
@@ -512,8 +533,8 @@ no `sections` list.
 - Environment: Windows 11. Keep console/log output ASCII-safe (no emoji).
 
 ## Verify before delivering
-- Single-file React via Babel standalone: run the JSX through Babel standalone to
-  confirm it transforms cleanly BEFORE delivering, then content-grep each change.
+- Run `npm run build` and `node checks/precompiled.mjs` (ends "0 failed") BEFORE delivering: the build
+  compiles the JSX exactly as app.milspoliving.com will serve it. Then content-grep each change.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
