@@ -145,9 +145,10 @@ check('the base pay warning', has('"Base pay is not counted yet. Pick your years
 check('"Open the full tool on the website" is a link', has('fullTool: "Open the full tool on the website"') && /<a [^>]*data-afford-website-link>\{HOME_AFFORD_TEXT\.fullTool\}<\/a>/.test(SECTION));
 check('the privacy and estimate sentences are drawn', has('data-afford-privacy>{HOME_AFFORD_TEXT.privacy}') && has('{HOME_AFFORD_TEXT.estimate}'));
 check('the warnings are drawn beside the result', has('<AffordMissingCosts tax={taxMissing} insurance={insuranceMissing} mortgageInsurance={miMissing} basePay={basePayMissing}'));
-// The comments state the rule itself ("never 'match' or 'refer'"), so they are left out of the wording test.
+// The comments state the rule itself ("never 'match'"), so they are left out of the wording test. "Refer" is allowed
+// since Chief's card "Referral" (2026-12-19), as on the website.
 const SHOWN = SECTION.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
-check('no wording the site forbids in what the screen shows', !/\bmatch(es|ed)?\b|\brefer(s|red)?\b|no account needed/i.test(SHOWN));
+check('no wording the site forbids in what the screen shows', !/\bmatch(es|ed)?\b|no account needed/i.test(SHOWN));
 check('the guide opens the screen (no link out to the website tool)', html.includes('onClick={() => onOpenAfford(slug, baseName)} data-home-afford-link'));
 
 // ---------------------------------------------------------------------------------------------------------------
