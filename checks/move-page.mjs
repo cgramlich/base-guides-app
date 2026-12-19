@@ -11,7 +11,8 @@
 // 4. the move happens on the tap only, and the old copy is retired only within its own folder and caches;
 // 5. pages.yml uploads pages-site/ and nothing else, makes 404.html from the same page, and pins its actions;
 // 6. Vercel (app.milspoliving.com) leaves pages-site/ out;
-// 7. the visible words follow the wording rules: ASCII, no figures, never "match" or "refer".
+// 7. the visible words follow the wording rules: ASCII, no figures, never "match" or "place" ("refer" is allowed since
+//    Chief's card "Referral", 2026-12-19).
 
 import { readFileSync, readdirSync } from "node:fs";
 import vm from "node:vm";
@@ -187,7 +188,7 @@ const metaWords = [...page.matchAll(/<(?:title)>([^<]*)<|content="([^"]*)"/g)].m
 const words = `${visible} ${metaWords}`;
 expect("7 ASCII only", /^[\x20-\x7e\n]*$/.test(page));
 expect("7 no figures", !/\d/.test(words));
-expect("7 never match, refer or place", !/\b(match|refer|place)/i.test(words));
+expect("7 never match or place", !/\b(match|place)/i.test(words));
 expect("7 no founders, ownership, sponsor or partner", !/founder|owner|LLC|sponsor|partner|milhousing/i.test(words));
 expect("7 never promises no account", !/no account/i.test(words));
 expect("7 the button and the link are named as agreed", /Move my saved bases<\/button>/.test(page) && /Open app\.milspoliving\.com<\/a>/.test(page));

@@ -3618,7 +3618,8 @@
        screen, the fourth button under "This base" when My base is a U.S. base (Chris, decision card
        "Home button", 2026-11-28: "Yes, add it to Home"; he looked for it on Home after the 0.32.0 update).
        WORDS: the promise is the website's approved one (its CONTACT_TEAM and "within 24 hours"). Never
-       "match" or "refer", and never "no account needed" (the website's wording rules). */
+       "match" or "place", and never "no account needed" (the website's wording rules; "refer" is allowed since
+       Chief's card "Referral", 2026-12-19). */
     const HOUSING_HELP_GO_PATH = "/go/housing-help/";
     // A Symbol, so it can never equal a section id.
     const HOUSING_HELP_AT_END = Symbol("after the last part");
@@ -3648,7 +3649,7 @@
        link of card "App" (2026-12-11), which opened the website's tool in the browser.
        The website's /go/home-affordability/<guide slug> is still the way to the website tool when the screen
        has no kit to read the website's own address from (it picks that base's page in the tool; the website
-       alone knows a guide's page slug). WORDS: the website's own link text; no lender, never "match" or "refer". */
+       alone knows a guide's page slug). WORDS: the website's own link text; no lender, never "match". */
     const HOME_AFFORD_GO_PATH = "/go/home-affordability/";
     function homeAffordUrl(slug) {
       return WEBSITE_URL + HOME_AFFORD_GO_PATH + encodeURIComponent(slug);
@@ -7086,7 +7087,7 @@
        V1 LEAVES TO THE WEBSITE: VA residual income, cash to close and the state's taxes at closing, the credit score
        choice (FHA figures here assume 580 or more) and the typical home value beside the price. The screen says so in
        one sentence and links the full tool.
-       WORDING: an estimate, not a loan offer or approval. No lender is named; never "match" or "refer". Every sentence
+       WORDING: an estimate, not a loan offer or approval. No lender is named; never "match". Every sentence
        with a fact is the website's, from the kit with its source, or built from a kit figure. */
 
     const AFFORD_LOG = "[AFFORD]";
