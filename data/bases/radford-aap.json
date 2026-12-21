@@ -18,40 +18,36 @@
   "sections": [
     {
       "id": "quick_facts",
-      "title": "Quick Facts",
-      "type": "facts",
       "data": {
-        "Branch": "U.S. Army (Joint Munitions Command); government-owned, contractor-operated, run by BAE Systems",
+        "Branch": "U.S. Army; government-owned, contractor-operated, run by BAE Systems",
         "History": "Producing since 1941",
-        "Mission": "Propellants, energetics and munitions for the warfighter, including nitrocellulose",
-        "Location": "Montgomery and Pulaski counties, Virginia; the main plant (4,080 acres) lies between the city of Radford and the town of Blacksburg",
+        "Mission": "Propellants, energetics and munitions for the warfighter",
+        "Location": "Radford, Virginia (Route 114, Peppers Ferry Road); 6,901 acres of land",
         "TRICARE region": "East Region (tricare.mil lists Virginia in the East Region)",
         "Housing allowance area": "ZZ780 (county cost group 780)"
       },
+      "type": "facts",
+      "title": "Quick Facts",
       "source": {
-        "url": "https://www.jmc.army.mil/Docs/RADFORD/RFAAP%20Fact%20Sheet%202013.pdf",
-        "label": "Joint Munitions Command, Radford Army Ammunition Plant fact sheet (2013), read through search results"
+        "url": "https://api.army.mil/e2/c/downloads/2026/08/25/cb77436f/rfaap-brochure.pdf",
+        "label": "Radford Army Ammunition Plant brochure (August 2026) (read 2026-12-20)"
       },
+      "verified": "2026-12-20",
       "more_sources": [
         {
-          "url": "https://api.army.mil/e2/c/downloads/2026/08/25/cb77436f/rfaap-brochure.pdf",
-          "label": "Army, Radford Army Ammunition Plant brochure (August 2026), read through search results"
-        },
-        {
           "url": "https://tricare.mil/FAQs/General/GEN_Regions",
-          "label": "TRICARE, How do I know what region I'm in?, read through search results"
+          "label": "TRICARE, How do I know what region I'm in? (Virginia in the East Region) (read 2026-12-20)"
         }
-      ],
-      "verified": "2026-11-22"
+      ]
     },
     {
       "id": "about_this_guide",
-      "title": "About this guide",
-      "type": "prose",
       "data": [
         "This is a government-owned, contractor-operated (GOCO) plant: the Army owns it and a company runs production. Only a handful of soldiers serve here, led by the plant's Army commander. The official pages found describe the plant's work, not housing, a clinic, an exchange or child care.",
         "If you are assigned here, ask the commander's office about support; the nearest larger installations carry the services a family needs."
       ],
+      "type": "prose",
+      "title": "About this guide",
       "source": {
         "url": "https://www.jmc.army.mil/Docs/RADFORD/RFAAP%20Fact%20Sheet%202013.pdf",
         "label": "Joint Munitions Command, Radford Army Ammunition Plant fact sheet (2013), read through search results"
@@ -60,14 +56,14 @@
     },
     {
       "id": "bah",
-      "title": "BAH Calculator",
-      "type": "bah",
       "data": {
         "mha": "ZZ780",
         "year": 2027,
         "calc_url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
         "previous_mha": "VA362"
       },
+      "type": "bah",
+      "title": "BAH Calculator",
       "source": {
         "url": "https://www.travel.dod.mil/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/",
         "label": "DoD 2027 BAH Rates, MHA ZZ780 (county cost group 780), looked up for ZIP 24141 (OpenStreetMap postcode for the plant)"
@@ -76,21 +72,21 @@
     },
     {
       "id": "housing_costs",
-      "title": "Housing Costs",
-      "type": "realestate",
       "data": {
         "zip": "24141",
         "label": "Radford, VA"
-      }
+      },
+      "type": "realestate",
+      "title": "Housing Costs"
     },
     {
       "id": "schools_live",
-      "title": "Schools Near Base",
-      "type": "schools_live",
       "data": {
         "city": "Radford",
         "state": "VA"
-      }
+      },
+      "type": "schools_live",
+      "title": "Schools Near Base"
     }
   ],
   "_left_out": {
