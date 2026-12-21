@@ -569,6 +569,7 @@
     .faq-item:last-child{border-bottom:0;}
     .faq-q{font-weight:500; font-size:14.5px; color:var(--text); margin-bottom:4px;}
     .faq-a{font-size:14.5px; color:var(--n-dim); line-height:1.55;}
+    .faq-line{font-size:13px; color:var(--n-dim); line-height:1.5; margin-top:4px;}
     /* LINKS IN GUIDE TEXT: a number never breaks across two lines; a long host name may. */
     .guide-tel{ white-space:nowrap; }
     .guide-link{ overflow-wrap:anywhere; }
@@ -1044,7 +1045,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.4";
+    const APP_VERSION = "0.50.5";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -1671,17 +1672,53 @@
         </div>
       );
     }
-    // Per-base FAQ (question + answer pairs).
-    function FAQ({ data }) {
-      const items = Array.isArray(data) ? data : [];
+    /* FAQ ITEM LINES
+       RULE (Chief, card "FAQ format", 2026-12-20: "Use this format"; the website's src/lib/faq-items.ts, live since
+       release #859; copied here under card "App merges"): under each answer that names its source,
+         Source: <the section source with that address, without its "(read ...)" part> · Checked <section date>
+         Our advice: <one line>                       <- only when the item has advice
+       An old item {q, a} with no source_url draws as before, under the part's own source line.
+       RULE (CLAUDE.md, Accuracy): an item whose address is not one of the part's own sources shows no source line
+       (it would name a page the part does not cite), and advice holding a digit is not shown: a count, hour, price
+       or phone number is a claim that needs a source, not advice.
+       The date keeps the app's form ("Checked 2026-12-12"; Chris's card "Use 'Checked' in the app", 2026-11-23).
+       Road not taken: the website's long date ("December 12, 2026"); every other line in the app shows the short form. */
+    function faqItemSource(s, item) {
+      if (!item || typeof item.source_url !== "string" || !item.source_url) return null;
+      const source = sectionSources(s).find((entry) => entry.url === item.source_url);
+      return source ? { url: source.url, label: source.label.replace(/\s*\(read [^)]*\)\s*$/i, "").trim() } : null;
+    }
+    function faqAdvice(item) {
+      const advice = item && typeof item.advice === "string" ? item.advice.trim() : "";
+      return advice && !/\d/.test(advice) ? advice : null;
+    }
+    // True when every answer shows its own source line, so the part's source line under the list would repeat them.
+    function everyFaqItemSourced(s) {
+      const items = Array.isArray(s.data) ? s.data : [];
+      return items.length > 0 && items.every((item) => faqItemSource(s, item) !== null);
+    }
+    // Per-base FAQ (question + answer pairs), each with its own source and advice lines when it has them.
+    function FAQ({ s }) {
+      const items = Array.isArray(s.data) ? s.data : [];
       return (
         <div className="faq">
-          {items.map((it, i) => (
-            <div className="faq-item" key={i}>
-              <div className="faq-q">{it.q}</div>
-              <div className="faq-a"><GuideText text={it.a} /></div>
-            </div>
-          ))}
+          {items.map((it, i) => {
+            const source = faqItemSource(s, it);
+            const advice = faqAdvice(it);
+            return (
+              <div className="faq-item" key={i}>
+                <div className="faq-q">{it.q}</div>
+                <div className="faq-a"><GuideText text={it.a} /></div>
+                {source ? (
+                  <div className="faq-line" data-faq-source>
+                    Source: <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
+                    {s.verified ? " · Checked " + s.verified : null}
+                  </div>
+                ) : null}
+                {advice ? <div className="faq-line" data-faq-advice>Our advice: {advice}</div> : null}
+              </div>
+            );
+          })}
         </div>
       );
     }
@@ -2731,7 +2768,7 @@
         case "schools_live": return <SchoolsLive data={s.data} />;
         case "rentbuy": return <RentBuy data={s.data} />;
         case "pcs_first30": return <PCSFirst30 data={s.data} />;
-        case "faq": return <FAQ data={s.data} />;
+        case "faq": return <FAQ s={s} />;
         case "story": return <StoryBody data={s.data} />;
         case "spouse_work": return <SpouseWorkBody data={s.data} />;
         case "germany_first_steps": return <AbroadPartBody items={s.data.items} />;
@@ -3187,7 +3224,7 @@
           const steps = Array.isArray(d.steps) ? d.steps.map((step) => ({ ...step, title: visit(step.title), text: visit(step.text) })) : d.steps;
           return { ...s, data: { ...d, intro, steps } };
         }
-        case "faq": return Array.isArray(d) ? { ...s, data: d.map((it) => ({ ...it, q: visit(it.q), a: visit(it.a) })) } : s;
+        case "faq": return Array.isArray(d) ? { ...s, data: d.map((it) => ({ ...it, q: visit(it.q), a: visit(it.a), ...(typeof it.advice === "string" ? { advice: visit(it.advice) } : {}) })) } : s;
         case "places_live": return Array.isArray(s.picks) ? { ...s, picks: s.picks.map((p) => ({ ...p, blurb: visit(p.blurb) })) } : s;
         case "story": return { ...s, data: storyWithTermsSpelledOut(s.data, visit) };
         default: return s;
@@ -3248,7 +3285,7 @@
               <span className="acc-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
             </button>
           </h3>
-          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} guideSlug={guideSlug} /><SrcLine s={s} guideSlug={guideSlug} /></div> : null}
+          {open ? <div className="acc-body" id={panelId} role="region" aria-labelledby={buttonId}>{s.id === EFMP_LINE.sectionId ? <EfmpLine /> : null}<SectionBody s={s} coords={coords} guideSlug={guideSlug} />{s.type === "faq" && everyFaqItemSourced(s) ? null : <SrcLine s={s} guideSlug={guideSlug} />}</div> : null}
         </div>
       );
     }

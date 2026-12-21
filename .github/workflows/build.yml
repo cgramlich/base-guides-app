@@ -32,7 +32,7 @@ jobs:
         run: node checks/precompiled.mjs
       - name: App checks
         run: |
-          for check in bah-source guide-photo guide-terms home-afford spouse-work sw-data pages-guard; do
+          for check in bah-source faq-lines guide-photo guide-terms home-afford spouse-work sw-data pages-guard; do
             echo "== checks/$check.mjs"
             node checks/$check.mjs
           done
