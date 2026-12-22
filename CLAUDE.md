@@ -259,8 +259,8 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   goes and how long it is kept. Where a reader types, saves or sends something, the app shows one line, "We never
   sell your information.", and a "Privacy policy" link to that page (new tab, 44 px tall): the sign-in screen
   (both forms), the guide's feedback block, the PCS checklist and the home affordability screen. "Ask about this
-  base" keeps its own line ("Answers come only from this guide's verified content.") with the same link, as the
-  website's Ask box keeps its own. Where something is kept the status says "Saved on this device." or "Saved to
+  base" keeps its own line ("Answers come only from this guide's verified content. Leave out personal details.",
+  the second sentence the website's Ask line word for word) with the same link, as the website's Ask box keeps its own. Where something is kept the status says "Saved on this device." or "Saved to
   your account." and no more (pay grade, report date, checklist, saved bases). Consent boxes, warnings about losing
   data and how to stop an email stay word for word. `PRIVACY_LINE` and `PrivacyLine` are a COPY of the website's
   `PRIVACY_LINE` (src/lib/site.ts) and src/components/privacy-line.tsx: change both together.
