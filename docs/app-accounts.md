@@ -33,7 +33,8 @@ audit #95). Nothing about ownership or company structure (Chris, 2026-11-23).
 
 Not in this slice: any restyle, the ranked list, the checklist ticks (in the account since 0.38.0: "The PCS
 checklist" below), the alert choices, a
-privacy screen (the app has none; the sign-in screen links the website's policy page).
+privacy screen (the app has none; the website's privacy policy is the one place, and each form shows one line,
+"We never sell your information.", with a "Privacy policy" link to it: Chris's card "Privacy", 2026-12-22).
 
 ## The switch
 
@@ -205,7 +206,7 @@ ROAD NOT TAKEN: the rule until 2026-11-27, "a pay grade stays on the device, nev
 
 Two stores behind one facade (`usePayGrade`, `setPayGrade`): the device (`bg_pay_grade`) while signed
 out, before the profile is read, or while the column or function is missing ("Not available yet.
-Your pay grade stays on this phone."); the account once the row is read. At sign-in the account's
+Saved on this device."); the account once the row is read. At sign-in the account's
 grade wins, a grade only the phone has is copied up once (`[ACCOUNT] pay grade copied up from this
 device: ok`), then the device copy is cleared. The log never carries the grade.
 
@@ -232,8 +233,8 @@ approval of the privacy wording: the PR stays a draft until that wording is live
 
 Two stores behind one facade (`useReportDate`, `setReportDate`): the device (`bg_pcs.moveDate`, the
 key the checklist always used, so a date typed before 0.36.0 is kept) while signed out, before the
-profile is read, or while the column or function is missing ("Not available yet. Your report date
-stays on this phone."); the account once the row is read. At sign-in the account's date wins, a date
+profile is read, or while the column or function is missing ("Not available yet. Saved on this
+device."); the account once the row is read. At sign-in the account's date wins, a date
 only the phone has is copied up once (`[ACCOUNT] report date copied up from this device: ok`), then the
 device copy is cleared (the website's rule; signing out leaves the phone with no date). `bg_pcs.base`
 ("Moving to") stays on the phone; the ticks and answers are in the account since 0.38.0 ("The PCS checklist"
@@ -241,8 +242,8 @@ below). The log never carries the date; a failed write is logged
 by its error code only, because a database message can quote the value.
 
 Where it shows: the PCS checklist (field "Report date"; signed in, a line under it says where the date
-is kept: "Kept in your account and shown on every device you sign in on." or the "Not available yet"
-sentence) and Home's next step. In 0.36.0 only the field's label changed; since 0.36.1 every word the reader sees says "report date"
+is kept: "Saved to your account." or the "Not available yet" sentence; Chris's card "Privacy",
+2026-12-22) and Home's next step. In 0.36.0 only the field's label changed; since 0.36.1 every word the reader sees says "report date"
 (Chief's card "App words", 2026-12-05): "Set your report date", "Enter your report date to put a date on each group
 of steps." (until 0.38.0 "on each step."),
 "Your report date, <date>, has passed.", "Set a new report date", "Your report date was <date>".
@@ -274,7 +275,7 @@ account. It is still on this phone, and we try again with your next change."). T
 because two devices ticking at the same moment can overwrite each other's last tick (the website's own limit).
 
 A missing table or column (the website's codes, plus 42703 and PGRST204 for a missing column) keeps the ticks on
-the phone with "Not available yet. Your progress stays on this phone." Ticks for steps the checklist does not
+the phone with "Not available yet. Saved on this device." Ticks for steps the checklist does not
 have are kept in the stored list but never shown or counted (the website drops them when it writes).
 
 Logs: `[PCS] checklist loaded: N groups, N questions, N steps`, `[PCS] merged: account=N device=M together=K
@@ -363,8 +364,8 @@ Do not send a code to any address but your own. Every account made while testing
 account: delete it in Supabase, Authentication, Users, before the store release.
 
 1. Do the dashboard step above first.
-2. Open the app, save one or two bases with the bookmark. Open Saved: "Saved on this phone only.
-   Sign in to keep them on every device".
+2. Open the app, save one or two bases with the bookmark. Open Saved: "Saved on this device."
+   and "Sign in to keep them on every device".
 3. Press it (or the person icon). Enter your own address, press "Send me a code". The screen
    moves to the code step.
 4. Open the email on any device, type the code, press "Sign in". The account screen shows
@@ -392,14 +393,14 @@ account: delete it in Supabase, Authentication, Users, before the store release.
    account screen. A wrong one: "That email and password do not match...". "Change": current + new.
    Try a well-known leaked password (for example "password1234"): the leak sentence.
 11. Pay grade (0.30.0, after the website's migration): signed out, set E-5 on a guide's housing
-   allowance card, sign in: the account screen's Pay grade row shows E-5 "Kept in your account";
+   allowance card, sign in: the account screen's Pay grade row shows E-5 "Saved to your account.";
    milspoliving.com shows the same grade on My move. Change it on the website; the app shows it after
-   a relaunch. Before the migration: "Not available yet. Your pay grade stays on this phone."
+   a relaunch. Before the migration: "Not available yet. Saved on this device."
 12. Report date (0.36.0, after the website's migration `profiles_report_date`): signed out, set a
-   report date on the PCS checklist, sign in: the line under the field reads "Kept in your account and
-   shown on every device you sign in on."; milspoliving.com shows the same date on My move. Change it
+   report date on the PCS checklist, sign in: the line under the field reads "Saved to your
+   account."; milspoliving.com shows the same date on My move. Change it
    on the website; the app shows it after a relaunch. Sign out: the field is empty on this phone. Before
-   the migration: "Not available yet. Your report date stays on this phone."
+   the migration: "Not available yet. Saved on this device."
 
 ## Tests run on this branch (2026-11-24)
 

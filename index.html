@@ -210,9 +210,10 @@
        box grows around them. Where a taller box would push its row apart (the back link, "Remove",
        a notice's button), a negative margin lets the box reach into the padding around it, which
        holds nothing else to tap.
-       NOT covered, on purpose: a link inside a sentence (a source line, a link in an answer, the
-       privacy policy). Making one 44px tall opens gaps between lines of text, and WCAG's target
-       size rule leaves inline links out for that reason. A tick box in the checklist: its whole
+       NOT covered, on purpose: a link inside a sentence (a source line, a link in an answer). Making
+       one 44px tall opens gaps between lines of text, and WCAG's target size rule leaves inline
+       links out for that reason. The privacy line's "Privacy policy" IS covered: it ends a one-line
+       caption, as the website's does (PRIVACY LINE). A tick box in the checklist: its whole
        row is the target. A dot on the map: the same places are rows under the map.
        WARNING: a later rule that gives a button a smaller min-height or a fixed height undoes this. */
     button, select, textarea, input:not([type="checkbox"]):not([type="radio"]){ min-height:44px; }
@@ -477,6 +478,10 @@
     .feedback-q{ display:block; font-size:14px; color:var(--n-dim); margin-bottom:7px; }
     .feedback-link{ display:inline-flex; align-items:center; min-height:44px; color:var(--n-ink); font-weight:500; font-size:14.5px; }
     .feedback-note{ font-size:12.5px; color:var(--n-dim); margin-top:7px; }
+    /* The privacy line at a form or tool (PRIVACY LINE in the script): a caption, never a box. Its link is a
+       44px target (TAP TARGETS), as the website's (min-h-11 in its src/components/privacy-line.tsx). */
+    .privacy-line{ margin:6px 0 0; font-size:12.5px; line-height:1.5; color:var(--n-dim); }
+    .privacy-line a{ display:inline-flex; align-items:center; min-height:44px; color:var(--n-ink); }
     .website-guide-link{ text-align:center; padding:10px 0 4px; font-size:13.5px; }
     .website-guide-link a{ color:var(--n-dim); display:inline-flex; align-items:center; min-height:44px; }
     .website-tool{ display:block; padding:6px 0; color:inherit; text-decoration:none; }
@@ -1045,7 +1050,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.5";
+    const APP_VERSION = "0.50.6";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3524,7 +3529,12 @@
               </div>) : null; })()}
             <Thumbs key={a} question="Was this answer helpful?" onRate={(outcome) => trackEvent("guide_answer_rated", { slug, outcome })} thanks={() => "Thanks for telling us."} />
           </div> : null}
-          <div className="faint tiny" style={{ marginTop: 6 }}>Answers come only from this guide's verified content.</div>
+          {/* The box's own line, then the privacy policy's link, as the website's Ask box has its own line in place of
+              "We never sell your information." (PRIVACY LINE; Chris, card "Privacy", 2026-12-22). The first sentence
+              is the app's own; "Leave out personal details." is the website's, word for word (privacyLine in its
+              src/lib/ask-guide/text.ts): the question goes through our server to an AI company, and card "Privacy"
+              keeps this warning in view. The website's opening sentence is not copied: it would be new words here. */}
+          <PrivacyLine line="Answers come only from this guide's verified content. Leave out personal details." />
         </div>
       );
     }
@@ -3604,6 +3614,33 @@
     // company structure in any public text (Chris 2026-11-23).
     const PUBLISHER_LINE = BRAND + " is published by MilSpo Life LLC.";
     const PRIVACY_URL = "https://milspoliving.com/privacy";
+
+    /* ---------------- PRIVACY LINE (one line at each form or tool) ----------------
+       RULE (Chris, card "Privacy", 2026-12-22: "Minimum rule (Recommended)", after "I really think that
+       should be limited to what we think is the absolute minimum and in one place"): the website's privacy
+       policy (PRIVACY_URL) is the ONE place that says what is collected, where it goes and how long it is
+       kept. Where a reader types, saves or sends something, the app says this one line and links the
+       policy, nothing more. Where something is kept, its status says "Saved on this device." or "Saved to
+       your account." and no more. Consent boxes, warnings about losing data and the words of the action
+       itself stay as they are.
+       PRIVACY_LINE is a COPY of the website's PRIVACY_LINE (src/lib/site.ts) and PrivacyLine of its
+       src/components/privacy-line.tsx: change both together. The line is Chris's (decision card "Short
+       line", 2026-11-26). "Ask about this base" passes its own line, as the website's Ask box does.
+       WARNING: the day anything a reader gives is sold or traded, this line must go THE SAME DAY.
+       ROAD NOT TAKEN: each form's own privacy sentences ("No calls, no texts.", "By continuing you accept
+       our privacy policy.", "The numbers you type stay in your browser. We do not send or keep them.", "...
+       stays on this phone."); the policy says every fact in them, so a family read the same thing twice. */
+    const PRIVACY_LINE = {
+      line: "We never sell your information.",
+      link: "Privacy policy",
+    };
+    function PrivacyLine({ line = PRIVACY_LINE.line }) {
+      return (
+        <p className="privacy-line" data-privacy-line>
+          {line} <a href={PRIVACY_URL} target="_blank" rel="noopener noreferrer">{PRIVACY_LINE.link}</a>
+        </p>
+      );
+    }
 
     /* ---------------- WEBSITE TOOLS (the app links to them, it does not rebuild them) ----------------
        RULE (Chris, decision card 2026-11-24): the website is the front door; the app is the companion
@@ -3959,7 +3996,11 @@
     // sentence, which promised "one weekly email: changes at your bases on top". Chris dropped that
     // email the same day. The website's version of the same change has the same name, so the two
     // screens now carry one version.
-    const SIGN_IN_SCREEN_VERSION = "2026-11-27-d";
+    // "2026-12-22-a" (Chris, card "Privacy", 2026-12-22: "Minimum rule (Recommended)"): "No calls, no
+    // texts." after the publisher line and "By continuing you accept our privacy policy." under the
+    // buttons went; the screen says the privacy line and links the privacy policy (PRIVACY LINE). The
+    // website's version of the same change has the same name.
+    const SIGN_IN_SCREEN_VERSION = "2026-12-22-a";
     // The emailed code's length is set in Supabase Auth, not here (see the WARNING above): accept the
     // whole range Supabase allows so a settings change never locks readers out.
     const CODE_MIN_DIGITS = 6;
@@ -3977,9 +4018,8 @@
       newsletterBox: "Send me MilSpo Minute",
       newsletterLine: "MilSpo Minute comes out once or twice a month: tips, recipes, giveaways and helpful information for military families.",
       pastIssues: "See past issues",
-      noCallsNoTexts: PUBLISHER_LINE + " No calls, no texts.",
+      publisherLine: PUBLISHER_LINE,
       button: "Send me a code",
-      policyLine: "By continuing you accept our privacy policy.",
       codeLabel: "Code from the email",
       codeButton: "Sign in",
       // The code's life is Supabase's default for an email OTP (one hour; Supabase Auth docs, read 2026-11-24).
@@ -4728,7 +4768,12 @@
       { label: "Officer", grades: PAY_GRADES.filter((g) => g.startsWith("O-") && !g.endsWith("E")) },
     ];
     // PROPOSED WORDING, not yet read by Chris. "Set your pay grade to see your rate" and "Change
-    // grade" are the contract's.
+    // grade" are the contract's. Where the grade is kept is one of the two status lines of Chris's card
+    // "Privacy" (2026-12-22; PRIVACY LINE), "Saved to your account." or "Saved on this device.", and
+    // "Not available yet. Saved on this device." is the website's PAY_GRADE_TEXT.unavailable word for word.
+    // Until that card: "Kept in your account.", "Kept on this phone." and "... Your pay grade stays on
+    // this phone.". "Change it after a promotion." says how to use the row, not where it is kept; the
+    // website's hint keeps the same words.
     const PAY_GRADE_TEXT = {
       label: "Pay grade",
       none: "No pay grade yet",
@@ -4740,9 +4785,9 @@
       noGrade: "No pay grade",
       save: "Save",
       cancel: "Cancel",
-      inAccount: "Kept in your account. Change it after a promotion.",
-      onPhone: "Kept on this phone. Change it after a promotion.",
-      unavailable: "Not available yet. Your pay grade stays on this phone.",
+      inAccount: "Saved to your account. Change it after a promotion.",
+      onPhone: "Saved on this device. Change it after a promotion.",
+      unavailable: "Not available yet. Saved on this device.",
       failed: "That did not work. Try again in a few minutes.",
     };
     function cleanPayGrade(stored) { return typeof stored === "string" && PAY_GRADES.includes(stored) ? stored : null; }
@@ -4907,13 +4952,14 @@
     const REPORT_DATE_LOG = "[REPORT-DATE]";
     const PCS_PLAN_KEY = "bg_pcs";
     const PCS_PLAN_EMPTY = { moveDate: "", base: "" };
-    // PROPOSED WORDING, waiting for Chief's privacy review (audit #94). "Kept in your account and shown
-    // on every device you sign in on." is the sentence the saved bases already use (SavedWhereLine);
-    // the other two follow the pay grade's (PAY_GRADE_TEXT).
+    // Where the date is kept: the two status lines of Chris's card "Privacy" (2026-12-22; PRIVACY LINE),
+    // the website's REPORT_DATE_TEXT.unavailable word for word for the second. Until that card: "Kept in
+    // your account and shown on every device you sign in on." and "Not available yet. Your report date
+    // stays on this phone.". `failed` follows the pay grade's (PAY_GRADE_TEXT).
     const REPORT_DATE_TEXT = {
       label: "Report date",
-      inAccount: "Kept in your account and shown on every device you sign in on.",
-      unavailable: "Not available yet. Your report date stays on this phone.",
+      inAccount: "Saved to your account.",
+      unavailable: "Not available yet. Saved on this device.",
       failed: "That did not work. Try again in a few minutes.",
     };
     // RULE (the contract's check constraint and the website's parseReportDate): a real calendar day
@@ -6781,6 +6827,8 @@
             <span className="feedback-q">Stationed here or spot something off?</span>
             <a className="feedback-link" href={"mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Base guide feedback: " + data.name) + "&body=" + encodeURIComponent("Base: " + data.name + "\n\nType (correction / clarification / enhancement):\n\nDetails:\n")} target="_blank" rel="noopener noreferrer">Suggest a correction or improvement</a>
             <div className="feedback-note">Real families keep these guides accurate. Thank you.</div>
+            {/* The privacy line of the website's guide feedback form (PRIVACY LINE). Here the note goes by email. */}
+            <PrivacyLine />
           </div>
           {/* Every guide here has the same page on the website (a post of a joint base has its own page too),
               so the link always uses this guide's slug. The website has the parts the app leaves out: the map
@@ -6911,14 +6959,17 @@
            whose official page sets the time says so. Without a report date the groups show no date.
          - Each step: its sentence, its quoted rule and worked example, the form, "Before you leave", who it is for,
            and its source with the day it was read ("Checked <date>", the app's word: Chris's card 2026-11-23).
-         - The words that say where progress is kept are the website's CHECKLIST_SAVE_TEXT (PROPOSED there, not yet
-           approved by Chris), with "this browser" said as "this phone". Shown only when it is not the phone, as on
-           the website.
+         - The words that say where progress is kept are the website's CHECKLIST_SAVE_TEXT: `saved`, and `unavailable`
+           with the status line of Chris's card "Privacy" (2026-12-22), "Saved on this device." (PRIVACY LINE). Shown
+           only when it is not the phone, as on the website. Its `shareInAccount` is not copied: the app puts no
+           answers in an address (NOT BUILT below). `saveFailed` says "on this phone" where the website says "on this
+           page": a warning about a change not yet saved, which the card keeps.
+         - ONE PRIVACY LINE under the count, as the website's checklist has after its buttons (PRIVACY LINE).
        NOT BUILT, on purpose (each is a website tool the brief did not ask for): print, "Clear my ticks", the answers
        in the page address, and the "Save my progress" invitation. */
     const PCS_KEPT_TEXT = {
       saved: "Your progress is saved to your account.",
-      unavailable: "Not available yet. Your progress stays on this phone.",
+      unavailable: "Not available yet. Saved on this device.",
       saveFailed: "We could not save your last change to your account. It is still on this phone, and we try again with your next change.",
     };
     function scrollToPcsStep(id) {
@@ -7053,6 +7104,7 @@
             {progress.kept === "unavailable" ? <p className="faint tiny" data-pcs-kept="unavailable">{PCS_KEPT_TEXT.unavailable}</p> : null}
             {progress.saveFailed ? <p className="acct-msg" role="alert" data-pcs-kept="not-saved">{PCS_KEPT_TEXT.saveFailed}</p> : null}
           </div>
+          <PrivacyLine />
           {leavingItems.length ? (
             <nav className="card pcs-leaving" aria-labelledby="pcs-leaving-h" data-pcs-leaving>
               <h3 id="pcs-leaving-h" className="pcs-h">{checklist.leaving.title}</h3>
@@ -7113,11 +7165,13 @@
        no figure, logs "[AFFORD] parity failed" and offers only the website tool. A copy that drifts can never show a
        family a price the website would not. Change the website file first, then this copy, then run
        checks/home-afford.mjs.
-       PRIVACY (Chief approved the sentence word for word, 2026-12-12; it is the website's): "The numbers you type stay
-       in your browser. We do not send or keep them." So the ONE request here is the GET of the kit, which carries the
-       guide slug and nothing the reader typed, no cookie (credentials "omit"). The typed numbers live in this screen's
-       state only: no storage, no log, no analytics event (checks/home-afford.mjs holds this section to that). The
-       saved pay grade is READ to fill in the grade; a grade picked here is not saved.
+       PRIVACY: the numbers a reader types never leave the phone. So the ONE request here is the GET of the kit, which
+       carries the guide slug and nothing the reader typed, no cookie (credentials "omit"). The screen says only the
+       privacy line and its link (PRIVACY LINE; Chris, card "Privacy", 2026-12-22: "Minimum rule (Recommended)"), as
+       the website's tool does since that card. ROAD NOT TAKEN: Chief's sentence of 2026-12-12, "The numbers you type
+       stay in your browser. We do not send or keep them."; the privacy policy is the one place. The typed numbers
+       live in this screen's state only: no storage, no log, no analytics event (checks/home-afford.mjs holds this
+       section to that). The saved pay grade is READ to fill in the grade; a grade picked here is not saved.
        NO COPY ON THE PHONE, on purpose: the rates change every day and the BAH table every January 1, so an old kit
        would show a stale price as if it were today's. The screen needs a connection and says so; sw.js leaves the route
        to the network (HOME AFFORDABILITY in sw.js).
@@ -7549,8 +7603,6 @@
     const HOME_AFFORD_TEXT = {
       title: "How much house can you afford?",
       estimate: "An estimate from the numbers you typed, not a loan offer or approval.",
-      // Chief approved this sentence word for word (card "App tool", 2026-12-12). Do not change it.
-      privacy: "The numbers you type stay in your browser. We do not send or keep them.",
       fullTool: "Open the full tool on the website",
       // The app's own sentence: what v1 leaves to the website (V1 LEAVES TO THE WEBSITE above).
       v1: "Residual income, cash to close and the state's taxes at closing are in the full tool on the website.",
@@ -8269,7 +8321,7 @@
           <div className="afford-foot">
             <p className="afford-note" data-afford-estimate-line>{HOME_AFFORD_TEXT.estimate}</p>
             <AffordWords words={kit.words.abilityToRepay} dataName="ability-to-repay" />
-            <p className="afford-note" data-afford-privacy>{HOME_AFFORD_TEXT.privacy}</p>
+            <div data-afford-privacy><PrivacyLine /></div>
             <p className="afford-note">{HOME_AFFORD_TEXT.v1}</p>
             <AffordWebsiteLink kit={kit} slug={slug} />
             <details className="afford-sources">
@@ -8475,12 +8527,16 @@
     // One line under the saved list about where the list lives. RULE (website; Chris, "After they
     // try a tool"): the account is offered only after a tool was used, so the offer appears under a
     // list that has something in it, never on an empty screen.
+    // RULE (Chris, card "Privacy", 2026-12-22; PRIVACY LINE): where the list lives is said as "Saved to
+    // your account." or "Saved on this device." and no more, as the website's saved bases panel says it.
+    // Until that card: "Kept in your account and shown on every device you sign in on." and "Saved on
+    // this phone only.". The sign-in button says what signing in does, so it stays.
     function SavedWhereLine({ account, inAccount, onOpenAccount }) {
       if (account.status === "off" || account.status === "loading") return null;
-      if (inAccount) return <div className="faint tiny" style={{ margin: "2px 2px 12px" }}>Kept in your account and shown on every device you sign in on.</div>;
+      if (inAccount) return <div className="faint tiny" style={{ margin: "2px 2px 12px" }}>Saved to your account.</div>;
       if (account.status === "signed-out") return (
         <div className="muted small saved-where">
-          <span>Saved on this phone only.</span>
+          <span>Saved on this device.</span>
           <button className="btn-quiet" onClick={onOpenAccount}>Sign in to keep them on every device</button>
         </div>
       );
@@ -8698,15 +8754,14 @@
               <p id="acct-newsletter-line" className="acct-p small acct-news-line">
                 {SIGN_IN_TEXT.newsletterLine} <a href={NEWSLETTER_ISSUES_URL} target="_blank" rel="noopener noreferrer">{SIGN_IN_TEXT.pastIssues}</a>.
               </p>
-              <p className="acct-p small">{SIGN_IN_TEXT.noCallsNoTexts}</p>
+              <p className="acct-p small">{SIGN_IN_TEXT.publisherLine}</p>
               <BotCheck control={emailStepCheck} />
               <button className="btn-gold" type="submit" disabled={busy}>{busy ? "Sending..." : SIGN_IN_TEXT.button}</button>
               <div className="acct-actions">
                 <button type="button" className="btn-quiet" data-use-password onClick={() => switchTo("password")} disabled={busy}>{SIGN_IN_TEXT.usePassword}</button>
               </div>
-              <p className="acct-p small" style={{ marginTop: 12 }}>
-                By continuing you accept our <a href={PRIVACY_URL} target="_blank" rel="noopener noreferrer">privacy policy</a>.
-              </p>
+              {/* The screen's one privacy line, where the website's sign-in screen has it (PRIVACY LINE). */}
+              <PrivacyLine />
               {message ? <div className="acct-msg" role="alert">{message}</div> : null}
             </form>
           ) : step === "password" ? (
@@ -8721,9 +8776,9 @@
               <div className="acct-actions">
                 <button type="button" className="btn-quiet" onClick={() => switchTo("email")} disabled={busy}>{SIGN_IN_TEXT.useCode}</button>
               </div>
-              <p className="acct-p small" style={{ marginTop: 12 }}>
-                By continuing you accept our <a href={PRIVACY_URL} target="_blank" rel="noopener noreferrer">privacy policy</a>.
-              </p>
+              {/* The password form takes an address too, so it keeps the policy's link (PRIVACY LINE). The website's
+                  password form shows none and never had its policy sentence; the app's had it. */}
+              <PrivacyLine />
               {message ? <div className="acct-msg" role="alert">{message}</div> : null}
             </form>
           ) : (
@@ -8917,7 +8972,10 @@
               ))}
             </ul>
           )}
-          <div className="faint tiny" style={{ marginTop: 8 }}>Up to {MAX_SAVED_BASES} bases, kept in your account and shown on every device you sign in on. Your own base (My base, above) is separate and does not take one of the {MAX_SAVED_BASES} places.</div>
+          {/* The website's My move line word for word (its src/components/my-saved-bases.tsx); "Saved to your account."
+              is the status line of Chris's card "Privacy" (2026-12-22), where "kept in your account and shown on every
+              device you sign in on" stood until then. */}
+          <div className="faint tiny" style={{ marginTop: 8 }}>Up to {MAX_SAVED_BASES} bases. Saved to your account. Your own base (My base, above) is separate and does not take one of the {MAX_SAVED_BASES} places.</div>
 
           <WebsiteTools saved={saved} myBaseSlug={myBase.slug} />
 

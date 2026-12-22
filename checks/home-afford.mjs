@@ -3,8 +3,10 @@
 //
 // WHY it exists (Chief, decision card "App tool", 2026-12-12: "App screen, site data"): the app does the arithmetic
 // on the phone with the website's figures, so the copy must never show a family a price the website would not, and
-// the numbers a reader types must never leave the phone ("The numbers you type stay in your browser. We do not send
-// or keep them.", approved word for word). This check runs the app's own code, cut from index.html:
+// the numbers a reader types must never leave the phone. The screen says so only through the privacy line and its
+// link (Chris, card "Privacy", 2026-12-22: "Minimum rule (Recommended)"; until then Chief's sentence of 2026-12-12,
+// "The numbers you type stay in your browser. We do not send or keep them."). This check runs the app's own code,
+// cut from index.html:
 //   1. the parity rule on a real kit (checks/home-afford-kit-fort-hood.json: the website's GET
 //      /home-affordability/data/fort-hood answer, made on 2026-12-12 by a local server with no rates stored, so its
 //      examples use the website's 6.5% stand-in rate): every example must pass, and an example altered by more
@@ -136,14 +138,19 @@ check('another failure throws (the screen says the figures could not load)', awa
 // 3. The sentences the screen carries.
 // ---------------------------------------------------------------------------------------------------------------
 const has = (text) => SECTION.includes(text);
-check('the privacy sentence, word for word', has('"The numbers you type stay in your browser. We do not send or keep them."'));
+// The privacy line is the website's (PRIVACY_LINE in its src/lib/site.ts), drawn by the app's one PrivacyLine (PRIVACY
+// LINE in index.html) with its link to the privacy policy, a 44 px target; the old sentence is in no word the screen shows.
+check('the privacy line, word for word, with its link', html.includes('line: "We never sell your information.",') && html.includes('link: "Privacy policy",')
+  && /function PrivacyLine\(\{ line = PRIVACY_LINE\.line \}\) \{[\s\S]*?<a href=\{PRIVACY_URL\} target="_blank" rel="noopener noreferrer">\{PRIVACY_LINE\.link\}<\/a>/.test(html)
+  && html.includes('const PRIVACY_URL = "https://milspoliving.com/privacy";') && /\.privacy-line a\{[^}]*min-height:44px/.test(html));
+check('the old privacy sentence is gone from what the screen shows', !/stay in your browser|We do not send or keep them/.test(SECTION.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')));
 check('the estimate sentence', has('"An estimate from the numbers you typed, not a loan offer or approval."'));
 check('the property tax warning', has('"Property tax is not included. Your top price and monthly payment are too high without it."'));
 check('the insurance warning', has('"Home insurance is not included. Your top price and monthly payment are too high without it."'));
 check('the mortgage insurance warning', has('"Mortgage insurance is not included. With less than " + Math.round(share * 100) + "% down a lender may require it, so your top price may be too high without it."'));
 check('the base pay warning', has('"Base pay is not counted yet. Pick your years of service."'));
 check('"Open the full tool on the website" is a link', has('fullTool: "Open the full tool on the website"') && /<a [^>]*data-afford-website-link>\{HOME_AFFORD_TEXT\.fullTool\}<\/a>/.test(SECTION));
-check('the privacy and estimate sentences are drawn', has('data-afford-privacy>{HOME_AFFORD_TEXT.privacy}') && has('{HOME_AFFORD_TEXT.estimate}'));
+check('the privacy line and the estimate sentence are drawn', has('<div data-afford-privacy><PrivacyLine /></div>') && has('{HOME_AFFORD_TEXT.estimate}'));
 check('the warnings are drawn beside the result', has('<AffordMissingCosts tax={taxMissing} insurance={insuranceMissing} mortgageInsurance={miMissing} basePay={basePayMissing}'));
 // The comments state the rule itself ("never 'match'"), so they are left out of the wording test. "Refer" is allowed
 // since Chief's card "Referral" (2026-12-19), as on the website.
@@ -225,7 +232,7 @@ check('a base abroad draws the notes and no top price', overseasBranch.includes(
 // 6. The folds: what may never be folded.
 // ---------------------------------------------------------------------------------------------------------------
 const NEVER_FOLDED = ['AffordMissingCosts', 'data-afford-missing', 'data-afford-mi-missing', 'miMissingShort', 'data-afford-pay-missing', 'AffordFieldProblem',
-  'data-afford-field-problem', 'HOME_AFFORD_TEXT.privacy', 'data-afford-privacy', 'HOME_AFFORD_TEXT.estimate', 'data-afford-estimate-line', 'data-afford-max',
+  'data-afford-field-problem', '<PrivacyLine', 'data-afford-privacy', 'HOME_AFFORD_TEXT.estimate', 'data-afford-estimate-line', 'data-afford-max',
   'data-afford-over', 'data-afford-fha-no-down', 'data-afford-mi-dropped', 'overseasOha', 'overseasHome', 'data-afford-website-link', 'AffordWebsiteLink', 'role="alert"'];
 /** Every folded stretch of JSX: each <details>...</details> and <AffordMoreInfo ...>...</AffordMoreInfo>, nested ones included. */
 function folds(source) {
@@ -245,8 +252,8 @@ const foldedMarkers = (source) => folds(source).flatMap((fold) => NEVER_FOLDED.f
 const screenJsx = SECTION.slice(SECTION.indexOf('function AffordMoreInfo'));
 const caught = foldedMarkers(screenJsx.replace(/function AffordMoreInfo[\s\S]*?\n    }\n/, ''));
 check('no warning, field message, result, estimate line, privacy line or website link inside a fold', caught.length === 0, caught.join(', '));
-const plantedFold = screenJsx.replace('<AffordMoreInfo about="BAH">', '<AffordMoreInfo about="BAH"><p data-afford-privacy>{HOME_AFFORD_TEXT.privacy}</p>');
-check('the fold test catches a privacy line folded on purpose', foldedMarkers(plantedFold).includes('HOME_AFFORD_TEXT.privacy'));
+const plantedFold = screenJsx.replace('<AffordMoreInfo about="BAH">', '<AffordMoreInfo about="BAH"><div data-afford-privacy><PrivacyLine /></div>');
+check('the fold test catches a privacy line folded on purpose', foldedMarkers(plantedFold).includes('<PrivacyLine'));
 const moreInfoUses = (SECTION.match(/<AffordMoreInfo about=/g) || []).length;
 check('the fine print folds in "How this is figured" (at least 8 places in the source)', moreInfoUses >= 8, String(moreInfoUses));
 check('the fold is the browser\'s <details>, labelled "How this is figured", naming its input for a screen reader',
