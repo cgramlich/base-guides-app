@@ -240,7 +240,10 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   the key is absent does a session opened with a password count (`sessionUsedPassword`, the
   token's amr). NEVER logged, never in an address.
 - The words on the sign-in screen are the website's (`SIGN_IN_TEXT`, version
-  `SIGN_IN_SCREEN_VERSION`, `2026-11-27-d` = the website's version of the same name: `2026-11-27-b` with the
+  `SIGN_IN_SCREEN_VERSION`, `2026-12-22-a` = the website's version of the same name: `2026-11-27-d` without
+  "No calls, no texts." after the publisher line and "By continuing you accept our privacy policy." under the
+  buttons, with the privacy line in their place (Chris's card "Privacy", 2026-12-22; "Privacy line" below);
+  `2026-11-27-d` = `2026-11-27-b` with the
   weekly-email sentence replaced by the "Send me MilSpo Minute" box and its line, "MilSpo Minute comes out
   once or twice a month: tips, recipes, giveaways and helpful information for military families. See past issues."
   (link: milspo-minute.beehiiv.com); `2026-11-27-b` = `-d` plus "Use a password instead" and "We email you a code.
@@ -248,8 +251,20 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   `-a` was the same with a semicolon, never released); `-d` = `-c` with "then MilSpo Minute"
   (no "the"); `-c` = the website's `-b` plus the optional First name box), with "link" changed to "code".
   The publisher line is the website's word for word: "MilSpo Living is published by MilSpo Life LLC."
-  (`PUBLISHER_LINE`; Chief's card "App line", 2026-12-04, audit #95). Nothing about ownership or
-  company structure (Chris 2026-11-23).
+  (`PUBLISHER_LINE`, `SIGN_IN_TEXT.publisherLine`; Chief's card "App line", 2026-12-04, audit #95). Nothing
+  about ownership or company structure (Chris 2026-11-23). The password form shows the privacy line too (the
+  website's shows none).
+- PRIVACY LINE (card "Privacy", 2026-12-22: "Minimum rule (Recommended)"; section PRIVACY LINE in index.html):
+  the website's privacy policy (milspoliving.com/privacy) is the ONE place that says what is collected, where it
+  goes and how long it is kept. Where a reader types, saves or sends something, the app shows one line, "We never
+  sell your information.", and a "Privacy policy" link to that page (new tab, 44 px tall): the sign-in screen
+  (both forms), the guide's feedback block, the PCS checklist and the home affordability screen. "Ask about this
+  base" keeps its own line ("Answers come only from this guide's verified content.") with the same link, as the
+  website's Ask box keeps its own. Where something is kept the status says "Saved on this device." or "Saved to
+  your account." and no more (pay grade, report date, checklist, saved bases). Consent boxes, warnings about losing
+  data and how to stop an email stay word for word. `PRIVACY_LINE` and `PrivacyLine` are a COPY of the website's
+  `PRIVACY_LINE` (src/lib/site.ts) and src/components/privacy-line.tsx: change both together.
+  `checks/home-afford.mjs` holds the line's words and link.
 - THE NEWSLETTER BOX (Chris, decision card "Sign-in", 2026-11-27: "Box, ticked outside Europe
   (Recommended)"; in chat the same day: our code sends a subscriber NOTHING but beehiiv's welcome email,
   the newsletter goes out from beehiiv (once or twice a month since Chief's card "Pace", 2026-12-14; the
@@ -305,7 +320,7 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   `profiles.pay_grade`, written only through `rpc('set_pay_grade', { g })`; one facade (`usePayGrade`,
   `setPayGrade`) over the device value (`bg_pay_grade`) or the account's. At sign-in the account's
   grade wins, a grade only the phone has is copied up once, then the device copy is cleared (as My
-  base). A missing column or function = "Not available yet. Your pay grade stays on this phone."
+  base). A missing column or function = "Not available yet. Saved on this device." (card "Privacy", 2026-12-22).
   The list is a COPY of the website's `PAY_GRADES` (src/lib/pay-grade-rules.ts; change both).
   Shown and changed on the account screen (Pay grade row) and the guide's housing allowance card:
   with a grade, "Your rate, E-5" with dependents and without, and "Change grade"; without one, the
@@ -341,8 +356,8 @@ grade). The contract with the website for both: `docs/app-accounts.md`.
   `rpc('set_report_date', { d })`; one facade (`useReportDate`, `setReportDate`) over the device value
   (`bg_pcs.moveDate`, the old key, so a date typed before is kept) or the account's. At sign-in the account's
   date wins, a date only the phone has is copied up once, then the device copy is cleared (as the website, My
-  base and the pay grade). A missing column or function = "Not available yet. Your report date stays on this
-  phone." The field's label is "Report date", and since 0.36.1 every word the reader sees says "report date"
+  base and the pay grade). A missing column or function = "Not available yet. Saved on this device."; signed in,
+  "Saved to your account." (card "Privacy", 2026-12-22). The field's label is "Report date", and since 0.36.1 every word the reader sees says "report date"
   (Chief's card "App words", 2026-12-05: "Say report date everywhere").
   `bg_pcs.base` ("Moving to") stays on the phone; the ticks and answers are the PCS CHECKLIST's (section "The PCS
   checklist" below). WARNING: the PR waits for
@@ -644,8 +659,9 @@ fallback link). Roads not taken: a framed web page; a full copy of the tables in
 - The arithmetic is a COPY of the website's `src/lib/home-afford-math.ts` (the authority). THE PARITY RULE: the kit's
   `examples` run through the copy before any figure; a miss over $1 shows no figure, logs `[AFFORD] parity failed` and
   links the website tool. Change the website file first, then the copy, then run the check.
-- PRIVACY: the website's sentence word for word, "The numbers you type stay in your browser. We do not send or keep them."
-  The only request is the GET of the kit; typed numbers stay in screen state (no storage, log or analytics). The saved
+- PRIVACY: the privacy line and its link, as the website's tool shows since card "Privacy" (2026-12-22; "Privacy line"
+  above). Until then Chief's sentence of 2026-12-12, "The numbers you type stay in your browser. We do not send or keep
+  them." The rule behind it is unchanged: the only request is the GET of the kit; typed numbers stay in screen state (no storage, log or analytics). The saved
   pay grade is read to fill in the grade; dependents are asked on the screen, and no price shows until they are picked.
 - v1 leaves residual income, cash to close, state closing taxes and the credit score choice to the website (FHA figures
   assume 580 or more); the screen says so and links the full tool.
