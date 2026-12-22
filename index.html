@@ -597,6 +597,12 @@
     .plan-base-matches li{ padding:0; }
     .plan-base-match{ display:block; width:100%; text-align:left; padding:8px 0; }
     .plan-base-match .t, .plan-base-match .d{ display:block; }
+    /* The match lists of BASE SEARCH (Home's question, "Moving to", the account's My base box). A state lists every
+       base in it (STATE SEARCH: 47 for California), so the list scrolls inside its own panel, at most 28rem tall and
+       about half a phone screen, the website's panel (src/components/base-picker.tsx, 2026-12-22). Each option is a
+       button, so TAP TARGETS keeps it 44px tall at least. There are no arrow keys on these lists: Tab moves through
+       the buttons, and the browser scrolls the focused one into the panel's view. */
+    .base-matches{ max-height:min(28rem, 55svh); overflow-y:auto; overscroll-behavior:contain; }
     /* The note over the saved list: the sentence, then its button on the same left edge (a 44px
        button inside a sentence pushed the two lines apart and sat 6px to the right). */
     .saved-where{ display:flex; flex-wrap:wrap; align-items:center; gap:0 8px; margin:2px 0 12px; }
@@ -1050,7 +1056,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.6";
+    const APP_VERSION = "0.50.7";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -5865,7 +5871,8 @@
 
     /* ---------------- BASE SEARCH: one rule for every box that finds a base by typing ----------------
        Used by Home's search box, "Moving to" on the PCS checklist (PlanBaseField), the account's My base
-       box and the Map and Guide tabs' picker, so no two can find different things for the same letters.
+       box, Browse all bases and the Map and Guide tabs' picker, so no two can find different things for the
+       same letters. A state's name or code lists that state's bases first (STATE SEARCH, below).
        A base matches on its official name, its state, or one of its BASE NAMES, each name on its own.
        RULE (Chris, decision card 2026-11-24): a base is listed ONCE. A hub entry (index.json
        "hub": true, today Joint Base San Antonio) is the umbrella over posts that have their own
@@ -5884,6 +5891,82 @@
       if (b.hub) return !!typed && (hubSearchName(b).indexOf(typed) !== -1 || typed === "jbsa" || typed.indexOf("jbsa ") === 0);
       if (!typed) return true;
       return baseSearchText(b).indexOf(typed) !== -1 || otherSearchNames(b.slug).some((other) => other.indexOf(typed) !== -1);
+    }
+
+    /* ---------------- STATE SEARCH (Chris, 2026-12-22, passing on a request from Ashley, the newsletter editor) ----------------
+       WARNING: this is a COPY of the state part of the website's search, STATE SEARCH in milspoliving
+       src/lib/base-search.ts (stateOfQuery, statesOfPlace, listStateFirst, rowHasQuery; website PR #911, copied
+       2026-12-22). The two must change together. Check: checks/search-states.mjs, with the website's checkout as
+       the last argument it also runs the website's own functions on the app's bases.
+       RULE, the items of the request:
+         1. A state's full name finds every base in that state: "Hawaii" lists every base whose state is HI. All 50
+            states and DC ("District of Columbia", also "Washington DC"; "Washington" alone is the state).
+         2. A two-letter entry that is a state code ("HI", "tx") is an exact state match: that state's bases come
+            first, and a name that only holds the two letters (Whiteman AFB, Ohio, Michigan for "hi") never ranks
+            above them.
+         3. A state search has no cap: every base in the state, main bases first, then smaller sites, then Guard
+            units (guideTier), each tier A to Z with numbers in number order ("8th" before "10th"). The match lists
+            scroll inside their panel (.base-matches in the style block).
+         4. Names, former and short names match as before (BASE NAMES).
+       HOW: the bases in the state first, all of them; then the other matches of BASE SEARCH in their order of before
+       (tier, then name) and capped as before, each base once (searchBases). A text that names no state gives exactly
+       the list of before. The lists drawn in a fixed order by state (Browse all bases, the Map and Guide tabs' picker)
+       cannot put a state first, so they read the rule as a filter, as the website's Find a base does (baseFoundBySearch).
+       A base is in a state only by the state code of its `state` in the bases index ("TX", "KY / TN"), never because
+       the letters are in its name: "hi" is inside Whiteman and Michigan. A place abroad or in a territory has none.
+       KEPT, the app's own rule: the Joint Base San Antonio hub stays out of a state list (BASE SEARCH, Chris's card
+       2026-11-24: the hub only for its own name); its three posts are Texas bases. The website's home box lists it.
+       KNOWN SIDE EFFECT, asked for by item 2 (the website's too): the first two letters of a name that are also a
+       state code ("Ca" for Camp, "Co" for Coast Guard) list that state's bases first until a third letter is typed. */
+
+    /** The letters and digits of a text, lower case, accents taken off: "Hawai'i" -> "hawaii", "D.C." -> "dc". */
+    function searchLetters(text) {
+      return (text || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+    }
+    const STATE_BY_NAME_LETTERS = new Map(
+      Object.keys(STATE_NAMES).map((code) => [searchLetters(STATE_NAMES[code]), code]).concat([["washingtondc", "DC"]])
+    );
+    /** The state the typed text names, as its code ("HI"), or null: exactly a code or exactly a full name, never a part ("Hawa"). */
+    function stateOfSearch(typed) {
+      const letters = searchLetters(typed);
+      if (letters.length === 2) return STATE_NAMES[letters.toUpperCase()] ? letters.toUpperCase() : null;
+      return STATE_BY_NAME_LETTERS.get(letters) || null;
+    }
+    /** The state codes of a base's place: the part after the last comma, split at "/" ("KY / TN" -> KY and TN). */
+    function statesOfBase(b) {
+      const lastPart = (b.state || "").split(",").pop();
+      return stateTokens(lastPart).filter((t) => !!STATE_NAMES[t]);
+    }
+    function byTierThenNameInState(a, b) {
+      return guideTier(a) - guideTier(b) || (a.name || "").localeCompare(b.name || "", "en", { numeric: true });
+    }
+    /**
+     * The matches a box shows for what was typed, from `candidates` (the bases the box may list): `shown` in the
+     * order to draw them, and `more` when matches were left out by `cap` ("Showing the first ..."). A state's bases
+     * are never cut (rule above); the cap holds for the other matches.
+     */
+    function searchBases(candidates, typed, cap) {
+      const typedLower = (typed || "").trim().toLowerCase();
+      if (!typedLower) return { shown: [], more: false };
+      const matches = candidates.filter((b) => baseMatchesSearch(b, typedLower)).sort(byTierThenName);
+      const state = stateOfSearch(typed);
+      if (!state) return { shown: matches.slice(0, cap), more: matches.length > cap };
+      const inState = candidates.filter((b) => !b.hub && statesOfBase(b).includes(state)).sort(byTierThenNameInState);
+      const listed = new Set(inState);
+      const others = matches.filter((b) => !listed.has(b));
+      return { shown: inState.concat(others.slice(0, cap)), more: others.length > cap };
+    }
+    /**
+     * The filter form, for a list drawn in a fixed order: a state's code keeps exactly that state's bases ("HI" no
+     * longer keeps Whiteman AFB); a full name keeps the state's bases and what the text found before ("Washington"
+     * also keeps Naval Support Activity Washington); any other text, and the hub, match as before.
+     */
+    function baseFoundBySearch(b, typed) {
+      const typedLower = (typed || "").trim().toLowerCase();
+      const state = stateOfSearch(typed);
+      if (!state || b.hub) return baseMatchesSearch(b, typedLower);
+      if (statesOfBase(b).includes(state)) return true;
+      return searchLetters(typed).length !== 2 && baseMatchesSearch(b, typedLower);
     }
 
     // ADD TO HOME SCREEN (auditor round 2, item 25; Chris 2026-11-24). RULE: one quiet line, only in a
@@ -6426,8 +6509,7 @@
     function WhereHeadedScreen({ bases, loading, loadFailed, onRetry, saved, account, inAccount, currentName, onPick, onKeep, onOpen, onOpenTab, onOpenAccount, onBrowse }) {
       const [typed, setTyped] = useState("");
       const typedLower = typed.trim().toLowerCase();
-      const allMatches = typedLower ? (bases || []).filter((b) => baseMatchesSearch(b, typedLower)).sort(byTierThenName) : [];
-      const matches = allMatches.slice(0, PLAN_BASE_MATCHES_SHOWN);
+      const { shown: matches, more: moreMatches } = searchBases(bases || [], typed, PLAN_BASE_MATCHES_SHOWN);
       const noList = !bases || !bases.length;
       return (
         <div className="content fs fs-ask" data-first-screen="question">
@@ -6447,7 +6529,7 @@
               <br /><button type="button" className="w-btn-quiet" onClick={onRetry}>Try again</button></p>
           ) : null}
           {matches.length ? (
-            <ul className="fs-rows fs-matches">
+            <ul className="fs-rows fs-matches base-matches">
               {matches.map((b) => (
                 <li key={b.slug}>
                   {b.ready ? (
@@ -6464,7 +6546,7 @@
               ))}
             </ul>
           ) : (typedLower && !noList ? <p className="w-caption fs-what">No bases match.</p> : null)}
-          {allMatches.length > matches.length ? <p className="w-caption fs-what">Showing the first {matches.length}. Keep typing to narrow the list.</p> : null}
+          {moreMatches ? <p className="w-caption fs-what">Showing the first {matches.length}. Keep typing to narrow the list.</p> : null}
           <p className="w-caption fs-what">Pick a base and it becomes My base: this screen then opens on it, with its local time, weather, guide and your next step.</p>
           <div className="fs-section fs-hint"><AddToHomeScreenHint /></div>
           <button type="button" className="w-btn-quiet" onClick={onBrowse}>Browse all bases</button>
@@ -6546,7 +6628,7 @@
         return (b.branch || "").toLowerCase().indexOf(branch) !== -1;  // a joint base shows under each of its services too
       };
       const matchLoc = (b) => loc === "all" || stateTokens(b.state).indexOf(loc) !== -1;
-      const filtered = bases.filter((b) => matchBranch(b) && matchLoc(b) && baseMatchesSearch(b, ql));
+      const filtered = bases.filter((b) => matchBranch(b) && matchLoc(b) && baseFoundBySearch(b, ql));
       const locOptions = Array.from(new Set(bases.flatMap((b) => stateTokens(b.state)))).sort((a, b) => stateFull(a).localeCompare(stateFull(b)));
 
       let body;
@@ -6906,8 +6988,7 @@
       // Before the base list has loaded the slug is all there is; it reads well enough for a moment.
       const chosenName = chosen ? chosen.name : (knownName || (slug ? slug.replace(/-/g, " ") : ""));
       const typedLower = typed.trim().toLowerCase();
-      const allMatches = typedLower ? (bases || []).filter((b) => baseMatchesSearch(b, typedLower)).sort(byTierThenName) : [];
-      const matches = allMatches.slice(0, PLAN_BASE_MATCHES_SHOWN);
+      const { shown: matches, more: moreMatches } = searchBases(bases || [], typed, PLAN_BASE_MATCHES_SHOWN);
       const pick = (b) => { onChange(b.slug); setTyped(""); setSearching(false); };
       if (slug && !searching) {
         return (
@@ -6923,7 +7004,7 @@
         <div data-plan-base="search">
           <input id="plan-base" className="fld" type="search" value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search base or state" autoFocus={searching} />
           {matches.length ? (
-            <ul className="lst plan-base-matches">
+            <ul className="lst plan-base-matches base-matches">
               {matches.map((b) => (
                 <li key={b.slug}>
                   <button type="button" className="plan-base-match" onClick={() => pick(b)}>
@@ -6935,7 +7016,7 @@
               ))}
             </ul>
           ) : (typedLower ? <div className="faint tiny" style={{ marginTop: 6 }}>No bases match.</div> : null)}
-          {allMatches.length > matches.length ? <div className="faint tiny" style={{ marginTop: 6 }}>Showing the first {matches.length}. Keep typing to narrow the list.</div> : null}
+          {moreMatches ? <div className="faint tiny" style={{ marginTop: 6 }}>Showing the first {matches.length}. Keep typing to narrow the list.</div> : null}
           {slug ? <button type="button" className="btn-quiet" style={{ marginTop: 6 }} onClick={() => setSearching(false)}>Cancel</button> : null}
         </div>
       );
@@ -8903,9 +8984,7 @@
       const name = myBaseName(myBase, bases);
       if (!myBase.inAccount) return <dd>Reading.</dd>;
       const ql = q.trim().toLowerCase();
-      const matches = ql
-        ? (bases || []).filter((b) => b.ready && !b.hub && baseMatchesSearch(b, ql)).sort(byTierThenName).slice(0, 8)
-        : [];
+      const matches = searchBases((bases || []).filter((b) => b.ready && !b.hub), q, PLAN_BASE_MATCHES_SHOWN).shown;
       if (!editing) {
         return (
           <dd className="acct-name" data-my-base-row={myBase.slug ? "set" : "none"}>
@@ -8923,7 +9002,7 @@
             <label className="fld-l" htmlFor="acct-my-base">Which base is yours?</label>
             <input id="acct-my-base" className="fld" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search base or state" autoFocus />
             {matches.length ? (
-              <ul className="lst acct-list mybase-matches">
+              <ul className="lst acct-list mybase-matches base-matches">
                 {matches.map((b) => (
                   <li key={b.slug}>
                     <span>{b.name}</span>
@@ -9054,7 +9133,7 @@
         );
       }
       const ql = q.trim().toLowerCase();
-      const rows = all.filter((b) => b.ready && !b.hub && (ql ? baseMatchesSearch(b, ql) : guideTier(b) === 1));
+      const rows = all.filter((b) => b.ready && !b.hub && (ql ? baseFoundBySearch(b, ql) : guideTier(b) === 1));
       const groups = {};
       rows.forEach((b) => { const k = b.state || "Other"; (groups[k] = groups[k] || []).push(b); });
       const keys = Object.keys(groups).sort((a, b) => stateLabel(a).localeCompare(stateLabel(b)));

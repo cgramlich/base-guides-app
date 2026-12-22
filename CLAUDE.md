@@ -165,6 +165,15 @@ move, for a U.S. "Moving to" base; it replaced the old "Talk to a vetted realtor
   `checkLaunchMark` logs `[LAUNCH] ... differ` when a rename changed one side only.
 - One search rule for Home and the PCS checklist's "Moving to" (`BASE SEARCH`, `PlanBaseField`). Since 0.34.4 (audit #21) it
   also matches former and short names (`BASE NAMES`, a copy of the website's `src/lib/base-aliases.ts`; change both together).
+- State search (0.50.7; Chris, 2026-12-22, passing on Ashley's request; section STATE SEARCH): a full state name (50 states
+  and DC, also "Washington DC" and "D.C."; "Washington" alone is WA) or a two-letter code lists every base in that state
+  first, with no cap: tier 1, then 2, then 3, each A to Z. A base is in a state only by the code(s) of its `state` in the
+  bases index. The other matches follow in their order of before, with the cap of before; a text naming no state gives
+  exactly the list of before. Home's question, "Moving to" and the account's My base box use `searchBases`, and their
+  lists scroll in a panel (`.base-matches`); Browse all bases and the Map and Guide tabs' picker read it as a filter
+  (`baseFoundBySearch`). The Joint Base San Antonio hub stays out of a state list (its posts are in). It is a COPY of the
+  state part of the website's `src/lib/base-search.ts` (website PR #911); change both together, then run
+  `node --experimental-strip-types checks/search-states.mjs <website>` (without the website folder it runs the app's cases only).
 - "Moving to" with no base chosen shows My base, marked "My base" (`planMovingToSlug`; audit #97, Chief's
   card "Next work", 2026-12-05). Shown, never stored: `bg_pcs.base` stays empty until the reader picks a
   base, and a picked base is never replaced. Home's next step names the same base.
@@ -554,6 +563,8 @@ no `sections` list.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
+- After a change to BASE SEARCH, STATE SEARCH, TIERS or BASE NAMES: `node --experimental-strip-types checks/search-states.mjs <website>`
+  must end "checks passed." (the website's path last; without it the website's own code is not compared).
 - After a change to the BAH card or SrcLine: `node checks/bah-source.mjs` must end "all passed".
 - After a change to HOME AFFORDABILITY SCREEN: `node checks/home-afford.mjs` must end "all passed"; with the website's
   checkout as the last argument (and `--experimental-strip-types`) it also runs the website's own math, PMI tiers, fee
