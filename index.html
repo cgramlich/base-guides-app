@@ -1056,7 +1056,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.8";
+    const APP_VERSION = "0.50.9";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3071,7 +3071,7 @@
        out on first use (Recommended)"): each term in GUIDE_TERMS is written out the first time it shows in a guide's own
        text, in the order the reader meets it on the guide screen: the summary line under the guide's name, then the
        parts from top to bottom, with the story where withStorySection puts it. Later uses keep the letters. A guide that
-       already writes the name out before its first bare use is left alone. Chief, card "Timing", 2026-12-05 ("Ship both
+       already gives the name with its letters, "name (letters)", before its first bare use is left alone. Chief, card "Timing", 2026-12-05 ("Ship both
        together"): the app and milspoliving.com say the same words.
        - Never changed: part titles, source lines, text inside double quotes, web addresses, story headings, place
          names, and the state of Virginia ("VA" is the term only in "VA loan").
@@ -3165,10 +3165,19 @@
       if (insideBrackets && term.firstUse === term.name + " (" + term.letters + ")") return term.name + ", " + term.letters;
       return /(?:^|[.!?:]\s+)$/.test(before) ? capitalized(term.firstUse) : term.firstUse;
     }
-    // The change that writes the term out, "explained" when the text names it before its first bare use, or "none".
+    // Where the text gives the name with its letters right behind it, or -1. WHY the letters must be there (audit #110,
+    // 2026-12-25): West Point's decision named the Department of Defense Education Activity in words, and its questions
+    // then said "run by DoDEA Americas"; nothing had said what DoDEA is. TRICARE's words are a description: found = told.
+    function termExplainedAt(text, term) {
+      const isDescription = term.firstUse.startsWith(term.letters);
+      const lettersBehind = isDescription ? "" : "s?[\\s(,]+" + escapeForPattern(term.letters);
+      return text.search(new RegExp(escapeForPattern(term.name) + lettersBehind, "i"));
+    }
+    // The change that writes the term out, "explained" when the text gives the name with its letters before the first
+    // bare use, or "none".
     function termFirstUseIn(text, term) {
       const lettersPattern = new RegExp(escapeForPattern(term.letters) + "(?![A-Za-z0-9])", "g");
-      const namePosition = text.toLowerCase().indexOf(term.name.toLowerCase());
+      const namePosition = termExplainedAt(text, term);
       let match;
       while ((match = lettersPattern.exec(text)) !== null) {
         const at = match.index;
