@@ -35,7 +35,7 @@ function cut(from, to) {
 const code = cut('    const STATE_NAMES = {', '    // ADD TO HOME SCREEN');
 const app = new Function(`${code}
 return { STATE_NAMES, stateTokens, stateFull, guideTier, byTierThenName, otherSearchNames, baseMatchesSearch,
-  searchBases, baseFoundBySearch, stateOfSearch, statesOfBase };`)();
+  searchBases, baseFoundBySearch, stateOfSearch, statesOfBase, POST_NAMES_BY_SLUG, SHORT_NAMES_BY_SLUG, FORMER_NAMES_BY_SLUG };`)();
 
 const failures = [];
 let checked = 0;
@@ -266,6 +266,18 @@ expect('the three boxes use searchBases, the grouped lists baseFoundBySearch, an
   (html.match(/searchBases\(/g) || []).length === 1 + 3 && (html.match(/baseFoundBySearch\(/g) || []).length === 1 + 2
   && (html.match(/baseMatchesSearch\(/g) || []).length === 1 + 3);
 
+// POSTS, CAMPS AND TOWNS (2026-12-25): names that found nothing, and the guide each must find.
+{
+  const real = JSON.parse(readFileSync(new URL('../data/bases/index.json', import.meta.url), 'utf8')).bases;
+  for (const [text, slug] of [['Schofield', 'schofield-barracks'], ['Fort Shafter', 'schofield-barracks'], ['Fort Dix', 'joint-base-mcguire-dix-lakehurst'], ['Fort Lewis', 'joint-base-lewis-mcchord'],
+    ['Grafenwoehr', 'usag-bavaria'], ['Camp Hansen', 'camp-foster'], ['Pax River', 'nas-patuxent-river'], ['Fort Walker', 'fort-a-p-hill'], ['Peterson Air Force Base', 'peterson-sfb']]) {
+    expect(`"${text}" finds ${slug}`, box(real, text).includes(slug));
+  }
+  const inIndex = new Set(real.map((b) => b.slug));
+  const lost = [app.POST_NAMES_BY_SLUG, app.SHORT_NAMES_BY_SLUG, app.FORMER_NAMES_BY_SLUG].flatMap((table) => Object.keys(table)).filter((slug) => !inIndex.has(slug));
+  expect(`every BASE NAMES key is a guide of the index (${lost.join(', ')})`, lost.length === 0);
+}
+
 // ============================================================================================
 // 5. THE WEBSITE'S OWN CODE ON THE APP'S BASES (with the website's checkout as the last argument)
 // ============================================================================================
@@ -306,6 +318,14 @@ if (site) {
     return !same(slugs(webRows), slugs(real.filter((b) => !b.hub && app.baseFoundBySearch(b, code))));
   });
   expect(`website: rowHasQuery keeps the same rows as the app for every state code (${filterDiffers.slice(0, 5).join(', ')})`, filterDiffers.length === 0);
+  // BASE NAMES: every other name the website's search matches for a guide is matched here too, and no more.
+  const names = await import(pathToFileURL(path.resolve(site, 'src/lib/base-aliases.ts')).href);
+  const { installationSlugForGuide } = await import(pathToFileURL(path.resolve(site, 'src/lib/guide-match.ts')).href);
+  const nameDiffers = real.filter((b) => {
+    const page = installationSlugForGuide(b.slug) ?? b.slug;
+    return !same(names.aliasNames(page).map((name) => name.toLowerCase()).sort(), app.otherSearchNames(b.slug).sort());
+  });
+  expect(`website: the other names of all ${real.length} bases are the same (${slugs(nameDiffers).slice(0, 5).join(', ')})`, nameDiffers.length === 0);
 } else {
   console.log('[SEARCH-STATES] no website folder given: the comparison with the website\'s own code (section 5) was not run');
 }
