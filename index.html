@@ -1056,7 +1056,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.7";
+    const APP_VERSION = "0.50.8";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -5813,9 +5813,11 @@
        the route, a saved base and My base never change.
        DISPLAY RULE (the website's base finder): a result may add a quiet "also known as" line with the
        FORMER names; a short name is never shown anywhere.
-       WARNING: the app's index has guides for fort-a-p-hill and fort-pickett, but the website has no entry
-       for them (it has no installation page for either), so "Fort Walker" and "Fort Barfoot" find nothing
-       here until the website file adds them. Add them there first, then copy. */
+       POSTS, CAMPS AND TOWNS (copied 2026-12-25; website PR #985, same rule): one guide often covers several posts and its
+       title names only the garrison, so "Fort Dix", "Schofield Barracks" and "Grafenwoehr" found nothing. The names are
+       in POST_NAMES_BY_SLUG; each one's official page is in the website file. WARNING: the app keys by GUIDE slug
+       ("peterson-sfb", "nas-pensacola"), the website file by its page slug ("peterson-afb",
+       "naval-air-station-pensacola"). checks/search-states.mjs compares the two lists. */
     const FORMER_NAMES_BY_SLUG = {
       "fort-hood": [{ name: "Fort Cavazos", years: "2023 to 2025", kind: "interim" }],
       "fort-bragg": [{ name: "Fort Liberty", years: "2023 to 2025", kind: "interim" }],
@@ -5824,6 +5826,8 @@
       "fort-lee": [{ name: "Fort Gregg-Adams", years: "2023 to 2025", kind: "interim" }],
       "fort-polk": [{ name: "Fort Johnson", years: "2023 to 2025", kind: "interim" }],
       "fort-rucker": [{ name: "Fort Novosel", years: "2023 to 2025", kind: "interim" }],
+      "fort-a-p-hill": [{ name: "Fort Walker", years: "2023 to 2025", kind: "interim" }],
+      "fort-pickett": [{ name: "Fort Barfoot", years: "2023 to 2025", kind: "interim" }],
       "joint-base-charleston": [{ name: "Joint Base Charleston", years: "2010 to 2026", kind: "formerly" }],
       // The two Coast Guard sectors in Alaska (guide slugs; sources in the website file, read 2026-11-23).
       // Sector Juneau has no official rename date, so no years.
@@ -5849,9 +5853,63 @@
       "fort-myer-joint-base-myer-henderson-hall": [{ name: "JBM-HH", source: "https://home.army.mil/jbmhh/ (the Army site of the joint base)" }],
       "henderson-hall-joint-base-myer-henderson-hall": [{ name: "JBM-HH", source: "https://home.army.mil/jbmhh/ (the Army site of the joint base)" }],
     };
-    /** The names BASE SEARCH matches besides the official one: the former names, then the short names. */
+    // Matching only, never shown, like the short names above (POSTS, CAMPS AND TOWNS in the note).
+    const POST_NAMES_BY_SLUG = {
+      "joint-base-lewis-mcchord": ["Fort Lewis", "McChord Field"],
+      "joint-base-pearl-harbor-hickam": ["Naval Station Pearl Harbor", "Hickam Air Force Base"],
+      "joint-base-langley-eustis": ["Fort Eustis", "Langley Air Force Base"],
+      "fort-myer-joint-base-myer-henderson-hall": ["Fort McNair"],
+      "schofield-barracks": ["Schofield Barracks", "Wheeler Army Airfield", "Fort Shafter", "Tripler Army Medical Center", "Helemano Military Reservation", "Aliamanu Military Reservation", "Red Hill"],
+      "joint-base-mcguire-dix-lakehurst": ["Fort Dix", "McGuire Air Force Base"],
+      "joint-base-elmendorf-richardson": ["Fort Richardson"],
+      "fort-wainwright": ["Fort Wainwright"],
+      "jbsa-fort-sam-houston": ["Camp Bullis"],
+      "jbsa-randolph": ["Randolph Air Force Base"],
+      "presidio-of-monterey": ["Fort Ord", "Ord Military Community"],
+      "usaf-academy": ["Air Force Academy"],
+      "schriever-sfb": ["Schriever Air Force Base"],
+      "naval-base-coronado": ["Naval Air Station North Island", "Naval Amphibious Base Coronado", "Imperial Beach"],
+      "naval-base-ventura-county-point-mugu-port-hueneme": ["NBVC"],
+      "submarine-base-new-london": ["SUBASE New London"],
+      "naval-weapons-station-yorktown": ["Cheatham Annex"],
+      "nas-pensacola": ["Corry Station"],
+      "nas-patuxent-river": ["Pax River"],
+      "patrick-sfb": ["Patrick Air Force Base", "Cape Canaveral Space Force Station"],
+      "naval-air-station-joint-reserve-base-new-orleans": ["Belle Chasse"],
+      "mcrd-parris-island": ["Laurel Bay"],
+      "mcas-beaufort": ["Laurel Bay"],
+      "aberdeen-proving-ground": ["Edgewood"],
+      "camp-foster": ["Camp Hansen", "Camp Schwab", "Camp Kinser", "Camp Courtney", "Camp Lester", "MCAS Futenma"],
+      "fleet-activities-yokosuka": ["Ikego"],
+      "fleet-activities-sasebo": ["Hario"],
+      "camp-zama": ["Sagamihara"],
+      "camp-humphreys": ["Pyeongtaek"],
+      "osan-air-base": ["Pyeongtaek"],
+      "usag-yongsan-casey": ["Camp Casey", "Camp Hovey", "K-16"],
+      "usag-daegu": ["Camp Walker", "Camp Henry", "Camp George", "Camp Carroll"],
+      "usag-rheinland-pfalz": ["KMC", "Vogelweh", "Landstuhl", "Sembach", "Kleber Kaserne", "Rhine Ordnance Barracks", "Miesau", "Kapaun"],
+      "ramstein-air-base": ["KMC", "Vogelweh", "Kapaun"],
+      "usag-bavaria": ["Grafenwoehr", "Vilseck", "Tower Barracks", "Rose Barracks", "Hohenfels"],
+      "usag-stuttgart": ["Patch Barracks", "Kelley Barracks", "Robinson Barracks", "Panzer Kaserne"],
+      "usag-wiesbaden": ["Clay Kaserne", "Hainerberg", "Aukamm"],
+      "usag-ansbach": ["Katterbach Kaserne", "Storck Barracks", "Barton Barracks", "Shipton Kaserne", "Oberdachstetten"],
+      "usag-baumholder": ["Smith Barracks"],
+      "usag-benelux-chievres": ["Mons"],
+      "vicenza-italy": ["Caserma Ederle", "Del Din"],
+      "usag-italy-livorno": ["Camp Darby"],
+      "nsa-naples": ["Capodichino", "Gricignano"],
+      "raf-croughton": ["RAF Fairford"],
+      "raf-mildenhall": ["RAF Feltwell"],
+      "raf-lakenheath": ["RAF Feltwell"],
+      "peterson-sfb": ["Peterson Air Force Base"],
+      "buckley-sfb": ["Buckley Air Force Base"],
+      "vandenberg-sfb": ["Vandenberg Air Force Base"],
+      "los-angeles-afb": ["Los Angeles Air Force Base"],
+    };
+    /** The names BASE SEARCH matches besides the official one: the former names, the short names, then the posts. */
     function otherSearchNames(slug) {
-      return (FORMER_NAMES_BY_SLUG[slug] || []).concat(SHORT_NAMES_BY_SLUG[slug] || []).map((other) => other.name.toLowerCase());
+      return (FORMER_NAMES_BY_SLUG[slug] || []).concat(SHORT_NAMES_BY_SLUG[slug] || []).map((other) => other.name)
+        .concat(POST_NAMES_BY_SLUG[slug] || []).map((name) => name.toLowerCase());
     }
     /** "also known as Joint Base Charleston" for a search result, or "" when the base has no former name. */
     function alsoKnownAs(slug) {

@@ -164,7 +164,8 @@ move, for a U.S. "Moving to" base; it replaced the old "Talk to a vetted realtor
   script compiles. Its words are a COPY of `APP_NAME`, `BRAND`, `HOME_TAGLINE`, `ASSETS.logoMark`;
   `checkLaunchMark` logs `[LAUNCH] ... differ` when a rename changed one side only.
 - One search rule for Home and the PCS checklist's "Moving to" (`BASE SEARCH`, `PlanBaseField`). Since 0.34.4 (audit #21) it
-  also matches former and short names (`BASE NAMES`, a copy of the website's `src/lib/base-aliases.ts`; change both together).
+  also matches former and short names (`BASE NAMES`, a copy of the website's `src/lib/base-aliases.ts`; change both together). Since 0.50.8 (2026-12-25, website PR #985) also
+  posts, camps and towns a guide covers (`POST_NAMES_BY_SLUG`: "Fort Dix", "Schofield Barracks"); `checks/search-states.mjs` compares the names.
 - State search (0.50.7; Chris, 2026-12-22, passing on Ashley's request; section STATE SEARCH): a full state name (50 states
   and DC, also "Washington DC" and "D.C."; "Washington" alone is WA) or a two-letter code lists every base in that state
   first, with no cap: tier 1, then 2, then 3, each A to Z. A base is in a state only by the code(s) of its `state` in the
