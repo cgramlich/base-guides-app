@@ -46,6 +46,13 @@ check('the first use is in the first part on the screen',
 check('a guide that already wrote the name out is left alone',
   texts(spell([prose('a', 'The Exceptional Family Member Program (EFMP) helps.'), prose('b', 'Enroll in EFMP.')])),
   [['The Exceptional Family Member Program (EFMP) helps.'], ['Enroll in EFMP.']]);
+check('the name without its letters does not count: the first bare letters are still written out',
+  texts(spell([prose('a', 'The Department of Defense Education Activity runs the school.'), prose('b', 'Schools are run by DoDEA Americas.', 'Call DoDEA.')])),
+  [['The Department of Defense Education Activity runs the school.'],
+    ['Schools are run by Department of Defense Education Activity (DoDEA) Americas.', 'Call DoDEA.']]);
+check('the name with its letters after a comma, or in the plural, counts as told',
+  texts(spell([prose('a', 'Special Needs (Exceptional Family Member Program, EFMP). Military Housing Areas (MHAs), MHA NY217.', 'Enroll in EFMP.')])),
+  [['Special Needs (Exceptional Family Member Program, EFMP). Military Housing Areas (MHAs), MHA NY217.', 'Enroll in EFMP.']]);
 check('a use at the start of a sentence starts with a capital',
   texts(spell([prose('a', 'Moving abroad? PCS orders come first.')])),
   [['Moving abroad? Permanent change of station (PCS) orders come first.']]);
