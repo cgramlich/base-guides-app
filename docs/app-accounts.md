@@ -69,17 +69,8 @@ for a new code." The code is never logged; log lines carry a masked address (`c*
 WARNING: without this step readers get an email with a link and NO code, and the app cannot
 sign them in.
 
-Project base-guides, left menu Authentication, Emails, Templates, **Magic Link**. The template
-must print the code. Add a line such as:
-
-```
-<p>Your sign-in code: <strong>{{ .Token }}</strong></p>
-```
-
-Keep `{{ .ConfirmationURL }}` in the same template if the website's link sign-in should keep
-working from the same email (both can be in one message: the website's reader presses the link,
-the app's reader types the code). If the app is the only reader of that template, the link line
-can go. Subject suggestion: "Your MilSpo Living sign-in code".
+DONE, and no longer a dashboard step: the website's job `auth-email-templates.yml` sets the email (its
+`scripts/accounts/email-templates/sign-in.html`: the 6-digit code, no link). Change it there, not in the dashboard.
 
 Also under Authentication, Providers, Email: "Enable email provider" on (it is). Under
 Authentication, Rate Limits: the built-in mailer sends 2 emails an hour per project; the
@@ -557,3 +548,11 @@ The repository has no unit test runner; none was added.
   - no page errors; no sideways scroll; the `[PCS]` lines carry counts and error codes only.
 - Not tested here: the website's real route (not live yet), the real Supabase table, a real phone, two devices
   at once.
+
+## The code step survives a reload (0.50.10, Chris, card "Sign-in fixes", 2026-12-26)
+
+A phone can reload the app while the reader is in the mail app. The code step is now kept in the tab
+(`CODE STEP KEPT` in `index.html`: the rules, what is kept, when it is forgotten; the website's
+`src/lib/sign-in-code-step.ts` has the same rules). The code itself is never kept. A refused code puts
+the cursor back in the box, a new code empties it, and "Send a new code" counts down one minute.
+Check: `node checks/sign-in-code-step.mjs`.

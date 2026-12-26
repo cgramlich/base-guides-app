@@ -1056,7 +1056,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.9";
+    const APP_VERSION = "0.50.10";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -4020,6 +4020,45 @@
     // whole range Supabase allows so a settings change never locks readers out.
     const CODE_MIN_DIGITS = 6;
     const CODE_MAX_DIGITS = 10;
+    /* ---------------- CODE STEP KEPT ----------------
+       WHY (Chris, decision card "Sign-in fixes", 2026-12-26: "Build all, then show you (Recommended)"): a
+       phone can reload the app while the reader is in the mail app getting the code. The step lived only
+       in the screen's memory, so the reader came back to Home with a good code and no box to type it in,
+       and asking again within a minute was refused.
+       RULES (the website's, src/lib/sign-in-code-step.ts; the same in both places)
+       - KEPT: the address, the first name typed, the newsletter tick of THAT code and when it was sent.
+         THE CODE ITSELF IS NEVER KEPT.
+       - WHERE: sessionStorage, gone when the tab or the app closes. ROAD NOT TAKEN: localStorage, where an
+         address typed on a shared phone would stay.
+       - UNTIL: any sign-in, "Use a different address" or the tab closing; never used after the code's hour.
+       - onScreen (the app's own): the app has one address for every screen, so a reload always opens Home.
+         It opens the sign-in instead only when the reader was on the code step, not when they had left it. */
+    const CODE_STEP_KEY = "bg_sign_in_code_step";
+    const CODE_LIFETIME_MS = 60 * 60 * 1000; // Supabase Auth's mailer_otp_exp, 3600 seconds (read 2026-12-26)
+    const RESEND_WAIT_MS = 60 * 1000; // one request per address every 60 seconds (Supabase Auth docs, read 2026-11-23)
+    /** The kept step, or null: nothing kept, a value this code did not write, or an expired code. */
+    function parseCodeStep(kept, now) {
+      let step;
+      try { step = JSON.parse(kept); } catch (e) { return null; }
+      if (!step || typeof step !== "object") return null;
+      if (typeof step.email !== "string" || !step.email || typeof step.firstName !== "string") return null;
+      if (typeof step.newsletter !== "boolean" || typeof step.sentAt !== "number") return null;
+      const age = now - step.sentAt;
+      // age < 0: a clock that was moved back would keep the step for ever.
+      if (!(age >= 0 && age < CODE_LIFETIME_MS)) return null;
+      return { email: step.email, firstName: step.firstName, newsletter: step.newsletter, sentAt: step.sentAt, onScreen: step.onScreen === true };
+    }
+    /** Whole seconds until a new code may be asked for; never more than the real wait (a clock moved back). */
+    function resendWaitSeconds(sentAt, now) {
+      const left = sentAt + RESEND_WAIT_MS - now;
+      return left <= 0 ? 0 : Math.ceil(Math.min(left, RESEND_WAIT_MS) / 1000);
+    }
+    // Storage can be blocked: the step is then only lost on a reload, as it was before.
+    function readCodeStep() { try { return parseCodeStep(sessionStorage.getItem(CODE_STEP_KEY), Date.now()); } catch (e) { return null; } }
+    function keepCodeStep(step) { try { sessionStorage.setItem(CODE_STEP_KEY, JSON.stringify(step)); } catch (e) { console.warn("[ACCOUNT] code step not kept: storage is blocked"); } }
+    function forgetCodeStep() { try { sessionStorage.removeItem(CODE_STEP_KEY); } catch (e) { /* nothing was kept */ } }
+    /* ---------------- END OF CODE STEP KEPT ---------------- */
+
     const SIGN_IN_TEXT = {
       label: "Sign in",
       title: "Save my move",
@@ -4185,6 +4224,7 @@
     }
     function applySession(session) {
       if (!session || !session.user) { setAccountState({ status: "signed-out" }); return; }
+      forgetCodeStep(); // however the sign-in was finished, the kept step has done its work
       const user = { id: session.user.id, email: session.user.email || "" };
       if (accountState.status === "signed-in" && accountState.user.id === user.id) {
         // A token refresh or USER_UPDATED: keep the profile already read; the metadata flag, when
@@ -8810,19 +8850,26 @@
     // the password is held only in this component's box and emptied after every try.
     // Each of the three forms draws its own bot check above its button (BOT CHECK); only one form is
     // on the screen at a time, and its widget goes with it.
+    // A tab that already sent a code opens on the code step (CODE STEP KEPT). On that step a refused code
+    // puts the reader back in the box with it selected, a new code empties the box (the old one no longer
+    // works), and "Send a new code" counts down the minute Supabase makes us wait.
     function SignInScreen() {
-      const [firstName, setFirstNameTyped] = useState("");
-      const [email, setEmail] = useState("");
+      const [kept] = useState(readCodeStep);
+      const [firstName, setFirstNameTyped] = useState(kept ? kept.firstName : "");
+      const [email, setEmail] = useState(kept ? kept.email : "");
       const [code, setCode] = useState("");
       const [password, setPasswordTyped] = useState("");
-      const [step, setStep] = useState("email"); // "email" | "code" | "password"
+      const [step, setStep] = useState(kept ? "code" : "email"); // "email" | "code" | "password"
+      const [sentAt, setSentAt] = useState(kept ? kept.sentAt : 0);
+      const [wait, setWait] = useState(kept ? resendWaitSeconds(kept.sentAt, Date.now()) : 0);
+      const codeBox = useRef(null);
       const [busy, setBusy] = useState(false);
       const [message, setMessage] = useState("");
       // SIGN-IN NEWSLETTER BOX: null until the reader touches it, then their choice wins.
       const [boxStartsTicked, setBoxStartsTicked] = useState(false);
       const [boxChosen, setBoxChosen] = useState(null);
       const newsletterTicked = boxChosen === null ? boxStartsTicked : boxChosen;
-      const tickedAtSend = useRef(false);
+      const tickedAtSend = useRef(kept ? kept.newsletter : false);
       const signUpDone = useRef(false);
       const emailStepCheck = useBotCheck();
       const passwordStepCheck = useBotCheck();
@@ -8832,6 +8879,25 @@
         newsletterBoxMayStartTicked().then((may) => { if (open && may) setBoxStartsTicked(true); });
         return () => { open = false; };
       }, []);
+      // onScreen (CODE STEP KEPT): a reload runs no cleanup, so the note still says true after one; leaving
+      // this screen inside the app does run it.
+      useEffect(() => {
+        const mark = (onScreen) => { const note = readCodeStep(); if (note) keepCodeStep({ ...note, onScreen }); };
+        mark(true);
+        return () => mark(false);
+      }, []);
+      useEffect(() => {
+        if (step !== "code") return undefined;
+        const count = () => setWait(resendWaitSeconds(sentAt, Date.now()));
+        count();
+        const timer = setInterval(count, 1000);
+        return () => clearInterval(timer);
+      }, [step, sentAt]);
+      const noteSent = (newsletter) => {
+        const now = Date.now();
+        keepCodeStep({ email, firstName, newsletter, sentAt: now, onScreen: true });
+        setSentAt(now); setWait(resendWaitSeconds(now, now)); setCode("");
+      };
       const signInWithPassword = async (e) => {
         e.preventDefault();
         if (busy) return;
@@ -8855,7 +8921,7 @@
         if (captchaToken) emailStepCheck.spent();
         setBusy(false);
         // Noted, not acted on: the address is not proven yet (SIGN-IN NEWSLETTER BOX, PROOF FIRST).
-        if (result === "sent") { tickedAtSend.current = newsletterTicked; setStep("code"); setCode(""); return; }
+        if (result === "sent") { tickedAtSend.current = newsletterTicked; noteSent(newsletterTicked); setStep("code"); return; }
         setMessage(SIGN_IN_MESSAGE[result] || SIGN_IN_MESSAGE.failed);
       };
       const verify = async (e) => {
@@ -8871,6 +8937,9 @@
           return;
         }
         setMessage(SIGN_IN_MESSAGE[result] || SIGN_IN_MESSAGE["check-failed"]);
+        // The pressed button went off while it checked, which drops the focus; a keyboard reader would
+        // start again from the top of the screen.
+        if (codeBox.current) { codeBox.current.focus(); codeBox.current.select(); }
       };
       const askAgain = async () => {
         if (busy) return;
@@ -8879,6 +8948,7 @@
         const result = await sendSignInCode(email, firstName, captchaToken);
         if (captchaToken) codeStepCheck.spent();
         setBusy(false);
+        if (result === "sent") { noteSent(tickedAtSend.current); if (codeBox.current) codeBox.current.focus(); }
         setMessage(result === "sent" ? "A new code is on its way." : (SIGN_IN_MESSAGE[result] || SIGN_IN_MESSAGE.failed));
       };
 
@@ -8933,16 +9003,19 @@
             <form onSubmit={verify}>
               <p className="acct-p" role="status">{SIGN_IN_TEXT.sent}</p>
               <label className="fld-l" htmlFor="acct-code">{SIGN_IN_TEXT.codeLabel}</label>
-              <input id="acct-code" className="fld acct-code" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]*" maxLength={CODE_MAX_DIGITS}
-                value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))} autoFocus />
+              {/* WHY no maxLength: the browser cuts a paste before the spaces are taken out, so "1 2 3 4 5 6"
+                  lost its last digit. The digits are counted after the cleaning instead. */}
+              <input ref={codeBox} id="acct-code" className="fld acct-code" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]*"
+                aria-invalid={message && message.indexOf("on its way") === -1 ? true : undefined} aria-describedby={message ? "acct-code-message" : undefined}
+                value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, CODE_MAX_DIGITS))} autoFocus />
               {/* For "Send a new code" only: checking the code itself needs no token. */}
               <BotCheck control={codeStepCheck} />
               <button className="btn-gold" type="submit" disabled={busy || code.length < CODE_MIN_DIGITS || code.length > CODE_MAX_DIGITS}>{busy ? "Checking..." : SIGN_IN_TEXT.codeButton}</button>
               <div className="acct-actions">
-                <button type="button" className="btn-quiet" onClick={askAgain} disabled={busy}>Send a new code</button>
-                <button type="button" className="btn-quiet" onClick={() => { setStep("email"); setMessage(""); }} disabled={busy}>Use a different address</button>
+                <button type="button" className="btn-quiet" onClick={askAgain} disabled={busy || wait > 0}>Send a new code{wait > 0 ? <span style={{ fontVariantNumeric: "tabular-nums" }}>{" (" + wait + "s)"}</span> : null}</button>
+                <button type="button" className="btn-quiet" onClick={() => { forgetCodeStep(); setStep("email"); setMessage(""); }} disabled={busy}>Use a different address</button>
               </div>
-              {message ? <div className={"acct-msg" + (message.indexOf("on its way") !== -1 ? " ok" : "")} role="alert">{message}</div> : null}
+              {message ? <div id="acct-code-message" className={"acct-msg" + (message.indexOf("on its way") !== -1 ? " ok" : "")} role="alert">{message}</div> : null}
             </form>
           )}
         </div>
@@ -9330,7 +9403,8 @@
     }
 
     function App() {
-      const [tab, setTab] = useState("home");
+      // Home, except after a reload in the middle of a sign-in (CODE STEP KEPT, onScreen).
+      const [tab, setTab] = useState(() => { const note = readCodeStep(); return note && note.onScreen ? "account" : "home"; });
       const [bases, setBases] = useState(null);
       const [loading, setLoading] = useState(true);
       const [slug, setSlug] = useState(null);
