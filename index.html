@@ -701,6 +701,8 @@
     .acct-p a{color:var(--n-ink);}
     /* The sign-in screen's newsletter box: the checklist's row (.task, a 44px row that is the whole
        target), in the reader's ink, with its line set in under the words. */
+    .acct-tabs{margin:4px 0 16px;}
+    .acct-tabs button{min-height:46px; font-size:15px;}
     .acct-news{color:var(--n-ink); font-size:15px; padding:6px 0;}
     .acct-news-line{padding-left:27px;}
     .acct-code{letter-spacing:0.3em; font-size:24px; font-family:var(--serif); text-align:center;}
@@ -4017,9 +4019,11 @@
     // website's version of the same change has the same name.
     // "2026-12-29-a" (Chris, in chat, 2026-12-29): the code and the password are both on the screen, which brought the two
     // titles, `newHere` and `wantPassword`. The website's version of the same change has the same name and words.
-    // "2026-12-29-b" (Chris, in chat, 2026-12-29: "make the app match the website"): one short form, the address first. The
-    // title was "Save my move"; the first name, the two titles and all but the first sentence of the intro went; "New here?
-    // This creates your account too." and "Sign in with a password instead". The website's version has the same name.
+    // "2026-12-29-b" (Chris, in chat, 2026-12-29: "make the app match the website", and his cards "Create view" and "New
+    // password" of that day): one short form, the address first, under two tabs. "I am new" says "Create an account" and
+    // "Create my account"; "I have an account" says "Sign in", "Send me a code" and "Sign in with a password instead"; after the
+    // code that makes an account, one optional password step. "Save my move", the first name, and all but the first sentence
+    // of the intro went. The website's version of the same change has the same name.
     const SIGN_IN_SCREEN_VERSION = "2026-12-29-b";
     // The emailed code's length is set in Supabase Auth, not here (see the WARNING above): accept the
     // whole range Supabase allows so a settings change never locks readers out.
@@ -4066,7 +4070,19 @@
 
     const SIGN_IN_TEXT = {
       label: "Sign in",
-      title: "Sign in or create an account",
+      // The two tabs and the step after a first code (Chris, cards "Create view" and "New password", 2026-12-29).
+      tabsLabel: "New or returning",
+      newTab: "I am new",
+      backTab: "I have an account",
+      createTitle: "Create an account",
+      signInTitle: "Sign in",
+      createButton: "Create my account",
+      createNote: "We email you a code to finish.",
+      readyTitle: "Your account is ready",
+      offerPassword: "Want a password too? It is optional. A code by email always works.",
+      newPasswordLabel: "New password",
+      savePassword: "Save password",
+      skipPassword: "Skip and keep using codes",
       whatYouGet: "We keep your saved bases, so you find them on any phone or computer.",
       emailLabel: "Email address",
       // The newsletter box and its line: the website's words (account-settings.ts, newsletterBox,
@@ -4083,7 +4099,6 @@
       // The code's life is Supabase's default for an email OTP (one hour; Supabase Auth docs, read 2026-11-24).
       sent: "Check your inbox and enter the code from the email. The code works for one hour. If it does not arrive, look in spam, then ask for a new one.",
       // The password step: the contract's words (2026-11-27).
-      newHere: "New here? This creates your account too.",
       wantPassword: "Want a password? Sign in with a code, then set one on your account page.",
       usePassword: "Sign in with a password instead",
       useCode: "Use a code instead",
@@ -4294,7 +4309,7 @@
       const supabase = supabaseClient();
       if (!supabase) return "off";
       firstNameTypedAtSignIn = cleanFirstName(firstName);
-      const { error } = await supabase.auth.verifyOtp({ email: address, token, type: "email" });
+      const { data, error } = await supabase.auth.verifyOtp({ email: address, token, type: "email" });
       if (error) {
         firstNameTypedAtSignIn = "";
         console.warn(ACCOUNT_LOG + " code not accepted for " + maskEmail(address) + ": " + (error.status || "") + " " + error.message);
@@ -4303,7 +4318,19 @@
         return error.status >= 400 && error.status < 500 ? "bad-code" : "check-failed";
       }
       console.log(ACCOUNT_LOG + " signed in: " + maskEmail(address));
+      if (isFirstSignIn(data && data.user)) window.dispatchEvent(new Event(ACCOUNT_MADE_EVENT));
       return "ok";
+    }
+    // THE ACCOUNT IS NEW when this code is the one that confirmed the address (the website's rule and its reasons,
+    // src/lib/sign-in-code.ts, isFirstSignIn): Supabase stamps both times itself, so the phone's own clock does not matter.
+    // The account screen hears of it by this event, because the sign-in screen is gone by then: the session's own listener
+    // has already swapped the two.
+    const ACCOUNT_MADE_EVENT = "msl-account-made";
+    const SAME_MOMENT_MS = 60 * 1000;
+    function isFirstSignIn(user) {
+      const confirmed = Date.parse((user && user.email_confirmed_at) || "");
+      const signedIn = Date.parse((user && user.last_sign_in_at) || "");
+      return Math.abs(signedIn - confirmed) <= SAME_MOMENT_MS;
     }
     /* ---------------- SIGN-IN NEWSLETTER BOX ----------------
        THE DECISIONS (Chris, 2026-11-27): decision card "Sign-in": "Box, ticked outside Europe
@@ -8847,19 +8874,15 @@
         </dd>
       );
     }
-    // The sign-in screen: the fixed sentences, then two steps - the optional first name, the address
-    // and "Send me a code", then the code and "Sign in". The words live in SIGN_IN_TEXT; this is the
-    // behaviour. The typed name stays in this component through the code step: it is sent with the
-    // code request (new account) and again after the code is accepted (existing account).
+    // The sign-in screen: two tabs over one form (the address, then "Create my account" or "Send me a code"), then the code
+    // and "Sign in". The words live in SIGN_IN_TEXT; this is the behaviour.
     // The screen version travels on the element (data-screen-version), the record of what was shown.
-    // "Use a password instead" swaps the email step for the password step (address and password);
-    // the password is held only in this component's box and emptied after every try.
-    // Each of the three forms draws its own bot check above its button (BOT CHECK); only one form is
-    // on the screen at a time, and its widget goes with it.
+    // The password is held only in this component's box and emptied after every try. Each of the two steps draws its own
+    // bot check above its button (BOT CHECK); only one is on the screen at a time, and its widget goes with it.
     // A tab that already sent a code opens on the code step (CODE STEP KEPT). On that step a refused code
     // puts the reader back in the box with it selected, a new code empties the box (the old one no longer
     // works), and "Send a new code" counts down the minute Supabase makes us wait.
-    function SignInScreen() {
+    function SignInScreen({ opensOnNew }) {
       const [kept] = useState(readCodeStep);
       const [email, setEmail] = useState(kept ? kept.email : "");
       const [code, setCode] = useState("");
@@ -8870,6 +8893,7 @@
       const codeBox = useRef(null);
       const [busy, setBusy] = useState(false);
       const [message, setMessage] = useState("");
+      const [isNew, setIsNew] = useState(!!opensOnNew);
       const [withPassword, setWithPassword] = useState(false);
       // SIGN-IN NEWSLETTER BOX: null until the reader touches it, then their choice wins.
       const [boxStartsTicked, setBoxStartsTicked] = useState(false);
@@ -8916,10 +8940,12 @@
         // On "ok" the auth listener moves the app to the account screen, as after a code.
         if (result !== "ok") setMessage(result === "off" ? SIGN_IN_MESSAGE.off : (PASSWORD_MESSAGE[result] || PASSWORD_MESSAGE.failed));
       };
-      // ONE FORM, THE ADDRESS FIRST (Chris, in chat, 2026-12-29; the website's rule, src/components/sign-in-form.tsx): "Sign in
-      // with a password instead" opens the password box under the same address box, with what was typed still in it, and
-      // "Use a code instead" goes back. ROADS NOT TAKEN: the two forms one under the other of the same day (0.50.11), and the
-      // optional first name above the address; the account screen asks "What should we call you?".
+      // TWO TABS OVER ONE FORM (Chris, card "Create view", 2026-12-29: "B. Two tabs (Recommended)"; the website's rule,
+      // src/components/sign-in-form.tsx): the tabs change words, not the sign-in. Both ask for the same code, which signs in
+      // an account or makes one, so the wrong tab still works. One address box, so what was typed stays. "Sign in with a
+      // password instead" opens the password box under it. ROADS NOT TAKEN: the two forms one under the other of the same
+      // day (0.50.11), and the optional first name above the address; the account screen asks "What should we call you?".
+      const openTab = (next) => { setIsNew(next); setWithPassword(false); setMessage(""); setPasswordTyped(""); };
       const switchWay = () => {
         const next = !withPassword;
         // flushSync: the box must be on the screen before it can take the focus in the same tap, or a phone does not open its
@@ -8970,17 +8996,21 @@
 
       return (
         <div className="content" data-screen-version={SIGN_IN_SCREEN_VERSION}>
-          <h2 className="screen-h">{SIGN_IN_TEXT.title}</h2>
+          <h2 className="screen-h">{isNew ? SIGN_IN_TEXT.createTitle : SIGN_IN_TEXT.signInTitle}</h2>
           <p className="acct-p">{SIGN_IN_TEXT.whatYouGet}</p>
           {step === "email" ? (
-            <form onSubmit={withPassword ? signInWithPassword : send} method="post" data-sign-in-step={withPassword ? "password" : "address"}>
+            <form onSubmit={withPassword ? signInWithPassword : send} method="post" data-sign-in-step={withPassword ? "password" : "address"} data-sign-in-tab={isNew ? "new" : "account"}>
+              <div className="seg acct-tabs" role="group" aria-label={SIGN_IN_TEXT.tabsLabel} data-sign-in-tabs>
+                <button type="button" className={isNew ? "on" : ""} aria-pressed={isNew} onClick={() => openTab(true)} disabled={busy}>{SIGN_IN_TEXT.newTab}</button>
+                <button type="button" className={isNew ? "" : "on"} aria-pressed={!isNew} onClick={() => openTab(false)} disabled={busy}>{SIGN_IN_TEXT.backTab}</button>
+              </div>
               <label className="fld-l" htmlFor="acct-email">{SIGN_IN_TEXT.emailLabel}</label>
               {/* "username": the word a password manager pairs with the password box. */}
               <input id="acct-email" className="fld" type="email" name="email" inputMode="email" autoComplete="username" autoCapitalize="none"
                 value={email} onChange={(e) => setEmail(e.target.value)} required style={{ marginBottom: withPassword ? 12 : 0 }} />
               {withPassword ? (
                 <PasswordField id="acct-password" label={SIGN_IN_TEXT.passwordLabel} autoComplete="current-password" value={password} onChange={setPasswordTyped} />
-              ) : (
+              ) : isNew ? (
                 <>
                   <label className="task acct-news" style={{ marginTop: 8 }} data-newsletter-box={newsletterTicked ? "ticked" : "unticked"}>
                     <input type="checkbox" name="newsletter" value="yes" checked={newsletterTicked}
@@ -8991,19 +9021,22 @@
                     {SIGN_IN_TEXT.newsletterLine} <a href={NEWSLETTER_ISSUES_URL} target="_blank" rel="noopener noreferrer">{SIGN_IN_TEXT.pastIssues}</a>.
                   </p>
                 </>
-              )}
+              ) : null}
               <BotCheck control={emailStepCheck} />
               {withPassword ? (
                 <button className="btn-gold" type="submit" disabled={busy || password.length < PASSWORD_MIN_CHARS || !email.trim()}>{busy ? "Checking..." : SIGN_IN_TEXT.passwordButton}</button>
               ) : (
-                <button className="btn-gold" type="submit" disabled={busy}>{busy ? "Sending..." : SIGN_IN_TEXT.button}</button>
+                <button className="btn-gold" type="submit" disabled={busy}>{busy ? "Sending..." : isNew ? SIGN_IN_TEXT.createButton : SIGN_IN_TEXT.button}</button>
               )}
               {message ? <div className="acct-msg" role="alert">{message}</div> : null}
-              <p className="acct-p small" style={{ margin: "12px 0 0" }}>{withPassword ? SIGN_IN_TEXT.wantPassword + " " + SIGN_IN_TEXT.forgot : SIGN_IN_TEXT.newHere}</p>
+              {isNew ? <p className="acct-p small" style={{ margin: "12px 0 0" }}>{SIGN_IN_TEXT.createNote}</p> : null}
+              {withPassword ? <p className="acct-p small" style={{ margin: "12px 0 0" }}>{SIGN_IN_TEXT.wantPassword} {SIGN_IN_TEXT.forgot}</p> : null}
               {/* One button for both directions, so a keyboard reader keeps their place when the words change. */}
-              <div className="acct-actions">
-                <button type="button" className="btn-quiet" data-sign-in-switch onClick={switchWay} disabled={busy}>{withPassword ? SIGN_IN_TEXT.useCode : SIGN_IN_TEXT.usePassword}</button>
-              </div>
+              {isNew ? null : (
+                <div className="acct-actions">
+                  <button type="button" className="btn-quiet" data-sign-in-switch onClick={switchWay} disabled={busy}>{withPassword ? SIGN_IN_TEXT.useCode : SIGN_IN_TEXT.usePassword}</button>
+                </div>
+              )}
               {/* The screen's one privacy line, where the website's sign-in screen has it (PRIVACY LINE). */}
               <PrivacyLine />
               <p className="acct-p small">{SIGN_IN_TEXT.publisherLine}</p>
@@ -9166,10 +9199,53 @@
       );
     }
 
-    function AccountScreen({ account, saved, inAccount, bases, onToggleSave, onOpen, myBase, onSetMyBase }) {
+    // The one optional step after the code that made an account (Chris, card "New password", 2026-12-29: "Right after the code
+    // (Recommended)"; the website's rule, src/components/sign-in-form.tsx, PasswordOffer). Save or skip, the account screen
+    // comes next. The password goes through the account screen's own call and is emptied after every try.
+    function PasswordOffer({ email, onDone }) {
+      const [next, setNext] = useState("");
+      const [busy, setBusy] = useState(false);
+      const [message, setMessage] = useState("");
+      const top = useRef(null);
+      useEffect(() => { if (top.current) top.current.focus(); }, []);
+      const save = async (e) => {
+        e.preventDefault();
+        if (busy) return;
+        setBusy(true); setMessage("");
+        const result = await setPassword(next, "");
+        setBusy(false); setNext("");
+        if (result === "ok") { onDone(); return; }
+        setMessage(PASSWORD_MESSAGE[result] || PASSWORD_MESSAGE.failed);
+      };
+      return (
+        <div className="content" ref={top} tabIndex={-1} style={{ outline: "none" }} data-sign-in-step="new-password" data-screen-version={SIGN_IN_SCREEN_VERSION}>
+          <h2 className="screen-h">{SIGN_IN_TEXT.readyTitle}</h2>
+          <p className="acct-p">{SIGN_IN_TEXT.offerPassword}</p>
+          <form onSubmit={save} method="post">
+            {/* For password managers: the account the new password belongs to. */}
+            <input type="email" name="username" autoComplete="username" value={email} readOnly hidden />
+            <PasswordField id="acct-pw-first" label={SIGN_IN_TEXT.newPasswordLabel} autoComplete="new-password" value={next} onChange={setNext} />
+            <button className="btn-gold" type="submit" disabled={busy || next.length < PASSWORD_MIN_CHARS}>{busy ? "Saving..." : SIGN_IN_TEXT.savePassword}</button>
+            {message ? <div className="acct-msg" role="alert">{message}</div> : null}
+            <div className="acct-actions">
+              <button type="button" className="btn-quiet" data-skip-password onClick={onDone} disabled={busy}>{SIGN_IN_TEXT.skipPassword}</button>
+            </div>
+          </form>
+        </div>
+      );
+    }
+
+    function AccountScreen({ account, saved, inAccount, bases, onToggleSave, onOpen, myBase, onSetMyBase, signInOpensOnNew }) {
+      const [offerPassword, setOfferPassword] = useState(false);
+      useEffect(() => {
+        const offer = () => setOfferPassword(true);
+        window.addEventListener(ACCOUNT_MADE_EVENT, offer);
+        return () => window.removeEventListener(ACCOUNT_MADE_EVENT, offer);
+      }, []);
       if (account.status === "off") return <div className="content"><h2 className="screen-h">Account</h2><p className="acct-p">{SIGN_IN_MESSAGE.off}</p></div>;
       if (account.status === "loading") return <div className="content"><h2 className="screen-h">Account</h2><p className="acct-p" role="status">Checking your sign-in.</p></div>;
-      if (account.status === "signed-out") return <SignInScreen />;
+      if (account.status === "signed-out") return <SignInScreen opensOnNew={signInOpensOnNew} />;
+      if (offerPassword && account.status === "signed-in") return <PasswordOffer email={account.user.email} onDone={() => setOfferPassword(false)} />;
       const nameOf = (slug) => { const b = (bases || []).find((x) => x.slug === slug); return b ? b.name : slug.replace(/-/g, " "); };
       const readyOf = (slug) => { const b = (bases || []).find((x) => x.slug === slug); return !!(b && b.ready); };
       return (
@@ -9472,7 +9548,10 @@
         const id = setTimeout(() => setNotice(""), 5000);
         return () => clearTimeout(id);
       }, [notice]);
-      const openAccount = useCallback(() => setTab("account"), []);
+      // "Sign in" in the top bar opens "I have an account"; the "keep them on every device" lines open "I am new".
+      const [signInOpensOnNew, setSignInOpensOnNew] = useState(false);
+      const openAccount = useCallback(() => { setSignInOpensOnNew(false); setTab("account"); }, []);
+      const openAccountToSave = useCallback(() => { setSignInOpensOnNew(true); setTab("account"); }, []);
       // Sets or clears the reader's base and says what happened, naming the base it replaced.
       const setMyBaseAndTell = useCallback(async (base) => {
         const before = myBaseSnapshotGet();
@@ -9485,15 +9564,15 @@
 
       let body;
       if (tab === "home") body = <Home view={homeView} onView={setHomeView} bases={bases} loading={loading} loadFailed={loadFailed} onRetry={loadBases}
-        onOpen={open} onOpenAsk={openAsk} onOpenMap={openMap} onOpenTab={goToTab} onOpenAccount={openAccount}
+        onOpen={open} onOpenAsk={openAsk} onOpenMap={openMap} onOpenTab={goToTab} onOpenAccount={openAccountToSave}
         saved={saved} onToggleSave={toggleSave} account={account} inAccount={inAccount} myBase={myBase} onSetMyBase={setMyBaseAndTell} />;
       else if (tab === "guide") body = slug
         ? <BaseDetail slug={slug} onBack={back} backLabel={homeView === "browse" ? FIND_A_BASE : "Home"} focusAsk={guideIntent === "ask"} saved={saved} onToggleSave={toggleSave} myBase={myBase} onSetMyBase={setMyBaseAndTell} />
         : <div className="content"><h2 className="screen-h">{FIND_A_BASE}</h2><PickABase bases={bases} saved={saved} onOpen={open} hint="Open a base to read its guide." /></div>;
       else if (tab === "map") body = <MapScreen slug={slug} bases={bases} saved={saved} onOpen={open} />;
       else if (tab === "plan") body = <PlanScreen bases={bases} onOpen={open} />;
-      else if (tab === "account") body = <AccountScreen account={account} saved={saved} inAccount={inAccount} bases={bases} onToggleSave={toggleSave} onOpen={open} myBase={myBase} onSetMyBase={setMyBaseAndTell} />;
-      else body = <SavedScreen bases={bases} saved={saved} onToggleSave={toggleSave} onOpen={open} account={account} inAccount={inAccount} onOpenAccount={openAccount} />;
+      else if (tab === "account") body = <AccountScreen signInOpensOnNew={signInOpensOnNew} account={account} saved={saved} inAccount={inAccount} bases={bases} onToggleSave={toggleSave} onOpen={open} myBase={myBase} onSetMyBase={setMyBaseAndTell} />;
+      else body = <SavedScreen bases={bases} saved={saved} onToggleSave={toggleSave} onOpen={open} account={account} inAccount={inAccount} onOpenAccount={openAccountToSave} />;
 
       // The account entry lives in the top bar (the app keeps account-ish things there, not in the
       // five-tab nav). RULE (Chris, 2026-11-24, after testing): the header must make the state

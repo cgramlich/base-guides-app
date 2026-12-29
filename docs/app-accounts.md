@@ -566,11 +566,15 @@ Check: `node checks/sign-in-code-step.mjs`.
   box (WebKit bug 214493, open on 2026-12-29). The password box keeps it.
 - Not tested on a real iPhone.
 
-## One short sign-in form (0.50.12, Chris, in chat, 2026-12-29: "make the app match the website")
+## One short sign-in form under two tabs (0.50.12, Chris, in chat and on two cards, 2026-12-29)
 
-- One address box for both ways in. "Sign in with a password instead" opens the password box under it and keeps what was typed;
-  "Use a code instead" goes back. It replaces the two forms of 0.50.11 and the "First name" box (2026-11-24): a reader with
-  no name is asked on the account screen, "What should we call you?".
+- "Make the app match the website": one address box under two tabs. "I am new" (Create an account, the newsletter box, "Create my
+  account") and "I have an account" (Sign in, "Send me a code", "Sign in with a password instead"). Both send the same code, so
+  the wrong tab still works. The top bar's "Sign in" opens the second; "Sign in to keep them on every device" opens the first.
+- After the code that makes an account: "Your account is ready", with an optional password ("Save password" or "Skip and keep using
+  codes"). New means that this code confirmed the address (`isFirstSignIn`).
+- It replaces the two forms of 0.50.11 and the "First name" box (2026-11-24): a reader with no name is asked on the account
+  screen, "What should we call you?".
 - Same words and screen version (2026-12-29-b) as the website (cgramlich/milspoliving#1164,
   docs/memory/2026-12-29-sign-in-one-form.md there). How a code or a password is checked did not change.
 - Not tested on a real iPhone.

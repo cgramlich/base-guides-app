@@ -14,7 +14,7 @@ function cut(from, to) {
 }
 const block = cut('    /* ---------------- CODE STEP KEPT', '    /* ---------------- END OF CODE STEP KEPT');
 const { parseCodeStep, resendWaitSeconds, CODE_LIFETIME_MS } = new Function(`${block}\nreturn { parseCodeStep, resendWaitSeconds, CODE_LIFETIME_MS };`)();
-const screen = cut('    function SignInScreen() {', '    // Delete my account, the confirm sheet');
+const screen = cut('    function SignInScreen({ opensOnNew }) {', '    // Delete my account, the confirm sheet');
 
 const failures = [];
 let checked = 0;
