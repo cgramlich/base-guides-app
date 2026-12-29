@@ -696,9 +696,6 @@
     .acct-entry{display:inline-flex; align-items:center; gap:6px; color:var(--n-ink); font-size:13px; font-weight:500; padding:6px 0 6px 8px; max-width:55%; flex:none;}
     .acct-entry span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
     .acct-entry.on span{text-decoration:underline; text-underline-offset:4px;}
-    /* The two ways to sign in, one under the other (SIGN_IN_TEXT, codeTitle and passwordTitle). */
-    .acct-h{font-size:24px; line-height:1.2; margin:14px 0 8px;}
-    .acct-second-way{border-top:1px solid var(--n-dim); margin-top:28px; padding-top:14px;}
     .acct-p{font-family:'Crimson Pro',Georgia,serif; color:var(--n-dim); font-size:16px; line-height:1.55; margin:0 0 12px;}
     .acct-p.small{font-size:14.5px;}
     .acct-p a{color:var(--n-ink);}
@@ -1059,7 +1056,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.11";
+    const APP_VERSION = "0.50.12";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -4020,7 +4017,10 @@
     // website's version of the same change has the same name.
     // "2026-12-29-a" (Chris, in chat, 2026-12-29): the code and the password are both on the screen, which brought the two
     // titles, `newHere` and `wantPassword`. The website's version of the same change has the same name and words.
-    const SIGN_IN_SCREEN_VERSION = "2026-12-29-a";
+    // "2026-12-29-b" (Chris, in chat, 2026-12-29: "make the app match the website"): one short form, the address first. The
+    // title was "Save my move"; the first name, the two titles and all but the first sentence of the intro went; "New here?
+    // This creates your account too." and "Sign in with a password instead". The website's version has the same name.
+    const SIGN_IN_SCREEN_VERSION = "2026-12-29-b";
     // The emailed code's length is set in Supabase Auth, not here (see the WARNING above): accept the
     // whole range Supabase allows so a settings change never locks readers out.
     const CODE_MIN_DIGITS = 6;
@@ -4066,9 +4066,8 @@
 
     const SIGN_IN_TEXT = {
       label: "Sign in",
-      title: "Save my move",
-      whatYouGet: "We keep your saved bases, so you find them on any phone or computer. We email you a code. A password is optional.",
-      firstNameLabel: "First name (optional)",
+      title: "Sign in or create an account",
+      whatYouGet: "We keep your saved bases, so you find them on any phone or computer.",
       emailLabel: "Email address",
       // The newsletter box and its line: the website's words (account-settings.ts, newsletterBox,
       // newsletterLine, pastIssues; site.ts NEWSLETTER.cadence: "once or twice a month" since Chief's card
@@ -4084,11 +4083,9 @@
       // The code's life is Supabase's default for an email OTP (one hour; Supabase Auth docs, read 2026-11-24).
       sent: "Check your inbox and enter the code from the email. The code works for one hour. If it does not arrive, look in spam, then ask for a new one.",
       // The password step: the contract's words (2026-11-27).
-      codeTitle: "Get a code by email",
-      newHere: "New here? This makes your account too.",
-      passwordTitle: "Sign in with your password",
+      newHere: "New here? This creates your account too.",
       wantPassword: "Want a password? Sign in with a code, then set one on your account page.",
-      usePassword: "Use a password instead",
+      usePassword: "Sign in with a password instead",
       useCode: "Use a code instead",
       passwordLabel: "Password",
       passwordRule: "At least " + PASSWORD_MIN_CHARS + " characters.",
@@ -8864,17 +8861,16 @@
     // works), and "Send a new code" counts down the minute Supabase makes us wait.
     function SignInScreen() {
       const [kept] = useState(readCodeStep);
-      const [firstName, setFirstNameTyped] = useState(kept ? kept.firstName : "");
       const [email, setEmail] = useState(kept ? kept.email : "");
       const [code, setCode] = useState("");
       const [password, setPasswordTyped] = useState("");
-      const [step, setStep] = useState(kept ? "code" : "email"); // "email" (both ways in) | "code"
+      const [step, setStep] = useState(kept ? "code" : "email"); // "email" (the first step, either way in) | "code"
       const [sentAt, setSentAt] = useState(kept ? kept.sentAt : 0);
       const [wait, setWait] = useState(kept ? resendWaitSeconds(kept.sentAt, Date.now()) : 0);
       const codeBox = useRef(null);
       const [busy, setBusy] = useState(false);
       const [message, setMessage] = useState("");
-      const [messageAt, setMessageAt] = useState("code"); // which of the two forms it belongs under
+      const [withPassword, setWithPassword] = useState(false);
       // SIGN-IN NEWSLETTER BOX: null until the reader touches it, then their choice wins.
       const [boxStartsTicked, setBoxStartsTicked] = useState(false);
       const [boxChosen, setBoxChosen] = useState(null);
@@ -8882,7 +8878,6 @@
       const tickedAtSend = useRef(kept ? kept.newsletter : false);
       const signUpDone = useRef(false);
       const emailStepCheck = useBotCheck();
-      const passwordStepCheck = useBotCheck();
       const codeStepCheck = useBotCheck();
       useEffect(() => {
         let open = true;
@@ -8905,36 +8900,40 @@
       }, [step, sentAt]);
       const noteSent = (newsletter) => {
         const now = Date.now();
-        keepCodeStep({ email, firstName, newsletter, sentAt: now, onScreen: true });
+        // No name is asked here; the empty firstName keeps the note in the shape the website uses too.
+        keepCodeStep({ email, firstName: "", newsletter, sentAt: now, onScreen: true });
         setSentAt(now); setWait(resendWaitSeconds(now, now)); setCode("");
       };
       const signInWithPassword = async (e) => {
         e.preventDefault();
         if (busy) return;
-        setBusy(true); setMessage(""); setMessageAt("password");
-        const captchaToken = passwordStepCheck.token();
+        setBusy(true); setMessage("");
+        const captchaToken = emailStepCheck.token();
         const result = await signInWithPasswordFor(email, password, captchaToken);
-        if (captchaToken) passwordStepCheck.spent();
+        if (captchaToken) emailStepCheck.spent();
         setBusy(false);
         setPasswordTyped("");
         // On "ok" the auth listener moves the app to the account screen, as after a code.
         if (result !== "ok") setMessage(result === "off" ? SIGN_IN_MESSAGE.off : (PASSWORD_MESSAGE[result] || PASSWORD_MESSAGE.failed));
       };
-      // TWO WAYS IN, BOTH ON THE SCREEN (Chris, in chat, 2026-12-29: "They should, any time, be able to use any one of
-      // those"): the password form stands under the code request, as on the website. WHY not behind a tap, as it was: a
-      // password manager fills a box only when the box is on the screen. "Use a password instead" and "Use a code
-      // instead" go from one to the other; the address is one state, so it is typed once.
-      const goTo = (way) => {
-        const box = document.getElementById(way === "password" ? (email.trim() ? "acct-password" : "acct-email-pw") : "acct-email");
-        if (box) { box.focus(); box.scrollIntoView({ block: "center" }); }
+      // ONE FORM, THE ADDRESS FIRST (Chris, in chat, 2026-12-29; the website's rule, src/components/sign-in-form.tsx): "Sign in
+      // with a password instead" opens the password box under the same address box, with what was typed still in it, and
+      // "Use a code instead" goes back. ROADS NOT TAKEN: the two forms one under the other of the same day (0.50.11), and the
+      // optional first name above the address; the account screen asks "What should we call you?".
+      const switchWay = () => {
+        const next = !withPassword;
+        // flushSync: the box must be on the screen before it can take the focus in the same tap, or a phone does not open its
+        // keyboard, and its password manager, for it.
+        ReactDOM.flushSync(() => { setWithPassword(next); setMessage(""); setPasswordTyped(""); });
+        if (next) { const box = document.getElementById(email.trim() ? "acct-password" : "acct-email"); if (box) box.focus(); }
       };
 
       const send = async (e) => {
         e.preventDefault();
         if (busy) return;
-        setBusy(true); setMessage(""); setMessageAt("code");
+        setBusy(true); setMessage("");
         const captchaToken = emailStepCheck.token();
-        const result = await sendSignInCode(email, firstName, captchaToken);
+        const result = await sendSignInCode(email, "", captchaToken);
         if (captchaToken) emailStepCheck.spent();
         setBusy(false);
         // Noted, not acted on: the address is not proven yet (SIGN-IN NEWSLETTER BOX, PROOF FIRST).
@@ -8945,7 +8944,7 @@
         e.preventDefault();
         if (busy) return;
         setBusy(true); setMessage("");
-        const result = await verifySignInCode(email, code, firstName);
+        const result = await verifySignInCode(email, code, "");
         setBusy(false);
         // On "ok" the auth listener moves the app to the account screen. The newsletter call goes
         // out now, once, and only for a box that was ticked when the code was sent.
@@ -8962,7 +8961,7 @@
         if (busy) return;
         setBusy(true); setMessage("");
         const captchaToken = codeStepCheck.token();
-        const result = await sendSignInCode(email, firstName, captchaToken);
+        const result = await sendSignInCode(email, "", captchaToken);
         if (captchaToken) codeStepCheck.spent();
         setBusy(false);
         if (result === "sent") { noteSent(tickedAtSend.current); if (codeBox.current) codeBox.current.focus(); }
@@ -8974,50 +8973,41 @@
           <h2 className="screen-h">{SIGN_IN_TEXT.title}</h2>
           <p className="acct-p">{SIGN_IN_TEXT.whatYouGet}</p>
           {step === "email" ? (
-            <>
-            <button type="button" className="btn-quiet" data-use-password onClick={() => goTo("password")} disabled={busy}>{SIGN_IN_TEXT.usePassword}</button>
-            <form onSubmit={send} aria-labelledby="acct-code-title">
-              <h3 id="acct-code-title" className="acct-h">{SIGN_IN_TEXT.codeTitle}</h3>
-              <p className="acct-p small">{SIGN_IN_TEXT.newHere}</p>
-              <label className="fld-l" htmlFor="acct-first-name">{SIGN_IN_TEXT.firstNameLabel}</label>
-              <input id="acct-first-name" className="fld" type="text" autoComplete="given-name" autoCapitalize="words" maxLength={FIRST_NAME_MAX_CHARS}
-                value={firstName} onChange={(e) => setFirstNameTyped(e.target.value)} style={{ marginBottom: 12 }} />
+            <form onSubmit={withPassword ? signInWithPassword : send} method="post" data-sign-in-step={withPassword ? "password" : "address"}>
               <label className="fld-l" htmlFor="acct-email">{SIGN_IN_TEXT.emailLabel}</label>
-              <input id="acct-email" className="fld" type="email" inputMode="email" autoComplete="email" autoCapitalize="none"
-                value={email} onChange={(e) => setEmail(e.target.value)} required />
-              <label className="task acct-news" style={{ marginTop: 8 }} data-newsletter-box={newsletterTicked ? "ticked" : "unticked"}>
-                <input type="checkbox" name="newsletter" value="yes" checked={newsletterTicked}
-                  onChange={(e) => setBoxChosen(e.target.checked)} aria-describedby="acct-newsletter-line" />
-                <span>{SIGN_IN_TEXT.newsletterBox}</span>
-              </label>
-              <p id="acct-newsletter-line" className="acct-p small acct-news-line">
-                {SIGN_IN_TEXT.newsletterLine} <a href={NEWSLETTER_ISSUES_URL} target="_blank" rel="noopener noreferrer">{SIGN_IN_TEXT.pastIssues}</a>.
-              </p>
-              <p className="acct-p small">{SIGN_IN_TEXT.publisherLine}</p>
+              {/* "username": the word a password manager pairs with the password box. */}
+              <input id="acct-email" className="fld" type="email" name="email" inputMode="email" autoComplete="username" autoCapitalize="none"
+                value={email} onChange={(e) => setEmail(e.target.value)} required style={{ marginBottom: withPassword ? 12 : 0 }} />
+              {withPassword ? (
+                <PasswordField id="acct-password" label={SIGN_IN_TEXT.passwordLabel} autoComplete="current-password" value={password} onChange={setPasswordTyped} />
+              ) : (
+                <>
+                  <label className="task acct-news" style={{ marginTop: 8 }} data-newsletter-box={newsletterTicked ? "ticked" : "unticked"}>
+                    <input type="checkbox" name="newsletter" value="yes" checked={newsletterTicked}
+                      onChange={(e) => setBoxChosen(e.target.checked)} aria-describedby="acct-newsletter-line" />
+                    <span>{SIGN_IN_TEXT.newsletterBox}</span>
+                  </label>
+                  <p id="acct-newsletter-line" className="acct-p small acct-news-line">
+                    {SIGN_IN_TEXT.newsletterLine} <a href={NEWSLETTER_ISSUES_URL} target="_blank" rel="noopener noreferrer">{SIGN_IN_TEXT.pastIssues}</a>.
+                  </p>
+                </>
+              )}
               <BotCheck control={emailStepCheck} />
-              <button className="btn-gold" type="submit" disabled={busy}>{busy ? "Sending..." : SIGN_IN_TEXT.button}</button>
+              {withPassword ? (
+                <button className="btn-gold" type="submit" disabled={busy || password.length < PASSWORD_MIN_CHARS || !email.trim()}>{busy ? "Checking..." : SIGN_IN_TEXT.passwordButton}</button>
+              ) : (
+                <button className="btn-gold" type="submit" disabled={busy}>{busy ? "Sending..." : SIGN_IN_TEXT.button}</button>
+              )}
+              {message ? <div className="acct-msg" role="alert">{message}</div> : null}
+              <p className="acct-p small" style={{ margin: "12px 0 0" }}>{withPassword ? SIGN_IN_TEXT.wantPassword + " " + SIGN_IN_TEXT.forgot : SIGN_IN_TEXT.newHere}</p>
+              {/* One button for both directions, so a keyboard reader keeps their place when the words change. */}
+              <div className="acct-actions">
+                <button type="button" className="btn-quiet" data-sign-in-switch onClick={switchWay} disabled={busy}>{withPassword ? SIGN_IN_TEXT.useCode : SIGN_IN_TEXT.usePassword}</button>
+              </div>
               {/* The screen's one privacy line, where the website's sign-in screen has it (PRIVACY LINE). */}
               <PrivacyLine />
-              {message && messageAt === "code" ? <div className="acct-msg" role="alert">{message}</div> : null}
+              <p className="acct-p small">{SIGN_IN_TEXT.publisherLine}</p>
             </form>
-            <form onSubmit={signInWithPassword} method="post" data-sign-in-step="password" aria-labelledby="acct-password-title" className="acct-second-way">
-              <h3 id="acct-password-title" className="acct-h">{SIGN_IN_TEXT.passwordTitle}</h3>
-              <label className="fld-l" htmlFor="acct-email-pw">{SIGN_IN_TEXT.emailLabel}</label>
-              <input id="acct-email-pw" className="fld" type="email" inputMode="email" autoComplete="username" autoCapitalize="none"
-                value={email} onChange={(e) => setEmail(e.target.value)} required style={{ marginBottom: 12 }} />
-              <PasswordField id="acct-password" label={SIGN_IN_TEXT.passwordLabel} autoComplete="current-password" value={password} onChange={setPasswordTyped} />
-              <BotCheck control={passwordStepCheck} />
-              <button className="btn-gold" type="submit" disabled={busy || password.length < PASSWORD_MIN_CHARS || !email.trim()}>{busy ? "Checking..." : SIGN_IN_TEXT.passwordButton}</button>
-              <p className="acct-p small" style={{ marginTop: 12 }}>{SIGN_IN_TEXT.wantPassword} {SIGN_IN_TEXT.forgot}</p>
-              <div className="acct-actions">
-                <button type="button" className="btn-quiet" onClick={() => goTo("code")} disabled={busy}>{SIGN_IN_TEXT.useCode}</button>
-              </div>
-              {/* The password form takes an address too, so it keeps the policy's link (PRIVACY LINE). The website's
-                  password form shows none and never had its policy sentence; the app's had it. */}
-              <PrivacyLine />
-              {message && messageAt === "password" ? <div className="acct-msg" role="alert">{message}</div> : null}
-            </form>
-            </>
           ) : (
             <form onSubmit={verify}>
               <p className="acct-p" role="status">{SIGN_IN_TEXT.sent}</p>
