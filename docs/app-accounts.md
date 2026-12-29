@@ -556,3 +556,13 @@ A phone can reload the app while the reader is in the mail app. The code step is
 `src/lib/sign-in-code-step.ts` has the same rules). The code itself is never kept. A refused code puts
 the cursor back in the box, a new code empties it, and "Send a new code" counts down one minute.
 Check: `node checks/sign-in-code-step.mjs`.
+
+## Both ways to sign in on one screen, and Apple's text shortcuts (0.50.11, Chris, in chat, 2026-12-29)
+
+- The password form stands under the code request, where it was behind "Use a password instead" (now a jump to it). WHY: a
+  password manager fills a box only when the box is on the screen. Same words and screen version as the website
+  (cgramlich/milspoliving#1160, docs/memory/2026-12-29-sign-in-both-ways.md there). Nothing about how a code or a password is
+  checked changed. A message stands under the form it belongs to.
+- The address and first-name boxes no longer say spellCheck={false}: Safari then switches Apple's Text Replacement off in the
+  box (WebKit bug 214493, open on 2026-12-29). The password box keeps it.
+- Not tested on a real iPhone.
