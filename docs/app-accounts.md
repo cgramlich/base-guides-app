@@ -19,8 +19,7 @@ audit #95). Nothing about ownership or company structure (Chris, 2026-11-23).
   read at launch the entry keeps the signed-out look and swaps once the session is known.
   Nothing is offered on an empty screen: the Saved screen offers "Sign in to keep them on every
   device" only under a list with something in it.
-- Sign-in by a code emailed by Supabase Auth (its length is a Supabase Auth setting, 8 on 2026-11-24; the app accepts 6 to 10 digits): an OPTIONAL "First name" box above the address
-  (decision card "On the sign-in screen", 2026-11-24), the address and "Send me a code", then the
+- Sign-in by a code emailed by Supabase Auth (its length is a Supabase Auth setting, 8 on 2026-11-24; the app accepts 6 to 10 digits): the address and "Send me a code", then the
   code field (numeric keypad, one-time-code autofill) and "Sign in". An optional password (from
   0.30.0, section "The password" below). No social sign-in. The first code makes the account.
 - The account screen: the name (a "Name" row: "What should we call you?" with Save when the
@@ -565,4 +564,17 @@ Check: `node checks/sign-in-code-step.mjs`.
   checked changed. A message stands under the form it belongs to.
 - The address and first-name boxes no longer say spellCheck={false}: Safari then switches Apple's Text Replacement off in the
   box (WebKit bug 214493, open on 2026-12-29). The password box keeps it.
+- Not tested on a real iPhone.
+
+## One short sign-in form under two tabs (0.50.12, Chris, in chat and on two cards, 2026-12-29)
+
+- "Make the app match the website": one address box under two tabs. "I am new" (Create an account, the newsletter box, "Create my
+  account") and "I have an account" (Sign in, "Send me a code", "Sign in with a password instead"). Both send the same code, so
+  the wrong tab still works. The top bar's "Sign in" opens the second; "Sign in to keep them on every device" opens the first.
+- After the code that makes an account: "Your account is ready", with an optional password ("Save password" or "Skip and keep using
+  codes"). New means that this code confirmed the address (`isFirstSignIn`).
+- It replaces the two forms of 0.50.11 and the "First name" box (2026-11-24): a reader with no name is asked on the account
+  screen, "What should we call you?".
+- Same words and screen version (2026-12-29-b) as the website (cgramlich/milspoliving#1164,
+  docs/memory/2026-12-29-sign-in-one-form.md there). How a code or a password is checked did not change.
 - Not tested on a real iPhone.

@@ -14,7 +14,7 @@ function cut(from, to) {
 }
 const block = cut('    /* ---------------- CODE STEP KEPT', '    /* ---------------- END OF CODE STEP KEPT');
 const { parseCodeStep, resendWaitSeconds, CODE_LIFETIME_MS } = new Function(`${block}\nreturn { parseCodeStep, resendWaitSeconds, CODE_LIFETIME_MS };`)();
-const screen = cut('    function SignInScreen() {', '    // Delete my account, the confirm sheet');
+const screen = cut('    function SignInScreen({ opensOnNew }) {', '    // Delete my account, the confirm sheet');
 
 const failures = [];
 let checked = 0;
@@ -35,7 +35,7 @@ for (const broken of [null, '', 'x', 'null', '[]', '{}', kept({ email: '' }), ke
 expect('nothing beyond the known values is handed back', !('code' in parseCodeStep(kept({ code: '123456' }), NOW)));
 expect('the wait is a minute, never more', resendWaitSeconds(NOW, NOW) === 60 && resendWaitSeconds(NOW - 59_001, NOW) === 1 && resendWaitSeconds(NOW - 60_000, NOW) === 0 && resendWaitSeconds(NOW + 999_999, NOW) === 60);
 expect('the tab keeps it, not the browser', block.includes('sessionStorage.setItem(CODE_STEP_KEY') && !/localStorage\.(set|get)Item/.test(block));
-expect('the code is not in what is kept', screen.includes('keepCodeStep({ email, firstName, newsletter, sentAt: now, onScreen: true });'));
+expect('the code is not in what is kept', screen.includes('keepCodeStep({ email, firstName: "", newsletter, sentAt: now, onScreen: true });'));
 expect('any sign-in forgets it', /function applySession\(session\) \{[^\n]*\n[^\n]*signed-out[^\n]*\n\s+forgetCodeStep\(\);/.test(html));
 expect('"Use a different address" forgets it', screen.includes('onClick={() => { forgetCodeStep(); setStep("email");'));
 expect('a paste is cleaned before it is counted', !/id="acct-code"[^>]*maxLength/.test(screen) && screen.includes('.replace(/\\D/g, "").slice(0, CODE_MAX_DIGITS)'));
