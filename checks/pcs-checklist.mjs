@@ -473,11 +473,10 @@ for (const [label, error] of [['a missing table (PGRST205)', { code: 'PGRST205',
 
 // ---- 8. the way to PCS to Hawaii (audit cgramlich/milspo-living-audit#84) ----
 {
-  const { ABROAD_QUESTION_ID } = await fromSite('src/lib/pcs-checklist.ts');
-  check('the website\'s question is the one the rule reads', ABROAD_QUESTION_ID, 'abroad');
   const cases = [['HI', {}], ['HI', { abroad: false }], ['HI', { abroad: true }], ['TX', { abroad: false }], ['', { abroad: false }], ['', {}], ['', { abroad: true }]];
   check('Hawaii base, or no base after "No"; never abroad, never another state', cases.map(([state, answers]) => base.pcsShowsHawaii(state, answers)), [true, true, false, false, true, false, false]);
   const page = readFileSync(path.resolve(site, 'src/components/pcs-checklist.tsx'), 'utf8').replace(/\s+/g, ' ');
+  check('the website\'s question is the one the rule reads', page.match(/ABROAD_QUESTION_ID = '([^']+)'/)?.[1], 'abroad');
   const words = 'Moving to Hawaii? See the steps for pets, your car and lodging in';
   check('the website\'s words', [page.includes(words), html.includes(words)], [true, true]);
 }
