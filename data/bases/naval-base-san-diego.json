@@ -342,29 +342,29 @@
     },
     {
       "id": "special_needs",
-      "title": "Special Needs (EFMP)",
-      "type": "facts",
       "data": {
         "EFMP enrollment": "Naval Branch Health Clinic - EFMP MTF Coordinator (Enrollment), 34800 Bob Wilson Drive, Bldg. 2, ATTN: EFMP Coordinator, 2nd Floor, San Diego, CA 92134",
         "School liaison 1": "School Liaison (Medical Center), 34800 Bob Wilson Drive, San Diego, CA 92134",
-        "School liaison 2": "School Liaison (East County), 2625 Le Hardy St., Building #5344, San Diego, CA 92136",
+        "School liaison 2": "School Liaison (East County), 2625 Le Hardy St., San Diego, CA 92136",
         "EFMP family support": "EFMP Liaison - EFMP Family Support, Naval Base San Diego, Bldg 263 2nd Fl, CA"
       },
+      "type": "facts",
+      "title": "Special Needs (EFMP)",
       "source": {
         "url": "https://installations.militaryonesource.mil/search?installation=naval-base-san-diego/program-service=16",
-        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-23)"
+        "label": "Military OneSource installation directory, contacts: EFMP - Family Support (read 2026-12-30)"
       },
+      "verified": "2026-12-30",
       "more_sources": [
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-base-san-diego/program-service=15",
-          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-23)"
+          "label": "Military OneSource installation directory, contacts: EFMP - Enrollment (read 2026-12-30)"
         },
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-base-san-diego/program-service=12",
-          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-23)"
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-30)"
         }
-      ],
-      "verified": "2026-12-23"
+      ]
     },
     {
       "id": "pets",
@@ -413,10 +413,6 @@
     },
     {
       "id": "faq",
-      "title": "FAQ",
-      "type": "faq",
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
           "a": "It's the Pacific Fleet's main surface-ship homeport on San Diego Bay. With North Island and the sub base, it anchors the West Coast fleet.",
@@ -427,14 +423,18 @@
           "q": "Is housing hard to get?"
         },
         {
-          "a": "Chula Vista and National City (South Bay) are closest and most affordable; Santee and El Cajon (East County) offer more space; coastal and central San Diego cost more.",
+          "a": "Chula Vista and National City are in the South Bay; La Mesa, El Cajon and Santee are inland in East County; coastal and central San Diego cost more. Compare each town's drive time, typical rent and home value before you choose.",
           "q": "Where do families live?"
         },
         {
           "a": "Naval Base San Diego is MHA CA038 (San Diego). Use the calculator above for your grade.",
           "q": "What is the BAH area?"
         }
-      ]
+      ],
+      "type": "faq",
+      "title": "FAQ",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office"
     },
     {
       "id": "nearby",
