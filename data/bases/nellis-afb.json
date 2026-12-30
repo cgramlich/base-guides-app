@@ -60,8 +60,6 @@
     },
     {
       "id": "vegas_decision",
-      "title": "Zoned School and Tax Cap: The Nellis Decision",
-      "type": "killer",
       "data": {
         "intro": [
           "Nevada law makes each school district match its county, so every address in the valley is in the Clark County School District. Ratings vary widely by school: in 2025-26, 14.2% of Nevada's schools earned five stars and 18.8% one star (Fox5). Check the zoned school for the exact address.",
@@ -71,7 +69,7 @@
         "recommendations": [
           {
             "who": "Closest to base",
-            "advice": "North Las Vegas is about 9 minutes from the Main Gate at the end of Craig Road and Sunrise Manor about 13 (estimates, no traffic). Henderson is about 30."
+            "advice": "North Las Vegas is closest to the Main Gate at the end of Craig Road, then Sunrise Manor. Henderson is a longer drive."
           },
           {
             "who": "Schools",
@@ -91,6 +89,8 @@
           }
         ]
       },
+      "type": "killer",
+      "title": "Zoned School and Tax Cap: The Nellis Decision",
       "source": {
         "url": "https://www.clarkcountynv.gov/government/assessor/general_information/tax-abatement",
         "label": "Clark County Assessor, tax abatement (read 2026-12-11)"
@@ -415,17 +415,13 @@
     },
     {
       "id": "faq",
-      "title": "FAQ",
-      "type": "faq",
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
           "a": "It's the Air Force's advanced combat-training hub, home of the Warfare Center, the Weapons School, and Red Flag exercises over the Nevada Test and Training Range.",
           "q": "What's the mission at Nellis?"
         },
         {
-          "a": "On base in Hunt housing, or off base across the valley. North Las Vegas is about 9 minutes from the Main Gate and Henderson about 30 (estimates, no traffic). The whole valley is the Clark County School District, so check the zoned school for the exact address.",
+          "a": "On base in Hunt housing, or off base across the valley. The whole valley is the Clark County School District, so check the zoned school for the exact address.",
           "q": "Where do families live?"
         },
         {
@@ -436,7 +432,11 @@
           "a": "Nellis is MHA NV212 (Nellis AFB/Las Vegas). Use the calculator above for your grade.",
           "q": "What is the BAH area?"
         }
-      ]
+      ],
+      "type": "faq",
+      "title": "FAQ",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office"
     },
     {
       "id": "nearby",
