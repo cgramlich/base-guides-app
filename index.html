@@ -501,7 +501,8 @@
        The tick row is .task (its whole row is the target, TAP TARGETS); the yes or no answers are .chip.pick
        buttons (44px by the floor, 8px apart by .chips). Links in a step's source line are inline (not covered). */
     .pcs-steps{ list-style:none; margin:0; padding:0 0 12px; }
-    .pcs-step{ padding:0 0 12px; border-bottom:1px solid var(--n-line); }
+    /* The scroll margin keeps a step reached by a link clear of the sticky top bar (about 52px). */
+    .pcs-step{ padding:0 0 12px; border-bottom:1px solid var(--n-line); scroll-margin-top:calc(64px + env(safe-area-inset-top)); }
     .pcs-step:last-child{ border-bottom:0; }
     .pcs-outside{ color:var(--n-faint); }
     .pcs-detail{ margin:0 0 0 27px; padding:0 0 0 10px; border-left:2px solid var(--n-line); list-style:none; font-size:14px; line-height:1.5; }
