@@ -55,7 +55,7 @@ const EXPORTS = [
   'readPcsChecklist', 'pcsStepApplies', 'pcsChecklistCount', 'pcsAnswersThatPickSteps', 'pcsAnswersForQuestions',
   'pcsReadStoredTicks', 'pcsReadStoredAnswers', 'pcsMergeTicks', 'pcsMergeAnswers', 'pcsSameTicks', 'pcsSameAnswers',
   'pcsAddDays', 'pcsDaysBetween', 'pcsLongDate', 'pcsGroupDates', 'pcsAnswersLine', 'pcsDetailLine', 'pcsDetailSources',
-  'pcsCatchUp', 'pcsNextStep', 'loadPcsChecklist', 'pcsListSnapshotGet', 'pcsProgressSnapshotGet', 'subscribePcsProgress',
+  'pcsCatchUp', 'pcsShowsHawaii', 'pcsNextStep', 'loadPcsChecklist', 'pcsListSnapshotGet', 'pcsProgressSnapshotGet', 'subscribePcsProgress',
   'setPcsStepTicked', 'savePcsAnswers', 'PCS_LIST_KEY', 'PCS_PROGRESS_KEY', 'PCS_CHECKLIST_PAGE_FALLBACK',
 ];
 
@@ -468,6 +468,18 @@ for (const [label, error] of [['a missing table (PGRST205)', { code: 'PGRST205',
   check('on the report day it still helps', late('2026-12-30', '2026-12-30')[0], ['orders', 'weeks-8-12', 'weeks-4-6']);
   check('after the report day it is silent', late('2026-12-29', '2026-12-30'), [[], 0]);
   check('no report date, nothing', late(null, '2026-12-30'), [[], 0]);
+}
+
+
+// ---- 8. the way to PCS to Hawaii (audit cgramlich/milspo-living-audit#84) ----
+{
+  const { ABROAD_QUESTION_ID } = await fromSite('src/lib/pcs-checklist.ts');
+  check('the website\'s question is the one the rule reads', ABROAD_QUESTION_ID, 'abroad');
+  const cases = [['HI', {}], ['HI', { abroad: false }], ['HI', { abroad: true }], ['TX', { abroad: false }], ['', { abroad: false }], ['', {}], ['', { abroad: true }]];
+  check('Hawaii base, or no base after "No"; never abroad, never another state', cases.map(([state, answers]) => base.pcsShowsHawaii(state, answers)), [true, true, false, false, true, false, false]);
+  const page = readFileSync(path.resolve(site, 'src/components/pcs-checklist.tsx'), 'utf8').replace(/\s+/g, ' ');
+  const words = 'Moving to Hawaii? See the steps for pets, your car and lodging in';
+  check('the website\'s words', [page.includes(words), html.includes(words)], [true, true]);
 }
 
 console.log(failures.length ? `\n${failures.length} FAILED` : '\nall passed');

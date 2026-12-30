@@ -524,6 +524,7 @@
     .pcs-count p{ margin:2px 0; }
     .pcs-leaving ul{ margin:6px 0 0; padding:0 0 0 18px; }
     .pcs-leaving a{ display:inline-flex; align-items:center; min-height:44px; }
+    .pcs-to-hawaii{ display:inline-flex; align-items:center; min-height:44px; }
     .pcs-group{ margin-bottom:10px; }
     /* min-height here too: a link can wear this class (the allowance part's link to the DoD calculator),
        and the TAP TARGETS floor names buttons, not links. */
@@ -5462,6 +5463,15 @@
       return { groupIds, items };
     }
 
+    /* PCS to Hawaii (audit cgramlich/milspo-living-audit#84). The words and the page are the website's (its checklist results,
+       src/components/pcs-checklist.tsx); change both together.
+       RULE: shown when "Moving to" is a base in Hawaii. With no base chosen it follows the website: after "No" to a move
+       abroad. Never after "Yes, abroad", and never for a base in another state. Nothing new is asked or stored. */
+    function pcsShowsHawaii(movingToState, answersInUse) {
+      if (answersInUse.abroad === true) return false;
+      return movingToState ? movingToState === "HI" : answersInUse.abroad === false;
+    }
+
     // ---- end of the PCS CHECKLIST rules ----
 
     // ---- PCS CHECKLIST: store 1, the checklist itself (the route's answer, and its copy on the phone) ----
@@ -7316,7 +7326,7 @@
         </nav>
       );
     }
-    function PcsChecklistBody({ listState, reportDate }) {
+    function PcsChecklistBody({ listState, reportDate, movingToState }) {
       const progress = usePcsProgress();
       // false, "first" (the questions before any answer) or "edit" (opened by "Change answers"): the heading follows it.
       const [asking, setAsking] = useState(false);
@@ -7367,6 +7377,9 @@
               {line}
               {showHidden && hiddenCount > 0 ? <span className="pcs-answers-more"> The {hiddenCount} other {hiddenCount === 1 ? "step is" : "steps are"} shown too, marked "Not in your answers".</span> : null}
             </p>
+            {pcsShowsHawaii(movingToState, answersInUse) ? (
+              <p className="small" data-pcs-to-hawaii>Moving to Hawaii? See the steps for pets, your car and lodging in <a className="pcs-to-hawaii" href={WEBSITE_URL + "/pcs-to-hawaii"} target="_blank" rel="noopener noreferrer">PCS to Hawaii</a>.</p>
+            ) : null}
             {!isAsking ? (
               <div className="pcs-actions">
                 <button type="button" className="btn-quiet" onClick={() => setAsking("edit")}>{showsEveryStep ? "Answer " + checklist.questions.length + " questions to see only your steps" : "Change answers"}</button>
@@ -8802,7 +8815,7 @@
               </div>
             </div>
           )}
-          <PcsChecklistBody listState={listState} reportDate={reportDate.date} />
+          <PcsChecklistBody listState={listState} reportDate={reportDate.date} movingToState={baseObj ? baseObj.state : ""} />
         </div>
       );
     }
