@@ -566,6 +566,14 @@ Check: `node checks/sign-in-code-step.mjs`.
   box (WebKit bug 214493, open on 2026-12-29). The password box keeps it.
 - Not tested on a real iPhone.
 
+## The sign-in button waits for the spam check (0.50.13, Chris, card "Form fix", 2026-12-29: "A")
+
+- A button pressed before Cloudflare's check is done says "One moment. We are finishing a check against spam, then this
+  sends by itself.", and sends once the check is done. It used to answer "The form was not sent".
+- After 10 seconds, or when the check could not load, the request goes as before and that sentence shows.
+- Checking the emailed code never waits. "Send a new code" does. A form that leaves the screen while it waits sends nothing.
+- The website's rule and words: cgramlich/milspoliving#1191, docs/memory/2026-12-30-bot-check-waits.md there.
+
 ## One short sign-in form under two tabs (0.50.12, Chris, in chat and on two cards, 2026-12-29)
 
 - "Make the app match the website": one address box under two tabs. "I am new" (Create an account, the newsletter box, "Create my

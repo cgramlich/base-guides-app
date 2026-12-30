@@ -1058,7 +1058,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.12";
+    const APP_VERSION = "0.50.13";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3818,8 +3818,12 @@
          Cloudflare's dashboard, not the app's.
        - A token is good for ONE check (Cloudflare), so a request that carried one asks the widget for
          a fresh one (spent), and a second try after an error is not refused for a used token.
-       - Nothing is decided here: a request without a token (the widget had not finished) still goes,
-         and Supabase answers captcha_failed, read as one plain sentence (BOT_GUARD_TEXT.checkFailed).
+       - THE WAIT (Chris, card "Form fix", 2026-12-29: "A", the website first and then the app): a button
+         pressed before the widget has finished waits for it, says so, and then sends by itself (ready).
+         Until 0.50.13 the request went without a token and the reader was told to send it again.
+       - Nothing is decided here: after 10 seconds, or when Cloudflare's script did not load, the request
+         goes without a token, and Supabase answers captcha_failed, read as one plain sentence
+         (BOT_GUARD_TEXT.checkFailed).
        - The widget's height is kept from the first paint (.bot-check-box), so the button under it does
          not jump while the reader types.
        WARNING (a store build, the Capacitor wrapper): the page's hostname there is not
@@ -3842,9 +3846,10 @@
     const SUPABASE_CAPTCHA_FAILED = "captcha_failed";
     // What a reader reads when the check stops a request. A COPY of the website's BOT_GUARD_TEXT
     // (src/lib/bot-guard-rules.ts, 2026-11-29), so the two sign-in screens say the same thing; change
-    // both together. Only the two the app can show are copied.
+    // both together. Only the three the app can show are copied.
     const BOT_GUARD_TEXT = {
       checkFailed: "The form was not sent. Wait until the check above the button is done, then send it again.",
+      waiting: "One moment. We are finishing a check against spam, then this sends by itself.",
       checkDidNotLoad: "The check against spam did not load. Reload the page, then try again.",
     };
 
@@ -3870,17 +3875,32 @@
       return turnstileLoading;
     }
 
-    /** One per form: the token its widget holds now, and the way to ask it for a fresh one. */
+    // How long a pressed button waits for the widget (THE WAIT, above). The website's CHECK_WAIT_MS.
+    const BOT_CHECK_WAIT_MS = 10000;
+    const BOT_CHECK_LOOK_EVERY_MS = 100;
+
+    /** One per form: the token its widget holds now, the wait for it, and the way to ask it for a fresh one. */
     function useBotCheck() {
       const control = useRef(null);
       if (control.current === null) {
-        const widget = { api: null, id: null };
+        // expected: a token can still come (the box is on the screen and Cloudflare's script did not fail).
+        // gone: the form left the screen, so a press that was waiting is dropped, not sent.
+        const widget = { api: null, id: null, expected: false, gone: false };
         control.current = {
           widget,
           /** The token now, or "" (switch off, the widget not drawn or not finished, or just spent). */
           token() {
             if (!widget.api || widget.id === null) return "";
             try { return widget.api.getResponse(widget.id) || ""; } catch (e) { return ""; }
+          },
+          /** The token, waited for up to 10 seconds, or null when the form left the screen meanwhile. onWait runs once, only when there is something to wait for. */
+          async ready(onWait) {
+            const until = Date.now() + BOT_CHECK_WAIT_MS;
+            if (widget.expected && this.token() === "") onWait();
+            while (widget.expected && this.token() === "" && Date.now() < until) {
+              await new Promise((resolve) => setTimeout(resolve, BOT_CHECK_LOOK_EVERY_MS));
+            }
+            return widget.gone ? null : this.token();
           },
           /** After a request that carried the token. */
           spent() {
@@ -3901,6 +3921,8 @@
         const form = box ? box.closest("form") : null;
         if (!BOT_CHECK_ON || !box || !form) return undefined;
         const widget = control.widget;
+        widget.expected = true;
+        widget.gone = false;
         let gone = false;
         let started = false;
         const start = () => {
@@ -3933,6 +3955,7 @@
             .catch(() => {
               if (gone) return;
               console.warn(BOT_LOG + " the Turnstile script did not load.");
+              widget.expected = false;
               setNotLoaded(true);
             });
         };
@@ -3941,6 +3964,8 @@
         if (form.contains(document.activeElement)) start();
         return () => {
           gone = true;
+          widget.gone = true;
+          widget.expected = false;
           form.removeEventListener("focusin", start);
           form.removeEventListener("pointerdown", start);
           if (widget.api && widget.id !== null) { try { widget.api.remove(widget.id); } catch (e) { /* already gone */ } }
@@ -8932,7 +8957,9 @@
         e.preventDefault();
         if (busy) return;
         setBusy(true); setMessage("");
-        const captchaToken = emailStepCheck.token();
+        const captchaToken = await emailStepCheck.ready(() => setMessage(BOT_GUARD_TEXT.waiting));
+        if (captchaToken === null) return;
+        setMessage("");
         const result = await signInWithPasswordFor(email, password, captchaToken);
         if (captchaToken) emailStepCheck.spent();
         setBusy(false);
@@ -8958,7 +8985,9 @@
         e.preventDefault();
         if (busy) return;
         setBusy(true); setMessage("");
-        const captchaToken = emailStepCheck.token();
+        const captchaToken = await emailStepCheck.ready(() => setMessage(BOT_GUARD_TEXT.waiting));
+        if (captchaToken === null) return;
+        setMessage("");
         const result = await sendSignInCode(email, "", captchaToken);
         if (captchaToken) emailStepCheck.spent();
         setBusy(false);
@@ -8986,7 +9015,9 @@
       const askAgain = async () => {
         if (busy) return;
         setBusy(true); setMessage("");
-        const captchaToken = codeStepCheck.token();
+        const captchaToken = await codeStepCheck.ready(() => setMessage(BOT_GUARD_TEXT.waiting));
+        if (captchaToken === null) return;
+        setMessage("");
         const result = await sendSignInCode(email, "", captchaToken);
         if (captchaToken) codeStepCheck.spent();
         setBusy(false);
