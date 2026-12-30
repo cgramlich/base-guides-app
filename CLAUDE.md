@@ -566,6 +566,7 @@ no `sections` list.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
 - After a change to BASE SEARCH, STATE SEARCH, TIERS or BASE NAMES: `node --experimental-strip-types checks/search-states.mjs <website>`
   must end "checks passed." (the website's path last; without it the website's own code is not compared).
+- After adding a dropdown: `node checks/dropdown-names.mjs` must end "all passed" (each one has a name of its own, audit #159).
 - After a change to the BAH card or SrcLine: `node checks/bah-source.mjs` must end "all passed".
 - After a change to HOME AFFORDABILITY SCREEN: `node checks/home-afford.mjs` must end "all passed"; with the website's
   checkout as the last argument (and `--experimental-strip-types`) it also runs the website's own math, PMI tiers, fee
