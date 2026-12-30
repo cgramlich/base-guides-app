@@ -501,7 +501,8 @@
        The tick row is .task (its whole row is the target, TAP TARGETS); the yes or no answers are .chip.pick
        buttons (44px by the floor, 8px apart by .chips). Links in a step's source line are inline (not covered). */
     .pcs-steps{ list-style:none; margin:0; padding:0 0 12px; }
-    .pcs-step{ padding:0 0 12px; border-bottom:1px solid var(--n-line); }
+    /* The scroll margin keeps a step reached by a link clear of the sticky top bar (about 52px). */
+    .pcs-step{ padding:0 0 12px; border-bottom:1px solid var(--n-line); scroll-margin-top:calc(64px + env(safe-area-inset-top)); }
     .pcs-step:last-child{ border-bottom:0; }
     .pcs-outside{ color:var(--n-faint); }
     .pcs-detail{ margin:0 0 0 27px; padding:0 0 0 10px; border-left:2px solid var(--n-line); list-style:none; font-size:14px; line-height:1.5; }
@@ -524,6 +525,7 @@
     .pcs-count p{ margin:2px 0; }
     .pcs-leaving ul{ margin:6px 0 0; padding:0 0 0 18px; }
     .pcs-leaving a{ display:inline-flex; align-items:center; min-height:44px; }
+    .pcs-to-hawaii{ display:inline-flex; align-items:center; min-height:44px; }
     .pcs-group{ margin-bottom:10px; }
     /* min-height here too: a link can wear this class (the allowance part's link to the DoD calculator),
        and the TAP TARGETS floor names buttons, not links. */
@@ -1058,7 +1060,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.14";
+    const APP_VERSION = "0.50.15";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -5444,6 +5446,35 @@
       const sources = detail.flatMap((part) => (part.kind === "quote" && part.source ? [part.source] : []));
       return sources.filter((source, index) => sources.findIndex((other) => other.url === source.url) === index);
     }
+    /* Steps whose suggested date has passed (audit cgramlich/milspo-living-audit#108): a family with 19 days left saw "By October
+       20, 2026." and no word on what to do about it.
+       RULE: only until the report day, and only a group with a "by" date before today that still has steps not ticked. The
+       dates, the steps and what is stored stay as they are; this only says where to begin. After the report day the old
+       groups are history, as on Home (MOVE_STEPS_GRACE_DAYS), so nothing is said.
+       Answers { groupIds, items }: the late groups, and their open steps in the order of the list. */
+    function pcsCatchUp(groups, shownItems, ticked, dates, reportDate, today) {
+      const none = { groupIds: new Set(), items: [] };
+      if (!reportDate || today > reportDate) return none;
+      const items = [];
+      const groupIds = new Set();
+      groups.forEach((group) => {
+        const when = dates.get(group.id);
+        if (!when || !when.date || when.reads !== "by" || when.date >= today) return;
+        const open = shownItems.filter((item) => item.group === group.id && !ticked.has(item.id));
+        if (open.length) { groupIds.add(group.id); items.push(...open); }
+      });
+      return { groupIds, items };
+    }
+
+    /* PCS to Hawaii (audit cgramlich/milspo-living-audit#84). The words and the page are the website's (its checklist results,
+       src/components/pcs-checklist.tsx); change both together.
+       RULE: shown when "Moving to" is a base in Hawaii. With no base chosen it follows the website: after "No" to a move
+       abroad. Never after "Yes, abroad", and never for a base in another state. Nothing new is asked or stored. */
+    function pcsShowsHawaii(movingToState, answersInUse) {
+      if (answersInUse.abroad === true) return false;
+      return movingToState ? movingToState === "HI" : answersInUse.abroad === false;
+    }
+
     // ---- end of the PCS CHECKLIST rules ----
 
     // ---- PCS CHECKLIST: store 1, the checklist itself (the route's answer, and its copy on the phone) ----
@@ -7284,7 +7315,21 @@
         </section>
       );
     }
-    function PcsChecklistBody({ listState, reportDate }) {
+    const PCS_CATCH_UP_SHOWN = 3; // the plan on milspoliving.com starts a late family with three steps too
+    function PcsCatchUp({ items }) {
+      return (
+        <nav className="card pcs-leaving" aria-labelledby="pcs-catch-up-h" data-pcs-catch-up={items.length}>
+          <h3 id="pcs-catch-up-h" className="pcs-h">Catch up: steps from earlier weeks</h3>
+          <p className="small">{items.length === 1 ? "1 step is" : items.length + " steps are"} past the date we suggest. Start here:</p>
+          <ul>
+            {items.slice(0, PCS_CATCH_UP_SHOWN).map((item) => (
+              <li key={item.id}><a href={"#pcs-step-" + item.id} onClick={(e) => { e.preventDefault(); scrollToPcsStep(item.id); }}>{item.text}</a></li>
+            ))}
+          </ul>
+        </nav>
+      );
+    }
+    function PcsChecklistBody({ listState, reportDate, movingToState }) {
       const progress = usePcsProgress();
       // false, "first" (the questions before any answer) or "edit" (opened by "Change answers"): the heading follows it.
       const [asking, setAsking] = useState(false);
@@ -7315,6 +7360,7 @@
       const showsEveryStep = !isAsking && !!saved && saved.mode === "all";
       const line = pcsAnswersLine(checklist.questions, answersInUse, isAsking, showsEveryStep, matchingIds.size, items.length);
       const dates = pcsGroupDates(checklist.marks, reportDate);
+      const catchUp = pcsCatchUp(checklist.groups, shownItems, ticked, dates, reportDate, pcsIsoDay(new Date()));
       const answer = (questionId, value) => {
         const next = { ...draft };
         if (next[questionId] === value) delete next[questionId]; else next[questionId] = value;
@@ -7334,6 +7380,9 @@
               {line}
               {showHidden && hiddenCount > 0 ? <span className="pcs-answers-more"> The {hiddenCount} other {hiddenCount === 1 ? "step is" : "steps are"} shown too, marked "Not in your answers".</span> : null}
             </p>
+            {pcsShowsHawaii(movingToState, answersInUse) ? (
+              <p className="small" data-pcs-to-hawaii>Moving to Hawaii? See the steps for pets, your car and lodging in <a className="pcs-to-hawaii" href={WEBSITE_URL + "/pcs-to-hawaii"} target="_blank" rel="noopener noreferrer">PCS to Hawaii</a>.</p>
+            ) : null}
             {!isAsking ? (
               <div className="pcs-actions">
                 <button type="button" className="btn-quiet" onClick={() => setAsking("edit")}>{showsEveryStep ? "Answer " + checklist.questions.length + " questions to see only your steps" : "Change answers"}</button>
@@ -7353,6 +7402,7 @@
             {progress.saveFailed ? <p className="acct-msg" role="alert" data-pcs-kept="not-saved">{PCS_KEPT_TEXT.saveFailed}</p> : null}
           </div>
           <PrivacyLine />
+          {catchUp.items.length ? <PcsCatchUp items={catchUp.items} /> : null}
           {leavingItems.length ? (
             <nav className="card pcs-leaving" aria-labelledby="pcs-leaving-h" data-pcs-leaving>
               <h3 id="pcs-leaving-h" className="pcs-h">{checklist.leaving.title}</h3>
@@ -7378,6 +7428,7 @@
                 </div>
                 <p className="pcs-when" data-pcs-when>
                   {when && when.date ? (when.reads === "by" ? "By " : "From ") + pcsLongDate(when.date) + ". " : ""}{checklist.suggestedTimingNote}
+                  {catchUp.groupIds.has(group.id) ? <strong data-pcs-late> This date has passed. Do these first.</strong> : null}
                 </p>
                 <ul className="acc-body pcs-steps">
                   {groupItems.map((item) => (
@@ -8767,7 +8818,7 @@
               </div>
             </div>
           )}
-          <PcsChecklistBody listState={listState} reportDate={reportDate.date} />
+          <PcsChecklistBody listState={listState} reportDate={reportDate.date} movingToState={baseObj ? baseObj.state : ""} />
         </div>
       );
     }

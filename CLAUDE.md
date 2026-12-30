@@ -404,6 +404,10 @@ Chief's cards "Next gaps" (2026-12-05: the app reads the website's sourced check
   cleared. From then on the account wins. Missing table or column: kept on the phone, "Not available yet".
 - The rules are a COPY of the website's (`pcs-checklist-merge.ts`, `-answers.ts`, `pcs-countdown.ts`); change both,
   then run `checks/pcs-checklist.mjs` (below), which runs the copy against the website's own code.
+- LATE STEPS (audit #108, app 0.50.15; `pcsCatchUp`): until the report day, a group whose "by" date has passed and that has open steps says
+  "This date has passed. Do these first.", and "Catch up: steps from earlier weeks" links the first three. No date, step or stored value changes.
+- HAWAII (audit #84, app 0.50.15; `pcsShowsHawaii`): with "Moving to" a base in Hawaii (or no base and "No" to a move abroad) one line links the
+  website's `/pcs-to-hawaii`, in the website's words. Never after "Yes, abroad" or for another state.
 - STILL UNSOURCED: the calendar file ("Add to calendar") is the app's own `PCS_MILESTONES` (PCS TIMELINE), kept as it
   was by the brief of 2026-12-06; the website's checklist does not feed it.
 - WARNING, GOING LIVE: this release must not reach readers before the website's `/pcs-checklist/data` route and its

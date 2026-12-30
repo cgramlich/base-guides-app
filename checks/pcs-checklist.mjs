@@ -55,7 +55,7 @@ const EXPORTS = [
   'readPcsChecklist', 'pcsStepApplies', 'pcsChecklistCount', 'pcsAnswersThatPickSteps', 'pcsAnswersForQuestions',
   'pcsReadStoredTicks', 'pcsReadStoredAnswers', 'pcsMergeTicks', 'pcsMergeAnswers', 'pcsSameTicks', 'pcsSameAnswers',
   'pcsAddDays', 'pcsDaysBetween', 'pcsLongDate', 'pcsGroupDates', 'pcsAnswersLine', 'pcsDetailLine', 'pcsDetailSources',
-  'pcsNextStep', 'loadPcsChecklist', 'pcsListSnapshotGet', 'pcsProgressSnapshotGet', 'subscribePcsProgress',
+  'pcsCatchUp', 'pcsShowsHawaii', 'pcsNextStep', 'loadPcsChecklist', 'pcsListSnapshotGet', 'pcsProgressSnapshotGet', 'subscribePcsProgress',
   'setPcsStepTicked', 'savePcsAnswers', 'PCS_LIST_KEY', 'PCS_PROGRESS_KEY', 'PCS_CHECKLIST_PAGE_FALLBACK',
 ];
 
@@ -449,6 +449,36 @@ for (const [label, error] of [['a missing table (PGRST205)', { code: 'PGRST205',
   t.app.subscribePcsProgress(() => {});
   t.app.setPcsStepTicked(S1, true);
   check('accounts off: the phone, as signed out', [progress(t).kept, deviceOf(t).ticked], ['device', [S1]]);
+}
+
+
+// ---- 7. steps whose suggested date has passed (audit cgramlich/milspo-living-audit#108) ----
+{
+  const { groups, items, marks } = base.readPcsChecklist(ANSWER).checklist;
+  const late = (reportDate, today, tickedIds = []) => {
+    const found = base.pcsCatchUp(groups, items, new Set(tickedIds), base.pcsGroupDates(marks, reportDate), reportDate, today);
+    return [[...found.groupIds], found.items.length];
+  };
+  const inGroup = (...ids) => items.filter((item) => ids.includes(item.group));
+  check('19 days out: the three groups whose date has passed', late('2027-01-18', '2026-12-30'), [['orders', 'weeks-8-12', 'weeks-4-6'], inGroup('orders', 'weeks-8-12', 'weeks-4-6').length]);
+  check('120 days out: nothing is late', late('2027-04-29', '2026-12-30'), [[], 0]);
+  check('on the suggested day itself nothing is late yet', late('2027-03-30', '2026-12-30'), [[], 0]);
+  check('the day after, the first group is', late('2027-03-29', '2026-12-30'), [['orders'], inGroup('orders').length]);
+  check('a group with every step ticked is not late', late('2027-03-29', '2026-12-30', inGroup('orders').map((item) => item.id)), [[], 0]);
+  check('on the report day it still helps', late('2026-12-30', '2026-12-30')[0], ['orders', 'weeks-8-12', 'weeks-4-6']);
+  check('after the report day it is silent', late('2026-12-29', '2026-12-30'), [[], 0]);
+  check('no report date, nothing', late(null, '2026-12-30'), [[], 0]);
+}
+
+
+// ---- 8. the way to PCS to Hawaii (audit cgramlich/milspo-living-audit#84) ----
+{
+  const cases = [['HI', {}], ['HI', { abroad: false }], ['HI', { abroad: true }], ['TX', { abroad: false }], ['', { abroad: false }], ['', {}], ['', { abroad: true }]];
+  check('Hawaii base, or no base after "No"; never abroad, never another state', cases.map(([state, answers]) => base.pcsShowsHawaii(state, answers)), [true, true, false, false, true, false, false]);
+  const page = readFileSync(path.resolve(site, 'src/components/pcs-checklist.tsx'), 'utf8').replace(/\s+/g, ' ');
+  check('the website\'s question is the one the rule reads', page.match(/ABROAD_QUESTION_ID = '([^']+)'/)?.[1], 'abroad');
+  const words = 'Moving to Hawaii? See the steps for pets, your car and lodging in';
+  check('the website\'s words', [page.includes(words), html.includes(words)], [true, true]);
 }
 
 console.log(failures.length ? `\n${failures.length} FAILED` : '\nall passed');
