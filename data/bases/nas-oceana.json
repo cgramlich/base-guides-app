@@ -50,8 +50,6 @@
     },
     {
       "id": "oceana_decision",
-      "title": "How Close to the Jets?",
-      "type": "killer",
       "data": {
         "intro": [
           "The disclosure must name the specific zone, as shown on the official zoning map (Code of Virginia, section 55.1-704). In Virginia Beach, new homes built in noise zones of 65 Ldn (a day-night average noise level) or higher must include noise reduction.",
@@ -61,7 +59,7 @@
         "recommendations": [
           {
             "who": "Closest to the gate",
-            "advice": "Green Run and Salem are about 14 to 16 minutes from the main gate area on Tomcat Boulevard (estimates, no traffic). Ask for the noise and accident potential zone disclosure for any address."
+            "advice": "Green Run and Salem are the closer neighborhoods. Ask for the noise and accident potential zone disclosure for any address."
           },
           {
             "who": "Beach life",
@@ -69,7 +67,7 @@
           },
           {
             "who": "Family suburbs",
-            "advice": "Kempsville and Great Neck are about 19 to 20 minutes from the main gate area, and Chesapeake's Greenbrier and Great Bridge about 27 to 30 (estimates, no traffic). Check the zoned school for any address."
+            "advice": "Kempsville and Great Neck are a little farther out, and Chesapeake's Greenbrier and Great Bridge farther still. Check the zoned school for any address."
           },
           {
             "who": "On-base option",
@@ -77,6 +75,8 @@
           }
         ]
       },
+      "type": "killer",
+      "title": "How Close to the Jets?",
       "source": {
         "url": "https://planning.virginiabeach.gov/zoning/air-installation-compatible-use-zone-aicuz",
         "label": "City of Virginia Beach, AICUZ (read 2026-12-15)"
@@ -372,17 +372,13 @@
     },
     {
       "id": "faq",
-      "title": "FAQ",
-      "type": "faq",
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
           "a": "Military OneSource says Oceana is home to 19 fighter and attack squadrons. Virginia Beach City Council has backed bringing newer jets such as the F-35 (WTKR).",
           "q": "What flies out of Oceana?"
         },
         {
-          "a": "Across Virginia Beach and in Chesapeake, plus Liberty's base housing. Check the noise and accident potential zone for any address first. Green Run and Salem are about 14 to 16 minutes from the main gate area, and Chesapeake's Greenbrier and Great Bridge about 27 to 30 (estimates, no traffic).",
+          "a": "Across Virginia Beach and in Chesapeake, plus Liberty's base housing. Check the noise and accident potential zone for any address first.",
           "q": "Where do families live?"
         },
         {
@@ -397,7 +393,11 @@
           "a": "Oceana falls in MHA VA298 (Norfolk/Portsmouth, which covers Virginia Beach). Use the calculator above for your grade.",
           "q": "What is the BAH area?"
         }
-      ]
+      ],
+      "type": "faq",
+      "title": "FAQ",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office"
     },
     {
       "id": "nearby",
