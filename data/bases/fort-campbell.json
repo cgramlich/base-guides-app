@@ -468,20 +468,26 @@
     },
     {
       "id": "first_week_contacts",
-      "title": "First-Week Numbers",
-      "type": "facts",
       "data": {
-        "Housing office": "Campbell Crossing LLC (On Post Housing) LendLease Community: 931-431-9003",
+        "Housing office": "Campbell Crossing LLC (on-post housing): 931-431-9003",
         "School liaison": "School Liaison: 270-798-9219",
         "Clinic or hospital": "Blanchfield Army Community Hospital Fort Campbell: 270-798-8400",
         "Family support center": "Army Community Service (Family Services Program): 270-798-9322",
         "ID card office (DEERS / RAPIDS)": "ID Card Section/DEERS: 270-956-1597"
       },
+      "type": "facts",
+      "title": "First-Week Numbers",
       "source": {
         "url": "https://installations.militaryonesource.mil/search?installation=fort-campbell/program-service=ALL",
-        "label": "Military OneSource installation directory, contacts (numbers as listed on the day read) (read 2026-12-19)"
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day read) (read 2026-12-31)"
       },
-      "verified": "2026-12-19"
+      "verified": "2026-12-31",
+      "more_sources": [
+        {
+          "url": "https://home.army.mil/campbell/housing-services",
+          "label": "U.S. Army Fort Campbell: Housing Services Office (read 2026-12-31)"
+        }
+      ]
     },
     {
       "id": "faq",
