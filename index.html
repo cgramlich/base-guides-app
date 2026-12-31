@@ -1060,7 +1060,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.15";
+    const APP_VERSION = "0.50.16";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -7810,11 +7810,23 @@
       rate: { max: 25, unit: "percent" },
       mortgageInsurance: { max: 5, unit: "percent" },
     };
+    // RULE (audit cgramlich/milspo-living-audit#161, 2026-12-31): the whole entry must be a number before anything is taken off it.
+    // A comma counts only between groups of three digits. "25,00" (a decimal comma) was read as 2,500; now the field asks.
+    // COPY of the website's plainNumber (src/lib/typed-number.ts); change that file first.
+    const AFFORD_NUMBER = /^-?(\d+|[1-9]\d{0,2}(,\d{3})+)?(\.\d*)?$/;
+    /** "$1,250.50" -> "1250.50"; "" for an empty field; null when it cannot be read. */
+    function affordPlainNumber(text, unit) {
+      const bare = String(text).trim().replace(/^\$\s*/, "").replace(/\s*%$/, "");
+      if (bare === "") return "";
+      if (!AFFORD_NUMBER.test(bare) || !/\d/.test(bare)) return null;
+      if (unit !== "percent" && /\.\d{3,}$/.test(bare)) return null;
+      return bare.replaceAll(",", "");
+    }
     /** A typed figure, read: "$1,500" -> 1500; empty -> 0 with no problem; a problem -> value 0 (left out). */
     function affordReadField(text, limit) {
-      const clean = String(text).replace(/[$,%\s]/g, "");
+      const clean = affordPlainNumber(text, limit.unit);
       if (clean === "") return { value: 0, problem: null };
-      const value = Number(clean);
+      const value = clean === null ? NaN : Number(clean);
       if (!Number.isFinite(value)) return { value: 0, problem: "not-a-number" };
       if (value < 0) return { value: 0, problem: "negative" };
       if (value > limit.max) return { value: 0, problem: "too-high" };
