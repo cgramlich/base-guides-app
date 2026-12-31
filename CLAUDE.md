@@ -697,6 +697,8 @@ fallback link). Roads not taken: a framed web page; a full copy of the tables in
   every warning, a field's message, the result, the estimate line, the privacy line and the website link
   (`checks/home-afford.mjs`, section 6). The app has no household field (no VA residual income step), so the website's
   household rule has nothing to apply to. A base abroad already showed no top price (0.48.0).
+- **Typed amounts (audit #161, app 0.50.16):** a comma counts only between groups of three digits; "25,00" is asked about, never
+  read as 2,500 (`affordPlainNumber`, a copy of the website's `src/lib/typed-number.ts`; change that file first).
 - WAITING ON THE KIT: the website prints the CFPB sentence under the PMI $0 line (`CONVENTIONAL_MI_NOT_REQUIRED`) and
   HUD's sentence for FHA at $0 down (`FHA_MIN_DOWN_NOTE`); neither is in `kit.words` (live Fort Hood kit, 2026-12-12),
   so the app prints neither. Once the kit carries them, draw them with `AffordWords`. The kit's examples run PMI as a

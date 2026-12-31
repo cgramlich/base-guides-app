@@ -206,6 +206,7 @@ check('fee shown with two decimals: 2.15%, 3.3%, 1.25%, 1.75%',
 
 // 5c. The input checks: typing is never blocked; a bad figure gets a message and counts as 0.
 const L = app.AFFORD_FIELD_LIMITS;
+check('"25,00" is asked about, never read as 2,500 (audit #161)', app.affordReadField('25,00', L.monthly).problem === 'not-a-number' && app.affordReadField('6,25', L.rate).problem === 'not-a-number' && app.affordReadField('1,250.50', L.monthly).value === 1250.5);
 check('a typed "abc" is not a number, counts as 0, with its message', app.affordReadField('abc', L.monthly).problem === 'not-a-number' && app.affordNum('abc') === 0 && app.affordFieldMessage('abc', L.monthly) === 'Type a number, digits only. This figure is not counted.');
 check('a typed -5000 is below 0, counts as 0, with its message', app.affordReadField('-5000', L.downPayment).problem === 'negative' && app.affordNum('-5000', L.downPayment) === 0 && app.affordFieldMessage('-5000', L.downPayment) === 'Type 0 or more. This figure is not counted.');
 check('a $10M down payment is over the limit, with its message', app.affordReadField('10000000', L.downPayment).problem === 'too-high' && app.affordFieldMessage('10,000,000', L.downPayment) === 'Check this figure: the tool takes up to $5,000,000 here. This figure is not counted.');
@@ -319,7 +320,7 @@ if (site) {
   const limitNames = Object.keys(app.AFFORD_FIELD_LIMITS);
   check(`the field limits are the website's (${limitNames.join(', ')})`, limitNames.every((name) => JSON.stringify(inputsLib.FIELD_LIMITS[name]) === JSON.stringify(app.AFFORD_FIELD_LIMITS[name])),
     limitNames.filter((name) => JSON.stringify(inputsLib.FIELD_LIMITS[name]) !== JSON.stringify(app.AFFORD_FIELD_LIMITS[name])).join(', '));
-  const typedTexts = ['', ' ', 'abc', '-5000', '-0', '0', '12', '1,500', '$1,500.25', '50000', '50001', '5000001', '10', '10.01', '25', '25.5', '5', '5.1', '1e3', '0x10', '12abc', '%7', 'Infinity'];
+  const typedTexts = ['', ' ', 'abc', '-5000', '-0', '0', '12', '1,500', '$1,500.25', '50000', '50001', '5000001', '10', '10.01', '25', '25.5', '5', '5.1', '1e3', '0x10', '12abc', '%7', 'Infinity', '25,00', '450,50', '6,25', '1,,500', '1 500', '1.500', '6.125%', '$ 1,500', '.55', '0,0', '$', '.', ','];
   let inputsDiffer = [];
   for (const name of limitNames) {
     for (const text of typedTexts) {
