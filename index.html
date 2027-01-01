@@ -315,6 +315,11 @@
     .ask-chips .lbl{ font-size:12px; color:var(--n-dim); margin-right:2px; }
     .chip-src{ font-size:12px; padding:3px 9px; border:1px solid var(--n-line); color:var(--n-ink); background:transparent; }
     /* Map labels (auditor round 2, item 26). */
+    /* A name wider than 150px (the base: 200px) wraps, so it fits a 320px phone's map. Leaflet keeps tooltips on one
+       line by default. WARNING: MAP LABELS in the script measures these boxes; the 6px gap is Leaflet's own margin. */
+    .leaflet-tooltip.map-label{ width:max-content; max-width:150px; white-space:normal; line-height:1.25; text-align:center; }
+    .leaflet-tooltip.map-label.base{ max-width:200px; }
+    .leaflet-tooltip.map-label.slid::before{ display:none; }
     .leaflet-tooltip.map-label{ font-size:11px; padding:1px 5px; background:rgba(255,255,255,0.92); border:1px solid #c9ccd2; color:#1b1f26; box-shadow:none; }
     .leaflet-tooltip.map-label.base{ font-weight:600; font-size:12px; }
     .card-go{color:var(--n-dim); flex:none; display:flex; align-items:center; margin-left:10px;}
@@ -1060,7 +1065,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.16";
+    const APP_VERSION = "0.50.17";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -9411,6 +9416,92 @@
         </div>
       );
     }
+    /* ---------------- MAP LABELS ----------------
+       RULE (independent design audit, cgramlich/milspo-living-audit#165, 2027-01-01): a name that stays on the map is
+       readable. It never covers another name, the zoom buttons, the map credit or another place's dot, and the map's
+       edge never cuts it. The base's name is placed first and shown whenever its dot is on the map; a place's name is left off when no side of
+       its dot has room, and stays in the tap popup and in the list under the map.
+       The names are placed again after every zoom, drag and change of size, because the free room changes with each.
+       ROAD NOT TAKEN: a label plugin from a CDN (one more file to load for a few dozen lines), and smaller text. */
+    const MAP_LABEL_SIDES = ["right", "left", "top", "bottom"];
+    const MAP_BASE_SIDES = ["top", "bottom", "right", "left"];
+    const MAP_LABEL_MARGIN = 6; // leaflet.css: .leaflet-tooltip-top, -bottom, -left, -right each stand 6px off their point
+    const MAP_EDGE_ROOM = 4;
+    // shift: pixels along the dot's side (right over and under it, down beside it); only a name that is always shown is shifted.
+    function mapLabelBox(item, side, shift) {
+      const away = item.radius + 1 + MAP_LABEL_MARGIN;
+      const left = side === "right" ? item.x + away : side === "left" ? item.x - away - item.width : item.x - item.width / 2 + shift;
+      const top = side === "bottom" ? item.y + away : side === "top" ? item.y - away - item.height : item.y - item.height / 2 + shift;
+      return { left, top, right: left + item.width, bottom: top + item.height };
+    }
+    function boxesTouch(a, b) { return a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom; }
+    // items: {x, y, radius, width, height, always, hasLabel} in the order they get their place, in pixels of the map's
+    // frame. blocked: boxes of the map's own controls. Answers {side, shift} for each item, or null for "no name now".
+    function placeMapLabels(items, frame, blocked) {
+      const taken = blocked.slice();
+      const dots = items.map((d) => ({ left: d.x - d.radius, right: d.x + d.radius, top: d.y - d.radius, bottom: d.y + d.radius }));
+      const inFrame = (d) => d.x >= 0 && d.y >= 0 && d.x <= frame.width && d.y <= frame.height;
+      return items.map((item, i) => {
+        if (!item.hasLabel || !inFrame(item)) return null;
+        const tryAt = (side, shift) => {
+          const box = mapLabelBox(item, side, shift);
+          const inside = box.left >= MAP_EDGE_ROOM && box.top >= MAP_EDGE_ROOM && box.right <= frame.width - MAP_EDGE_ROOM && box.bottom <= frame.height - MAP_EDGE_ROOM;
+          return { side, shift, box, fits: inside && !taken.some((t) => boxesTouch(box, t)), covered: dots.filter((d, k) => k !== i && boxesTouch(box, d)).length };
+        };
+        const choices = (item.always ? MAP_BASE_SIDES : MAP_LABEL_SIDES).map((side) => tryAt(side, 0));
+        const fitting = choices.filter((c) => c.fits && (item.always || c.covered === 0)).sort((a, b) => a.covered - b.covered);
+        let chosen = fitting[0] || null;
+        // The base's name has to go somewhere. Near an edge or a button it slides along its dot by the fewest pixels
+        // that free it; with no such spot it stays on top as before.
+        if (!chosen && item.always) {
+          for (let step = 4; step <= item.width / 2 && !chosen; step += 4) {
+            const sides = MAP_BASE_SIDES.filter((side) => side === "top" || side === "bottom" || step <= item.height / 2);
+            chosen = sides.flatMap((side) => [tryAt(side, step), tryAt(side, -step)]).find((c) => c.fits) || null;
+          }
+          chosen = chosen || choices[0];
+        }
+        if (!chosen) return null;
+        taken.push(chosen.box);
+        return { side: chosen.side, shift: chosen.shift };
+      });
+    }
+    // entries: {marker, radius, always, hasLabel}; each labelled marker already has its permanent tooltip.
+    function keepMapLabelsReadable(map, entries) {
+      const layOut = () => {
+        const frame = map.getContainer().getBoundingClientRect();
+        if (!frame.width || !frame.height) return;
+        const blocked = Array.from(map.getContainer().querySelectorAll(".leaflet-control")).map((el) => {
+          const r = el.getBoundingClientRect();
+          return { left: r.left - frame.left - 2, right: r.right - frame.left + 2, top: r.top - frame.top - 2, bottom: r.bottom - frame.top + 2 };
+        });
+        const items = entries.map((e) => {
+          const at = map.latLngToContainerPoint(e.marker.getLatLng());
+          // A closed tooltip has no size: open it to measure.
+          if (e.hasLabel && !e.marker.isTooltipOpen()) e.marker.openTooltip();
+          const el = e.hasLabel ? e.marker.getTooltip().getElement() : null;
+          return { x: at.x, y: at.y, radius: e.radius, always: e.always, hasLabel: e.hasLabel, width: el ? el.offsetWidth : 0, height: el ? el.offsetHeight : 0 };
+        });
+        placeMapLabels(items, { width: frame.width, height: frame.height }, blocked).forEach((spot, i) => {
+          const entry = entries[i];
+          if (!entry.hasLabel) return;
+          if (!spot) { entry.marker.closeTooltip(); return; }
+          const { side, shift } = spot;
+          const tooltip = entry.marker.getTooltip();
+          const away = entry.radius + 1;
+          tooltip.options.direction = side;
+          tooltip.options.offset = L.point(side === "right" ? away : side === "left" ? -away : shift, side === "bottom" ? away : side === "top" ? -away : shift);
+          tooltip.update();
+          // Leaflet's small arrow sits in the middle of the box, so on a name that slid it would point beside the dot.
+          tooltip.getElement().classList.toggle("slid", shift !== 0);
+        });
+      };
+      // Leaflet ends every zoom and every drag with "moveend". The web font can arrive after the first drawing and
+      // change each name's width.
+      map.on("moveend resize", layOut);
+      layOut();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (map.getContainer().isConnected) layOut(); });
+    }
+
     // The saved bases on one small map. Points come from each saved guide (at most MAX_SAVED_BASES
     // fetches, the same files the guide screen reads and the service worker caches). The index has
     // no points of its own; the backend could carry them later (proposed to the lead).
@@ -9429,10 +9520,12 @@
         if (!points.length || !elRef.current || !window.L) return undefined;
         const map = L.map(elRef.current, { scrollWheelZoom: false, zoomControl: false, attributionControl: false });
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
-        const group = L.featureGroup(points.map((pt) => L.circleMarker([pt.coords.lat, pt.coords.lng], { radius: 7, color: "#e7b24c", fillColor: "#e7b24c", fillOpacity: 0.9, weight: 2 })
+        const markers = points.map((pt) => L.circleMarker([pt.coords.lat, pt.coords.lng], { radius: 7, color: "#e7b24c", fillColor: "#e7b24c", fillOpacity: 0.9, weight: 2 })
           .bindTooltip(pt.name || pt.slug, { permanent: true, direction: "top", offset: [0, -8], className: "map-label base" })
-          .on("click", () => onOpen(pt.slug)))).addTo(map);
+          .on("click", () => onOpen(pt.slug)));
+        const group = L.featureGroup(markers).addTo(map);
         map.fitBounds(group.getBounds().pad(0.4), { maxZoom: 7 });
+        keepMapLabelsReadable(map, markers.map((marker) => ({ marker, radius: 7, always: true, hasLabel: true })));
         setTimeout(() => map.invalidateSize(), 120);
         return () => map.remove();
       }, [points, onOpen]);
@@ -9504,16 +9597,20 @@
         const map = L.map(elRef.current, { scrollWheelZoom: false }).setView([c.lat, c.lng], 12);
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "(c) OpenStreetMap", maxZoom: 19 }).addTo(map);
         // RULE (auditor round 2, item 26): markers carry their names. The base's label is always shown;
-        // a place's label shows for the first MAP_LABELLED_PLACES places so the map stays readable, the
-        // rest keep their name in a tap popup.
-        L.circleMarker([c.lat, c.lng], { radius: 9, color: "#e7b24c", fillColor: "#e7b24c", fillOpacity: 0.9, weight: 2 }).addTo(map)
+        // a place's label shows for the first MAP_LABELLED_PLACES places where it has room (MAP LABELS); every
+        // place keeps its name in a tap popup.
+        const baseMarker = L.circleMarker([c.lat, c.lng], { radius: 9, color: "#e7b24c", fillColor: "#e7b24c", fillOpacity: 0.9, weight: 2 }).addTo(map)
           .bindTooltip(data.name || "", { permanent: true, direction: "top", offset: [0, -10], className: "map-label base" });
+        const entries = [{ marker: baseMarker, radius: 9, always: true, hasLabel: !!data.name }];
         places.forEach((p, i) => {
           if (!p.location) return;
           const m = L.circleMarker([p.location.latitude, p.location.longitude], { radius: 5, color: "#8aa0bf", fillColor: "#8aa0bf", fillOpacity: 0.85, weight: 1 }).addTo(map)
             .bindPopup((p.name || "") + (p.rating ? " - " + ratingText(p.rating, p.user_ratings_total) : ""));
-          if (i < MAP_LABELLED_PLACES) m.bindTooltip(p.name || "", { permanent: true, direction: "right", offset: [6, 0], className: "map-label" });
+          const hasLabel = i < MAP_LABELLED_PLACES && !!p.name;
+          if (hasLabel) m.bindTooltip(p.name, { permanent: true, direction: "right", offset: [6, 0], className: "map-label" });
+          entries.push({ marker: m, radius: 5, always: false, hasLabel });
         });
+        keepMapLabelsReadable(map, entries);
         setTimeout(() => map.invalidateSize(), 120);
         return () => map.remove();
       }, [data, places]);

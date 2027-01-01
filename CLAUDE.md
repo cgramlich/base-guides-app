@@ -537,6 +537,13 @@ match the website"; paid lookups "Free data first, then a cap"; stores "Stay a w
   the checklist's ticks and answers are shared with the website through the account; section "The PCS checklist".)
 - Checks and how they were run: `docs/first-screen.md`.
 
+## Names on the maps (app 0.50.17; audit #165, 2027-01-01)
+Section MAP LABELS in index.html (`placeMapLabels`, `keepMapLabelsReadable`), used by the Map screen and the saved bases'
+small map. A name never covers another name, the zoom buttons, the map credit or another place's dot, and the edge never
+cuts it. The base's name is placed first and shown whenever its dot is on the map. A place's name with no room is left
+off; it stays in the tap popup and in the list. Placed again after every zoom, drag and change of size. Test it only with
+made-up places and a stubbed `/api/places/nearby`: opening a base's map asks the paid places service.
+
 ## Ask about this base: where the chips come from
 The app sends `want_sections: true` to the backend's `/api/ai/relay` (backend 0.4.0) and shows a
 "From this guide" chip for each section the backend says the answer used (`namedChips`). When the
@@ -568,6 +575,7 @@ no `sections` list.
 - For automated edits, assert each anchor string appears EXACTLY ONCE before replacing.
 - After a change to TERMS ON FIRST USE, the story shapes or the EFMP line: `node checks/guide-terms.mjs` must pass.
 - After a change to SPOUSE WORK: `node checks/spouse-work.mjs` must end "all passed".
+- After a change to MAP LABELS: `node checks/map-labels.mjs` must end "all passed".
 - After a change to BASE SEARCH, STATE SEARCH, TIERS or BASE NAMES: `node --experimental-strip-types checks/search-states.mjs <website>`
   must end "checks passed." (the website's path last; without it the website's own code is not compared).
 - After adding a dropdown: `node checks/dropdown-names.mjs` must end "all passed" (each one has a name of its own, audit #159).
