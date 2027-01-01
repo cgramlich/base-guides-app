@@ -544,6 +544,11 @@ cuts it. The base's name is placed first and shown whenever its dot is on the ma
 off; it stays in the tap popup and in the list. Placed again after every zoom, drag and change of size. Test it only with
 made-up places and a stubbed `/api/places/nearby`: opening a base's map asks the paid places service.
 
+**Which map (app 0.50.18; Chris, card "Map tab", 2027-01-01: "Ask which base"; audit #166):** when the reader went back to
+Home with another base's guide still open, the Map tab first asks which map to show, My base or the open guide's base
+(`WhichMap`, `mapChoice` in `App`). No places lookup before the tap; the open guide, My base and the saved bases stay as they
+are. With no My base, or the same base in both, the Map tab works as before.
+
 ## Ask about this base: where the chips come from
 The app sends `want_sections: true` to the backend's `/api/ai/relay` (backend 0.4.0) and shows a
 "From this guide" chip for each section the backend says the answer used (`namedChips`). When the
