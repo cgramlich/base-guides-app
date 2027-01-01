@@ -1065,7 +1065,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.17";
+    const APP_VERSION = "0.50.18";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -9402,13 +9402,13 @@
          - With none: the search box, then the places families live (tier 1) grouped by state as rows.
        ROAD NOT TAKEN: the old chip grid of every ready base (543 chips, alphabetical, wings first) and
        the one-sentence stub. Both read as a broken app. */
-    function BaseRow({ b, bases, onOpen }) {
+    function BaseRow({ b, bases, onOpen, note }) {
       return (
         <div className="card tap">
           <div className="between">
             <div style={{ minWidth: 0 }}>
               <div className="base-name"><CardOpenButton b={b} onOpen={onOpen} /></div>
-              <div className="meta-line">{[b.branch, b.state].filter(Boolean).join("  -  ")}</div>
+              <div className="meta-line">{note || [b.branch, b.state].filter(Boolean).join("  -  ")}</div>
               <ParentLine b={b} bases={bases} />
             </div>
             <span className="card-go"><Icon name="cardchev" size={20} /></span>
@@ -9563,6 +9563,25 @@
               {groups[k].map((b) => <BaseRow key={b.slug} b={b} bases={all} onOpen={onOpen} />)}
             </div>
           ))}
+        </div>
+      );
+    }
+
+    /* WHICH MAP (Chris, card "Map tab", 2027-01-01: "Ask which base"; audit cgramlich/milspo-living-audit#166).
+       RULE: when Home shows My base and another base's guide is still open, the Map tab asks which of the two to show.
+       Nothing is looked up before the tap (a base's map asks the paid places service), and the answer changes neither
+       My base, nor the saved bases, nor the guide that is open.
+       ROADS NOT TAKEN: the Home tab closing the open guide (the reader loses their place in it), and always showing
+       My base (a wrong guess for a reader who compares bases). */
+    function WhichMap({ openSlug, myBase, bases, onPick }) {
+      const rowOf = (entry) => (bases || []).find((b) => b.slug === entry.slug) || { slug: entry.slug, name: myBaseName(entry, bases) };
+      return (
+        <div className="content"><h2 className="screen-h">Map</h2>
+          <div className="pick-rows" data-which-map>
+            <div className="pick-hint">Which map do you want?</div>
+            <BaseRow b={rowOf(myBase)} bases={bases || []} onOpen={onPick} note="My base" />
+            <BaseRow b={rowOf({ slug: openSlug })} bases={bases || []} onOpen={onPick} note="The guide you have open" />
+          </div>
         </div>
       );
     }
@@ -9727,12 +9746,15 @@
       // "ask" when the first screen's "Ask a question about this base" opened the guide: the guide
       // then opens with the question field ready (AskBox, focusOnOpen). Nothing is sent by that.
       const [guideIntent, setGuideIntent] = useState(null);
-      const open = useCallback((s, intent) => { setSlug(s); setGuideIntent(intent === "ask" ? "ask" : null); setTab("guide"); }, []);
+      // What the Map tab shows: null = the open guide's base; "ask" = the reader went back to Home with a guide open
+      // (WHICH MAP); a slug = their answer, kept until they go Home again or open another base.
+      const [mapChoice, setMapChoice] = useState(null);
+      const open = useCallback((s, intent) => { setSlug(s); setMapChoice(null); setGuideIntent(intent === "ask" ? "ask" : null); setTab("guide"); }, []);
       const openAsk = useCallback((s) => open(s, "ask"), [open]);
       // The first screen's "Places near the base": the Map tab's view of that base, as it is.
-      const openMap = useCallback((s) => { setSlug(s); setGuideIntent(null); setTab("map"); }, []);
-      const back = useCallback(() => { setSlug(null); setGuideIntent(null); setTab("home"); }, []);
-      const goToTab = useCallback((id) => { if (id === "home") setHomeView("first"); setTab(id); }, []);
+      const openMap = useCallback((s) => { setSlug(s); setMapChoice(null); setGuideIntent(null); setTab("map"); }, []);
+      const back = useCallback(() => { setSlug(null); setMapChoice(null); setGuideIntent(null); setTab("home"); }, []);
+      const goToTab = useCallback((id) => { if (id === "home") { setHomeView("first"); setMapChoice("ask"); } setTab(id); }, []);
       const toggleSave = useCallback((s) => {
         if (toggleSavedBase(s) === "full") setNotice("Your account keeps up to " + MAX_SAVED_BASES + " saved bases. Remove one first.");
       }, []);
@@ -9762,7 +9784,9 @@
       else if (tab === "guide") body = slug
         ? <BaseDetail slug={slug} onBack={back} backLabel={homeView === "browse" ? FIND_A_BASE : "Home"} focusAsk={guideIntent === "ask"} saved={saved} onToggleSave={toggleSave} myBase={myBase} onSetMyBase={setMyBaseAndTell} />
         : <div className="content"><h2 className="screen-h">{FIND_A_BASE}</h2><PickABase bases={bases} saved={saved} onOpen={open} hint="Open a base to read its guide." /></div>;
-      else if (tab === "map") body = <MapScreen slug={slug} bases={bases} saved={saved} onOpen={open} />;
+      else if (tab === "map") body = mapChoice === "ask" && slug && myBase.slug && myBase.slug !== slug
+        ? <WhichMap openSlug={slug} myBase={myBase} bases={bases} onPick={setMapChoice} />
+        : <MapScreen slug={mapChoice && mapChoice !== "ask" ? mapChoice : slug} bases={bases} saved={saved} onOpen={open} />;
       else if (tab === "plan") body = <PlanScreen bases={bases} onOpen={open} />;
       else if (tab === "account") body = <AccountScreen signInOpensOnNew={signInOpensOnNew} account={account} saved={saved} inAccount={inAccount} bases={bases} onToggleSave={toggleSave} onOpen={open} myBase={myBase} onSetMyBase={setMyBaseAndTell} />;
       else body = <SavedScreen bases={bases} saved={saved} onToggleSave={toggleSave} onOpen={open} account={account} inAccount={inAccount} onOpenAccount={openAccountToSave} />;
