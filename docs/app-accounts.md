@@ -232,7 +232,7 @@ below). The log never carries the date; a failed write is logged
 by its error code only, because a database message can quote the value.
 
 Where it shows: the PCS checklist (field "Report date"; signed in, a line under it says where the date
-is kept: "Saved to your account." or the "Not available yet" sentence; Chris's card "Privacy",
+is kept, since 0.51.0 while the field is open after "Change", and the "Not available yet" sentence always: "Saved to your account." or the "Not available yet" sentence; Chris's card "Privacy",
 2026-12-22) and Home's next step. In 0.36.0 only the field's label changed; since 0.36.1 every word the reader sees says "report date"
 (Chief's card "App words", 2026-12-05): "Set your report date", "Enter your report date to put a date on each group
 of steps." (until 0.38.0 "on each step."),
@@ -387,7 +387,7 @@ account: delete it in Supabase, Authentication, Users, before the store release.
    milspoliving.com shows the same grade on My move. Change it on the website; the app shows it after
    a relaunch. Before the migration: "Not available yet. Saved on this device."
 12. Report date (0.36.0, after the website's migration `profiles_report_date`): signed out, set a
-   report date on the PCS checklist, sign in: the line under the field reads "Saved to your
+   report date on the PCS checklist, sign in, tap Change beside the date: the line under the field reads "Saved to your
    account."; milspoliving.com shows the same date on My move. Change it
    on the website; the app shows it after a relaunch. Sign out: the field is empty on this phone. Before
    the migration: "Not available yet. Saved on this device."
