@@ -106,47 +106,49 @@
     },
     {
       "id": "gates",
-      "title": "Gates & Access",
-      "type": "prose",
       "data": [
-        "The welcome and visitors center contact is Fleet and Family Support Center, 966 Franklin Avenue, Naval Air Station, Lemoore, CA 93246 (559-998-4042)."
+        "The NAS Lemoore Pass and ID Office is on your left before you enter the main gate. Have your military ID ready.",
+        "The directory's welcome contact is the Fleet and Family Support Center, 966 Franklin Avenue, Lemoore, CA 93246 (559-998-4042)."
       ],
+      "type": "prose",
+      "title": "Gates & Access",
       "source": {
         "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=11",
-        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, welcome center (read 2026-12-13)"
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, welcome center (read 2027-01-02)"
       },
-      "verified": "2026-12-13"
+      "verified": "2026-12-31",
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/in-depth-overview/naval-air-station-lemoore",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: in depth overview (read 2026-12-31)"
+        }
+      ]
     },
     {
       "id": "housing",
-      "title": "On-Base Housing",
-      "type": "prose",
       "data": [
-        "On-base family housing at NAS Lemoore is managed by Liberty Military Housing (LMH), a Public-Private Venture partner of Navy Region Southwest.",
-        "GBs must submit an application for review and, if approved, will be placed on a waiting list.",
-        "Government housing at NAS Lemoore is managed through a Public-Private Venture with Liberty Military Housing.",
-        "Housing office: Military Housing Office, 800 Bon Homme Richard Road, Naval Air Station, Lemoore, CA 93246-5001 (559-998-4949).",
-        "Housing referral or privatized housing office: HOUSING SERVICE CENTER, 800 Bon Homme Richard Road, Naval Air Station, Lemoore, CA 93246-5001 (559-998-4949)."
+        "Liberty Military Housing runs the family housing on NAS Lemoore, 1,628 homes for officer and enlisted families.",
+        "The Navy Housing Service Center decides who is eligible and keeps the waitlist. To apply, you need your PCS orders, your record of emergency data (Page 2) and your detaching endorsement.",
+        "Rent equals your housing allowance and is paid by allotment. Families in EFMP categories IV and V get priority.",
+        "Housing office: Military Housing Office (also the Housing Service Center), 800 Bon Homme Richard Road, Lemoore, CA 93246-5001 (559-998-4949)."
       ],
+      "type": "prose",
+      "title": "On-Base Housing",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/housing/housing",
-        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: housing (read 2026-12-13)"
+        "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: housing (read 2027-01-02)"
       },
+      "verified": "2027-01-02",
       "more_sources": [
         {
-          "url": "https://installations.militaryonesource.mil/military-installation/naval-air-station-lemoore/housing/government-housing",
-          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: government housing (read 2026-12-13)"
-        },
-        {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=8",
-          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, housing office (read 2026-12-13)"
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, housing office (read 2027-01-02)"
         },
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=7",
-          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, housing referral and privatization (read 2026-12-13)"
+          "label": "MilitaryINSTALLATIONS (Defense Department), Naval Air Station Lemoore: contacts, housing referral and privatization (read 2027-01-02)"
         }
-      ],
-      "verified": "2026-12-13"
+      ]
     },
     {
       "id": "arrival_lodging",
@@ -284,10 +286,6 @@
     },
     {
       "id": "pcs_first_30",
-      "title": "Your First 30 Days",
-      "type": "pcs_first30",
-      "advice": true,
-      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
@@ -302,7 +300,7 @@
             "title": "In-process and update DEERS"
           },
           {
-            "text": "On-base housing is popular here; get on the list early and get the office's read on Lemoore and Hanford before you sign anything.",
+            "text": "Get on the on-base housing list early and get the office's read on Lemoore and Hanford before you sign anything.",
             "title": "Start with the Housing Office"
           },
           {
@@ -314,11 +312,15 @@
             "title": "Enroll the kids in school"
           },
           {
-            "text": "Update your TRICARE enrollment so you can be seen at Naval Hospital Lemoore or network providers.",
+            "text": "Update your TRICARE enrollment so you can be seen at Naval Health Clinic Lemoore or network providers.",
             "title": "Set up healthcare"
           }
         ]
-      }
+      },
+      "type": "pcs_first30",
+      "title": "Your First 30 Days",
+      "advice": true,
+      "confirm_with": "your command and your sponsor"
     },
     {
       "id": "child_care",
@@ -409,8 +411,6 @@
     },
     {
       "id": "first_week_contacts",
-      "title": "First-Week Numbers",
-      "type": "facts",
       "data": {
         "Housing office": "Military Housing Office: 559-998-4949",
         "School liaison": "School Liaison Program: 559-998-2242",
@@ -418,33 +418,35 @@
         "Family support center": "Fleet and Family Support Center: 559-998-4042",
         "ID card office (DEERS / RAPIDS)": "Personnel Support Detachment: 559-998-4004"
       },
+      "type": "facts",
+      "title": "First-Week Numbers",
       "source": {
         "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=ALL",
-        "label": "Military OneSource installation directory, contacts (read 2026-12-13)"
+        "label": "Military OneSource installation directory, contacts (read 2027-01-02)"
       },
+      "verified": "2027-01-02",
       "more_sources": [
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=8",
-          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2026-12-13)"
+          "label": "Military OneSource installation directory, contacts: Housing Office/Government Housing (read 2027-01-02)"
         },
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=12",
-          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2026-12-13)"
+          "label": "Military OneSource installation directory, contacts: School Liaison Program (read 2027-01-02)"
         },
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=49",
-          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2026-12-13)"
+          "label": "Military OneSource installation directory, contacts: Hospitals/Medical Treatment Facility(s) (read 2027-01-02)"
         },
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=26",
-          "label": "Military OneSource installation directory, contacts: Military and Family Support Center (read 2026-12-13)"
+          "label": "Military OneSource installation directory, contacts: Military and Family Support Center (read 2027-01-02)"
         },
         {
           "url": "https://installations.militaryonesource.mil/search?installation=naval-air-station-lemoore/program-service=50",
-          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing (read 2026-12-13)"
+          "label": "Military OneSource installation directory, contacts: ID/CAC Card Processing (read 2027-01-02)"
         }
-      ],
-      "verified": "2026-12-13"
+      ]
     },
     {
       "id": "faq",
