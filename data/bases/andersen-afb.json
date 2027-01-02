@@ -167,16 +167,24 @@
     },
     {
       "id": "schools",
-      "title": "Schools",
-      "type": "prose",
       "data": [
-        "Students attend school in one of four (4) schools: Andersen Elementary (K-5); Andersen Middle School (6-8) at Andersen AFB; McCool Elementary/Middle School (K-8) at Apra Heights; and Guam High School (9-12) at Nimitz Hill."
+        "The Defense Department (DoDEA) runs four schools on Guam: Andersen Elementary and Andersen Middle School on Andersen Air Force Base, McCool Elementary/Middle School, and Guam High School.",
+        "Whether a seat is guaranteed depends on the sponsor's status and on whether you live in permanent quarters on base. Ask the School Liaison Office what applies to your child before you count on a seat.",
+        "Guam's public schools, private schools and home schooling are choices too. You pay any costs of those."
       ],
+      "type": "prose",
+      "title": "Schools",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-andersen-afb/education/education",
-        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Andersen AFB: education (read 2026-12-13)"
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Andersen AFB: education (read 2027-01-02)"
       },
-      "verified": "2026-12-13"
+      "verified": "2027-01-02",
+      "more_sources": [
+        {
+          "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/education/education",
+          "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: education (read 2027-01-02)"
+        }
+      ]
     },
     {
       "id": "healthcare",
@@ -215,10 +223,6 @@
     },
     {
       "id": "pcs_first_30",
-      "title": "Your First 30 Days (OCONUS)",
-      "type": "pcs_first30",
-      "advice": true,
-      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "An island PCS to Guam has extra logistics, even though it's U.S. soil. Start these early."
@@ -241,15 +245,19 @@
             "title": "Get on the housing list"
           },
           {
-            "text": "Children attend DoDEA Pacific schools (Andersen ES/MS, Guam High School); start registration early and bring records and immunizations.",
-            "title": "Register the kids with DoDEA"
+            "text": "Guam's Defense Department (DoDEA) schools are one choice. Public, private and home schooling are others. Ask the school liaison what your child may use, then register early and bring records and immunizations.",
+            "title": "Enroll the kids in school"
           },
           {
             "text": "Enroll in TRICARE Overseas and get a primary care manager at U.S. Naval Hospital Guam.",
             "title": "Set up TRICARE Overseas"
           }
         ]
-      }
+      },
+      "type": "pcs_first30",
+      "title": "Your First 30 Days (OCONUS)",
+      "advice": true,
+      "confirm_with": "your command and your sponsor"
     },
     {
       "id": "child_care",
