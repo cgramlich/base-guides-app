@@ -404,8 +404,14 @@ Chief's cards "Next gaps" (2026-12-05: the app reads the website's sourced check
   cleared. From then on the account wins. Missing table or column: kept on the phone, "Not available yet".
 - The rules are a COPY of the website's (`pcs-checklist-merge.ts`, `-answers.ts`, `pcs-countdown.ts`); change both,
   then run `checks/pcs-checklist.mjs` (below), which runs the copy against the website's own code.
-- LATE STEPS (audit #108, app 0.50.15; `pcsCatchUp`): until the report day, a group whose "by" date has passed and that has open steps says
-  "This date has passed. Do these first.", and "Catch up: steps from earlier weeks" links the first three. No date, step or stored value changes.
+- LATE STEPS (audit #108, app 0.50.15; `pcsLateGroupIds`): until the report day, a group whose "by" date has passed and that has open steps says
+  "This date has passed. Do these first." No date, step or stored value changes. (The "Catch up" box that linked the first three went in 0.51.0:
+  the late group itself opens first.)
+- THE LAYOUT (Chief, design review 2027-01-01, "Build checklist only", 2027-01-02; app 0.51.0; rules in THE LAYOUT, section PCS CHECKLIST
+  SCREEN): the website's look; report date and "Moving to" as one line each with "Change"; the count and a bar; then the groups. One group is
+  open at the start, the one of Home's next step; a closed step shows two lines, its publisher and checked date, and "More" shows the rest.
+  No step is printed twice: "Before you leave" is a mark on the step. The answers, the calendar, housing help, saved plans, the notice and the
+  privacy line are under the groups. The questions stay open on top until they are answered once. Home was NOT changed (same card).
 - HAWAII (audit #84, app 0.50.15; `pcsShowsHawaii`): with "Moving to" a base in Hawaii (or no base and "No" to a move abroad) one line links the
   website's `/pcs-to-hawaii`, in the website's words. Never after "Yes, abroad" or for another state.
 - STILL UNSOURCED: the calendar file ("Add to calendar") is the app's own `PCS_MILESTONES` (PCS TIMELINE), kept as it
@@ -608,12 +614,12 @@ Brand assets are a **drop-in swap**, never hardcoded, so any app re-skins fast:
   sets. WARNING: `--accent` is the INK, not the gold (the kit's rule; gold reads 4.06:1 on white);
   gold is for small details only, named `--n-accent` / `--n-accent-flat`. Plus `BRANCH_COLORS`
   (the 3px rule over a base's name).
-- **The website's look (first screen only so far):** the block "FIRST SCREEN LOOK" in the `<style>`
+- **The website's look (Home and, since 0.51.0, the PCS checklist):** the block "FIRST SCREEN LOOK" in the `<style>`
   block: tokens `--w-*` (light set `--wl-*`, dark set `--wd-*`) and roles `w-label`, `w-caption`,
   `w-display`, `w-btn-primary`, `w-btn-secondary`, `w-btn-quiet`, taken from milspoliving.com's
   `globals.css`; faces Playfair Display 500, Archivo 400/600, IBM Plex Mono 400 (second fonts link).
   The rest of the app follows screen by screen (Chris's card 2026-11-25); a screen moves over by
-  using these tokens and roles. While the first screen is up, `<html data-screen="first">` points
+  using these tokens and roles. While one of those screens is up, `<html data-screen="first">` points
   the shell's `--n-*` tokens at this look so the top bar and the tab bar sit on its ground.
   `BRANCH_TONES` is the website's branch colour table (hero ground and mark).
 - **Light or dark:** `<html data-mode="light|dark">`, set before first paint by the head script and

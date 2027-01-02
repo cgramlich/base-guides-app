@@ -501,37 +501,6 @@
     .fld-l{display:block; font-size:13px; color:var(--n-dim); margin-bottom:2px;}
     .task{display:flex; align-items:flex-start; gap:10px; padding:11px 0; min-height:44px; font-size:14.5px; color:var(--n-dim); cursor:pointer;}
     .task input{margin-top:3px; width:17px; height:17px; accent-color:var(--n-ink); flex:none;}
-    .task-done{text-decoration:line-through; color:var(--n-faint);}
-    /* ---- PCS CHECKLIST (the website's list on the Plan tab; section PCS CHECKLIST SCREEN in the script) ----
-       The tick row is .task (its whole row is the target, TAP TARGETS); the yes or no answers are .chip.pick
-       buttons (44px by the floor, 8px apart by .chips). Links in a step's source line are inline (not covered). */
-    .pcs-steps{ list-style:none; margin:0; padding:0 0 12px; }
-    /* The scroll margin keeps a step reached by a link clear of the sticky top bar (about 52px). */
-    .pcs-step{ padding:0 0 12px; border-bottom:1px solid var(--n-line); scroll-margin-top:calc(64px + env(safe-area-inset-top)); }
-    .pcs-step:last-child{ border-bottom:0; }
-    .pcs-outside{ color:var(--n-faint); }
-    .pcs-detail{ margin:0 0 0 27px; padding:0 0 0 10px; border-left:2px solid var(--n-line); list-style:none; font-size:14px; line-height:1.5; }
-    .pcs-detail li{ margin:4px 0; }
-    .pcs-meta{ margin:6px 0 0 27px; font-family:'Outfit',sans-serif; font-size:12.5px; line-height:1.5; color:var(--n-dim); display:flex; flex-wrap:wrap; gap:2px 12px; }
-    .pcs-meta-strong{ color:var(--n-ink); font-weight:500; }
-    .pcs-meta-source{ min-width:0; overflow-wrap:anywhere; }
-    .pcs-when{ margin:-6px 0 6px; font-size:13px; color:var(--n-dim); }
-    .pcs-h{ font-size:20px; margin-bottom:4px; }
-    .pcs-q-list{ list-style:none; margin:10px 0 0; padding:0; }
-    .pcs-q{ padding:10px 0; border-top:1px solid var(--n-line); }
-    .pcs-q-text{ margin:0 0 6px; font-size:15px; color:var(--text); }
-    .pcs-q .faint{ margin:0 0 6px; }
-    .pcs-actions{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; margin-top:6px; }
-    .pcs-actions .btn-gold{ margin-top:0; }
-    .pcs-answers{ margin:10px 2px; }
-    .pcs-answers-line{ margin:0; font-weight:500; font-size:15px; color:var(--text); }
-    .pcs-answers-more{ font-weight:400; }
-    .pcs-count{ margin:6px 2px 12px; padding:8px 0; border-top:1px solid var(--n-line); border-bottom:1px solid var(--n-line); }
-    .pcs-count p{ margin:2px 0; }
-    .pcs-leaving ul{ margin:6px 0 0; padding:0 0 0 18px; }
-    .pcs-leaving a{ display:inline-flex; align-items:center; min-height:44px; }
-    .pcs-to-hawaii{ display:inline-flex; align-items:center; min-height:44px; }
-    .pcs-group{ margin-bottom:10px; }
     /* min-height here too: a link can wear this class (the allowance part's link to the DoD calculator),
        and the TAP TARGETS floor names buttons, not links. */
     .btn-quiet{font-size:13.5px; color:var(--n-ink); display:inline-flex; align-items:center; gap:5px; font-weight:500; min-height:44px;}
@@ -599,8 +568,6 @@
     /* Leaflet draws its zoom buttons 30 x 30; 44 here (TAP TARGETS). */
     .leaflet-bar a, .leaflet-touch .leaflet-bar a{ width:44px; height:44px; line-height:44px; }
     /* The PCS checklist's "Moving to" field (PlanBaseField) and the Saved screen's compare link. */
-    .plan-base{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-height:44px; border-bottom:1px solid var(--n-faint); }
-    .plan-base-name{ flex:1 1 140px; min-width:0; font-size:16px; color:var(--text); }
     .plan-base-matches li{ padding:0; }
     .plan-base-match{ display:block; width:100%; text-align:left; padding:8px 0; }
     .plan-base-match .t, .plan-base-match .d{ display:block; }
@@ -786,10 +753,10 @@
     .spin{width:22px;height:22px;border:2px solid var(--n-line);border-top-color:var(--n-ink);animation:sp 0.8s linear infinite;}
     @keyframes sp{to{transform:rotate(360deg);}}
 
-    /* ===== FIRST SCREEN LOOK (the website's look; one screen so far) =====
+    /* ===== FIRST SCREEN LOOK (the website's look; Home and, since 0.51.0, the PCS checklist) =====
        WHAT THIS BLOCK IS: milspoliving.com's type and colour as tokens (--w-*) and a few roles
        (w-label, w-caption, w-display, w-btn-*), used by the first screen (FIRST SCREEN in the app
-       script) and by nothing else yet.
+       script) and the PCS checklist (PCS CHECKLIST SCREEN), and by nothing else yet.
        DECISION (Chris, decision card 2026-11-25, look: "Yes, match the website"; first build: "My
        base first screen only"): the first screen is drawn in the website's look, and THE REST OF
        THE APP FOLLOWS SCREEN BY SCREEN. Until then every other screen keeps THE NEW LOOK above. A
@@ -805,7 +772,7 @@
        the Marine Corps red, under the 4.5:1 small text needs (computed 2026-11-25). The signal red
        is 4.2:1 on paper, so it is used as a rule beside a notice, never as the colour of its words.
 
-       THE SEAM WITH THE REST OF THE APP: while the first screen is up, <html data-screen="first">
+       THE SEAM WITH THE REST OF THE APP: while a screen in this look is up, <html data-screen="first">
        points the shell's own tokens (--n-bg, --n-ink, --n-dim, --n-line, --n-soft, --n-solid) at
        this look, so the top bar, a notice and the tab bar sit on the same ground with the same
        hairline as the screen between them. The attribute is set before first paint by the script
@@ -924,6 +891,85 @@
     .fs-what{ margin-top:14px; }
     .fs-ask .fs-section{ padding-left:0; padding-right:0; }
     .fs-keep{ margin:-10px 0 4px; }
+
+    /* ---- PCS CHECKLIST (the Plan tab, the second screen in this look; section PCS CHECKLIST SCREEN in the
+       script) ----
+       Hairlines run the full width; text sits 20px in. The signal red marks a late group as a small square,
+       never as the colour of its words (4.2:1 on paper, see above).
+       WARNING: the class .pcs-steps belongs to the guide's numbered "first 30 days" list, not to this screen. Until
+       0.51.0 both used it, and this screen's rule took the numbers off the guide's list. */
+    .pcs-head{ padding:10px 20px 0; }
+    .pcs-title{ margin:0 0 6px; font-family:var(--w-display); font-weight:500; letter-spacing:-0.01em; font-size:32px; line-height:1.08; }
+    .pcs-fact{ display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:44px; border-bottom:1px solid var(--w-line); font-size:15px; line-height:1.35; }
+    .pcs-fact-v{ min-width:0; overflow-wrap:anywhere; }
+    .pcs-fact-l{ color:var(--w-dim); }
+    .pcs-fact strong{ font-weight:600; }
+    .pcs-fact .pill{ margin-left:6px; white-space:nowrap; }
+    .pcs-fact .w-btn-quiet, .pcs-edit .w-btn-quiet{ flex:none; }
+    .pcs-edit{ padding:10px 0 2px; }
+    .pcs-edit-actions{ display:flex; gap:8px 24px; }
+    .pcs-screen .fld-l, .pcs-hint, .pcs-note{ font-size:14px; line-height:1.45; color:var(--w-dim); }
+    .pcs-hint{ padding-top:10px; }
+    /* The scroll margin keeps the count clear of the sticky top bar (about 52px) when the screen jumps to it. */
+    .pcs-count{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 12px; margin-top:14px; font-size:15px; line-height:1.4; color:var(--w-dim); }
+    .pcs-count strong{ font-weight:600; color:var(--w-text); }
+    .pcs-count, .pcs-h{ scroll-margin-top:calc(64px + env(safe-area-inset-top)); outline:none; }
+    .pcs-bar{ display:flex; gap:3px; margin-top:8px; }
+    .pcs-bar > span{ min-width:0; height:8px; background:var(--w-line); }
+    .pcs-bar > span > span{ display:block; height:8px; background:var(--w-text); transition:width 200ms var(--w-ease); }
+    .pcs-to-hawaii, .pcs-link{ display:inline-flex; align-items:center; min-height:44px; color:var(--w-text); }
+
+    .pcs-questions{ margin-top:14px; padding:16px 20px 18px; border-top:1px solid var(--w-line); background:var(--w-tint); }
+    .pcs-questions .pcs-h{ font-family:var(--w-display); font-weight:500; letter-spacing:-0.01em; font-size:22px; line-height:1.2; margin-bottom:4px; }
+    .pcs-q-list{ list-style:none; margin:10px 0 14px; padding:0; }
+    .pcs-q{ padding:10px 0; border-top:1px solid var(--w-line); }
+    .pcs-q-text{ font-size:16px; line-height:1.4; }
+    .pcs-q-buttons{ display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+    .pcs-q-pick{ padding:6px 16px; border:1px solid var(--w-text); background:var(--w-raise); color:var(--w-text); font-size:15px; }
+    .pcs-q-pick[aria-pressed="true"]{ background:var(--w-solid); border-color:var(--w-solid); color:var(--w-onsolid); font-weight:600; }
+    .pcs-questions .pcs-answers-line{ margin:0 0 12px; }
+
+    .pcs-groups{ margin-top:14px; border-top:1px solid var(--w-line); }
+    .pcs-questions + .pcs-groups{ margin-top:0; }
+    .pcs-group{ border-bottom:1px solid var(--w-line); }
+    .pcs-group h3{ font-family:var(--w-sans); }
+    .pcs-group-head{ display:flex; align-items:center; gap:12px; width:100%; min-height:64px; padding:10px 20px; text-align:left; color:var(--w-text); }
+    .pcs-group-main{ flex:1; min-width:0; }
+    .pcs-group-title{ display:block; font-family:var(--w-display); font-weight:500; letter-spacing:-0.01em; font-size:20px; line-height:1.25; }
+    .pcs-when{ display:flex; align-items:flex-start; gap:7px; margin-top:2px; font-size:14px; line-height:1.4; color:var(--w-dim); }
+    .pcs-when strong{ font-weight:600; color:var(--w-text); }
+    .pcs-late-mark{ flex:none; width:9px; height:9px; margin-top:5px; background:var(--w-signal); }
+    .pcs-group-count{ flex:none; font-size:14px; color:var(--w-dim); white-space:nowrap; }
+    .pcs-group-go{ flex:none; display:flex; }
+    .pcs-group-go.open{ transform:rotate(180deg); }
+    .pcs-rows{ list-style:none; margin:0; padding:0 20px 8px 10px; }
+    .pcs-step{ display:flex; gap:2px; padding:4px 0 10px; }
+    /* The tick box is 24px inside a 44px label, so the finger has the floor (TAP TARGETS). */
+    .pcs-tick{ flex:none; display:flex; align-items:center; justify-content:center; width:44px; height:44px; cursor:pointer; }
+    .pcs-tick input{ width:24px; height:24px; margin:0; accent-color:var(--w-text); cursor:pointer; }
+    .pcs-step-main{ flex:1; min-width:0; }
+    .pcs-step-open{ display:block; width:100%; padding:10px 0 2px; text-align:left; line-height:1.4; color:var(--w-text); }
+    .pcs-step[data-pcs-ticked] .pcs-step-open, .pcs-step[data-pcs-outside] .pcs-step-open{ color:var(--w-dim); }
+    .pcs-step-open[aria-expanded="false"] .pcs-step-text{ display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
+    .pcs-step-short{ display:block; margin-top:2px; font-size:13px; line-height:1.4; color:var(--w-dim); }
+    .pcs-day{ white-space:nowrap; } /* a date never breaks at its hyphens */
+    .pcs-step-more{ color:var(--w-text); text-decoration:underline; text-underline-offset:0.2em; }
+    .pcs-detail{ display:grid; gap:6px; margin-top:6px; font-size:14px; line-height:1.45; color:var(--w-dim); overflow-wrap:anywhere; }
+    .pcs-detail .pcs-strong{ color:var(--w-text); }
+    .pcs-detail strong{ font-weight:600; }
+    .pcs-detail .w-btn-quiet{ justify-self:start; }
+
+    .pcs-foot{ padding:16px 20px 28px; }
+    .pcs-answers-line{ font-size:15px; line-height:1.45; }
+    .pcs-actions{ display:flex; flex-wrap:wrap; gap:0 24px; }
+    .pcs-actions .w-btn-quiet{ font-size:15px; }
+    .pcs-help{ margin-top:10px; }
+    a.fs-row{ text-decoration:none; }
+    .pcs-row-main{ display:block; font-size:17px; font-weight:600; line-height:1.3; }
+    .pcs-foot > .pcs-note{ margin-top:14px; }
+    .pcs-foot .privacy-line{ font-size:14px; }
+    .pcs-foot [data-saved-plans]{ margin:16px -20px 0 !important; border-top:1px solid var(--w-line); }
+    .pcs-foot [data-saved-plans] h3{ font-family:var(--w-display); font-weight:500; font-size:20px; }
   </style>
   <script>
     /* ---------------- MOVING TO app.milspoliving.com: THE RECEIVING END ----------------
@@ -1065,7 +1111,7 @@
     // "Rebranding"): replace these + the icon-*/apple-touch/favicon PNGs + CSS :root.
     const ASSETS = { logoMark: "logo-mark.png" };
     const CONTACT_EMAIL = "support@milspoliving.com"; // guide feedback inbox (Porkbun forwarding)
-    const APP_VERSION = "0.50.18";
+    const APP_VERSION = "0.51.0";
     // Deployed backend (Railway). Content + live layer both come from here.
     // Empty string would fall back to local static data/ files for content.
     const API_BASE_DEFAULT = "https://web-production-43053.up.railway.app";
@@ -3764,6 +3810,27 @@
       );
     }
 
+    // The same two links with the same words as HousingHelpLink, as rows, for a screen in the website's look (the PCS
+    // checklist). The button keeps the same id: closing the affordability screen scrolls back to it by that id.
+    function HousingHelpRows({ slug, baseName, onOpenAfford }) {
+      return (
+        <ul className="fs-rows pcs-help">
+          <li>
+            <a className="fs-row" href={housingHelpUrl(slug)} target="_blank" rel="noopener noreferrer" data-housing-help>
+              <span><span className="pcs-row-main">{HOUSING_HELP_TEXT.link(baseName)}</span><span className="fs-row-meta">{HOUSING_HELP_TEXT.promise}</span></span>
+              <span className="fs-row-go"><Icon name="cardchev" size={20} /></span>
+            </a>
+          </li>
+          <li>
+            <button type="button" className="fs-row" id={"home-afford-open-" + slug} onClick={() => onOpenAfford(slug, baseName)} data-home-afford-link>
+              <span className="pcs-row-main">See how much house you can afford near {baseName}</span>
+              <span className="fs-row-go"><Icon name="cardchev" size={20} /></span>
+            </button>
+          </li>
+        </ul>
+      );
+    }
+
     function WebsiteTools({ saved, myBaseSlug }) {
       const compareSlugs = compareOrder(myBaseSlug, saved);
       return (
@@ -5451,24 +5518,22 @@
       const sources = detail.flatMap((part) => (part.kind === "quote" && part.source ? [part.source] : []));
       return sources.filter((source, index) => sources.findIndex((other) => other.url === source.url) === index);
     }
-    /* Steps whose suggested date has passed (audit cgramlich/milspo-living-audit#108): a family with 19 days left saw "By October
-       20, 2026." and no word on what to do about it.
+    /* Groups whose suggested date has passed (audit cgramlich/milspo-living-audit#108): a family with 19 days left saw "By
+       October 20, 2026." and no word on what to do about it.
        RULE: only until the report day, and only a group with a "by" date before today that still has steps not ticked. The
        dates, the steps and what is stored stay as they are; this only says where to begin. After the report day the old
        groups are history, as on Home (MOVE_STEPS_GRACE_DAYS), so nothing is said.
-       Answers { groupIds, items }: the late groups, and their open steps in the order of the list. */
-    function pcsCatchUp(groups, shownItems, ticked, dates, reportDate, today) {
-      const none = { groupIds: new Set(), items: [] };
-      if (!reportDate || today > reportDate) return none;
-      const items = [];
-      const groupIds = new Set();
+       ROAD NOT TAKEN since 0.51.0: a "Catch up" box that printed the first late steps again above the list. The late
+       group itself now opens first and says so, so the box only pushed the steps down. */
+    function pcsLateGroupIds(groups, shownItems, ticked, dates, reportDate, today) {
+      const lateIds = new Set();
+      if (!reportDate || today > reportDate) return lateIds;
       groups.forEach((group) => {
         const when = dates.get(group.id);
         if (!when || !when.date || when.reads !== "by" || when.date >= today) return;
-        const open = shownItems.filter((item) => item.group === group.id && !ticked.has(item.id));
-        if (open.length) { groupIds.add(group.id); items.push(...open); }
+        if (shownItems.some((item) => item.group === group.id && !ticked.has(item.id))) lateIds.add(group.id);
       });
-      return { groupIds, items };
+      return lateIds;
     }
 
     /* PCS to Hawaii (audit cgramlich/milspo-living-audit#84). The words and the page are the website's (its checklist results,
@@ -6283,7 +6348,7 @@
       return kept ? { slug: kept.slug, name: kept.name || kept.slug.replace(/-/g, " ") } : null;
     }
 
-    // THE SEAM (FIRST SCREEN LOOK in the style block): while the first screen is up, the top bar
+    // THE SEAM (FIRST SCREEN LOOK in the style block): while the first screen or the PCS checklist is up, the top bar
     // and the tab bar take its ground. A layout effect, not an effect, so the bars and the screen
     // change in the same paint when the reader comes back to Home from another tab.
     function useFirstScreenLook(active) {
@@ -7143,11 +7208,13 @@
        RULE (Chris, "what next" 2026-11-28, "App move-day fix"): on move day it says the move is today,
        never "0 days until your move"; one day is "1 day", never "1 days".
        WARNING: daysUntil rounds up, so it reads 0 all through move day and below 0 only from the next day. */
-    function moveCountdownText(move) {
+    // `withDate` false: the PCS checklist, which shows the report date in full just above the countdown.
+    function moveCountdownText(move, withDate = true) {
       const daysLeft = daysUntil(move);
       if (daysLeft < 0) return "Your report date was " + fmtDate(move);
-      if (daysLeft === 0) return "Your move is today (" + fmtDate(move) + ")";
-      return (daysLeft === 1 ? "1 day" : daysLeft + " days") + " until your move (" + fmtDate(move) + ")";
+      const date = withDate ? " (" + fmtDate(move) + ")" : "";
+      if (daysLeft === 0) return "Your move is today" + date;
+      return (daysLeft === 1 ? "1 day" : daysLeft + " days") + " until your move" + date;
     }
     function icsPad(n) { return String(n).padStart(2, "0"); }
     function icsDate(d) { return d.getFullYear() + icsPad(d.getMonth() + 1) + icsPad(d.getDate()); }
@@ -7195,16 +7262,15 @@
       const pick = (b) => { onChange(b.slug); setTyped(""); setSearching(false); };
       if (slug && !searching) {
         return (
-          <div className="plan-base" data-plan-base={fromMyBase ? "my-base" : "set"}>
-            <span className="plan-base-name">{chosenName}{fromMyBase ? <span className="pill">My base</span> : null}</span>
-            <button type="button" className="btn-quiet" onClick={() => { setTyped(""); setSearching(true); }}>Change</button>
-            {/* Nothing is stored while My base shows, so there is nothing to clear. */}
-            {fromMyBase ? null : <button type="button" className="btn-quiet" onClick={() => onChange("")}>Clear</button>}
+          <div className="pcs-fact" data-plan-base={fromMyBase ? "my-base" : "set"}>
+            <span className="pcs-fact-v"><span className="pcs-fact-l">Moving to</span> <strong>{chosenName}</strong>{fromMyBase ? <span className="pill">My base</span> : null}</span>
+            <button type="button" className="w-btn-quiet" aria-label="Change the base you are moving to" onClick={() => { setTyped(""); setSearching(true); }}>Change</button>
           </div>
         );
       }
       return (
-        <div data-plan-base="search">
+        <div className="pcs-edit" data-plan-base="search">
+          <label className="fld-l" htmlFor="plan-base">Moving to</label>
           <input id="plan-base" className="fld" type="search" value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search base or state" autoFocus={searching} />
           {matches.length ? (
             <ul className="lst plan-base-matches base-matches">
@@ -7220,16 +7286,32 @@
             </ul>
           ) : (typedLower ? <div className="faint tiny" style={{ marginTop: 6 }}>No bases match.</div> : null)}
           {moreMatches ? <div className="faint tiny" style={{ marginTop: 6 }}>Showing the first {matches.length}. Keep typing to narrow the list.</div> : null}
-          {slug ? <button type="button" className="btn-quiet" style={{ marginTop: 6 }} onClick={() => setSearching(false)}>Cancel</button> : null}
+          {slug ? (
+            <div className="pcs-edit-actions">
+              <button type="button" className="w-btn-quiet" onClick={() => setSearching(false)}>Cancel</button>
+              {/* Nothing is stored while My base shows, so there is nothing to clear. */}
+              {fromMyBase ? null : <button type="button" className="w-btn-quiet" onClick={() => { onChange(""); setTyped(""); setSearching(false); }}>Clear</button>}
+            </div>
+          ) : null}
         </div>
       );
     }
 
     /* ---------------- PCS CHECKLIST SCREEN (the website's list, drawn here) ----------------
        What the Plan tab shows under the report date and "Moving to": the website's PCS checklist (section PCS
-       CHECKLIST has where it comes from and how the ticks and answers are kept). The order is the website's page:
-       the questions, the line that says which answers are in use, the count, "Before you leave", the groups, the
-       notice at the foot (Chief's card "Notice" put the website's there).
+       CHECKLIST has where it comes from and how the ticks and answers are kept).
+       THE LAYOUT (Chief, design review of 2027-01-01, "Build checklist only", 2027-01-02; app 0.51.0). Measured
+       before it: with the questions answered the first tick box was 1,615px down a page of 9,747px. RULES:
+         - What to do now comes first: the count, then the groups. Everything about the list itself (the answers in
+           use, the calendar, housing help, saved plans, the notice) is under it.
+         - ONE group is open when the screen opens: the group of Home's next step (pcsNextStep), so the two agree;
+           when Home offers no step, the first group with a step not ticked. The reader opens and closes the rest.
+           Ticking the last step of a group never closes it: the row would move from under the finger.
+         - A closed step shows two lines of its text, who published it and the day it was read; "More" shows the
+           rest. Nothing is left out: every step still carries its full source link.
+         - No step is printed twice. "Before you leave" is a mark on the step; the website's separate list of those
+           steps, and the "Catch up" box (pcsLateGroupIds), are not drawn.
+         - The questions stay on top, and open, until they are answered once: they decide which steps show.
        RULES carried over from the website's src/components/pcs-checklist.tsx, with its words:
          - The yes or no questions pick the steps (pcsStepApplies); a question left blank hides nothing. One tap
            answers, and the answer is kept at once. ROAD NOT TAKEN: the website's "Show my steps" draft, saved only at
@@ -7248,7 +7330,7 @@
            only when it is not the phone, as on the website. Its `shareInAccount` is not copied: the app puts no
            answers in an address (NOT BUILT below). `saveFailed` says "on this phone" where the website says "on this
            page": a warning about a change not yet saved, which the card keeps.
-         - ONE PRIVACY LINE under the count, as the website's checklist has after its buttons (PRIVACY LINE).
+         - ONE PRIVACY LINE, at the foot of the screen, after everything the reader can save (PRIVACY LINE).
        NOT BUILT, on purpose (each is a website tool the brief did not ask for): print, "Clear my ticks", the answers
        in the page address, and the "Save my progress" invitation. */
     const PCS_KEPT_TEXT = {
@@ -7256,96 +7338,105 @@
       unavailable: "Not available yet. Saved on this device.",
       saveFailed: "We could not save your last change to your account. It is still on this phone, and we try again with your next change.",
     };
-    function scrollToPcsStep(id) {
-      const el = document.getElementById("pcs-step-" + id);
-      if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-    function PcsStepRow({ item, ticked, outsideAnswers, leavingLabel }) {
-      const sources = pcsDetailSources(item.detail);
+    // Who published a step's source, for the closed row: the sources are written "<publisher>, <page>". The full name and
+    // the link are one tap away, under "More".
+    function pcsPublisher(source) { return source.split(",")[0]; }
+    function PcsStepRow({ item, ticked, outsideAnswers, leavingLabel, onTick }) {
+      const [open, setOpen] = useState(false);
+      const textId = "pcs-step-text-" + item.id;
+      const detailSources = pcsDetailSources(item.detail);
+      const marks = [outsideAnswers ? "Not in your answers" : "", item.leaving ? leavingLabel : ""].filter(Boolean);
       return (
-        <li className="pcs-step" id={"pcs-step-" + item.id} data-pcs-step={item.id} data-pcs-outside={outsideAnswers ? "true" : undefined}>
-          <label className="task">
-            <input type="checkbox" checked={ticked} onChange={(e) => setPcsStepTicked(item.id, e.target.checked)} />
-            <span className={ticked ? "task-done" : (outsideAnswers ? "pcs-outside" : "pcs-text")}>{item.text}</span>
+        <li className="pcs-step" data-pcs-step={item.id} data-pcs-ticked={ticked ? "true" : undefined} data-pcs-outside={outsideAnswers ? "true" : undefined}>
+          <label className="pcs-tick">
+            <input type="checkbox" checked={ticked} aria-labelledby={textId} onChange={(e) => onTick(item.id, e.target.checked)} />
           </label>
-          {item.detail.length ? (
-            <ul className="pcs-detail">
-              {item.detail.map(pcsDetailLine).map((line) => <li key={line.lead}><strong>{line.lead}:</strong> {line.text}</li>)}
-            </ul>
-          ) : null}
-          <div className="pcs-meta">
-            {outsideAnswers ? <span className="pcs-meta-strong">Not in your answers</span> : null}
-            {item.form ? (
-              <span className="pcs-meta-strong">Form: {item.formUrl ? <a href={item.formUrl} target="_blank" rel="noopener noreferrer">{item.form}</a> : item.form}</span>
+          <div className="pcs-step-main">
+            <button type="button" className="pcs-step-open" aria-expanded={open} onClick={() => setOpen(!open)}>
+              <span id={textId} className="pcs-step-text">{item.text}</span>
+              {open ? null : (
+                <span className="pcs-step-short">{marks.map((mark) => mark + ". ").join("")}{pcsPublisher(item.source)}, checked <span className="pcs-day">{item.checked}</span>. <span className="pcs-step-more">More</span></span>
+              )}
+            </button>
+            {open ? (
+              <div className="pcs-detail">
+                {item.detail.map(pcsDetailLine).map((line) => <p key={line.lead} className="pcs-strong"><strong>{line.lead}:</strong> {line.text}</p>)}
+                {marks.length ? <p className="pcs-strong"><strong>{marks.join(". ")}.</strong></p> : null}
+                {item.form ? <p className="pcs-strong"><strong>Form: {item.formUrl ? <a href={item.formUrl} target="_blank" rel="noopener noreferrer">{item.form}</a> : item.form}</strong></p> : null}
+                <p>For {item.appliesTo}{/[.!?]$/.test(item.appliesTo) ? "" : "."}{item.timing === "source" ? <span className="pcs-strong"> The official page sets the time for this step.</span> : null}</p>
+                <p>
+                  Source: <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a>{" · Checked "}<span className="pcs-day">{item.checked}</span>
+                  {detailSources.map((source) => (
+                    <React.Fragment key={source.url}>
+                      {"; and "}<a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>{" · Checked "}<span className="pcs-day">{source.checked}</span>
+                    </React.Fragment>
+                  ))}
+                </p>
+                <button type="button" className="w-btn-quiet" onClick={() => setOpen(false)}>Less</button>
+              </div>
             ) : null}
-            {item.leaving ? <span className="pcs-meta-strong">{leavingLabel}</span> : null}
-            <span>For {item.appliesTo}</span>
-            {item.timing === "source" ? <span className="pcs-meta-strong">The official page sets the time for this step.</span> : null}
-            <span className="pcs-meta-source">
-              Source: <a href={item.url} target="_blank" rel="noopener noreferrer">{item.source}</a>{" · Checked " + item.checked}
-              {sources.map((source) => (
-                <React.Fragment key={source.url}>
-                  {"; and "}<a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>{" · Checked " + source.checked}
-                </React.Fragment>
-              ))}
-            </span>
           </div>
         </li>
       );
     }
-    function PcsQuestions({ questions, answers, editing, onAnswer, onDone, onSkip }) {
+    function PcsQuestions({ questions, answers, editing, onAnswer, onDone, onSkip, answersLine }) {
       return (
-        <section className="card pcs-questions" aria-labelledby="pcs-questions-h" data-pcs-questions>
-          <h3 id="pcs-questions-h" className="pcs-h">{editing ? "Change your answers" : "Show only the steps for your move"}</h3>
-          <p className="faint tiny">{questions.length} yes or no questions. A question you leave blank hides nothing.</p>
+        <section className="pcs-questions" aria-labelledby="pcs-questions-h" data-pcs-questions>
+          <h3 id="pcs-questions-h" className="pcs-h" tabIndex={-1}>{editing ? "Change your answers" : "Show only the steps for your move"}</h3>
+          <p className="w-caption">{questions.length} yes or no questions. A question you leave blank hides nothing.</p>
           <ol className="pcs-q-list">
             {questions.map((q) => {
               const textId = "pcs-q-" + q.id;
               return (
                 <li key={q.id} className="pcs-q" data-pcs-question={q.id}>
                   <p id={textId} className="pcs-q-text">{q.question}</p>
-                  {q.note ? <p className="faint tiny">{q.note}</p> : null}
-                  <div role="group" aria-labelledby={textId} className="chips pcs-q-buttons">
-                    <button type="button" className={"chip pick" + (answers[q.id] === true ? " chip-on" : "")} aria-pressed={answers[q.id] === true} onClick={() => onAnswer(q.id, true)}>{q.yes}</button>
-                    <button type="button" className={"chip pick" + (answers[q.id] === false ? " chip-on" : "")} aria-pressed={answers[q.id] === false} onClick={() => onAnswer(q.id, false)}>{q.no}</button>
+                  {q.note ? <p className="w-caption">{q.note}</p> : null}
+                  <div role="group" aria-labelledby={textId} className="pcs-q-buttons">
+                    <button type="button" className="pcs-q-pick" aria-pressed={answers[q.id] === true} onClick={() => onAnswer(q.id, true)}>{q.yes}</button>
+                    <button type="button" className="pcs-q-pick" aria-pressed={answers[q.id] === false} onClick={() => onAnswer(q.id, false)}>{q.no}</button>
                   </div>
                 </li>
               );
             })}
           </ol>
-          <div className="pcs-actions">
-            <button type="button" className="btn-gold pcs-done" onClick={onDone}>Show my steps</button>
-            <button type="button" className="btn-quiet" onClick={onSkip}>Skip, show every step</button>
-          </div>
+          {answersLine}
+          <button type="button" className="w-btn w-btn-primary" onClick={onDone}>Show my steps</button>
+          <button type="button" className="w-btn-quiet" onClick={onSkip}>Skip, show every step</button>
         </section>
       );
     }
-    const PCS_CATCH_UP_SHOWN = 3; // the plan on milspoliving.com starts a late family with three steps too
-    function PcsCatchUp({ items }) {
-      return (
-        <nav className="card pcs-leaving" aria-labelledby="pcs-catch-up-h" data-pcs-catch-up={items.length}>
-          <h3 id="pcs-catch-up-h" className="pcs-h">Catch up: steps from earlier weeks</h3>
-          <p className="small">{items.length === 1 ? "1 step is" : items.length + " steps are"} past the date we suggest. Start here:</p>
-          <ul>
-            {items.slice(0, PCS_CATCH_UP_SHOWN).map((item) => (
-              <li key={item.id}><a href={"#pcs-step-" + item.id} onClick={(e) => { e.preventDefault(); scrollToPcsStep(item.id); }}>{item.text}</a></li>
-            ))}
-          </ul>
-        </nav>
-      );
+    // The count and the questions' heading take the reader's place when the questions open or close: both happen far from
+    // where the button was, and without this the reader would be left looking at another part of the page.
+    function goToPcsPart(id) {
+      setTimeout(() => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.focus({ preventScroll: true });
+        el.scrollIntoView({ block: "start" });
+      }, 0);
     }
-    function PcsChecklistBody({ listState, reportDate, movingToState }) {
+    /* `countdown`: the words beside the count, or "". `onCalendar`: saves the calendar file, or null without a report date.
+       `children`: what the Plan tab shows under the list (housing help, saved plans). */
+    function PcsChecklistBody({ listState, reportDate, movingToState, countdown, onCalendar, children }) {
       const progress = usePcsProgress();
       // false, "first" (the questions before any answer) or "edit" (opened by "Change answers"): the heading follows it.
       const [asking, setAsking] = useState(false);
       const [showHidden, setShowHidden] = useState(false);
+      // null: the reader has not touched the groups, and the group to start with is open (THE LAYOUT, above). From the
+      // first tick or tap it is the set of open groups, so nothing opens or closes by itself after that.
+      const [openGroups, setOpenGroups] = useState(null);
       const checklist = listState.checklist;
       if (!checklist) {
-        if (!listState.problem) return <div className="pending" style={{ padding: "6px 2px" }} data-pcs-list="loading">Loading the {PCS_CHECKLIST}...</div>;
         return (
-          <div className="card" data-pcs-list="none">
-            <p className="small">The {PCS_CHECKLIST} could not load. Check your connection and open this tab again.</p>
-            <a className="btn-quiet" href={listState.page} target="_blank" rel="noopener noreferrer">Open the {PCS_CHECKLIST} on milspoliving.com</a>
+          <div className="pcs-foot">
+            {!listState.problem ? <p className="w-caption" data-pcs-list="loading">Loading the {PCS_CHECKLIST}...</p> : (
+              <div data-pcs-list="none">
+                <p className="pcs-answers-line">The {PCS_CHECKLIST} could not load. Check your connection and open this tab again.</p>
+                <a className="pcs-link" href={listState.page} target="_blank" rel="noopener noreferrer">Open the {PCS_CHECKLIST} on milspoliving.com</a>
+              </div>
+            )}
+            {children}
+            <PrivacyLine />
           </div>
         );
       }
@@ -7364,87 +7455,115 @@
       const hiddenTicked = items.filter((item) => !shownItems.includes(item) && ticked.has(item.id)).length;
       const showsEveryStep = !isAsking && !!saved && saved.mode === "all";
       const line = pcsAnswersLine(checklist.questions, answersInUse, isAsking, showsEveryStep, matchingIds.size, items.length);
+      const today = pcsIsoDay(new Date());
       const dates = pcsGroupDates(checklist.marks, reportDate);
-      const catchUp = pcsCatchUp(checklist.groups, shownItems, ticked, dates, reportDate, pcsIsoDay(new Date()));
-      const answer = (questionId, value) => {
-        const next = { ...draft };
-        if (next[questionId] === value) delete next[questionId]; else next[questionId] = value;
-        if (!asking) setAsking("first");
-        savePcsAnswers({ mode: "answered", answers: next }, questionIds);
+      const lateGroupIds = pcsLateGroupIds(checklist.groups, shownItems, ticked, dates, reportDate, today);
+      const groups = checklist.groups
+        .map((group) => {
+          const groupItems = shownItems.filter((item) => item.group === group.id);
+          return { ...group, items: groupItems, done: groupItems.filter((item) => ticked.has(item.id)).length };
+        })
+        .filter((group) => group.items.length > 0);
+      const next = pcsNextStep(checklist, ticked, progress.answers, reportDate, today);
+      const startGroup = next && next.step ? { id: next.step.group } : groups.find((group) => group.done < group.items.length);
+      const openNow = openGroups || new Set(startGroup ? [startGroup.id] : []);
+      const toggleGroup = (groupId) => {
+        const nextOpen = new Set(openNow);
+        if (nextOpen.has(groupId)) nextOpen.delete(groupId); else nextOpen.add(groupId);
+        setOpenGroups(nextOpen);
       };
-      const done = () => { savePcsAnswers({ mode: "answered", answers: draft }, questionIds); setAsking(false); setShowHidden(false); };
-      const skip = () => { savePcsAnswers({ mode: "all", answers: {} }, questionIds); setAsking(false); setShowHidden(false); };
+      const tick = (stepId, isTicked) => { setOpenGroups(openNow); setPcsStepTicked(stepId, isTicked); };
+      const answer = (questionId, value) => {
+        const nextAnswers = { ...draft };
+        if (nextAnswers[questionId] === value) delete nextAnswers[questionId]; else nextAnswers[questionId] = value;
+        if (!asking) setAsking("first");
+        savePcsAnswers({ mode: "answered", answers: nextAnswers }, questionIds);
+      };
+      // New answers make a new list, so the group to start with is worked out again.
+      const closeQuestions = (answers) => { savePcsAnswers(answers, questionIds); setAsking(false); setShowHidden(false); setOpenGroups(null); goToPcsPart("pcs-count"); };
       const copyDay = listState.fetchedAt ? pcsLongDate(pcsIsoDay(new Date(listState.fetchedAt))) : "";
-      const leavingItems = shownItems.filter((item) => item.leaving);
+      const answersLine = (
+        <p className="pcs-answers-line" role="status" data-pcs-answers-line>
+          {line}
+          {showHidden && hiddenCount > 0 ? <span> The {hiddenCount} other {hiddenCount === 1 ? "step is" : "steps are"} shown too, marked "Not in your answers".</span> : null}
+        </p>
+      );
       return (
         <div className="pcs-list" data-pcs-list="shown">
-          {listState.problem && copyDay ? <p className="faint tiny" data-pcs-copy>Showing the copy kept on this phone, loaded {copyDay}.</p> : null}
-          {isAsking ? <PcsQuestions questions={checklist.questions} answers={draft} editing={asking === "edit"} onAnswer={answer} onDone={done} onSkip={skip} /> : null}
-          <div className="pcs-answers">
-            <p className="pcs-answers-line" role="status" data-pcs-answers-line>
-              {line}
-              {showHidden && hiddenCount > 0 ? <span className="pcs-answers-more"> The {hiddenCount} other {hiddenCount === 1 ? "step is" : "steps are"} shown too, marked "Not in your answers".</span> : null}
-            </p>
+          <div className="pcs-head">
+            {listState.problem && copyDay ? <p className="pcs-hint" data-pcs-copy>Showing the copy kept on this phone, loaded {copyDay}.</p> : null}
+            <div id="pcs-count" className="pcs-count" tabIndex={-1}>
+              <strong role="status" data-pcs-count>{count.done} of {count.total} steps done</strong>
+              {countdown ? <span>{countdown}</span> : null}
+            </div>
+            {/* The count in a picture, one piece a group; the words above say it, so a screen reader skips it. */}
+            <div className="pcs-bar" aria-hidden="true">
+              {groups.map((group) => <span key={group.id} style={{ flex: group.items.length + " 1 0" }}><span style={{ width: (100 * group.done / group.items.length) + "%" }}></span></span>)}
+            </div>
+            {progress.saveFailed ? <p className="fs-note" role="alert" style={{ marginTop: 10 }} data-pcs-kept="not-saved">{PCS_KEPT_TEXT.saveFailed}</p> : null}
             {pcsShowsHawaii(movingToState, answersInUse) ? (
-              <p className="small" data-pcs-to-hawaii>Moving to Hawaii? See the steps for pets, your car and lodging in <a className="pcs-to-hawaii" href={WEBSITE_URL + "/pcs-to-hawaii"} target="_blank" rel="noopener noreferrer">PCS to Hawaii</a>.</p>
-            ) : null}
-            {!isAsking ? (
-              <div className="pcs-actions">
-                <button type="button" className="btn-quiet" onClick={() => setAsking("edit")}>{showsEveryStep ? "Answer " + checklist.questions.length + " questions to see only your steps" : "Change answers"}</button>
-                {hiddenCount > 0 ? (
-                  <button type="button" className="btn-quiet" aria-pressed={showHidden} onClick={() => setShowHidden(!showHidden)}>
-                    {showHidden ? "Hide the " + hiddenCount + " other steps" : "Show the " + hiddenCount + " hidden steps"}
-                  </button>
-                ) : null}
-              </div>
+              <p className="pcs-note" data-pcs-to-hawaii>Moving to Hawaii? See the steps for pets, your car and lodging in <a className="pcs-to-hawaii" href={WEBSITE_URL + "/pcs-to-hawaii"} target="_blank" rel="noopener noreferrer">PCS to Hawaii</a>.</p>
             ) : null}
           </div>
-          <div className="pcs-count">
-            <p className="small" role="status" data-pcs-count>{count.done} of {count.total} steps done</p>
-            {hiddenTicked > 0 ? <p className="faint tiny">Your {hiddenTicked === 1 ? "tick on 1 hidden step is" : "ticks on " + hiddenTicked + " hidden steps are"} kept.</p> : null}
-            {progress.kept === "account" && !progress.saveFailed ? <p className="faint tiny" data-pcs-kept="account">{PCS_KEPT_TEXT.saved}</p> : null}
-            {progress.kept === "unavailable" ? <p className="faint tiny" data-pcs-kept="unavailable">{PCS_KEPT_TEXT.unavailable}</p> : null}
-            {progress.saveFailed ? <p className="acct-msg" role="alert" data-pcs-kept="not-saved">{PCS_KEPT_TEXT.saveFailed}</p> : null}
-          </div>
-          <PrivacyLine />
-          {catchUp.items.length ? <PcsCatchUp items={catchUp.items} /> : null}
-          {leavingItems.length ? (
-            <nav className="card pcs-leaving" aria-labelledby="pcs-leaving-h" data-pcs-leaving>
-              <h3 id="pcs-leaving-h" className="pcs-h">{checklist.leaving.title}</h3>
-              <p className="small">{checklist.leaving.intro}</p>
-              <ul>
-                {leavingItems.map((item) => (
-                  <li key={item.id}><a href={"#pcs-step-" + item.id} onClick={(e) => { e.preventDefault(); scrollToPcsStep(item.id); }}>{item.text}</a></li>
-                ))}
-              </ul>
-            </nav>
+          {isAsking ? (
+            <PcsQuestions questions={checklist.questions} answers={draft} editing={asking === "edit"} onAnswer={answer} answersLine={answersLine}
+              onDone={() => closeQuestions({ mode: "answered", answers: draft })} onSkip={() => closeQuestions({ mode: "all", answers: {} })} />
           ) : null}
-          {checklist.groups.map((group) => {
-            const groupItems = shownItems.filter((item) => item.group === group.id);
-            if (!groupItems.length) return null;
-            const groupDone = groupItems.filter((item) => ticked.has(item.id)).length;
-            const when = dates.get(group.id);
-            return (
-              <div className="acc open pcs-group" key={group.id} data-pcs-group={group.id}>
-                <div className="acc-head" style={{ cursor: "default" }}>
-                  <span className="sec-ic"><Icon name="calendar" size={16} /></span>
-                  <h3 style={{ fontSize: 15, flex: 1 }}>{group.title}</h3>
-                  <span className="muted tiny">{groupDone} of {groupItems.length} done</span>
-                </div>
-                <p className="pcs-when" data-pcs-when>
-                  {when && when.date ? (when.reads === "by" ? "By " : "From ") + pcsLongDate(when.date) + ". " : ""}{checklist.suggestedTimingNote}
-                  {catchUp.groupIds.has(group.id) ? <strong data-pcs-late> This date has passed. Do these first.</strong> : null}
-                </p>
-                <ul className="acc-body pcs-steps">
-                  {groupItems.map((item) => (
-                    <PcsStepRow key={item.id} item={item} ticked={ticked.has(item.id)} outsideAnswers={!matchingIds.has(item.id)} leavingLabel={checklist.leaving.label} />
-                  ))}
-                </ul>
-              </div>
-            );
-          })}
-          <div className="srcline" data-pcs-notice>{checklist.notice}</div>
-          <a className="btn-quiet" href={checklist.page} target="_blank" rel="noopener noreferrer">The same {PCS_CHECKLIST} on milspoliving.com</a>
+          <div className="pcs-groups">
+            {groups.map((group) => {
+              const isOpen = openNow.has(group.id);
+              const when = dates.get(group.id);
+              const isLate = lateGroupIds.has(group.id);
+              return (
+                <section className="pcs-group" key={group.id} data-pcs-group={group.id}>
+                  <h3>
+                    <button type="button" className="pcs-group-head" aria-expanded={isOpen} onClick={() => toggleGroup(group.id)}>
+                      <span className="pcs-group-main">
+                        <span className="pcs-group-title">{group.title}</span>
+                        <span className="pcs-when" data-pcs-when>
+                          {isLate ? <span className="pcs-late-mark" aria-hidden="true"></span> : null}
+                          <span>
+                            {when && when.date ? (when.reads === "by" ? "By " : "From ") + pcsLongDate(when.date) + ". " : ""}{checklist.suggestedTimingNote}
+                            {isLate ? <strong data-pcs-late> This date has passed. Do these first.</strong> : null}
+                          </span>
+                        </span>
+                      </span>
+                      <span className="pcs-group-count">{group.done} of {group.items.length}<span className="afford-sr"> done</span></span>
+                      <span className={"pcs-group-go" + (isOpen ? " open" : "")} aria-hidden="true"><Icon name="chevron" size={20} /></span>
+                    </button>
+                  </h3>
+                  {isOpen ? (
+                    <ul className="pcs-rows">
+                      {group.items.map((item) => (
+                        <PcsStepRow key={item.id} item={item} ticked={ticked.has(item.id)} outsideAnswers={!matchingIds.has(item.id)} leavingLabel={checklist.leaving.label} onTick={tick} />
+                      ))}
+                    </ul>
+                  ) : null}
+                </section>
+              );
+            })}
+          </div>
+          <div className="pcs-foot">
+            {isAsking ? null : answersLine}
+            <div className="pcs-actions">
+              {isAsking ? null : (
+                <button type="button" className="w-btn-quiet" onClick={() => { setAsking("edit"); goToPcsPart("pcs-questions-h"); }}>{showsEveryStep ? "Answer " + checklist.questions.length + " questions to see only your steps" : "Change answers"}</button>
+              )}
+              {!isAsking && hiddenCount > 0 ? (
+                <button type="button" className="w-btn-quiet" aria-pressed={showHidden} onClick={() => setShowHidden(!showHidden)}>
+                  {showHidden ? "Hide the " + hiddenCount + " other steps" : "Show the " + hiddenCount + " hidden steps"}
+                </button>
+              ) : null}
+              {onCalendar ? <button type="button" className="w-btn-quiet" onClick={onCalendar}>Add to calendar</button> : null}
+            </div>
+            {hiddenTicked > 0 ? <p className="pcs-note">Your {hiddenTicked === 1 ? "tick on 1 hidden step is" : "ticks on " + hiddenTicked + " hidden steps are"} kept.</p> : null}
+            {progress.kept === "account" && !progress.saveFailed ? <p className="pcs-note" data-pcs-kept="account">{PCS_KEPT_TEXT.saved}</p> : null}
+            {progress.kept === "unavailable" ? <p className="pcs-note" data-pcs-kept="unavailable">{PCS_KEPT_TEXT.unavailable}</p> : null}
+            {children}
+            <p className="pcs-note" data-pcs-notice>{checklist.notice}</p>
+            <a className="pcs-link" href={checklist.page} target="_blank" rel="noopener noreferrer">The same {PCS_CHECKLIST} on milspoliving.com</a>
+            <PrivacyLine />
+          </div>
         </div>
       );
     }
@@ -8774,6 +8893,7 @@
       const listState = usePcsChecklist(true);
       // The home affordability screen, opened from the housing help block below (HOME AFFORDABILITY SCREEN); Back returns here.
       const [affordFor, setAffordFor] = useState(null); // null, or { slug, name }
+      useFirstScreenLook(!affordFor); // the affordability screen is still in THE NEW LOOK
       // Read again before writing: the report date store also writes bg_pcs (its moveDate), so a copy
       // read when this screen opened could put back a date the store has since changed or cleared.
       const saveBase = (slug) => { const next = { ...readDevicePlan(), base: slug }; setPcs(next); LS.set(PCS_PLAN_KEY, next); };
@@ -8783,6 +8903,9 @@
       // the stored date when the reader leaves the field.
       const [dateDraft, setDateDraft] = useState(reportDate.date || "");
       const [dateNote, setDateNote] = useState("");
+      // The date field shows while there is no date, and after "Change" until "Done". WHY it stays open from the first
+      // touch: a phone's date wheel reports a date at every turn, and closing the field then would close the wheel.
+      const [dateOpen, setDateOpen] = useState(false);
       useEffect(() => { setDateDraft(reportDate.date || ""); }, [reportDate.date]);
       const changeDate = async (typed) => {
         setDateDraft(typed);
@@ -8803,39 +8926,45 @@
       const until = move ? daysUntil(move) : null;
       if (affordFor) return <HomeAffordScreen slug={affordFor.slug} baseName={affordFor.name} onBack={() => setAffordFor(null)} backLabel={PCS_CHECKLIST} />;
       return (
-        <div className="content">
-          <h2 className="screen-h">{PCS_CHECKLIST}</h2>
-          <YourSavedPlans bases={bases} />
-          <div className="card">
-            <label className="fld-l" htmlFor="plan-move-date">{REPORT_DATE_TEXT.label}</label>
-            <input id="plan-move-date" className="fld" type="date" min={REPORT_DATE_FIRST} max={REPORT_DATE_LAST} value={dateDraft}
-              onChange={(e) => changeDate(e.target.value)} onBlur={leaveDate} />
-            {dateNote ? <div className="acct-msg" role="alert">{dateNote}</div> : null}
-            {dateKeptLine ? <div className="faint tiny" style={{ marginTop: 4 }} data-report-date-where={reportDate.inAccount ? "account" : "device"}>{dateKeptLine}</div> : null}
-            <label className="fld-l" htmlFor="plan-base" style={{ marginTop: 12 }}>Moving to</label>
+        <div className="fs pcs-screen">
+          <div className="pcs-head">
+            <h2 className="pcs-title">{PCS_CHECKLIST}</h2>
+            {reportDate.date && !dateOpen ? (
+              <div className="pcs-fact">
+                <span className="pcs-fact-v"><span className="pcs-fact-l">{REPORT_DATE_TEXT.label}</span> <strong>{pcsLongDate(reportDate.date)}</strong></span>
+                <button type="button" className="w-btn-quiet" aria-label="Change your report date" onClick={() => setDateOpen(true)}>Change</button>
+              </div>
+            ) : (
+              <div className="pcs-edit">
+                <label className="fld-l" htmlFor="plan-move-date">{REPORT_DATE_TEXT.label}</label>
+                <input id="plan-move-date" className="fld" type="date" min={REPORT_DATE_FIRST} max={REPORT_DATE_LAST} value={dateDraft}
+                  onFocus={() => setDateOpen(true)} onChange={(e) => { setDateOpen(true); changeDate(e.target.value); }} onBlur={leaveDate} />
+                {dateNote ? <div className="acct-msg" role="alert">{dateNote}</div> : null}
+                {dateKeptLine ? <div className="pcs-note" style={{ marginTop: 4 }} data-report-date-where={reportDate.inAccount ? "account" : "device"}>{dateKeptLine}</div> : null}
+                {reportDate.date ? <button type="button" className="w-btn-quiet" onClick={() => setDateOpen(false)}>Done</button> : null}
+              </div>
+            )}
+            {/* A date the account could not take is said with the field closed too: the website would not show it. */}
+            {reportDate.date && !dateOpen && signedInRead && reportDate.unavailable ? <p className="pcs-note" data-report-date-where="device">{REPORT_DATE_TEXT.unavailable}</p> : null}
             <PlanBaseField bases={bases} slug={movingToSlug} fromMyBase={movingToIsMyBase} knownName={movingToIsMyBase ? myBase.name : null}
               onChange={saveBase} />
+            {!move ? <p className="pcs-hint">Enter your report date to put a date on each group of steps.</p> : null}
           </div>
-          {!move ? <div className="pending" style={{ padding: "6px 2px" }}>Enter your report date to put a date on each group of steps.</div> : (
-            <div>
-              <div className="muted small" style={{ margin: "4px 2px 12px" }}>{moveCountdownText(move)}</div>
-              {/* The housing help link (HOUSING HELP), in the window the checklist always offered help: 90 days
-                  before the move to the day before. RULE (Chris, decision card "Partner pack", 2026-11-28: "App
-                  realtor box"): the same link and words as a guide and Home, never an email of our own.
-                  ROAD NOT TAKEN: the old box ("Talk to a vetted realtor", "No pressure, no spam", a mailto to our
-                  inbox): it bypassed the website's request form and its What to expect. */}
-              {baseObj && housingHelpOffered(baseObj.state) && until != null && until >= 1 && until <= 90 ? (
-                <HousingHelpLink slug={baseObj.slug} baseName={baseObj.name} onOpenAfford={(slug, name) => setAffordFor({ slug, name })} />
-              ) : null}
-              <div className="between" style={{ margin: "4px 2px 10px" }}>
-                <h3 style={{ fontSize: 16 }}>Your steps, by date</h3>
-                {/* WARNING: the calendar file is still the app's own PCS_MILESTONES (PCS TIMELINE), with no source; the
-                    website's checklist does not feed it (kept as it was by the brief of 2026-12-06). */}
-                <button className="btn-quiet" onClick={() => downloadFile(buildICS(move, baseObj ? baseObj.name : ""), "pcs-timeline.ics", "text/calendar")}><Icon name="download" size={15} /> Add to calendar</button>
-              </div>
-            </div>
-          )}
-          <PcsChecklistBody listState={listState} reportDate={reportDate.date} movingToState={baseObj ? baseObj.state : ""} />
+          {/* WARNING: the calendar file is still the app's own PCS_MILESTONES (PCS TIMELINE), with no source; the
+              website's checklist does not feed it (kept as it was by the brief of 2026-12-06). */}
+          <PcsChecklistBody listState={listState} reportDate={reportDate.date} movingToState={baseObj ? baseObj.state : ""}
+            countdown={move ? moveCountdownText(move, false) : ""}
+            onCalendar={move ? () => downloadFile(buildICS(move, baseObj ? baseObj.name : ""), "pcs-timeline.ics", "text/calendar") : null}>
+            {/* The housing help link (HOUSING HELP), in the window the checklist always offered help: 90 days
+                before the move to the day before. RULE (Chris, decision card "Partner pack", 2026-11-28: "App
+                realtor box"): the same link and words as a guide and Home, never an email of our own.
+                ROAD NOT TAKEN: the old box ("Talk to a vetted realtor", "No pressure, no spam", a mailto to our
+                inbox): it bypassed the website's request form and its What to expect. */}
+            {baseObj && housingHelpOffered(baseObj.state) && until != null && until >= 1 && until <= 90 ? (
+              <HousingHelpRows slug={baseObj.slug} baseName={baseObj.name} onOpenAfford={(slug, name) => setAffordFor({ slug, name })} />
+            ) : null}
+            <YourSavedPlans bases={bases} />
+          </PcsChecklistBody>
         </div>
       );
     }
