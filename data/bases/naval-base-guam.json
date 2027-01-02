@@ -159,17 +159,19 @@
     },
     {
       "id": "schools",
-      "title": "Schools (DoDEA)",
-      "type": "prose",
       "data": [
-        "Children of U.S. personnel attend Department of Defense Education Activity (DoDEA) schools on Guam, serving students from elementary through high school across the island's installations.",
-        "Confirm current schools, boundaries, and registration through DoDEA Pacific and the command, and bring records and immunizations when you register."
+        "On Guam you choose the school. Active duty and eligible civilian families may enroll in the Defense Department (DoDEA) schools, and most military children go there. Guam's public schools, private schools and home schooling are choices too, and you pay any costs of those.",
+        "The Defense Department (DoDEA) runs four schools on Guam: Andersen Elementary and Andersen Middle School on Andersen Air Force Base, McCool Elementary/Middle School, and Guam High School.",
+        "Before you count on a seat, ask the School Liaison Office or the DoDEA Guam district what your child needs to enroll. If you plan to live off base, ask the DoDEA school bus office whether the home is inside the bus zone before you sign a lease.",
+        "Bring copies of your child's school records, test results and any special education plan, along with orders, IDs, a birth certificate or passport, and immunization records."
       ],
+      "type": "prose",
+      "title": "Schools (DoDEA)",
       "source": {
         "url": "https://installations.militaryonesource.mil/military-installation/joint-region-marianas-naval-base-guam/education/education",
-        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: education (read 2026-12-22)"
+        "label": "MilitaryINSTALLATIONS (Defense Department), Joint Region Marianas - Naval Base Guam: education (read 2027-01-02)"
       },
-      "verified": "2026-12-22"
+      "verified": "2027-01-02"
     },
     {
       "id": "healthcare",
@@ -214,10 +216,6 @@
     },
     {
       "id": "pcs_first_30",
-      "title": "Your First 30 Days (OCONUS)",
-      "type": "pcs_first30",
-      "advice": true,
-      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "A Guam PCS is treated as an overseas move, with island-specific steps like vehicle shipping. Start early to settle in smoothly."
@@ -240,7 +238,7 @@
             "title": "Plan your vehicle and getting around"
           },
           {
-            "text": "Register with the DoDEA Guam schools early and bring records and immunizations.",
+            "text": "Guam's Defense Department (DoDEA) schools are one choice. Public, private and home schooling are others. Ask the school liaison what your child may use, then register early and bring records and immunizations.",
             "title": "Enroll the kids in school"
           },
           {
@@ -248,7 +246,11 @@
             "title": "Set up healthcare"
           }
         ]
-      }
+      },
+      "type": "pcs_first30",
+      "title": "Your First 30 Days (OCONUS)",
+      "advice": true,
+      "confirm_with": "your command and your sponsor"
     },
     {
       "id": "child_care",
@@ -357,28 +359,28 @@
     },
     {
       "id": "faq",
-      "title": "FAQ",
-      "type": "faq",
-      "advice": true,
-      "confirm_with": "your command, your sponsor and your finance office",
       "data": [
         {
-          "a": "Guam is a U.S. territory, so it's American soil, but a tour here is treated as overseas for pay and logistics. You'll use OHA (not BAH) and DoDEA schools, which is why we group it under OCONUS.",
+          "a": "Guam is a U.S. territory, so it's American soil, but a tour here is treated as overseas for pay and logistics. You'll use OHA, not BAH, which is why we group it under OCONUS. You choose the school: the Defense Department (DoDEA) schools, Guam's public schools, a private school or home school.",
           "q": "Is Guam overseas or stateside?"
         },
         {
-          "a": "In government housing or on the economy around the island using OHA. On-base/government housing is popular given island logistics.",
+          "a": "In government housing or on the economy around the island using OHA.",
           "q": "Where do families live?"
         },
         {
-          "a": "Tropical and beautiful, with great diving and beaches, but remote: higher prices, shipping times, and typhoon season are realities to plan for.",
+          "a": "Tropical, with diving and beaches, but remote: higher prices, shipping times, and typhoon season are realities to plan for.",
           "q": "What's island life like?"
         },
         {
           "a": "Andersen Air Force Base is also on Guam, under Joint Region Marianas. Naval Base Guam is the Navy's submarine and logistics hub at Apra Harbor.",
           "q": "What about the other Guam base?"
         }
-      ]
+      ],
+      "type": "faq",
+      "title": "FAQ",
+      "advice": true,
+      "confirm_with": "your command, your sponsor and your finance office"
     },
     {
       "id": "nearby",
