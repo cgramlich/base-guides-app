@@ -262,10 +262,6 @@
     },
     {
       "id": "pcs_first_30",
-      "title": "Your First 30 Days",
-      "type": "pcs_first30",
-      "advice": true,
-      "confirm_with": "your command and your sponsor",
       "data": {
         "intro": [
           "The first month at a new duty station is mostly logistics. Knocking these out early makes everything else easier."
@@ -288,7 +284,7 @@
             "title": "Register your vehicle and sort access"
           },
           {
-            "text": "Contact the gaining district (Richland One/Two or Lexington) early and bring records and immunizations.",
+            "text": "Contact the gaining district (Richland One/Two or Lexington) early and bring records and immunizations. If you will live on post, ask about the elementary schools on post.",
             "title": "Enroll the kids in school"
           },
           {
@@ -296,7 +292,11 @@
             "title": "Set up healthcare"
           }
         ]
-      }
+      },
+      "type": "pcs_first30",
+      "title": "Your First 30 Days",
+      "advice": true,
+      "confirm_with": "your command and your sponsor"
     },
     {
       "id": "child_care",
@@ -390,8 +390,6 @@
     },
     {
       "id": "first_week_contacts",
-      "title": "First-Week Numbers",
-      "type": "facts",
       "data": {
         "Housing office": "Housing-On-Post: 803-738-8275",
         "School liaison": "School Liaison: 803-751-6150",
@@ -399,11 +397,13 @@
         "Family support center": "Army Community Service: 803-751-5256",
         "ID card office (DEERS / RAPIDS)": "ID Card Office: 803-751-7731"
       },
+      "type": "facts",
+      "title": "First-Week Numbers",
       "source": {
         "url": "https://installations.militaryonesource.mil/search?installation=fort-jackson/program-service=ALL",
-        "label": "Military OneSource installation directory, contacts (numbers as listed on the day read) (read 2026-12-26)"
+        "label": "Military OneSource installation directory, contacts (numbers as listed on the day read) (read 2027-01-02)"
       },
-      "verified": "2026-12-26"
+      "verified": "2027-01-02"
     },
     {
       "id": "faq",
